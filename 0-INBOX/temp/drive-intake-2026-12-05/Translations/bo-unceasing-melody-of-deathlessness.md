@@ -1,5 +1,5 @@
 ---
-title: "無死恆常妙音"
+title: "無死恆常妙音 ༄༅། །འཆི་མེད་འཕགས་མའི་སྙིང་ཐིག་གི་ཆ་ལག་རྣམ་རྒྱལ་རིགས་ལྔའི་སྟོང་མཆོད་ཀྱི་བརྒྱུད་འདེབས་འཆི་མེད་རྟག་པའི་དབྱངས་སྙན་བཞུགས་སོ།"
 translator: ""
 language: Tibetan
 script: Tibetan
@@ -8,7 +8,7 @@ lang_tag: bo
 verse_id_format: chapter-verse
 root_text: 1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md
 covers_verses: I-1–1-9
-source_description: "Built 2026-12-05 from the Google Doc '藏文字幕' (https://docs.google.com/document/d/1E5Bnjutm3VHnsk_H0JVXq35QMjnvfoYxuFI7S-1DFHY), downloaded by the contributor as 藏文字幕.docx into 0-INBOX/raw-data/drive-2026-12-05/ (sha1 202449d8753f5a5ac2ba48f6d471b602a246316f). Covers the lineage prayer 'The Unceasing Melody of Deathlessness' in tab 3 (祈請文) of the Drive Doc. Repetitions written out in full in the Doc (subtitle layout) are collapsed into one block with an [Ed:] note giving the count, at the contributor's request (2026-12-05). Blocks are the Doc's own blank-line groups, split or joined only at existing line breaks where needed to align the three languages; no wording changed. Block IDs follow the Chinese root; each block transcludes the root block with the same ID. The Tibetan Doc names its tabs only by number, so the ## headings and the title use the Chinese tab names and title, at the contributor's direction (2026-12-05)."
+source_description: "Built 2026-12-05 from the Google Doc '藏文字幕' (https://docs.google.com/document/d/1E5Bnjutm3VHnsk_H0JVXq35QMjnvfoYxuFI7S-1DFHY), downloaded by the contributor as 藏文字幕.docx into 0-INBOX/raw-data/drive-2026-12-05/ (sha1 202449d8753f5a5ac2ba48f6d471b602a246316f). Covers the lineage prayer 'The Unceasing Melody of Deathlessness' in tab 3 (祈請文) of the Drive Doc. Repetitions written out in full in the Doc (subtitle layout) are collapsed into one block with an [Ed:] note giving the count, at the contributor's request (2026-12-05). Blocks are the Doc's own blank-line groups, split or joined only at existing line breaks where needed to align the three languages; no wording changed. Block IDs follow the Chinese root; each block transcludes the root block with the same ID. The Tibetan Doc names its tabs only by number, so the ## headings use the Chinese tab names, with the Tibetan section name from the printed trilingual edition 《無垢摩尼》 (Siddhartha's Intent, Taiwan) added where the book has one (^5-0 p.77, ^6-0 p.168, ^8-0 p.212), at the contributor's direction (2026-12-05). The title is the Chinese title followed by the Tibetan title line that opens the lineage prayer in the Drive Doc (block ^I-1)."
 source: https://docs.google.com/document/d/1E5Bnjutm3VHnsk_H0JVXq35QMjnvfoYxuFI7S-1DFHY
 license:
 category_id: LCorCb2K98p3TICt3UCDm
@@ -20,7 +20,7 @@ raw_sources:
   - {file: 0-INBOX/raw-data/drive-2026-12-05/藏文字幕.docx, sha1: 202449d8753f5a5ac2ba48f6d471b602a246316f}
 ---
 
-# 無死恆常妙音 ^0
+# 無死恆常妙音 ༄༅། །འཆི་མེད་འཕགས་མའི་སྙིང་ཐིག་གི་ཆ་ལག་རྣམ་རྒྱལ་རིགས་ལྔའི་སྟོང་མཆོད་ཀྱི་བརྒྱུད་འདེབས་འཆི་མེད་རྟག་པའི་དབྱངས་སྙན་བཞུགས་སོ། ^0
 
 ![[1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md#^I-1]]
 

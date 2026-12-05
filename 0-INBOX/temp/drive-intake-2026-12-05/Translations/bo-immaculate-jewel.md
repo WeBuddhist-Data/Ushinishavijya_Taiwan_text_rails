@@ -1,5 +1,5 @@
 ---
-title: "無垢摩尼"
+title: "無垢摩尼 འཆི་མེད་འཕགས་མའི་སྙིང་ཐིག་གི་ཆ་ལག་གཙུག་ཏོར་རྣམ་པར་རྒྱལ་མའི་གཟུངས་སྒྲུབ་དང་མཆོད་པའི་ཆོག་བསྡུས་གསལ་དུ་བཀོད་པ་དྲི་མེད་ནོར་བུ་ཞེས་བྱ་བ་བཞུགས་སོ།།"
 translator: ""
 language: Tibetan
 script: Tibetan
@@ -8,7 +8,7 @@ lang_tag: bo
 verse_id_format: chapter-verse
 root_text: 1-SOURCES/Text/zh-immaculate-jewel.md
 covers_verses: 1-1–10-32
-source_description: "Built 2026-12-05 from the Google Doc '藏文字幕' (https://docs.google.com/document/d/1E5Bnjutm3VHnsk_H0JVXq35QMjnvfoYxuFI7S-1DFHY), downloaded by the contributor as 藏文字幕.docx into 0-INBOX/raw-data/drive-2026-12-05/ (sha1 202449d8753f5a5ac2ba48f6d471b602a246316f). Covers tabs 1–10 of the Drive Doc except the lineage prayer in tab 3 (which is 1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md); each tab is a ## section. Repetitions written out in full in the Doc (subtitle layout) are collapsed into one block with an [Ed:] note giving the count, at the contributor's request (2026-12-05). Blocks are the Doc's own blank-line groups, split or joined only at existing line breaks where needed to align the three languages; no wording changed. Block IDs follow the Chinese root; each block transcludes the root block with the same ID. The Tibetan Doc names its tabs only by number, so the ## headings and the title use the Chinese tab names and title, at the contributor's direction (2026-12-05). Tab 9 (韋陀菩薩祈願文 / A Supplication to Wei-Tuo) has no Tibetan ('no Tibetan version' in the Doc), so ## 9 is absent. The Doc also lacks the empowerment verse and mantra of tab 5; root blocks ^5-28 and ^5-29 are supplied from the printed edition 《無垢摩尼》 pp. 117–118, confirmed by the contributor (see the [Ed:] notes)."
+source_description: "Built 2026-12-05 from the Google Doc '藏文字幕' (https://docs.google.com/document/d/1E5Bnjutm3VHnsk_H0JVXq35QMjnvfoYxuFI7S-1DFHY), downloaded by the contributor as 藏文字幕.docx into 0-INBOX/raw-data/drive-2026-12-05/ (sha1 202449d8753f5a5ac2ba48f6d471b602a246316f). Covers tabs 1–10 of the Drive Doc except the lineage prayer in tab 3 (which is 1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md); each tab is a ## section. Repetitions written out in full in the Doc (subtitle layout) are collapsed into one block with an [Ed:] note giving the count, at the contributor's request (2026-12-05). Blocks are the Doc's own blank-line groups, split or joined only at existing line breaks where needed to align the three languages; no wording changed. Block IDs follow the Chinese root; each block transcludes the root block with the same ID. The Tibetan Doc names its tabs only by number, so the ## headings use the Chinese tab names, with the Tibetan section name from the printed trilingual edition 《無垢摩尼》 (Siddhartha's Intent, Taiwan) added where the book has one (^5-0 p.77, ^6-0 p.168, ^8-0 p.212), at the contributor's direction (2026-12-05). The title is the Chinese title followed by the Tibetan title line of the printed edition (p.12), read from the page image. Tab 9 (韋陀菩薩祈願文 / A Supplication to Wei-Tuo) has no Tibetan ('no Tibetan version' in the Doc), so ## 9 is absent. The Doc also lacks the empowerment verse and mantra of tab 5; root blocks ^5-28 and ^5-29 are supplied from the printed edition 《無垢摩尼》 pp. 117–118, confirmed by the contributor (see the [Ed:] notes)."
 source: https://docs.google.com/document/d/1E5Bnjutm3VHnsk_H0JVXq35QMjnvfoYxuFI7S-1DFHY
 license:
 category_id: LCorCb2K98p3TICt3UCDm
@@ -20,7 +20,7 @@ raw_sources:
   - {file: 0-INBOX/raw-data/drive-2026-12-05/藏文字幕.docx, sha1: 202449d8753f5a5ac2ba48f6d471b602a246316f}
 ---
 
-# 無垢摩尼 ^0
+# 無垢摩尼 འཆི་མེད་འཕགས་མའི་སྙིང་ཐིག་གི་ཆ་ལག་གཙུག་ཏོར་རྣམ་པར་རྒྱལ་མའི་གཟུངས་སྒྲུབ་དང་མཆོད་པའི་ཆོག་བསྡུས་གསལ་དུ་བཀོད་པ་དྲི་མེད་ནོར་བུ་ཞེས་བྱ་བ་བཞུགས་སོ།། ^0
 
 ## 1. 受戒 ^1-0
 
@@ -256,7 +256,7 @@ raw_sources:
 ན་མོ་རཏྣ་ཏྲ་ཡཱཡ།     ཨོཾ་ན་མོ་བྷགཝཏེ་བཛྲ་སཱར་པྲམརྡནེ།     ཏཐཱགཏཱཡ་ཨརྷཏེ་སམྱཀྶཾབུདྡྷཱཡ།     ཏདྱཐཱ།     ཨོཾ་བཛྲེ་བཛྲེ།     མཧཱ་བཛྲེ།     མཧཱ་ཏེཛ་བཛྲེ།     མཧཱ་བིདྱཱ་བཛྲེ། མཧཱ་བོདྷི་ཙིཏྟ་བཛྲེ།     མཧཱ་བོདྷི་མཎྜོཔསཾཀྲམཎ་སརྦ་ཀརྨ་ཨཱཝརཎ་བིཤོདྷན་བཛྲེ་སྭཱཧཱ། ^4-13
 [Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
-## 5. 正行 ^5-0
+## 5. 正行 དངོས་གཞི། ^5-0
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-1]]
 
@@ -714,7 +714,7 @@ raw_sources:
 ཚེ་དཔལ་འབྱོར་པ་འཕེལ་བ་དང་༔
 ཡེ་ཤེས་རྒྱས་པར་མཛད་དུ་གསོལ༔ ^5-64
 
-## 6. 專注修持 ^6-0
+## 6. 專注修持 ཏིང་ངེ་འཛིན། ^6-0
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^6-1]]
 
@@ -829,7 +829,7 @@ raw_sources:
 ཚེ་དཔལ་འབྱོར་པ་འཕེལ་བ་དང་༔
 ཡེ་ཤེས་རྒྱས་པར་མཛད་དུ་གསོལ༔ ^7-10
 
-## 8. 結行 ^8-0
+## 8. 結行 རྗེས་ཆོག ^8-0
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^8-1]]
 
