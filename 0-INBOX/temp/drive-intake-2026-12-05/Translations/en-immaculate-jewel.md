@@ -8,7 +8,7 @@ lang_tag: en
 verse_id_format: chapter-verse
 root_text: 1-SOURCES/Text/zh-immaculate-jewel.md
 covers_verses: 1-1–10-32
-source_description: "Built 2026-12-05 from the Google Doc '英文字幕' (https://docs.google.com/document/d/1A0IJoHTgvUBoVioHyEdXJnWqb1jXq2Txo7kfpLS8Yj4), downloaded by the contributor as 英文字幕.docx into 0-INBOX/raw-data/drive-2026-12-05/ (sha1 4086321d155ba4e5fbb3e4747446dd31d0c70b44). Covers tabs 1–10 of the Drive Doc except the lineage prayer in tab 3 (which is 1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md); each tab is a ## section. Repetitions written out in full in the Doc (subtitle layout) are collapsed into one block with an [Ed:] note giving the count, at the contributor's request (2026-12-05). Blocks are the Doc's own blank-line groups, split or joined only at existing line breaks where needed to align the three languages; no wording changed. Block IDs follow the Chinese root; each block transcludes the root block with the same ID."
+source_description: "Built 2026-12-05 from the Google Doc '英文字幕' (https://docs.google.com/document/d/1A0IJoHTgvUBoVioHyEdXJnWqb1jXq2Txo7kfpLS8Yj4), downloaded by the contributor as 英文字幕.docx into 0-INBOX/raw-data/drive-2026-12-05/ (sha1 4086321d155ba4e5fbb3e4747446dd31d0c70b44). Covers tabs 1–10 of the Drive Doc except the lineage prayer in tab 3 (which is 1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md); each tab is a ## section. Repetitions written out in full in the Doc (subtitle layout) are collapsed into one block with an [Ed:] note giving the count, at the contributor's request (2026-12-05). Blocks are the Doc's own blank-line groups, split or joined only at existing line breaks where needed to align the three languages; no wording changed. Block IDs follow the Chinese root; each block transcludes the root block with the same ID. The tab 2 name is cut off in the Doc ('The Sūtra of the Recollection of the Noble Three …'); the heading uses the full title from the tab's first line."
 source: https://docs.google.com/document/d/1A0IJoHTgvUBoVioHyEdXJnWqb1jXq2Txo7kfpLS8Yj4
 license:
 category_id: LCorCb2K98p3TICt3UCDm
@@ -127,16 +127,13 @@ From this infinite ocean of saṃsāra. ^1-17
 
 Recite the Dhāraṇī of Immaculate Discipline seven or twenty-one times:
 OṂ AMOGHA ŚĪLA SAMBHĀRA SAMBHĀRA | BHARA BHARA | MAHĀŚUDDA SATTVA
-PADMA VIBHŪṢITE BHUJA | DHARA DHARA | SAMANTA | AVALOKITE HŪṂ PHAṬ SVĀHĀ ^1-18
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^1-19]]
-
+PADMA VIBHŪṢITE BHUJA | DHARA DHARA | SAMANTA | AVALOKITE HŪṂ PHAṬ SVĀHĀ
 Without any faults of discipline,
 Possessing perfect discipline,
 And by practicing discipline without grasping,
-May I accomplish perfect discipline. ^1-19
+May I accomplish perfect discipline. ^1-18
 
-## 2. The Sūtra of the Recollection of the Noble Three … ^2-0
+## 2. The Sūtra of the Recollection of the Noble Three Jewels ^2-0
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^2-1]]
 
@@ -197,7 +194,7 @@ I generate the aspiration to practice ༔
 The vast conduct of the bodhisattvas, ༔
 Such as the six pāramitās and so on, ༔
 To obtain buddhahood so that I may benefit all beings. ༔ ^4-4
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
+[Ed: written out 3 times in the Drive Doc; the Chinese root has this verse once, which is followed here at the contributor's direction (2026-12-05).]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^4-5]]
 
@@ -436,69 +433,66 @@ Deities, sages, and vidyādharas ༔
 Who grant siddhis of long life and wisdom. ༔
 Their three places marked with OṂ ĀḤ HŪṂ, ༔
 Emanating boundless light rays, ༔
-They invoke the jñānasattvas. ༔ ^5-24
+They invoke the jñānasattvas. ༔
+Thus generate the samayasattva. ^5-24
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-25]]
 
-Thus generate the samayasattva. ^5-25
+Invocation ^5-25
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-26]]
-
-Invocation ^5-26
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-27]]
 
 OṂ ༔
 From the dharmadhātu free of elaborations, ༔
 Manifesting through aspiration and compassion, ༔
 Host of deities of Uṣṇīṣavijayā, ༔
-Come! I invite you to this place! ༔ ^5-27
+Come! I invite you to this place! ༔ ^5-26
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-28]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-27]]
 
 OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA EHYEHI ༔
-JAḤ HŪṂ BAṂ HOḤ ༔ ^5-28
+JAḤ HŪṂ BAṂ HOḤ ༔ ^5-27
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-29]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-28]]
 
 Again I invite the empowerment deities.
 Filling the sky as they appear, ༔
 They cleanse all impurities with wisdom amṛta. ༔
-Receiving empowerment, I visualize the sovereign families adorning my crown. ༔ ^5-29
+Receiving empowerment, I visualize the sovereign families adorning my crown. ༔ ^5-28
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-29]]
+
+TRĀṂ HŪṂ OṂ HRĪḤ ĀḤ SARVATATHĀGATA ABHIṢEKATE SAMAYA ŚRĪ HŪṂ ༔ ^5-29
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-30]]
 
-TRĀṂ HŪṂ OṂ HRĪḤ ĀḤ SARVATATHĀGATA ABHIṢEKATE SAMAYA ŚRĪ HŪṂ ༔ ^5-30
+Offering Prostrations ^5-30
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-31]]
-
-Offering Prostrations ^5-31
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-32]]
 
 OṂ ༔
 Clouds of light rays from the jewel uṣṇīṣa ༔
 Of the Bhagavān, Protector Amitāyus, ༔
 Appear as the wisdom form of the Noble Lady. ༔
-To Uṣṇīṣavijayā, I prostrate. ༔ ^5-32
+To Uṣṇīṣavijayā, I prostrate. ༔ ^5-31
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-32]]
+
+OṂ SARVA TATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PRAṆAMI BANDANAṂ KAROMI ༔ ^5-32
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-33]]
 
-OṂ SARVA TATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PRAṆAMI BANDANAṂ KAROMI ༔ ^5-33
+Making Offerings ^5-33
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-34]]
-
-Making Offerings ^5-34
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-35]]
 
 NAMO RATNA TRAYĀYA | OṂ NAMO BHAGAVATE VAJRASĀRA PRAMARDANE | TATHĀGATĀYA
 ARHATE SAMYAKSAṂBUDDHĀYA | TADYATHĀ | OṂ VAJRE VAJRE | MAHĀVAJRE | MAHĀTEJAVAJRE |
 MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE | MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA
-ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ ^5-35
+ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ ^5-34
 [Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-36]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-35]]
 
 OṂ ༔
 From all the boundless buddha fields of the ten directions, ༔
@@ -509,13 +503,13 @@ Drinking water pours down like a rain of nectar ༔
 Offerings material and emanated by mind, ༔
 I offer to the Noble Lady  and her retinue. ༔
 Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^5-36
+Cause the light of wisdom to expand! ༔ ^5-35
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-36]]
+
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA ARGHAṂ PRATĪCCHA SVĀHĀ ༔ ^5-36
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-37]]
-
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA ARGHAṂ PRATĪCCHA SVĀHĀ ༔ ^5-37
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-38]]
 
 OṂ ༔
 From all the boundless buddha fields of the ten directions, ༔
@@ -526,13 +520,13 @@ Washing water pooling like a purifying ocean. ༔
 Offerings material and emanated by mind, ༔
 I offer to the Noble Lady and her retinue. ༔
 Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^5-38
+Cause the light of wisdom to expand! ༔ ^5-37
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-38]]
+
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PADYAṂ PRATĪCCHA SVĀHĀ ༔ ^5-38
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-39]]
-
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PADYAṂ PRATĪCCHA SVĀHĀ ༔ ^5-39
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-40]]
 
 OṂ ༔
 From all the boundless buddha fields of the ten directions, ༔
@@ -543,13 +537,13 @@ Beautiful gardens appear of exquisite flowers. ༔
 Offerings material and emanated by mind, ༔
 I offer to the Noble Lady and her retinue. ༔
 Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^5-40
+Cause the light of wisdom to expand! ༔ ^5-39
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-40]]
+
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PUṢPE PRATĪCCHA SVĀHĀ ༔ ^5-40
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-41]]
-
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PUṢPE PRATĪCCHA SVĀHĀ ༔ ^5-41
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-42]]
 
 OṂ ༔
 From all the boundless buddha fields of the ten directions, ༔
@@ -560,13 +554,13 @@ The fragrance of sweet incense fills all the ten directions. ༔
 Offerings material and emanated by mind, ༔
 I offer to the Noble Lady and her retinue. ༔
 Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^5-42
+Cause the light of wisdom to expand! ༔ ^5-41
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-42]]
+
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA DHŪPE PRATĪCCHA SVĀHĀ ༔ ^5-42
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-43]]
-
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA DHŪPE PRATĪCCHA SVĀHĀ ༔ ^5-43
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-44]]
 
 OṂ ༔
 From all the boundless buddha fields of the ten directions, ༔
@@ -577,13 +571,13 @@ The light of lamps shine and blaze with clarity and radiance. ༔
 Offerings material and emanated by mind, ༔
 I offer to the Noble Lady and her retinue. ༔
 Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^5-44
+Cause the light of wisdom to expand! ༔ ^5-43
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-44]]
+
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA ALOKE PRATĪCCHA SVĀHĀ ༔ ^5-44
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-45]]
-
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA ALOKE PRATĪCCHA SVĀHĀ ༔ ^5-45
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-46]]
 
 OṂ ༔
 From all the boundless buddha fields of the ten directions, ༔
@@ -594,13 +588,13 @@ Soothing, fragrant, gentle, rains of amrita sprinkle down. ༔
 Offerings material and emanated by mind, ༔
 I offer to the Noble Lady and her retinue. ༔
 Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^5-46
+Cause the light of wisdom to expand! ༔ ^5-45
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-46]]
+
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA GANDHE PRATĪCCHA SVĀHĀ ༔ ^5-46
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-47]]
-
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA GANDHE PRATĪCCHA SVĀHĀ ༔ ^5-47
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-48]]
 
 OṂ ༔
 From all the boundless buddha fields of the ten directions, ༔
@@ -611,13 +605,13 @@ Delicious nourishment appears in great abundance. ༔
 Offerings material and emanated by mind, ༔
 I offer to the Noble Lady and her retinue. ༔
 Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^5-48
+Cause the light of wisdom to expand! ༔ ^5-47
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-48]]
+
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA NAIVEDYE PRATĪCCHA SVĀHĀ ༔ ^5-48
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-49]]
-
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA NAIVEDYE PRATĪCCHA SVĀHĀ ༔ ^5-49
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-50]]
 
 OṂ ༔
 From all the boundless buddha fields of the ten directions, ༔
@@ -628,13 +622,13 @@ The sounds of flutes, the beat of drums and plucking of stringed instruments; �
 Offerings material and emanated by mind, ༔
 I offer to the Noble Lady and her retinue. ༔
 Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^5-50
+Cause the light of wisdom to expand! ༔ ^5-49
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-50]]
+
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA ŚABDA PRATĪCCHA SVĀHĀ ༔ ^5-50
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-51]]
-
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA ŚABDA PRATĪCCHA SVĀHĀ ༔ ^5-51
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-52]]
 
 OṂ ༔
 From all the boundless buddha fields of the ten directions, ༔
@@ -645,13 +639,13 @@ Shaded by fine parasols and beautiful canopies; ༔
 Offerings material and emanated by mind, ༔
 I offer to the Noble Lady and her retinue. ༔
 Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^5-52
+Cause the light of wisdom to expand! ༔ ^5-51
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-52]]
+
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA CHATRAṂGA PRATĪCCHA SVĀHĀ ༔ ^5-52
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-53]]
-
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA CHATRAṂGA PRATĪCCHA SVĀHĀ ༔ ^5-53
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-54]]
 
 OṂ ༔
 From all the boundless buddha fields of the ten directions, ༔
@@ -662,76 +656,76 @@ The victory banner is raised of goodness and auspiciousness. ༔
 Offerings material and emanated by mind, ༔
 I offer to the Noble Lady and her retinue. ༔
 Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^5-54
+Cause the light of wisdom to expand! ༔ ^5-53
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-54]]
+
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PATĀṂGA PRATĪCCHA SVAHA ༔ ^5-54
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-55]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PATĀṂGA PRATĪCCHA SVAHA ༔ ^5-55
+Offering Praise ^5-55
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-56]]
-
-Offering Praise ^5-56
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-57]]
 
 OṂ ༔
 Born of ratna, queen of ratna, ༔
 Light rays stream from your ratna heart ༔
 Wish-fulfilling jewels abound— ༔
-Ratna Uṣṇīṣa, I bow to you! ༔ ^5-57
+Ratna Uṣṇīṣa, I bow to you! ༔ ^5-56
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-58]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-57]]
 
 Vajra nature, vajra song, ༔
 Vajra light rays limitless ༔
 Subdue every single māra— ༔
-Vajra Uṣṇīṣa, I bow to you! ༔ ^5-58
+Vajra Uṣṇīṣa, I bow to you! ༔ ^5-57
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-59]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-58]]
 
 Bliss-gone mother, bliss-gone speech, ༔
 Sugatas’ shining clouds of light, ༔
 Pleasing all the bliss-gone ones— ༔
-Sugata Uṣṇīṣa, I bow to you! ༔ ^5-59
+Sugata Uṣṇīṣa, I bow to you! ༔ ^5-58
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-60]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-59]]
 
 Padma wellspring, padma sound, ༔
 Ocean depths of padma light ༔
 Summoning the padma’s glory— ༔
-Padma Uṣṇīṣa, I bow to you! ༔ ^5-60
+Padma Uṣṇīṣa, I bow to you! ༔ ^5-59
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-61]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-60]]
 
 Play of karma, means of karma, ༔
 your light commands every deed, ༔
 Granting the action and wisdom siddhis— ༔
-Karma Uṣṇīṣa, I bow to you! ༔ ^5-61
+Karma Uṣṇīṣa, I bow to you! ༔ ^5-60
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-62]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-61]]
 
 Wrathful appearance, wrathful speech, ༔
 Wisdom light unbound by wrath ༔
 Wrathfully destroys all māras— ༔
-Four great wrathful ones, I bow to you! ༔ ^5-62
+Four great wrathful ones, I bow to you! ༔ ^5-61
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-63]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-62]]
 
 Dharmakaya’s wakeful expanse ༔
 Emanating ceaseless forms, ༔
 Buddhas and heirs, from all times and directions— ༔
-All deities of the maṇḍala, I bow to you! ༔ ^5-63
+All deities of the maṇḍala, I bow to you! ༔ ^5-62
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-63]]
+
+Requesting the Deities to Act ^5-63
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-64]]
-
-Requesting the Deities to Act ^5-64
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-65]]
 
 Purify all the karmic and emotional obscurations ༔
 Of myself and limitless beings, ༔
 Increase our lifespan, abundance, and wealth, ༔
-And cause our wisdom to grow, I pray. ༔ ^5-65
+And cause our wisdom to grow, I pray. ༔ ^5-64
 
 ## 6. Meditative Absorption ^6-0
 
@@ -849,28 +843,25 @@ Padma Uṣṇīṣa, I bow to you! ༔ ^7-7
 Play of karma, means of karma, ༔
 your light commands every deed, ༔
 Granting the action and wisdom siddhis— ༔
-Karma Uṣṇīṣa, I bow to you! ༔ ^7-8
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^7-9]]
-
+Karma Uṣṇīṣa, I bow to you! ༔
 Wrathful appearance, wrathful speech, ༔
 Wisdom light unbound by wrath ༔
 Wrathfully destroys all māras— ༔
-Four great wrathful ones, I bow to you! ༔ ^7-9
+Four great wrathful ones, I bow to you! ༔ ^7-8
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^7-10]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^7-9]]
 
 Dharmakaya’s wakeful expanse ༔
 Emanating ceaseless forms, ༔
 Buddhas and heirs, from all times and directions— ༔
-All deities of the maṇḍala, I bow to you! ༔ ^7-10
+All deities of the maṇḍala, I bow to you! ༔ ^7-9
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^7-11]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^7-10]]
 
 Purify all the karmic and emotional obscurations ༔
 Of myself and limitless beings, ༔
 Increase our lifespan, abundance, and wealth, ༔
-And cause our wisdom to grow, I pray. ༔ ^7-11
+And cause our wisdom to grow, I pray. ༔ ^7-10
 
 ## 8. THE CONCLUSION ^8-0
 
@@ -1192,11 +1183,13 @@ Today at this very moment in volatile and tumultuous times, I recall you. With d
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^9-6]]
 
-Remembering the oath you took with Avalokitesvara, I invoke you: Be not idle. Appear swiftly and reside in this infinite mansion I have imagined. Sit on this jeweled throne. With prostrations I offer my obeisance. With deep gratitude I offer my veneration. ^9-6
+Remembering the oath you took with Avalokitesvara, I invoke you: Be not idle. Appear swiftly and reside in this infinite mansion I have imagined. Sit on this jeweled throne. With prostrations I offer my obeisance. With deep gratitude I offer my veneration. With imaginable and unimaginable infinite offerings, I shall please you. ^9-6
+[Ed: in the Drive Doc 英文字幕 the sentence 'With imaginable and unimaginable infinite offerings, I shall please you.' opens the next paragraph; it is placed at the end of ^9-6 to follow the Chinese root (一切可想非可想，祈尊歡喜受供養), at the contributor's direction, 2026-12-05.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^9-7]]
 
-With imaginable and unimaginable infinite offerings, I shall please you. Fresh water from the Himalayas to Peru, flowers from England to the Amazon, perfumes from Paris to Marrakesh, lamps from Moscow to Kyoto, a vast variety of jewels from Varanasi to Madagascar, delicacies from Istanbul to Canton, silks from Baghdad to Xi'an: All these myriad offerings I shall heap like a mountain in front of you. With drinks like Pu'erh and Moutai I shall celebrate your victory over the maras. ^9-7
+Fresh water from the Himalayas to Peru, flowers from England to the Amazon, perfumes from Paris to Marrakesh, lamps from Moscow to Kyoto, a vast variety of jewels from Varanasi to Madagascar, delicacies from Istanbul to Canton, silks from Baghdad to Xi'an: All these myriad offerings I shall heap like a mountain in front of you. With drinks like Pu'erh and Moutai I shall celebrate your victory over the maras. ^9-7
+[Ed: the paragraph's first sentence in the Drive Doc is moved to the end of ^9-6 to follow the Chinese root; see the note there.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^9-8]]
 

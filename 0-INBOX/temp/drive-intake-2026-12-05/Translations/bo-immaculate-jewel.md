@@ -1,5 +1,5 @@
 ---
-title: "The Immaculate Jewel (Tibetan)"
+title: "無垢摩尼"
 translator: ""
 language: Tibetan
 script: Tibetan
@@ -8,7 +8,7 @@ lang_tag: bo
 verse_id_format: chapter-verse
 root_text: 1-SOURCES/Text/zh-immaculate-jewel.md
 covers_verses: 1-1–10-32
-source_description: "Built 2026-12-05 from the Google Doc '藏文字幕' (https://docs.google.com/document/d/1E5Bnjutm3VHnsk_H0JVXq35QMjnvfoYxuFI7S-1DFHY), downloaded by the contributor as 藏文字幕.docx into 0-INBOX/raw-data/drive-2026-12-05/ (sha1 202449d8753f5a5ac2ba48f6d471b602a246316f). Covers tabs 1–10 of the Drive Doc except the lineage prayer in tab 3 (which is 1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md); each tab is a ## section. Repetitions written out in full in the Doc (subtitle layout) are collapsed into one block with an [Ed:] note giving the count, at the contributor's request (2026-12-05). Blocks are the Doc's own blank-line groups, split or joined only at existing line breaks where needed to align the three languages; no wording changed. Block IDs follow the Chinese root; each block transcludes the root block with the same ID. Tab 9 (韋陀菩薩祈願文 / A Supplication to Wei-Tuo) has no Tibetan ('no Tibetan version' in the Doc), so ## 9 is absent. The Doc also lacks the empowerment verse and mantra of tab 5; root blocks ^5-29 and ^5-30 are supplied from the printed edition 《無垢摩尼》 pp. 117–118, confirmed by the contributor (see the [Ed:] notes)."
+source_description: "Built 2026-12-05 from the Google Doc '藏文字幕' (https://docs.google.com/document/d/1E5Bnjutm3VHnsk_H0JVXq35QMjnvfoYxuFI7S-1DFHY), downloaded by the contributor as 藏文字幕.docx into 0-INBOX/raw-data/drive-2026-12-05/ (sha1 202449d8753f5a5ac2ba48f6d471b602a246316f). Covers tabs 1–10 of the Drive Doc except the lineage prayer in tab 3 (which is 1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md); each tab is a ## section. Repetitions written out in full in the Doc (subtitle layout) are collapsed into one block with an [Ed:] note giving the count, at the contributor's request (2026-12-05). Blocks are the Doc's own blank-line groups, split or joined only at existing line breaks where needed to align the three languages; no wording changed. Block IDs follow the Chinese root; each block transcludes the root block with the same ID. The Tibetan Doc names its tabs only by number, so the ## headings and the title use the Chinese tab names and title, at the contributor's direction (2026-12-05). Tab 9 (韋陀菩薩祈願文 / A Supplication to Wei-Tuo) has no Tibetan ('no Tibetan version' in the Doc), so ## 9 is absent. The Doc also lacks the empowerment verse and mantra of tab 5; root blocks ^5-28 and ^5-29 are supplied from the printed edition 《無垢摩尼》 pp. 117–118, confirmed by the contributor (see the [Ed:] notes)."
 source: https://docs.google.com/document/d/1E5Bnjutm3VHnsk_H0JVXq35QMjnvfoYxuFI7S-1DFHY
 license:
 category_id: LCorCb2K98p3TICt3UCDm
@@ -20,9 +20,9 @@ raw_sources:
   - {file: 0-INBOX/raw-data/drive-2026-12-05/藏文字幕.docx, sha1: 202449d8753f5a5ac2ba48f6d471b602a246316f}
 ---
 
-# The Immaculate Jewel (Tibetan) ^0
+# 無垢摩尼 ^0
 
-## 1 ^1-0
+## 1. 受戒 ^1-0
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^1-1]]
 
@@ -135,16 +135,13 @@ raw_sources:
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^1-18]]
 
-ཨོཾ་ཨ་མོ་གྷ་ཤཱི་ལ་སཾབྷར་སཾབྷར།   བྷར་བྷར།   མཧཱ་ཤུདྡྷ་སཏྟྭ།   པདྨ་བིབྷཱུཥིཏ་བྷུཛ།   དྷར་དྷར།   ས་མནྟ་ཨཝལོཀིཏེ་ཧཱུྃ་ཕཊ་སྭཧཱ།   ཞེས་ཚུལ་ཁྲིམས་རྣམ་དག་གི་གཟུངས་བདུན་ནམ་ཉེར་གཅིག་བཟླ། ^1-18
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^1-19]]
-
+ཨོཾ་ཨ་མོ་གྷ་ཤཱི་ལ་སཾབྷར་སཾབྷར།   བྷར་བྷར།   མཧཱ་ཤུདྡྷ་སཏྟྭ།   པདྨ་བིབྷཱུཥིཏ་བྷུཛ།   དྷར་དྷར།   ས་མནྟ་ཨཝལོཀིཏེ་ཧཱུྃ་ཕཊ་སྭཧཱ།   ཞེས་ཚུལ་ཁྲིམས་རྣམ་དག་གི་གཟུངས་བདུན་ནམ་ཉེར་གཅིག་བཟླ།
 ཁྲིམས་ཀྱི་ཚུལ་ཁྲིམས་སྐྱོན་མེད་ཅིང༌།
 ཁྲིམས་རྣམ་པར་དག་དང་ལྡན།
 །རློམ་སེམས་མེད་པའི་ཚུལ་ཁྲིམས་ཀྱིས།
-།ཚུལ་ཁྲིམས་ཕ་རོལ་ཕྱིན་རྫོགས་ཤོག ^1-19
+།ཚུལ་ཁྲིམས་ཕ་རོལ་ཕྱིན་རྫོགས་ཤོག ^1-18
 
-## 2 ^2-0
+## 2. 隨念三寶經 ^2-0
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^2-1]]
 
@@ -162,7 +159,7 @@ raw_sources:
 
 ཐེག་པ་ཆེན་པོའི་དགེ་འདུན་ནི། ལེགས་པར་ཞུགས་པ། རིག་པར་ཞུགས་པ། དྲང་པོར་ཞུགས་པ། མཐུན་པར་ཞུགས་པ། ཐལ་མོ་སྦྱར་བའི་འོས་སུ་གྱུར་པ། ཕྱག་བྱ་བའི་འོས་སུ་གྱུར་པ། བསོད་ནམས་ཀྱི་དཔལ་གྱི་ཞིང༌། ཡོན་ཡོངས་སུ་སྦྱོང་བ་ཆེན་པོ། སྦྱིན་པའི་གནས་སུ་གྱུར་པ། ཀུན་ཏུ་ཡང་སྦྱིན་པའི་གནས་སུ་གྱུར་པ་ཆེན་པོའོ།།  འཕགས་པ་དཀོན་མཆོག་གསུམ་རྗེས་སུ་དྲན་པའི་མདོ་རྫོགས་སོ།། ^2-4
 
-## 3 ^3-0
+## 3. 祈請文 ^3-0
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^3-1]]
 
@@ -180,7 +177,7 @@ raw_sources:
 གུ་རུ་པདྨ་སིདྡྷི་ཧཱུྃ༔ ^3-2
 [Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
-## 4 ^4-0
+## 4. 前行 ^4-0
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^4-1]]
 
@@ -204,7 +201,7 @@ raw_sources:
 རྫོགས་པའི་སངས་རྒྱས་ཐོབ་བྱའི་ཕྱིར༔
 ཕ་རོལ་ཕྱིན་པ་དྲུག་ལ་སོགས༔
 རྒྱལ་སྲས་སྤྱོད་པ་རླབས་ཆེན་སྤྱད༔ ^4-4
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
+[Ed: written out 3 times in the Drive Doc; the Chinese root has this verse once, which is followed here at the contributor's direction (2026-12-05).]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^4-5]]
 
@@ -259,7 +256,7 @@ raw_sources:
 ན་མོ་རཏྣ་ཏྲ་ཡཱཡ།     ཨོཾ་ན་མོ་བྷགཝཏེ་བཛྲ་སཱར་པྲམརྡནེ།     ཏཐཱགཏཱཡ་ཨརྷཏེ་སམྱཀྶཾབུདྡྷཱཡ།     ཏདྱཐཱ།     ཨོཾ་བཛྲེ་བཛྲེ།     མཧཱ་བཛྲེ།     མཧཱ་ཏེཛ་བཛྲེ།     མཧཱ་བིདྱཱ་བཛྲེ། མཧཱ་བོདྷི་ཙིཏྟ་བཛྲེ།     མཧཱ་བོདྷི་མཎྜོཔསཾཀྲམཎ་སརྦ་ཀརྨ་ཨཱཝརཎ་བིཤོདྷན་བཛྲེ་སྭཱཧཱ། ^4-13
 [Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
-## 5 ^5-0
+## 5. 正行 ^5-0
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-1]]
 
@@ -438,65 +435,62 @@ raw_sources:
 དཔག་ཡས་ཉི་ཟེར་རྡུལ་ལྟར་འཁྲིགས༔
 གནས་གསུམ་ཨོཾ་ཨཱ༔ཧཱུྃ་གིས་མཚན༔
 དེ་ལས་འཕྲོས་པའི་འོད་ཟེར་གྱིས༔
-ཡེ་ཤེས་པ་ཀུན་སྤྱན་དྲངས་གྱུར༔ ^5-24
+ཡེ་ཤེས་པ་ཀུན་སྤྱན་དྲངས་གྱུར༔
+ཅེས་དམ་ཚིག་པ་བསྐྱེད། ^5-24
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-25]]
 
-ཅེས་དམ་ཚིག་པ་བསྐྱེད། ^5-25
+ཡེ་ཤེས་ཀྱི་འཁོར་ལོ་སྤྱན་འདྲེན་པ་ནི། ^5-25
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-26]]
-
-ཡེ་ཤེས་ཀྱི་འཁོར་ལོ་སྤྱན་འདྲེན་པ་ནི། ^5-26
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-27]]
 
 ཨོཾ༔   ཆོས་དབྱིངས་སྤྲོས་པ་བྲལ་བ་ལ༔
 སྨོན་ལམ་སྙིང་རྗེའི་སྐུར་བཞེངས་པ༔
 གཙུག་ཏོར་རྣམ་རྒྱལ་ལྷ་ཚོགས་རྣམས༔
-གནས་འདིར་སྤྱན་འདྲེན་གཤེགས་སུ་གསོལ༔ ^5-27
+གནས་འདིར་སྤྱན་འདྲེན་གཤེགས་སུ་གསོལ༔ ^5-26
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-27]]
+
+ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་ཨེ་ཧྱེ་ཧི༔   ཛ༔ཧཱུྃ་བྃ་ཧོ༔ ^5-27
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-28]]
-
-ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་ཨེ་ཧྱེ་ཧི༔   ཛ༔ཧཱུྃ་བྃ་ཧོ༔ ^5-28
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-29]]
 
 སླར་ཡང་དབང་ལྷ་སྤྱན་དྲངས་པ༔
 ནམ་མཁའ་གང་བར་སད་པ་ཡིས༔
 ཡེ་ཤེས་བདུད་རྩིས་དྲི་མ་བཀྲུས༔
-དབང་ཐོབ་རིགས་བདག་དབུར་བརྒྱན་བསམ༔ ^5-29
-[Ed: missing from the Drive Doc 藏文字幕; supplied from the printed trilingual edition 《無垢摩尼》 (Siddhartha's Intent, Taiwan), pp. 117–118, read from the page image and confirmed by the contributor on 2026-12-05. See 0-INBOX/temp/drive-intake-2026-12-05/bo-supplement-5-29-5-30.md.]
+དབང་ཐོབ་རིགས་བདག་དབུར་བརྒྱན་བསམ༔ ^5-28
+[Ed: missing from the Drive Doc 藏文字幕; supplied from the printed trilingual edition 《無垢摩尼》 (Siddhartha's Intent, Taiwan), pp. 117–118, read from the page image and confirmed by the contributor on 2026-12-05. See 0-INBOX/temp/drive-intake-2026-12-05/bo-supplement-5-28-5-29.md.]
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-29]]
+
+ཏྲཱྃ་ཧཱུྃ་ཨོཾ་ཧྲཱིཿཨཱཿ༔ ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨབྷི་ཥེ་ཀ་ཏེ་ས་མ་ཡ་ཤྲཱི་ཧཱུྃ༔ ^5-29
+[Ed: missing from the Drive Doc 藏文字幕; supplied from the printed trilingual edition 《無垢摩尼》 (Siddhartha's Intent, Taiwan), pp. 117–118, read from the page image and confirmed by the contributor on 2026-12-05. See 0-INBOX/temp/drive-intake-2026-12-05/bo-supplement-5-28-5-29.md.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-30]]
 
-ཏྲཱྃ་ཧཱུྃ་ཨོཾ་ཧྲཱིཿཨཱཿ༔ ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨབྷི་ཥེ་ཀ་ཏེ་ས་མ་ཡ་ཤྲཱི་ཧཱུྃ༔ ^5-30
-[Ed: missing from the Drive Doc 藏文字幕; supplied from the printed trilingual edition 《無垢摩尼》 (Siddhartha's Intent, Taiwan), pp. 117–118, read from the page image and confirmed by the contributor on 2026-12-05. See 0-INBOX/temp/drive-intake-2026-12-05/bo-supplement-5-29-5-30.md.]
+ཕྱག་འཚལ་བ་ནི། ^5-30
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-31]]
-
-ཕྱག་འཚལ་བ་ནི། ^5-31
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-32]]
 
 ཨོཾ༔   བཅོམ་ལྡན་འཆི་མེད་མགོན་པོ་ཡི༔
 གཙུག་ཏོར་ནོར་བུའི་འོད་ཟེར་སྤྲིན༔
 ཡེ་ཤེས་འཕགས་མའི་གཟུགས་སུ་ཤར༔
-རྣམ་པར་རྒྱལ་མར་ཕྱག་འཚལ་ལོ༔ ^5-32
+རྣམ་པར་རྒྱལ་མར་ཕྱག་འཚལ་ལོ༔ ^5-31
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-32]]
+
+ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་པྲ་ཎ་མི་བནྡ་ནཾ་ཀ་རོ་མི༔ ^5-32
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-33]]
 
-ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་པྲ་ཎ་མི་བནྡ་ནཾ་ཀ་རོ་མི༔ ^5-33
+མཆོད་པ་འབུལ་བ་ནི། ^5-33
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-34]]
 
-མཆོད་པ་འབུལ་བ་ནི། ^5-34
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-35]]
-
-ན་མོ་རཏྣ་ཏྲ་ཡཱཡ།     ཨོཾ་ན་མོ་བྷགཝཏེ་བཛྲ་སཱར་པྲམརྡནེ།     ཏཐཱགཏཱཡ་ཨརྷཏེ་སམྱཀྶཾབུདྡྷཱཡ།     ཏདྱཐཱ།     ཨོཾ་བཛྲེ་བཛྲེ།     མཧཱ་བཛྲེ།     མཧཱ་ཏེཛ་བཛྲེ།     མཧཱ་བིདྱཱ་བཛྲེ། མཧཱ་བོདྷི་ཙིཏྟ་བཛྲེ།     མཧཱ་བོདྷི་མཎྜོཔསཾཀྲམཎ་སརྦ་ཀརྨ་ཨཱཝརཎ་བིཤོདྷན་བཛྲེ་སྭཱཧཱ། ^5-35
+ན་མོ་རཏྣ་ཏྲ་ཡཱཡ།     ཨོཾ་ན་མོ་བྷགཝཏེ་བཛྲ་སཱར་པྲམརྡནེ།     ཏཐཱགཏཱཡ་ཨརྷཏེ་སམྱཀྶཾབུདྡྷཱཡ།     ཏདྱཐཱ།     ཨོཾ་བཛྲེ་བཛྲེ།     མཧཱ་བཛྲེ།     མཧཱ་ཏེཛ་བཛྲེ།     མཧཱ་བིདྱཱ་བཛྲེ། མཧཱ་བོདྷི་ཙིཏྟ་བཛྲེ།     མཧཱ་བོདྷི་མཎྜོཔསཾཀྲམཎ་སརྦ་ཀརྨ་ཨཱཝརཎ་བིཤོདྷན་བཛྲེ་སྭཱཧཱ། ^5-34
 [Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-36]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-35]]
 
 ཨོཾ༔ རབ་འབྱམས་ཕྱོགས་བཅུའི་ཞིང་ཀུན་ནས༔
 རྒྱལ་བ་སྲས་དང་བཅས་པ་ཡི༔
@@ -506,13 +500,13 @@ raw_sources:
 དངོས་འབྱོར་ཡིད་ཀྱིས་རབ་སྤྲུལ་ཏེ༔
 འཕགས་མ་འཁོར་དང་བཅས་ལ་འབུལ༔
 བཞེས་ནས་ཚེ་དཔལ་འཕེལ་བ་དང་༔
-ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-36
+ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-35
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-36]]
+
+ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་ཨརྒྷཾ་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-36
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-37]]
-
-ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་ཨརྒྷཾ་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-37
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-38]]
 
 ཨོཾ༔ རབ་འབྱམས་ཕྱོགས་བཅུའི་ཞིང་ཀུན་ནས༔
 རྒྱལ་བ་སྲས་དང་བཅས་པ་ཡི༔
@@ -522,13 +516,13 @@ raw_sources:
 དངོས་འབྱོར་ཡིད་ཀྱིས་རབ་སྤྲུལ་ཏེ༔
 འཕགས་མ་འཁོར་དང་བཅས་ལ་འབུལ༔
 བཞེས་ནས་ཚེ་དཔལ་འཕེལ་བ་དང་༔
-ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-38
+ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-37
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-38]]
+
+ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་པཱདྱཾ་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-38
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-39]]
-
-ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་པཱདྱཾ་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-39
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-40]]
 
 ཨོཾ༔ རབ་འབྱམས་ཕྱོགས་བཅུའི་ཞིང་ཀུན་ནས༔
 རྒྱལ་བ་སྲས་དང་བཅས་པ་ཡི༔
@@ -538,13 +532,13 @@ raw_sources:
 དངོས་འབྱོར་ཡིད་ཀྱིས་རབ་སྤྲུལ་ཏེ༔
 འཕགས་མ་འཁོར་དང་བཅས་ལ་འབུལ༔
 བཞེས་ནས་ཚེ་དཔལ་འཕེལ་བ་དང་༔
-ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-40
+ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-39
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-40]]
+
+ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་པུཥྤེ་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-40
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-41]]
-
-ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་པུཥྤེ་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-41
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-42]]
 
 ཨོཾ༔ རབ་འབྱམས་ཕྱོགས་བཅུའི་ཞིང་ཀུན་ནས༔
 རྒྱལ་བ་སྲས་དང་བཅས་པ་ཡི༔
@@ -554,13 +548,13 @@ raw_sources:
 དངོས་འབྱོར་ཡིད་ཀྱིས་རབ་སྤྲུལ་ཏེ༔
 འཕགས་མ་འཁོར་དང་བཅས་ལ་འབུལ༔
 བཞེས་ནས་ཚེ་དཔལ་འཕེལ་བ་དང་༔
-ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-42
+ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-41
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-42]]
+
+ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་དྷུ་པེ་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-42
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-43]]
-
-ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་དྷུ་པེ་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-43
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-44]]
 
 ཨོཾ༔ རབ་འབྱམས་ཕྱོགས་བཅུའི་ཞིང་ཀུན་ནས༔
 རྒྱལ་བ་སྲས་དང་བཅས་པ་ཡི༔
@@ -570,13 +564,13 @@ raw_sources:
 དངོས་འབྱོར་ཡིད་ཀྱིས་རབ་སྤྲུལ་ཏེ༔
 འཕགས་མ་འཁོར་དང་བཅས་ལ་འབུལ༔
 བཞེས་ནས་ཚེ་དཔལ་འཕེལ་བ་དང་༔
-ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-44
+ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-43
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-44]]
+
+ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་ཨཱ་ལོ་ཀེ་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-44
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-45]]
-
-ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་ཨཱ་ལོ་ཀེ་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-45
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-46]]
 
 ཨོཾ༔ རབ་འབྱམས་ཕྱོགས་བཅུའི་ཞིང་ཀུན་ནས༔
 རྒྱལ་བ་སྲས་དང་བཅས་པ་ཡི༔
@@ -586,13 +580,13 @@ raw_sources:
 དངོས་འབྱོར་ཡིད་ཀྱིས་རབ་སྤྲུལ་ཏེ༔
 འཕགས་མ་འཁོར་དང་བཅས་ལ་འབུལ༔
 བཞེས་ནས་ཚེ་དཔལ་འཕེལ་བ་དང་༔
-ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-46
+ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-45
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-46]]
+
+ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་གནྡྷེ་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-46
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-47]]
-
-ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་གནྡྷེ་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-47
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-48]]
 
 ཨོཾ༔ རབ་འབྱམས་ཕྱོགས་བཅུའི་ཞིང་ཀུན་ནས༔
 རྒྱལ་བ་སྲས་དང་བཅས་པ་ཡི༔
@@ -602,13 +596,13 @@ raw_sources:
 དངོས་འབྱོར་ཡིད་ཀྱིས་རབ་སྤྲུལ་ཏེ༔
 འཕགས་མ་འཁོར་དང་བཅས་ལ་འབུལ༔
 བཞེས་ནས་ཚེ་དཔལ་འཕེལ་བ་དང་༔
-ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-48
+ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-47
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-48]]
+
+ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་ནཻ་བིདྱཱ་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-48
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-49]]
-
-ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་ནཻ་བིདྱཱ་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-49
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-50]]
 
 ཨོཾ༔ རབ་འབྱམས་ཕྱོགས་བཅུའི་ཞིང་ཀུན་ནས༔
 རྒྱལ་བ་སྲས་དང་བཅས་པ་ཡི༔
@@ -618,13 +612,13 @@ raw_sources:
 དངོས་འབྱོར་ཡིད་ཀྱིས་རབ་སྤྲུལ་ཏེ༔
 འཕགས་མ་འཁོར་དང་བཅས་ལ་འབུལ༔
 བཞེས་ནས་ཚེ་དཔལ་འཕེལ་བ་དང་༔
-ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-50
+ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-49
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-50]]
+
+ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་ཤབྡ་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-50
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-51]]
-
-ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་ཤབྡ་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-51
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-52]]
 
 ཨོཾ༔ རབ་འབྱམས་ཕྱོགས་བཅུའི་ཞིང་ཀུན་ནས༔
 རྒྱལ་བ་སྲས་དང་བཅས་པ་ཡི༔
@@ -634,13 +628,13 @@ raw_sources:
 དངོས་འབྱོར་ཡིད་ཀྱིས་རབ་སྤྲུལ་ཏེ༔
 འཕགས་མ་འཁོར་དང་བཅས་ལ་འབུལ༔
 བཞེས་ནས་ཚེ་དཔལ་འཕེལ་བ་དང་༔
-ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-52
+ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-51
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-52]]
+
+ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་ཙྪཱ་ཏྲྃ་ག་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-52
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-53]]
-
-ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་ཙྪཱ་ཏྲྃ་ག་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-53
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-54]]
 
 ཨོཾ༔ རབ་འབྱམས་ཕྱོགས་བཅུའི་ཞིང་ཀུན་ནས༔
 རྒྱལ་བ་སྲས་དང་བཅས་པ་ཡི༔
@@ -650,77 +644,77 @@ raw_sources:
 དངོས་འབྱོར་ཡིད་ཀྱིས་རབ་སྤྲུལ་ཏེ༔
 འཕགས་མ་འཁོར་དང་བཅས་ལ་འབུལ༔
 བཞེས་ནས་ཚེ་དཔལ་འཕེལ་བ་དང་༔
-ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-54
+ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^5-53
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-54]]
+
+ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་པ་ཏཾ་ག་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-54
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-55]]
 
-ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་པ་ཏཾ་ག་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^5-55
+བསྟོད་པ་ནི། ^5-55
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-56]]
-
-བསྟོད་པ་ནི། ^5-56
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-57]]
 
 ཨོཾ༔   རིན་ཆེན་ལས་སྐྱེས་རིན་ཆེན་བདག༔
 རིན་ཆེན་སྙིང་པོའི་འོད་ཟེར་གྱིས༔
 རིན་ཆེན་ཡིད་བཞིན་འཕེལ་མཛད་པ༔
-རིན་ཆེན་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^5-57
+རིན་ཆེན་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^5-56
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-58]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-57]]
 
 རྡོ་རྗེ་རང་བཞིན་རྡོ་རྗེ་དབྱངས༔
 རྡོ་རྗེ་འོད་ཟེར་མཐའ་ཡས་པའི༔
 རྡོ་རྗེ་བདུད་སྡེ་ཕམ་མཛད་པའི༔
-རྡོ་རྗེ་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^5-58
+རྡོ་རྗེ་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^5-57
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-59]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-58]]
 
 བདེ་གཤེགས་ཡུམ་གྱུར་བདེ་གཤེགས་གསུང་༔
 བདེ་གཤེགས་སྣང་བའི་འོད་ཟེར་སྤྲིན༔
 བདེ་གཤེགས་དགྱེས་པ་སྒྲུབ་མཛད་པའི༔
-བདེ་གཤེགས་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^5-59
+བདེ་གཤེགས་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^5-58
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-60]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-59]]
 
 པདྨའི་འབྱུང་གནས་པདྨའི་སྒྲ༔
 པདྨ་ཟབ་པའི་རྒྱ་མཚོའི་འོད༔
 པདྨའི་དཔལ་དུ་འགུགས་མཛད་པ༔
-པདྨའི་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^5-60
+པདྨའི་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^5-59
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-61]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-60]]
 
 ལས་ཀྱི་རོལ་པ་ལས་ཀྱི་ཐབས༔
 ལས་ཀུན་དབང་སྒྱུར་གྲུབ་པའི་འོད༔
 ལས་དང་ཡེ་ཤེས་དངོས་སྒྲུབ་སྟེར༔
-ལས་ཀྱི་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^5-61
+ལས་ཀྱི་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^5-60
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-62]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-61]]
 
 ཁྲོས་པའི་སྐུར་སྣང་ཁྲོ་བོའི་གསུང་༔
 ཁྲོ་བ་བྲལ་བའི་ཡེ་ཤེས་འོད༔
 ཁྲོས་པས་བདུད་སྡེ་ཚར་གཅོད་པའི༔
-ཁྲོ་ཆེན་བཞི་ལ་ཕྱག་འཚལ་ལོ༔ ^5-62
+ཁྲོ་ཆེན་བཞི་ལ་ཕྱག་འཚལ་ལོ༔ ^5-61
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-63]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-62]]
 
 ཆོས་སྐུའི་དགོངས་པ་གཅིག་ཉིད་ལས༔
 མ་འགགས་གཟུགས་སྐུ་དུ་མར་སྟོན༔
 ཕྱོགས་དུས་རྒྱལ་བ་སྲས་དང་བཅས༔
-དཀྱིལ་འཁོར་ལྷ་ཚོགས་ཀུན་ལ་བསྟོད༔ ^5-63
+དཀྱིལ་འཁོར་ལྷ་ཚོགས་ཀུན་ལ་བསྟོད༔ ^5-62
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-63]]
+
+དྲུག་པ་ཕྲིན་ལས་གསོལ་བ་ནི། ^5-63
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-64]]
-
-དྲུག་པ་ཕྲིན་ལས་གསོལ་བ་ནི། ^5-64
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-65]]
 
 བདག་དང་མཐའ་ཡས་སེམས་ཅན་གྱི༔
 ལས་ཉོན་སྒྲིབ་པ་ཀུན་བྱང་ཞིང་༔
 ཚེ་དཔལ་འབྱོར་པ་འཕེལ་བ་དང་༔
-ཡེ་ཤེས་རྒྱས་པར་མཛད་དུ་གསོལ༔ ^5-65
+ཡེ་ཤེས་རྒྱས་པར་མཛད་དུ་གསོལ༔ ^5-64
 
-## 6 ^6-0
+## 6. 專注修持 ^6-0
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^6-1]]
 
@@ -750,7 +744,7 @@ raw_sources:
 ལྷ་ལས་བདུད་རྩིའི་རྒྱུན་བབས་པས༔
 བུམ་པ་ཡོངས་སུ་གང་བར་གྱུར༔ ^6-3
 
-## 7 ^7-0
+## 7. 持誦陀羅尼 ^7-0
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^7-1]]
 
@@ -815,30 +809,27 @@ raw_sources:
 ལས་ཀྱི་རོལ་པ་ལས་ཀྱི་ཐབས༔
 ལས་ཀུན་དབང་སྒྱུར་གྲུབ་པའི་འོད༔
 ལས་དང་ཡེ་ཤེས་དངོས་སྒྲུབ་སྟེར༔
-ལས་ཀྱི་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^7-8
-
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^7-9]]
-
+ལས་ཀྱི་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔
 ཁྲོས་པའི་སྐུར་སྣང་ཁྲོ་བོའི་གསུང་༔
 ཁྲོ་བ་བྲལ་བའི་ཡེ་ཤེས་འོད༔
 ཁྲོས་པས་བདུད་སྡེ་ཚར་གཅོད་པའི༔
-ཁྲོ་ཆེན་བཞི་ལ་ཕྱག་འཚལ་ལོ༔ ^7-9
+ཁྲོ་ཆེན་བཞི་ལ་ཕྱག་འཚལ་ལོ༔ ^7-8
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^7-10]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^7-9]]
 
 ཆོས་སྐུའི་དགོངས་པ་གཅིག་ཉིད་ལས༔
 མ་འགགས་གཟུགས་སྐུ་དུ་མར་སྟོན༔
 ཕྱོགས་དུས་རྒྱལ་བ་སྲས་དང་བཅས༔
-དཀྱིལ་འཁོར་ལྷ་ཚོགས་ཀུན་ལ་བསྟོད༔ ^7-10
+དཀྱིལ་འཁོར་ལྷ་ཚོགས་ཀུན་ལ་བསྟོད༔ ^7-9
 
-![[1-SOURCES/Text/zh-immaculate-jewel.md#^7-11]]
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^7-10]]
 
 བདག་དང་མཐའ་ཡས་སེམས་ཅན་གྱི༔
 ལས་ཉོན་སྒྲིབ་པ་ཀུན་བྱང་ཞིང་༔
 ཚེ་དཔལ་འབྱོར་པ་འཕེལ་བ་དང་༔
-ཡེ་ཤེས་རྒྱས་པར་མཛད་དུ་གསོལ༔ ^7-11
+ཡེ་ཤེས་རྒྱས་པར་མཛད་དུ་གསོལ༔ ^7-10
 
-## 8 ^8-0
+## 8. 結行 ^8-0
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^8-1]]
 
@@ -1136,7 +1127,7 @@ raw_sources:
 ཚེ་དཔལ་འབྱོར་པ་འཕེལ་བ་དང་༔
 ཡེ་ཤེས་རྒྱས་པར་མཛད་དུ་གསོལ༔ ^8-40
 
-## 10 ^10-0
+## 10. 懺悔、保護輪及迴向功德 ^10-0
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^10-1]]
 
