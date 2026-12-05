@@ -199,6 +199,7 @@
   },
   "active": "a99fc0a341b15e43",
   "lastOpenFiles": [
+    "0-INBOX/temp/drive-intake-2026-12-05/doc-inconsistencies.json",
     "0-INBOX/temp/drive-intake-2026-12-05/Translations/bo-unceasing-melody-of-deathlessness.md",
     "0-INBOX/temp/drive-intake-2026-12-05/Translations/en-unceasing-melody-of-deathlessness.md",
     "0-INBOX/temp/drive-intake-2026-12-05/Text/zh-unceasing-melody-of-deathlessness.md",
@@ -233,7 +234,6 @@
     "CLAUDE.md",
     "4-SYSTEM/Skills/epub-to-markdown/converters/README.md",
     "4-SYSTEM/Skills/verse-context/SKILL.md",
-    "4-SYSTEM/Skills/vault-audit/SKILL.md",
-    "4-SYSTEM/Skills/translation-frontmatter/SKILL.md"
+    "4-SYSTEM/Skills/vault-audit/SKILL.md"
   ]
 }
