@@ -10,7 +10,9 @@ root_text: 1-SOURCES/Text/zh-immaculate-jewel.md
 covers_verses: 1-1–10-32
 source_description: "Built 2026-12-05 from the Google Doc '英文字幕' (https://docs.google.com/document/d/1A0IJoHTgvUBoVioHyEdXJnWqb1jXq2Txo7kfpLS8Yj4), downloaded by the contributor as 英文字幕.docx into 0-INBOX/raw-data/drive-2026-12-05/ (sha1 4086321d155ba4e5fbb3e4747446dd31d0c70b44). Covers tabs 1–10 of the Drive Doc except the lineage prayer in tab 3 (which is 1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md); each tab is a ## section. Repetitions written out in full in the Doc (subtitle layout) are collapsed into one block with an [Ed:] note giving the count, at the contributor's request (2026-12-05). Blocks are the Doc's own blank-line groups, split or joined only at existing line breaks where needed to align the three languages; no wording changed. Block IDs follow the Chinese root; each block transcludes the root block with the same ID. The tab 2 name is cut off in the Doc ('The Sūtra of the Recollection of the Noble Three …'); the heading uses the full title from the tab's first line."
 source: https://docs.google.com/document/d/1A0IJoHTgvUBoVioHyEdXJnWqb1jXq2Txo7kfpLS8Yj4
-license:
+license: unknown
+copyright: "Khyentse Vision Project"
+edition_type: critical
 category_id: LCorCb2K98p3TICt3UCDm
 status: 0-raw
 text_id:
@@ -19,6 +21,20 @@ toc_id:
 previous_library_ids: "text_id rA4VKr2wNW3S2cut8xnMQ, edition_id yUo0w5hE268IK9rBQ5iNC, toc_id G0weCYbYs3moxJQ6RyK1n (as English root)"
 raw_sources:
   - {file: 0-INBOX/raw-data/drive-2026-12-05/英文字幕.docx, sha1: 4086321d155ba4e5fbb3e4747446dd31d0c70b44}
+editorial_notes:
+  - "^1-2: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^1-17: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^3-2: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^4-2: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^4-4: Ed: recited 3 times (confirmed by the contributor, 2026-12-05). The Drive Docs 英文字幕 and 藏文字幕 write it out 3 times; 中文字幕 writes it once. The repetitions are collapsed into this one block."
+  - "^4-8: Ed: blocks ^4-6 to ^4-8 are recited together 3 times in the source document (Drive subtitle file); the repetitions are collapsed into these blocks."
+  - "^4-13: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^5-34: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^7-1: Ed: recited 5 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^8-12: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^9-6: Ed: in the Drive Doc 英文字幕 the sentence 'With imaginable and unimaginable infinite offerings, I shall please you.' opens the next paragraph; it is placed at the end of ^9-6 to follow the Chinese root (一切可想非可想，祈尊歡喜受供養), at the contributor's direction, 2026-12-05."
+  - "^9-7: Ed: the paragraph's first sentence in the Drive Doc is moved to the end of ^9-6 to follow the Chinese root; see the note there."
+  - "^10-3: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
 ---
 
 # The Immaculate Jewel ^0
@@ -35,7 +51,6 @@ In the supreme Buddha, Dharma, and Saṅgha
 I take refuge until I reach enlightenment.
 Through the merit of practicing generosity and the other pāramitās,
 May I attain buddhahood to benefit sentient beings. ^1-2
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^1-3]]
 
@@ -121,7 +136,6 @@ I will give up killing and the rest.
 May I attain unsurpassable enlightenment,
 And free all beings tormented by many sufferings.
 From this infinite ocean of saṃsāra. ^1-17
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^1-18]]
 
@@ -168,7 +182,6 @@ Surrounded by a retinue of many ḍākinīs ༔
 Following you, I reach accomplishment ༔
 Please come and grant your blessings ༔
 GURU PADMA SIDDHI HŪṂ༔ ^3-2
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ## 4. THE PRELIMINARY PRACTICE ^4-0
 
@@ -182,7 +195,6 @@ In the Guru, Buddha, Dharma, and Saṅgha, ༔
 The treasury of all wisdom and qualities, ༔
 I and all beings as numerous as the sky is vast ༔
 Take refuge until enlightenment. ༔ ^4-2
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^4-3]]
 
@@ -194,7 +206,6 @@ I generate the aspiration to practice ༔
 The vast conduct of the bodhisattvas, ༔
 Such as the six pāramitās and so on, ༔
 To obtain buddhahood so that I may benefit all beings. ༔ ^4-4
-[Ed: recited 3 times (confirmed by the contributor, 2026-12-05). The Drive Docs 英文字幕 and 藏文字幕 write it out 3 times; 中文字幕 writes it once. The repetitions are collapsed into this one block.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^4-5]]
 
@@ -219,7 +230,6 @@ Turn the wheel of the Dharma, I pray, ༔
 And do not pass into the state beyond suffering. ༔
 All the merit necessary for attaining the essence of enlightenment, I dedicate. ༔
 May I swiftly attain buddhahood for the benefit of all beings. ༔ ^4-8
-[Ed: blocks ^4-6 to ^4-8 are recited together 3 times in the source document (Drive subtitle file); the repetitions are collapsed into these blocks.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^4-9]]
 
@@ -248,7 +258,6 @@ Like those of Samantabhadra, pervade the whole of space! ༔ ^4-11
 NAMO RATNA TRAYĀYA | OṂ NAMO BHAGAVATE VAJRASĀRA PRAMARDANE | TATHĀGATĀYA
 ARHATE SAMYAKSAṂBUDDHĀYA | TADYATHĀ | OṂ VAJRE VAJRE | MAHĀVAJRE | MAHĀTEJAVAJRE |
 MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE | MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ ^4-13
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ## 5. THE MAIN PRACTICE ^5-0
 
@@ -490,7 +499,6 @@ NAMO RATNA TRAYĀYA | OṂ NAMO BHAGAVATE VAJRASĀRA PRAMARDANE | TATHĀGATĀYA
 ARHATE SAMYAKSAṂBUDDHĀYA | TADYATHĀ | OṂ VAJRE VAJRE | MAHĀVAJRE | MAHĀTEJAVAJRE |
 MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE | MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA
 ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ ^5-34
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-35]]
 
@@ -781,7 +789,6 @@ VIMOCAYA VIMOCAYA | ŚODHAYA ŚODHAYA | VIŚODHAYA VIŚODHAYA |
 SAMANTĀN MOCAYA MOCAYA | SAMANTA RAŚMI PARI ŚUDDHE |
 SARVA TATHĀGATA HṚIDAYA ADHIṢṬHĀNA ADHIṢṬHITE |
 MUDRE MUDRE MAHĀ MUDRE MAHĀMUDRĀ MANTRA PADAIḤ SVĀHĀ ^7-1
-[Ed: recited 5 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^7-2]]
 
@@ -929,7 +936,6 @@ Like those of Samantabhadra, pervade the whole of space! ༔ ^8-11
 NAMO RATNA TRAYĀYA | OṂ NAMO BHAGAVATE VAJRASĀRA PRAMARDANE | TATHĀGATĀYA
 ARHATE SAMYAKSAṂBUDDHĀYA | TADYATHĀ | OṂ VAJRE VAJRE | MAHĀVAJRE | MAHĀTEJAVAJRE |
 MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE | MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ ^8-12
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^8-13]]
 
@@ -1184,12 +1190,10 @@ Today at this very moment in volatile and tumultuous times, I recall you. With d
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^9-6]]
 
 Remembering the oath you took with Avalokitesvara, I invoke you: Be not idle. Appear swiftly and reside in this infinite mansion I have imagined. Sit on this jeweled throne. With prostrations I offer my obeisance. With deep gratitude I offer my veneration. With imaginable and unimaginable infinite offerings, I shall please you. ^9-6
-[Ed: in the Drive Doc 英文字幕 the sentence 'With imaginable and unimaginable infinite offerings, I shall please you.' opens the next paragraph; it is placed at the end of ^9-6 to follow the Chinese root (一切可想非可想，祈尊歡喜受供養), at the contributor's direction, 2026-12-05.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^9-7]]
 
 Fresh water from the Himalayas to Peru, flowers from England to the Amazon, perfumes from Paris to Marrakesh, lamps from Moscow to Kyoto, a vast variety of jewels from Varanasi to Madagascar, delicacies from Istanbul to Canton, silks from Baghdad to Xi'an: All these myriad offerings I shall heap like a mountain in front of you. With drinks like Pu'erh and Moutai I shall celebrate your victory over the maras. ^9-7
-[Ed: the paragraph's first sentence in the Drive Doc is moved to the end of ^9-6 to follow the Chinese root; see the note there.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^9-8]]
 
@@ -1221,7 +1225,6 @@ I have done or caused others to do—for all of these may the protectors grant f
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^10-3]]
 
 OṂ VAJRASATTVA SAMAYAM ANUPĀLAYA | VAJRASATTVA- TVENOPA TIṢHṬHA | DṚIḌHO ME BHAVA | SUTOṢHYO ME BHAVA | SUPOṢHYO ME BHAVA | ANURAKTO ME BHAVA | SARVA-SIDDHI ME PRAYACCHA | SARVAKARMASU CHA ME | CHITTAṂ SHREYAḤ KURU HŪṂ HA HA HA HA HOḤ | BHAGAVAN SARVA-TATHĀGATA-VAJRA | MĀ ME MUÑCHA | VAJRĪ BHAVA MAHĀSAMAYASATTVA ĀḤ ^10-3
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^10-4]]
 

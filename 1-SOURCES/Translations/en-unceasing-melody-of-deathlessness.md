@@ -10,7 +10,9 @@ root_text: 1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md
 covers_verses: I-1–1-9
 source_description: "Built 2026-12-05 from the Google Doc '英文字幕' (https://docs.google.com/document/d/1A0IJoHTgvUBoVioHyEdXJnWqb1jXq2Txo7kfpLS8Yj4), downloaded by the contributor as 英文字幕.docx into 0-INBOX/raw-data/drive-2026-12-05/ (sha1 4086321d155ba4e5fbb3e4747446dd31d0c70b44). Covers the lineage prayer 'The Unceasing Melody of Deathlessness' in tab 3 (祈請文) of the Drive Doc. Repetitions written out in full in the Doc (subtitle layout) are collapsed into one block with an [Ed:] note giving the count, at the contributor's request (2026-12-05). Blocks are the Doc's own blank-line groups, split or joined only at existing line breaks where needed to align the three languages; no wording changed. Block IDs follow the Chinese root; each block transcludes the root block with the same ID."
 source: https://docs.google.com/document/d/1A0IJoHTgvUBoVioHyEdXJnWqb1jXq2Txo7kfpLS8Yj4
-license:
+license: unknown
+copyright: "Khyentse Vision Project"
+edition_type: critical
 category_id: LCorCb2K98p3TICt3UCDm
 status: 0-raw
 text_id:

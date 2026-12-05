@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Translations/zh-melodious-speech-that-gathers-auspiciousness.md",
+                "file": "1-SOURCES/Translations/en-immaculate-jewel.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "zh-melodious-speech-that-gathers-auspiciousness"
+              "title": "en-immaculate-jewel"
             }
           }
         ]
@@ -197,8 +197,10 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "15014ceefa497d3c",
+  "active": "a99fc0a341b15e43",
   "lastOpenFiles": [
+    "1-SOURCES/Text/zh-immaculate-jewel.md",
+    "1-SOURCES/Translations/zh-melodious-speech-that-gathers-auspiciousness.md",
     "0-INBOX/sedaPdS7D",
     "0-INBOX/drive-intake-2026-12-05-report.md",
     "1-SOURCES/Translations/bo-unceasing-melody-of-deathlessness.md",
@@ -206,7 +208,6 @@
     "1-SOURCES/Translations/en-unceasing-melody-of-deathlessness.md",
     "1-SOURCES/Translations/en-immaculate-jewel.md",
     "1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md",
-    "1-SOURCES/Text/zh-immaculate-jewel.md",
     "0-INBOX/migration-backups/2026-12-05/Translations/zh-unceasing-melody-of-deathlessness.md",
     "0-INBOX/migration-backups/2026-12-05/Translations/zh-immaculate-jewel.md",
     "0-INBOX/migration-backups/2026-12-05/Text/en-unceasing-melody-of-deathlessness.md",
@@ -228,7 +229,6 @@
     "0-INBOX/temp/drive-intake-2026-12-05/Text/zh-immaculate-jewel.md",
     "0-INBOX/temp/drive-intake-2026-12-05/Text",
     "0-INBOX/temp/drive-intake-2026-12-05",
-    "0-INBOX/raw-data/drive-2026-12-05/中文字幕.docx",
     "1-SOURCES/Translations/zh-unceasing-melody-of-deathlessness.md",
     "1-SOURCES/Translations/zh-words-of-the-lord-mahasiddha.md",
     "1-SOURCES/Translations/zh-immaculate-jewel.md",

@@ -11,7 +11,9 @@ related_translations:
   - 1-SOURCES/Translations/bo-immaculate-jewel.md
 source_description: "Built 2026-12-05 from the Google Doc '中文字幕' (https://docs.google.com/document/d/1qzbwqlPUEbKtKNUGygy7Scp0fsotpzZB8HHcTsHOb4w), downloaded by the contributor as 中文字幕.docx into 0-INBOX/raw-data/drive-2026-12-05/ (sha1 512bcc2fd8c70e9752ee2b179afae7a5c2e77d07). Covers tabs 1–10 of the Drive Doc except the lineage prayer in tab 3 (which is 1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md); each tab is a ## section. Repetitions written out in full in the Doc (subtitle layout) are collapsed into one block with an [Ed:] note giving the count, at the contributor's request (2026-12-05). Blocks are the Doc's own blank-line groups, split or joined only at existing line breaks where needed to align the three languages; no wording changed. Root text of the zh/en/bo set: en and bo files transclude these block IDs. Replaces the previous English-rooted files (backup in 0-INBOX/migration-backups/2026-12-05/); the earlier Chinese file credited the translation to 周威龍、馬君美."
 source: https://docs.google.com/document/d/1qzbwqlPUEbKtKNUGygy7Scp0fsotpzZB8HHcTsHOb4w
-license:
+license: unknown
+copyright: "Siddhartha's Intent Taiwan"
+edition_type: critical
 category_id: LCorCb2K98p3TICt3UCDm
 status: 0-raw
 text_id:
@@ -20,6 +22,18 @@ toc_id:
 previous_library_ids: "text_id fm1z8xrrpOTCrfImGwU7F, edition_id maWbtjE3QuINk0nb0j5aQ, toc_id 9gBxmvHcFrfNd0vZK9Lcg (as Chinese translation)"
 raw_sources:
   - {file: 0-INBOX/raw-data/drive-2026-12-05/中文字幕.docx, sha1: 512bcc2fd8c70e9752ee2b179afae7a5c2e77d07}
+editorial_notes:
+  - "^1-2: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^1-17: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^3-2: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^4-2: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^4-4: Ed: recited 3 times (confirmed by the contributor, 2026-12-05). The Drive Docs 英文字幕 and 藏文字幕 write it out 3 times; 中文字幕 writes it once. The repetitions are collapsed into this one block."
+  - "^4-8: Ed: blocks ^4-6 to ^4-8 are recited together 3 times in the source document (Drive subtitle file); the repetitions are collapsed into these blocks."
+  - "^4-13: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^5-34: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^7-1: Ed: recited 5 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^8-12: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^10-3: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
 ---
 
 # 無垢摩尼 ^0
@@ -32,7 +46,6 @@ raw_sources:
 直至菩提我皈依
 以我所修施等善
 為利眾生願成佛 ^1-2
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 所有十方世界中
 三世一切人師子
@@ -114,7 +127,6 @@ raw_sources:
 如諸阿羅漢    不作斷命等
 我願離殺等    速得無上覺
 解脫三有海    諸苦惱世間 ^1-17
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 淨戒陀羅尼(唸誦七或二十一遍)
 嗡   阿摩噶   希拉   桑拔日阿   桑拔日阿   拔日阿   拔日阿
@@ -147,7 +159,6 @@ raw_sources:
 我今發心如尊行
 請速降臨賜加持
 咕嚕貝瑪悉地吽 ^3-2
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ## 4. 前行 ^4-0
 
@@ -157,7 +168,6 @@ raw_sources:
 上師佛法僧寶前
 吾與等空諸眾生
 直至菩提永皈依 ^4-2
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 發心 ^4-3
 
@@ -165,7 +175,6 @@ raw_sources:
 證得圓滿佛陀故
 六種波羅蜜多等
 修習廣大佛子行 ^4-4
-[Ed: recited 3 times (confirmed by the contributor, 2026-12-05). The Drive Docs 英文字幕 and 藏文字幕 write it out 3 times; 中文字幕 writes it once. The repetitions are collapsed into this one block.]
 
 七支供養集資 ^4-5
 
@@ -184,7 +193,6 @@ raw_sources:
 祈請不入離苦界
 功德迴向證菩提
 為利眾生速成佛 ^4-8
-[Ed: blocks ^4-6 to ^4-8 are recited together 3 times in the source document (Drive subtitle file); the repetitions are collapsed into these blocks.]
 
 加持供物 ^4-9
 
@@ -207,7 +215,6 @@ raw_sources:
 瓦墜   瑪哈   維地雅   瓦墜   瑪哈   菩提基打   瓦墜
 瑪哈   菩提   曼卓巴   桑卡瑪那   薩哇   卡瑪
 阿哇日阿那   比修   達那   瓦墜   梭哈 ^4-13
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ## 5. 正行 ^5-0
 
@@ -387,7 +394,6 @@ raw_sources:
 瓦墜   瑪哈   維地雅   瓦墜   瑪哈   菩提基打   瓦墜
 瑪哈   菩提   曼卓巴   桑卡瑪那   薩哇   卡瑪
 阿哇日阿那   比修   達那   瓦墜   梭哈 ^5-34
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 嗡
 十方無盡佛土中
@@ -637,7 +643,6 @@ raw_sources:
 薩忙當   某加呀   某加呀   薩忙大   日阿喜咪   帕日以咻得ㄝ
 薩兒瓦   大踏嘎大   河日以大呀   阿底師塔那-阿底師替得ㄝ
 母的瑞   母的瑞   馬哈母的瑞   馬哈木的日阿   忙特日阿   帕帶   斯瓦哈 ^7-1
-[Ed: recited 5 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 嗡
 十方無盡佛土中
@@ -763,7 +768,6 @@ raw_sources:
 瓦墜   瑪哈   維地雅   瓦墜   瑪哈   菩提基打   瓦墜
 瑪哈   菩提   曼卓巴   桑卡瑪那   薩哇   卡瑪
 阿哇日阿那   比修   達那   瓦墜   梭哈 ^8-12
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 嗡
 十方無盡佛土中
@@ -1007,7 +1011,6 @@ raw_sources:
 祈求依怙垂寬宥 ^10-2
 
 嗡 邊雜薩埵薩瑪雅 瑪努巴拉雅 邊雜薩埵喋諾巴 地札則卓美巴哇 蘇埵卡唷美巴哇 蘇波卡唷美巴哇 阿努惹多美巴哇 薩哇悉地美札雅剎 薩哇嘎瑪速札美 積當希哩呀 咕嚕吽 哈哈哈哈 後 巴嘎溫 薩哇達他嘎達 邊雜瑪美穆雜 邊雜巴哇 瑪哈薩瑪雅 薩埵 阿 ^10-3
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 祈請安住 ^10-4
 

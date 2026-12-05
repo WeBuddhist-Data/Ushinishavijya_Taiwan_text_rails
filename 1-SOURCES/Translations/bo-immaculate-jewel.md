@@ -10,7 +10,14 @@ root_text: 1-SOURCES/Text/zh-immaculate-jewel.md
 covers_verses: 1-1–10-32
 source_description: "Built 2026-12-05 from the Google Doc '藏文字幕' (https://docs.google.com/document/d/1E5Bnjutm3VHnsk_H0JVXq35QMjnvfoYxuFI7S-1DFHY), downloaded by the contributor as 藏文字幕.docx into 0-INBOX/raw-data/drive-2026-12-05/ (sha1 202449d8753f5a5ac2ba48f6d471b602a246316f). Covers tabs 1–10 of the Drive Doc except the lineage prayer in tab 3 (which is 1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md); each tab is a ## section. Repetitions written out in full in the Doc (subtitle layout) are collapsed into one block with an [Ed:] note giving the count, at the contributor's request (2026-12-05). Blocks are the Doc's own blank-line groups, split or joined only at existing line breaks where needed to align the three languages; no wording changed. Block IDs follow the Chinese root; each block transcludes the root block with the same ID. The Tibetan Doc names its tabs only by number, so the ## headings use the Chinese tab names, with the Tibetan section name from the printed trilingual edition 《無垢摩尼》 (Siddhartha's Intent, Taiwan) added where the book has one (^5-0 p.77, ^6-0 p.168, ^8-0 p.212), at the contributor's direction (2026-12-05); these names were read from the page images and are not yet proofread. The title is the Chinese title followed by the Tibetan title line of the printed edition (p.12), read from the page image and not yet proofread (accepted by the contributor 2026-12-05 pending proofreading). Tab 9 (韋陀菩薩祈願文 / A Supplication to Wei-Tuo) has no Tibetan ('no Tibetan version' in the Doc), so ## 9 is absent. The Doc also lacks the empowerment verse and mantra of tab 5; root blocks ^5-28 and ^5-29 are supplied from the printed edition 《無垢摩尼》 pp. 117–118, confirmed by the contributor (see the [Ed:] notes)."
 source: https://docs.google.com/document/d/1E5Bnjutm3VHnsk_H0JVXq35QMjnvfoYxuFI7S-1DFHY
-license:
+license: public
+copyright: "Tibetan sources listed in upstream_sources"
+edition_type: critical
+upstream_sources:
+  - https://khyentselineage.tsadra.org/index.php/JKW-KABAB-13-PA-037
+  - https://khyentselineage.tsadra.org/index.php/DKR-KABUM-08-NYA-017
+  - https://www.lotsawahouse.org/bo/tibetan-masters/chokgyur-dechen-lingpa/youthfulness-gained
+  - https://www.lotsawahouse.org/bo/topics/seven-line-prayer/
 category_id: LCorCb2K98p3TICt3UCDm
 status: 0-raw
 text_id:
@@ -18,6 +25,20 @@ edition_id:
 toc_id:
 raw_sources:
   - {file: 0-INBOX/raw-data/drive-2026-12-05/藏文字幕.docx, sha1: 202449d8753f5a5ac2ba48f6d471b602a246316f}
+editorial_notes:
+  - "^1-2: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^1-17: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^3-2: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^4-2: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^4-4: Ed: recited 3 times (confirmed by the contributor, 2026-12-05). The Drive Docs 英文字幕 and 藏文字幕 write it out 3 times; 中文字幕 writes it once. The repetitions are collapsed into this one block."
+  - "^4-8: Ed: blocks ^4-6 to ^4-8 are recited together 3 times in the source document (Drive subtitle file); the repetitions are collapsed into these blocks."
+  - "^4-13: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^5-28: Ed: missing from the Drive Doc 藏文字幕; supplied from the printed trilingual edition 《無垢摩尼》 (Siddhartha's Intent, Taiwan), pp. 117–118, read from the page image and confirmed by the contributor on 2026-12-05. See 0-INBOX/temp/drive-intake-2026-12-05/bo-supplement-5-28-5-29.md."
+  - "^5-29: Ed: missing from the Drive Doc 藏文字幕; supplied from the printed trilingual edition 《無垢摩尼》 (Siddhartha's Intent, Taiwan), pp. 117–118, read from the page image and confirmed by the contributor on 2026-12-05. See 0-INBOX/temp/drive-intake-2026-12-05/bo-supplement-5-28-5-29.md."
+  - "^5-34: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^7-1: Ed: recited 5 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^8-12: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+  - "^10-3: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
 ---
 
 # 無垢摩尼 འཆི་མེད་འཕགས་མའི་སྙིང་ཐིག་གི་ཆ་ལག་གཙུག་ཏོར་རྣམ་པར་རྒྱལ་མའི་གཟུངས་སྒྲུབ་དང་མཆོད་པའི་ཆོག་བསྡུས་གསལ་དུ་བཀོད་པ་དྲི་མེད་ནོར་བུ་ཞེས་བྱ་བ་བཞུགས་སོ།། ^0
@@ -34,7 +55,6 @@ raw_sources:
 བྱང་ཆུབ་བར་དུ་བདག་ནི་སྐྱབས་སུ་མཆི། །
 བདག་གི་སྦྱིན་སོགས་བགྱིས་པའི་བསོད་ནམས་ཀྱིས། །
 འགྲོ་ལ་ཕན་ཕྱིར་སངས་རྒྱས་འགྲུབ་པར་ཤོག ། ^1-2
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^1-3]]
 
@@ -131,7 +151,6 @@ raw_sources:
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^1-17]]
 
 དེང་ནས་སྲོག་གཅོད་མི་བྱ་ཞིང༌།   །གཞན་གྱི་ནོར་ནི་བླང་མི་བྱ།   །འཁྲིགས་པའི་ཆོས་ཀྱང་མི་སྤྱད་ཅིང༌།   །རྫུན་གྱི་ཚིག་ཀྱང་མི་སྨྲའོ།   །སྐྱོན་ནི་མང་པོ་ཉེར་བསྟེན་པའི།   །ཆང་ནི་ཡོངས་སུ་སྤང་བར་བྱ།   །ཁྲི་གདན་ཆེ་མཐོ་མ་བྱ་ཞིང༌།   །དེ་བཞིན་དུས་མ་ཡིན་པའི་ཟས།   །དྲི་དང་ཕྲེང་བ་དང་ནི་རྒྱན།   །གར་དང་གླུ་སོགས་སྤང་བར་བྱ།   །ཇི་ལྟར་དགྲ་བཅོམ་རྟག་ཏུ་ནི།   །སྲོག་གཅོད་ལ་སོགས་མི་བྱེད་པ།   །དེ་བཞིན་སྲོག་གཅོད་ལ་སོགས་སྤང༌།   །བླ་མེད་བྱང་ཆུབ་ཐོབ་པར་ཤོག   སྡུག་བསྔལ་མང་དཀྲུགས་འཇིག་རྟེན་འདི།   །སྲིད་པའི་མཚོ་ལས་སྒྲོལ་བར་ཤོག ^1-17
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^1-18]]
 
@@ -175,7 +194,6 @@ raw_sources:
 ཁྱེད་ཀྱི་རྗེས་སུ་བདག་བསྒྲུབ་ཀྱི༔
 བྱིན་གྱིས་བརླབ་ཕྱིར་གཤེགས་སུ་གསོལ༔
 གུ་རུ་པདྨ་སིདྡྷི་ཧཱུྃ༔ ^3-2
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ## 4. 前行 ^4-0
 
@@ -189,7 +207,6 @@ raw_sources:
 བླ་མ་སངས་རྒྱས་ཆོས་ཚོགས་ལ༔
 བདག་དང་མཁའ་མཉམ་སེམས་ཅན་ཀུན༔
 བྱང་ཆུབ་བར་དུ་སྐྱབས་སུ་མཆི༔ ^4-2
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^4-3]]
 
@@ -201,7 +218,6 @@ raw_sources:
 རྫོགས་པའི་སངས་རྒྱས་ཐོབ་བྱའི་ཕྱིར༔
 ཕ་རོལ་ཕྱིན་པ་དྲུག་ལ་སོགས༔
 རྒྱལ་སྲས་སྤྱོད་པ་རླབས་ཆེན་སྤྱད༔ ^4-4
-[Ed: recited 3 times (confirmed by the contributor, 2026-12-05). The Drive Docs 英文字幕 and 藏文字幕 write it out 3 times; 中文字幕 writes it once. The repetitions are collapsed into this one block.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^4-5]]
 
@@ -227,7 +243,6 @@ raw_sources:
 མྱ་ངན་མི་འདའ་བཞུགས་གསོལ་འདེབས༔
 དགེ་ཚོགས་བྱང་ཆུབ་སྙིང་པོར་བསྔོ༔
 གཞན་དོན་སངས་རྒྱས་མྱུར་འགྲུབ་ཤོག༔ ^4-8
-[Ed: blocks ^4-6 to ^4-8 are recited together 3 times in the source document (Drive subtitle file); the repetitions are collapsed into these blocks.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^4-9]]
 
@@ -254,7 +269,6 @@ raw_sources:
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^4-13]]
 
 ན་མོ་རཏྣ་ཏྲ་ཡཱཡ།     ཨོཾ་ན་མོ་བྷགཝཏེ་བཛྲ་སཱར་པྲམརྡནེ།     ཏཐཱགཏཱཡ་ཨརྷཏེ་སམྱཀྶཾབུདྡྷཱཡ།     ཏདྱཐཱ།     ཨོཾ་བཛྲེ་བཛྲེ།     མཧཱ་བཛྲེ།     མཧཱ་ཏེཛ་བཛྲེ།     མཧཱ་བིདྱཱ་བཛྲེ། མཧཱ་བོདྷི་ཙིཏྟ་བཛྲེ།     མཧཱ་བོདྷི་མཎྜོཔསཾཀྲམཎ་སརྦ་ཀརྨ་ཨཱཝརཎ་བིཤོདྷན་བཛྲེ་སྭཱཧཱ། ^4-13
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ## 5. 正行 དངོས་གཞི། ^5-0
 
@@ -459,12 +473,10 @@ raw_sources:
 ནམ་མཁའ་གང་བར་སད་པ་ཡིས༔
 ཡེ་ཤེས་བདུད་རྩིས་དྲི་མ་བཀྲུས༔
 དབང་ཐོབ་རིགས་བདག་དབུར་བརྒྱན་བསམ༔ ^5-28
-[Ed: missing from the Drive Doc 藏文字幕; supplied from the printed trilingual edition 《無垢摩尼》 (Siddhartha's Intent, Taiwan), pp. 117–118, read from the page image and confirmed by the contributor on 2026-12-05. See 0-INBOX/temp/drive-intake-2026-12-05/bo-supplement-5-28-5-29.md.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-29]]
 
 ཏྲཱྃ་ཧཱུྃ་ཨོཾ་ཧྲཱིཿཨཱཿ༔ ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨབྷི་ཥེ་ཀ་ཏེ་ས་མ་ཡ་ཤྲཱི་ཧཱུྃ༔ ^5-29
-[Ed: missing from the Drive Doc 藏文字幕; supplied from the printed trilingual edition 《無垢摩尼》 (Siddhartha's Intent, Taiwan), pp. 117–118, read from the page image and confirmed by the contributor on 2026-12-05. See 0-INBOX/temp/drive-intake-2026-12-05/bo-supplement-5-28-5-29.md.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-30]]
 
@@ -488,7 +500,6 @@ raw_sources:
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-34]]
 
 ན་མོ་རཏྣ་ཏྲ་ཡཱཡ།     ཨོཾ་ན་མོ་བྷགཝཏེ་བཛྲ་སཱར་པྲམརྡནེ།     ཏཐཱགཏཱཡ་ཨརྷཏེ་སམྱཀྶཾབུདྡྷཱཡ།     ཏདྱཐཱ།     ཨོཾ་བཛྲེ་བཛྲེ།     མཧཱ་བཛྲེ།     མཧཱ་ཏེཛ་བཛྲེ།     མཧཱ་བིདྱཱ་བཛྲེ། མཧཱ་བོདྷི་ཙིཏྟ་བཛྲེ།     མཧཱ་བོདྷི་མཎྜོཔསཾཀྲམཎ་སརྦ་ཀརྨ་ཨཱཝརཎ་བིཤོདྷན་བཛྲེ་སྭཱཧཱ། ^5-34
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-35]]
 
@@ -749,7 +760,6 @@ raw_sources:
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^7-1]]
 
 ཨོཾ་ནམོ་བྷགཝཏེ་སརྦ་ཏྲཻལོཀྱ་པྲཏི་བིཤིཥྚཡ། བུདྡྷཱཡ་ཏེ་ནམཿ། ཏདྱཐ། ཨོཾ་བྷྲཱུྃ་བྷྲཱུྃ་བྷྲཱུྃ་ཤོདྷཡ་ཤོདྷཡ། བིཤོདྷཡ་བིཤོདྷཡ། ཨསམ་སམནྟ་ཨབབྷཱས་སྥརཎ་གཏི། གགན་སྭབྷཱབ་བིཤུདྡྷེ། ཨབྷི་ཥིཉྩནྟུ་མཾ། སརྦ་ཏཐཱགཏཿ། སུགཏ་པྲ་བ་ཙ་ན་ཨམྲྀཏ་ཨ་བྷིཥེཀཻར། མཧཱ་མུདྲཱ་མནྟྲ་པདཻཿ། ཨཱཧར་ཨཱཧར། མམ་ཨཱཡུསྶཾདྷཱརཎི། ཤོདྷཡ་ཤོདྷཡ། བིཤོདྷཡ་བིཤོདྷཡ། གགན་སྭབྷཱབ་བིཤུདྡྷེ། ཨུཥྞཱིཥ་བིཛཡས་པརིཤུདྡྷེ། སཧསྲ་རཤྨི་སཉྩོདིཏེ། སརྦ་ཏཐཱགཏ་ཨབལོཀིནི། ཥཊྤཱརམིཏཱ་པརིཔཱུརཎི། སརྦ་ཏཐཱགཏ་མཱཏེ། དཤ་བྷཱུམི་པྲཏིཥྛིཏེ། སརྦ་ཏཐཱགཏ་ཧྲིདཡ། ཨདྷིཥྛཱན་ཨདྷིཥྛིཏེ། མུདྲེ་མུདྲེ་མཧཱ་མུདྲེ། བཛྲ་ཀཱཡ་སཾཧཏན་པརིཤུདྡྷེ། སརྦ་ཀརྨ་ཨཱབརཎབིཤུདྡྷེ། པྲཏིནིཝརྟཡ་མམ་ཨཱཡུར། བིཤུདྡྷེ་སརྦ་ཏཐཱགཏ། སམཡ་ཨདྷིཥྛཱན་ཨདྷིཥྛིཏེ། ཨོཾ་མུནི་མུནི་མཧཱ་མུནི། བིམུནི་བིམུནི་མཧཱ་བིམུནི། མཏི་མཏི་མཧཱ་མཏི། མམཏི་སུམཏི་ཏཐཏཱ། བྷཱུཏ་ཀོཊི་པརི་ཤུདྡྷེ། བིསྥུཊ་བུདྡྷི་ཤུདྡྷེ། ཧེ་ཧེ་ཛཡ་ཛཡ། བིཛཡ་བིཛཡ། སྨར་སྨར། སྥར་སྥར། སྥརཡ་སྥརཡ། སརྦ་བུདྡྷ་ཨདྷིཥྛཱན་ཨདྷིཥྛིཏེ། ཤུདྡྷེ་ཤུདྡྷེ། བུདྡྷེ་བུདྡྷེ། བཛྲེ་བཛྲེ་མཧཱ་བཛྲེ། སུབཛྲེ་བཛྲ་གརྦྷེ་ཛཡ་གརྦྷེ། བིཛཡ་གརྦྷེ། བཛྲ་ཛྭཱལཱ་གརྦྷེ། བཛྲོདྦྷབེ། བཛྲ་སཾབྷབེ། བཛྲ་བཛྲིཎི། བཛྲཾ་བྷབཏུ་མམ་ཤརཱིརཾ། སརྦ་སཏྟྭཱནཱཉྩ་ཀཱཡ་པརིཤུདྷིརྦྷབཏུ། མེ་སདཱ་སརྦ་གཏི་པརིཤུདྡྷིཤྩ། སརྦ་ཏཐཱགཏཱཤྩ། མཱཾ་སམཱཤྭཱསཡནྟུ། བུདྡྷྱ་བུདྡྷྱ། སིདྡྷྱ་སིདྡྷྱ། བོདྷཡ་བོདྷཡ། བི་བོདྷཡ་བིབོདྷཡ། མོཙཡ་མོཙཡ། བིམོཙཡ་བིམོཙཡ། ཤོདྷཡ་ཤོདྷཡ། བིཤོདྷཡབིཤོདྷཡ། སམནྟཱན་མོཙཡ་མོཙཡ། སམནྟ་རཤྨི་པརིཤུདྡྷེ། སརྦ་ཏཐཱགཏ་ཧྲིདཡ། ཨདྷིཥྛཱན་ཨདྷིཥྛིཏེ། མུདྲེ་མུདྲེ་མཧཱ་མུདྲེ། མཧཱ་མུདྲཱ་མནྟྲ་པདཻཿསྭཱཧཱ། ^7-1
-[Ed: recited 5 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^7-2]]
 
@@ -909,7 +919,6 @@ raw_sources:
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^8-12]]
 
 ན་མོ་རཏྣ་ཏྲ་ཡཱཡ།     ཨོཾ་ན་མོ་བྷགཝཏེ་བཛྲ་སཱར་པྲམརྡནེ།     ཏཐཱགཏཱཡ་ཨརྷཏེ་སམྱཀྶཾབུདྡྷཱཡ།     ཏདྱཐཱ།     ཨོཾ་བཛྲེ་བཛྲེ།     མཧཱ་བཛྲེ།     མཧཱ་ཏེཛ་བཛྲེ།     མཧཱ་བིདྱཱ་བཛྲེ། མཧཱ་བོདྷི་ཙིཏྟ་བཛྲེ།     མཧཱ་བོདྷི་མཎྜོཔསཾཀྲམཎ་སརྦ་ཀརྨ་ཨཱཝརཎ་བིཤོདྷན་བཛྲེ་སྭཱཧཱ། ^8-12
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^8-13]]
 
@@ -1143,7 +1152,6 @@ raw_sources:
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^10-3]]
 
 ཨོཾ་བཛྲ་སཏྭ་ས་མ་ཡ། མ་ནུ་པཱ་ལ་ཡ། བཛྲ་སཏྭ་ཏྭེ་ནོ་པ་ཏིཥྛ། དྲྀ་ཌྷོ་མེ་བྷ་ཝ། སུ་ཏོཥྱོ་མེ་བྷ་ཝ། སུ་པོཥྱོ་མེ་བྷ་ཝ། ཨ་ནུ་རཀྟོ་མེ་བྷ་ཝ། སརྦ་སིདྡྷི་མྨེ་པྲ་ཡཙྪ། སརྦ་ཀརྨ་སུ་ཙ་མེ། ཙིཏྟཾ་ཤྲེ་ཡཿཀུ་རུ་ཧཱུྃ། ཧ་ཧ་ཧ་ཧ་ཧོཿབྷ་ག་ཝཱན། སརྦ་ཏ་ཐཱ་ག་ཏ། བཛྲ་མཱ་མེ་མུཉྩ། བཛྲཱ་བྷ་ཝ། མ་ཧཱ་ས་མ་ཡ་སཏྭ་ཨཱཿ ^10-3
-[Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^10-4]]
 
