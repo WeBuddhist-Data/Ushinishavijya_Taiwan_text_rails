@@ -199,6 +199,15 @@
   },
   "active": "a99fc0a341b15e43",
   "lastOpenFiles": [
+    "0-INBOX/temp/drive-intake-2026-12-05/Translations/bo-unceasing-melody-of-deathlessness.md",
+    "0-INBOX/temp/drive-intake-2026-12-05/Translations/en-unceasing-melody-of-deathlessness.md",
+    "0-INBOX/temp/drive-intake-2026-12-05/Text/zh-unceasing-melody-of-deathlessness.md",
+    "0-INBOX/temp/drive-intake-2026-12-05/Translations/bo-immaculate-jewel.md",
+    "0-INBOX/temp/drive-intake-2026-12-05/Translations/en-immaculate-jewel.md",
+    "0-INBOX/temp/drive-intake-2026-12-05/Translations",
+    "0-INBOX/temp/drive-intake-2026-12-05/Text/zh-immaculate-jewel.md",
+    "0-INBOX/temp/drive-intake-2026-12-05/Text",
+    "0-INBOX/temp/drive-intake-2026-12-05",
     "0-INBOX/raw-data/drive-2026-12-05/中文字幕.docx",
     "0-INBOX/raw-data/drive-2026-12-05/英文字幕.docx",
     "0-INBOX/raw-data/drive-2026-12-05/藏文字幕.docx",
@@ -211,10 +220,6 @@
     "4-SYSTEM/Skills/translation-upload/scripts/parser-root-text/output/zh-words-of-the-lord-mahasiddha.toc.json",
     "4-SYSTEM/Skills/translation-upload/scripts/parser-root-text/output/zh-words-of-the-lord-mahasiddha.text.json",
     "4-SYSTEM/Skills/translation-upload/scripts/parser-root-text/output/zh-words-of-the-lord-mahasiddha.edition.json",
-    "4-SYSTEM/Skills/translation-upload/scripts/parser-root-text/output/zh-words-of-the-lord-mahasiddha.alignment.json",
-    "4-SYSTEM/Skills/translation-upload/scripts/parser-root-text/output/zh-unceasing-melody-of-deathlessness.toc.json",
-    "4-SYSTEM/Skills/translation-upload/scripts/parser-root-text/output/zh-unceasing-melody-of-deathlessness.text.json",
-    "4-SYSTEM/Skills/translation-upload/scripts/parser-root-text/output/zh-unceasing-melody-of-deathlessness.edition.json",
     "1-SOURCES/Text/en-words-of-the-lord-mahasiddha.md",
     "1-SOURCES/Text/en-unceasing-melody-of-deathlessness.md",
     "1-SOURCES/Translations/zh-melodious-speech-that-gathers-auspiciousness.md",
@@ -229,11 +234,6 @@
     "4-SYSTEM/Skills/epub-to-markdown/converters/README.md",
     "4-SYSTEM/Skills/verse-context/SKILL.md",
     "4-SYSTEM/Skills/vault-audit/SKILL.md",
-    "4-SYSTEM/Skills/translation-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/source-property-extractor/SKILL.md",
-    "4-SYSTEM/Skills/structural-outline-ingest/SKILL.md",
-    "4-SYSTEM/Skills/section-summary-combined/SKILL.md",
-    "4-SYSTEM/Skills/section-summary-raw/SKILL.md",
-    "4-SYSTEM/Skills/root-text-frontmatter/SKILL.md"
+    "4-SYSTEM/Skills/translation-frontmatter/SKILL.md"
   ]
 }
