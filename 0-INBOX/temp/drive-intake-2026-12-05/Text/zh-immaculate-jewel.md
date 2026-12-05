@@ -165,6 +165,7 @@ raw_sources:
 證得圓滿佛陀故
 六種波羅蜜多等
 修習廣大佛子行 ^4-4
+[Ed: recited 3 times (confirmed by the contributor, 2026-12-05). The Drive Docs 英文字幕 and 藏文字幕 write it out 3 times; 中文字幕 writes it once. The repetitions are collapsed into this one block.]
 
 七支供養集資 ^4-5
 

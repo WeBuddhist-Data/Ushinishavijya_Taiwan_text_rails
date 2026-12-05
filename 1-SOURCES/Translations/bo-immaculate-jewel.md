@@ -201,7 +201,7 @@ raw_sources:
 རྫོགས་པའི་སངས་རྒྱས་ཐོབ་བྱའི་ཕྱིར༔
 ཕ་རོལ་ཕྱིན་པ་དྲུག་ལ་སོགས༔
 རྒྱལ་སྲས་སྤྱོད་པ་རླབས་ཆེན་སྤྱད༔ ^4-4
-[Ed: written out 3 times in the Drive Doc; the Chinese root has this verse once, which is followed here at the contributor's direction (2026-12-05).]
+[Ed: recited 3 times (confirmed by the contributor, 2026-12-05). The Drive Docs 英文字幕 and 藏文字幕 write it out 3 times; 中文字幕 writes it once. The repetitions are collapsed into this one block.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^4-5]]
 

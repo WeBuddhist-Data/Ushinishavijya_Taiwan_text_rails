@@ -28,7 +28,7 @@ Untouched: `melodious-speech-that-gathers-auspiciousness` and `words-of-the-lord
 ## Decisions (contributor, 2026-12-05)
 
 - Chinese is the root; en and bo transclude the zh block with the same ID. Chinese is the reference for every difference between the Docs.
-- Repetitions written out in the Docs are collapsed into one block with an `[Ed:]` count note. Bodhicitta verse (^4-4): once, as in the Chinese (en/bo Docs write it 3 times; noted).
+- Repetitions written out in the Docs are collapsed into one block with an `[Ed:]` count note. Bodhicitta verse (^4-4): recited 3 times, confirmed by the contributor (the zh Doc writes it once; noted).
 - Where the Chinese keeps two items in one paragraph, en/bo are joined to match; where en/bo paragraph breaks differ from the Chinese, they follow the Chinese (tab 1 English Seven-Branch Prayer, tab 8 Tibetan, tab 9 English sentence moved into ^9-6 with `[Ed:]` notes).
 - Tab 9 (Wei-Tuo) has no Tibetan; left absent.
 - Tibetan headings: Chinese tab names, plus the printed edition's Tibetan names for ^5-0, ^6-0, ^8-0. Tibetan titles: Chinese title + full Tibetan title line.
