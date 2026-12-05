@@ -8,7 +8,7 @@ lang_tag: bo
 verse_id_format: chapter-verse
 root_text: 1-SOURCES/Text/zh-immaculate-jewel.md
 covers_verses: 1-1–10-32
-source_description: "Built 2026-12-05 from the Google Doc '藏文字幕' (https://docs.google.com/document/d/1E5Bnjutm3VHnsk_H0JVXq35QMjnvfoYxuFI7S-1DFHY), downloaded by the contributor as 藏文字幕.docx into 0-INBOX/raw-data/drive-2026-12-05/ (sha1 202449d8753f5a5ac2ba48f6d471b602a246316f). Covers tabs 1–10 of the Drive Doc except the lineage prayer in tab 3 (which is 1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md); each tab is a ## section. Repetitions written out in full in the Doc (subtitle layout) are collapsed into one block with an [Ed:] note giving the count, at the contributor's request (2026-12-05). Blocks are the Doc's own blank-line groups, split or joined only at existing line breaks where needed to align the three languages; no wording changed. Block IDs follow the Chinese root; each block transcludes the root block with the same ID. Tab 9 (韋陀菩薩祈願文 / A Supplication to Wei-Tuo) has no Tibetan ('no Tibetan version' in the Doc), so ## 9 is absent; tab 5 has no Tibetan for root blocks ^5-29 and ^5-30 (the empowerment verse and mantra)."
+source_description: "Built 2026-12-05 from the Google Doc '藏文字幕' (https://docs.google.com/document/d/1E5Bnjutm3VHnsk_H0JVXq35QMjnvfoYxuFI7S-1DFHY), downloaded by the contributor as 藏文字幕.docx into 0-INBOX/raw-data/drive-2026-12-05/ (sha1 202449d8753f5a5ac2ba48f6d471b602a246316f). Covers tabs 1–10 of the Drive Doc except the lineage prayer in tab 3 (which is 1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md); each tab is a ## section. Repetitions written out in full in the Doc (subtitle layout) are collapsed into one block with an [Ed:] note giving the count, at the contributor's request (2026-12-05). Blocks are the Doc's own blank-line groups, split or joined only at existing line breaks where needed to align the three languages; no wording changed. Block IDs follow the Chinese root; each block transcludes the root block with the same ID. Tab 9 (韋陀菩薩祈願文 / A Supplication to Wei-Tuo) has no Tibetan ('no Tibetan version' in the Doc), so ## 9 is absent. The Doc also lacks the empowerment verse and mantra of tab 5; root blocks ^5-29 and ^5-30 are supplied from the printed edition 《無垢摩尼》 pp. 117–118, confirmed by the contributor (see the [Ed:] notes)."
 source: https://docs.google.com/document/d/1E5Bnjutm3VHnsk_H0JVXq35QMjnvfoYxuFI7S-1DFHY
 license:
 category_id: LCorCb2K98p3TICt3UCDm
@@ -458,6 +458,19 @@ raw_sources:
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-28]]
 
 ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་ཨེ་ཧྱེ་ཧི༔   ཛ༔ཧཱུྃ་བྃ་ཧོ༔ ^5-28
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-29]]
+
+སླར་ཡང་དབང་ལྷ་སྤྱན་དྲངས་པ༔
+ནམ་མཁའ་གང་བར་སད་པ་ཡིས༔
+ཡེ་ཤེས་བདུད་རྩིས་དྲི་མ་བཀྲུས༔
+དབང་ཐོབ་རིགས་བདག་དབུར་བརྒྱན་བསམ༔ ^5-29
+[Ed: missing from the Drive Doc 藏文字幕; supplied from the printed trilingual edition 《無垢摩尼》 (Siddhartha's Intent, Taiwan), pp. 117–118, read from the page image and confirmed by the contributor on 2026-12-05. See 0-INBOX/temp/drive-intake-2026-12-05/bo-supplement-5-29-5-30.md.]
+
+![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-30]]
+
+ཏྲཱྃ་ཧཱུྃ་ཨོཾ་ཧྲཱིཿཨཱཿ༔ ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨབྷི་ཥེ་ཀ་ཏེ་ས་མ་ཡ་ཤྲཱི་ཧཱུྃ༔ ^5-30
+[Ed: missing from the Drive Doc 藏文字幕; supplied from the printed trilingual edition 《無垢摩尼》 (Siddhartha's Intent, Taiwan), pp. 117–118, read from the page image and confirmed by the contributor on 2026-12-05. See 0-INBOX/temp/drive-intake-2026-12-05/bo-supplement-5-29-5-30.md.]
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-31]]
 
