@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Translations/zh-immaculate-jewel.md",
+                "file": "1-SOURCES/Translations/zh-melodious-speech-that-gathers-auspiciousness.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "zh-immaculate-jewel"
+              "title": "zh-melodious-speech-that-gathers-auspiciousness"
             }
           }
         ]
@@ -197,12 +197,14 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "a99fc0a341b15e43",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "1-SOURCES/Translations/zh-unceasing-melody-of-deathlessness.md",
+    "1-SOURCES/Translations/zh-words-of-the-lord-mahasiddha.md",
+    "1-SOURCES/Translations/zh-immaculate-jewel.md",
     "0-INBOX/raw-data/drive-2026-12-05",
     "1-SOURCES/Text/en-immaculate-jewel.md",
     "1-SOURCES/Text/en-melodious-speech-that-gathers-auspiciousness.md",
-    "1-SOURCES/Translations/zh-immaculate-jewel.md",
     "4-SYSTEM/Skills/translation-upload/scripts/parser-root-text/output/zh-words-of-the-lord-mahasiddha.toc.json",
     "4-SYSTEM/Skills/translation-upload/scripts/parser-root-text/output/zh-words-of-the-lord-mahasiddha.text.json",
     "4-SYSTEM/Skills/translation-upload/scripts/parser-root-text/output/zh-words-of-the-lord-mahasiddha.edition.json",
@@ -212,12 +214,9 @@
     "4-SYSTEM/Skills/translation-upload/scripts/parser-root-text/output/zh-unceasing-melody-of-deathlessness.edition.json",
     "4-SYSTEM/Skills/translation-upload/scripts/parser-root-text/output/zh-melodious-speech-that-gathers-auspiciousness.edition.json",
     "4-SYSTEM/Skills/translation-upload/scripts/parser-root-text/output/zh-unceasing-melody-of-deathlessness.alignment.json",
-    "4-SYSTEM/Skills/translation-upload/scripts/parser-root-text/output/zh-melodious-speech-that-gathers-auspiciousness.toc.json",
     "1-SOURCES/Text/en-words-of-the-lord-mahasiddha.md",
     "1-SOURCES/Text/en-unceasing-melody-of-deathlessness.md",
     "1-SOURCES/Translations/zh-melodious-speech-that-gathers-auspiciousness.md",
-    "1-SOURCES/Translations/zh-unceasing-melody-of-deathlessness.md",
-    "1-SOURCES/Translations/zh-words-of-the-lord-mahasiddha.md",
     "1-SOURCES/Translations/zh.md",
     "0-INBOX/temp/pre-split-2026-11-05/zh.md",
     "0-INBOX/temp/pre-split-2026-11-05/en-root-text.md",
