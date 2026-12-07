@@ -6,7 +6,7 @@ Run `linter-root-text` first.
 
 ## What it does
 
-1. **extract_text_input** — takes `text_input` from the lint JSON (or `resolved` from a `.lint.errors.json`), drops empty fields and contributors without an id, writes `text.json` (includes `tag_ids`, a list, when set)
+1. **extract_text_input** — takes `text_input` from the lint JSON (or `resolved` from a `.lint.errors.json`), drops empty fields and contributors without an id, writes `text.json` (includes `tag_ids`, a list, when set). A translation (`translation_of` set) is sent without `tag_ids`: it inherits the root text's tags, and the API refuses tags on it (HTTP 404 "Work … or Tag … not found")
 2. **build_edition** — builds the edition content and its segments with character spans from the body text (headings left out), writes `edition.json`, the yigchung annotations found in `<small>…</small>`, writes `yigchungs.json`, and the durchens (variant readings) written as footnotes, writes `durchens.json`
 3. **build_toc** — builds a nested table of contents from the headings (headings are used only here), writes `toc.json`
 4. **build_alignment** — for `file_type` `translation` or `commentary` only, links segments to the root text through transclusions, writes `alignment.json`
@@ -92,6 +92,7 @@ The note reads `<lemma> ༼<witness sigla>༽ <variant>`. `durchens.json` holds 
 {"durchens": [{"span": {"start": 412, "end": 414}, "text": "ལ་ ༼སྣར། པེ།༽ ལས་"}]}
 ```
 
+- **No file when there are no durchens**: a text without durchen notes gets no `durchens.json`, and one left from an earlier run is deleted, so a file that loses its notes does not leave a stale payload
 - The marker is dropped from `content`, and the definition lines are not content at all
 - `text` is the whole note, as written: a plain string. A link, a transclusion, another `[^label]`, a block ID or a `<small>` tag inside a note is note text, never read as markup. The definition lines are taken out before anything else (content, TOC, alignment) reads the file
 - **The span is the lemma**: the text before `༼`, matched backwards from the marker. Matching ignores whitespace, because verse lines are joined with no separator, and treats `༌` as `་`. Trailing tsheg and shad are inside the span, and trailing spaces are not. In the example above the span is `ལ༌`
