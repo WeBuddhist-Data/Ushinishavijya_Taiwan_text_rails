@@ -1,0 +1,35 @@
+{
+  "status": "ok",
+  "source": "1-SOURCES/Translations/bo-immaculate-jewel.md",
+  "validated_at": "2026-12-07T09:27:54.004431+00:00",
+  "notes": [
+    "bdrc_work_id: not set (optional)",
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: '1-SOURCES/Text/zh-immaculate-jewel.md'",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://docs.google.com/document/d/1E5Bnjutm3VHnsk_H0JVXq35QMjnvfoYxuFI7S-1DFHY'",
+    "toc: 10 headers found"
+  ],
+  "warnings": [
+    "contributions: author/translator missing — ignored for now",
+    "alt_titles: missing — ignored for now"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "bo": "無垢摩尼 འཆི་མེད་འཕགས་མའི་སྙིང་ཐིག་གི་ཆ་ལག་གཙུག་ཏོར་རྣམ་པར་རྒྱལ་མའི་གཟུངས་སྒྲུབ་དང་མཆོད་པའི་ཆོག་བསྡུས་གསལ་དུ་བཀོད་པ་དྲི་མེད་ནོར་བུ་ཞེས་བྱ་བ་བཞུགས་སོ།།"
+    },
+    "alt_titles": null,
+    "language": "bo",
+    "commentary_of": null,
+    "translation_of": "rA4VKr2wNW3S2cut8xnMQ",
+    "category_id": "LCorCb2K98p3TICt3UCDm",
+    "license": "public",
+    "contributions": null,
+    "tag_ids": null
+  }
+}
