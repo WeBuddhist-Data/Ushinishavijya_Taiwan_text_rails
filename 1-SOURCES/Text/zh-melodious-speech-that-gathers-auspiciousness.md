@@ -18,9 +18,9 @@ tag_ids:
   - FZ5STsdU0eLvo7Nb2CpvH
 status: 0-raw
 source_url:
-text_id:
-edition_id:
-toc_id:
+text_id: zyPMwVWGJVwtV220IuK62
+edition_id: bE13t39xQJ6J1BhWbnuCu
+toc_id: XnYx2mF04JYkXwJBXhEjW
 previous_library_ids: "text_id 7xDNI4yKp6ZYk3eHOC2Go, edition_id 7CMVvjgHEFyp4g6OFTxeD, toc_id zZjJMKj1CGCSVj9LhMjeh, aligned_to_edition_id bE13t39xQJ6J1BhWbnuCu (as Chinese translation, before the 2026-12-07 re-rooting)"
 ---
 

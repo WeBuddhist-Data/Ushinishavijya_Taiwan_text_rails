@@ -16,10 +16,12 @@ verse_id_format: chapter-verse
 bdrc_work_id:
 school:
 copyright:
-text_id:
-edition_id:
-toc_id:
+text_id: 7xDNI4yKp6ZYk3eHOC2Go
+edition_id: 7CMVvjgHEFyp4g6OFTxeD
+toc_id: t7MmuB1JJp9HyxRXwRV3R
 previous_library_ids: "text_id zyPMwVWGJVwtV220IuK62, edition_id bE13t39xQJ6J1BhWbnuCu, toc_id VNBTWumeJrXk9YcO1ez7u (as English root, before the 2026-12-07 re-rooting)"
+translation_of: zyPMwVWGJVwtV220IuK62
+aligned_to_edition_id: bE13t39xQJ6J1BhWbnuCu
 ---
 
 # The Melodious Speech that Gathers Auspiciousness ^0

@@ -23,8 +23,10 @@ The text ids and edition ids stay the same. Rehearse everything on **testing**, 
 | Melodious Speech | `zyPMwVWGJVwtV220IuK62`, ed `bE13t39xQJ6J1BhWbnuCu` | `7xDNI4yKp6ZYk3eHOC2Go`, ed `7CMVvjgHEFyp4g6OFTxeD` | 34 / 35 |
 | Words of the Lord | `LlXVQaLZDGKnW3ToDbSMF`, ed `A067O36fZXJdhI0pJguEn` | `bYIEXHpR0XL0Kg1d2jtpI`, ed `yNPXl88OkUPHQPqzGFLmK` | 9 / 9 |
 
-- **Immaculate Jewel and Unceasing Melody:** no alternative titles, audio, recordings or commentaries, so nothing else on the library is attached to them.
-- **Melodious Speech and Words of the Lord:** not read in detail yet. Read them the same way before step 1.
+None of the eight texts has alternative titles, audio, recordings or commentaries, so nothing else on the library is attached to them.
+
+- **Melodious Speech:** R has `I-1, 1-1…1-32, a-1`; T has the same plus `a-2`. Each of them takes on the other's segment set.
+- **Words of the Lord:** `I-1, I-2, 1-1…1-6, a-1` on both sides, identical.
 
 Each note's old ids are also kept in its frontmatter as `previous_library_ids`.
 
@@ -68,7 +70,39 @@ The Tibetan titles start with the Chinese title on purpose: it was the contribut
 7. **Send the Tibetan:** `translation push` on the bo notes (Immaculate Jewel and Unceasing Melody), as new translations of R.
 8. **Check:** `status` and `verify --env testing` → everything `ok`. Read back each text's language, title, translations list and alignment pair count.
 
-## Afterwards on prod
+## Done on testing (2026-12-07)
+
+Run after you confirmed you're a library developer. The ids are in `4-SYSTEM/ledgers/testing/texts.json`, which is git-ignored.
+
+1. **Title clash, confirmed.** `text update --only details` on the roots failed with HTTP 422 `enforce_text_title_unique: Duplicate title+language`, and nothing changed.
+   - A text PATCH **replaces** the whole title map; it doesn't merge into it.
+   - The fix: PATCH each translation T to `language: en` with a temporary title `"<English title> (swap)"`. This was a direct API call, because the tool has no step for it.
+   - Unceasing Melody didn't need it, because its new English title differs from the root's old one.
+   - Then `text update --only details` (roots) and `translation update --only details` (final English titles), with all 8 sent.
+2. `text replace --dev --no-map` on the 4 roots: 197, 10, 35 and 9 segments; the tables of contents were sent again.
+3. `translation replace --dev --no-map` on the 4 en translations; the tables of contents and footnotes were sent again (20 for Melodious Speech, 1 for Words of the Lord).
+4. `translation push --only alignment` on the en notes: 197, 10, 34 and 9 pairs, translation → root. No root → translation pairs are left.
+5. `translation push` on the bo notes: new texts `0DJukYf00B3qGQb7Oz5By` (Immaculate Jewel) and `sYTFz7RjziviENKMQouik` (Unceasing Melody), with 186 and 10 pairs.
+6. `status` and `verify`: **4 texts and 6 translations ok**. Read back:
+   - roots are zh with Chinese titles
+   - translations are en with English titles, plus the 2 new bo texts
+   - license `unknown` on Immaculate Jewel and Unceasing Melody, `cc0` on the others
+
+## Done on prod (2026-12-07)
+
+You said "prod" for this action. Before anything was sent, prod's state and the dry runs were identical to testing.
+
+1. The old ids were written into the 8 notes' empty frontmatter id fields.
+2. Temporary titles on the 3 translations, then the details sent for all 8. No title clash this time.
+3. `replace --dev --map` on the 4 roots, then the 4 en translations.
+   - The segment id maps are in `4-SYSTEM/reports/prod/segment-id-maps/` and the snapshots in `4-SYSTEM/ledgers/prod/segment-maps/`. Both folders are git-ignored, so keep a backup.
+4. Alignments translation → root: 197, 34, 10 and 9 pairs.
+5. New bo texts: `FpGtH0Grw4mwRCmQQgrk8` (Immaculate Jewel) and `UPbTrbh4r90FRQLylx7ln` (Unceasing Melody), with 186 and 10 pairs.
+6. `status` and `verify --env prod`: **4 texts and 6 translations ok**.
+
+The tool wrote the new `toc_id`s, `aligned_to_edition_id`, the bo ids and the `translation_of` fields into the frontmatter.
+
+## Afterwards on prod (as planned)
 
 Repeat steps 2–8 with `--env prod --confirm prod`, only after you say "prod" for that action. For prod, step 1 fills the empty frontmatter id fields:
 
@@ -77,7 +111,7 @@ Repeat steps 2–8 with `--env prod --confirm prod`, only after you say "prod" f
 
 ## Decisions
 
-1. **Developer?** Open: you have to confirm you're a library developer. It's needed for `--dev` and for the by-hand id assignment.
-2. **English title (⚑):** open. *Unceasing Melody* changes from "The Unceasing Melody of Deathlessness" to "The Melody of Unceasing Deathlessness". OK?
+1. **Developer:** confirmed 2026-12-07.
+2. **English title:** decided 2026-12-07. *Unceasing Melody* takes the vault's new title, "The Melody of Unceasing Deathlessness".
 3. **Segment map:** decided. `--no-map` on testing, `--map` on prod.
 4. **Re-rooting Melodious Speech and Words of the Lord:** decided 2026-12-07. The zh colophon of Melodious Speech says it was translated *from* the English; Chinese is the root anyway, as the reference text.

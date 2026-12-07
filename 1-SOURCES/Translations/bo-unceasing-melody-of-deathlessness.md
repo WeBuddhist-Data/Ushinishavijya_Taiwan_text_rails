@@ -20,11 +20,13 @@ upstream_sources:
   - https://www.lotsawahouse.org/bo/topics/seven-line-prayer/
 category_id: LCorCb2K98p3TICt3UCDm
 status: 0-raw
-text_id:
-edition_id:
-toc_id:
+text_id: UPbTrbh4r90FRQLylx7ln
+edition_id: B3jYVBxKfbZ6wAkHKlzzP
+toc_id: jf2h2M5kQT62T2dX5ZArS
 raw_sources:
   - {file: 0-INBOX/raw-data/drive-2026-12-05/藏文字幕.docx, sha1: 202449d8753f5a5ac2ba48f6d471b602a246316f}
+translation_of: gg1KdJFKdj87hlYvg6Pzu
+aligned_to_edition_id: fyJBmNQTznJuPvkgnbNcB
 ---
 
 # 無死恆常妙音 ༄༅། །འཆི་མེད་འཕགས་མའི་སྙིང་ཐིག་གི་ཆ་ལག་རྣམ་རྒྱལ་རིགས་ལྔའི་སྟོང་མཆོད་ཀྱི་བརྒྱུད་འདེབས་འཆི་མེད་རྟག་པའི་དབྱངས་སྙན་བཞུགས་སོ། ^0

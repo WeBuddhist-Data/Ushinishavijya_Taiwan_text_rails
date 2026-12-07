@@ -15,9 +15,9 @@ copyright: "Khyentse Vision Project"
 edition_type: critical
 category_id: LCorCb2K98p3TICt3UCDm
 status: 0-raw
-text_id:
-edition_id:
-toc_id:
+text_id: fm1z8xrrpOTCrfImGwU7F
+edition_id: maWbtjE3QuINk0nb0j5aQ
+toc_id: Bsrl0LGYmJ6YTRPTzR30U
 previous_library_ids: "text_id rA4VKr2wNW3S2cut8xnMQ, edition_id yUo0w5hE268IK9rBQ5iNC, toc_id G0weCYbYs3moxJQ6RyK1n (as English root)"
 raw_sources:
   - {file: 0-INBOX/raw-data/drive-2026-12-05/英文字幕.docx, sha1: 4086321d155ba4e5fbb3e4747446dd31d0c70b44}
@@ -35,6 +35,8 @@ editorial_notes:
   - "^9-6: Ed: in the Drive Doc 英文字幕 the sentence 'With imaginable and unimaginable infinite offerings, I shall please you.' opens the next paragraph; it is placed at the end of ^9-6 to follow the Chinese root (一切可想非可想，祈尊歡喜受供養), at the contributor's direction, 2026-12-05."
   - "^9-7: Ed: the paragraph's first sentence in the Drive Doc is moved to the end of ^9-6 to follow the Chinese root; see the note there."
   - "^10-3: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+translation_of: rA4VKr2wNW3S2cut8xnMQ
+aligned_to_edition_id: yUo0w5hE268IK9rBQ5iNC
 ---
 
 # The Immaculate Jewel ^0

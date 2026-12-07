@@ -16,10 +16,12 @@ verse_id_format: chapter-verse
 bdrc_work_id:
 school:
 copyright:
-text_id:
-edition_id:
-toc_id:
+text_id: bYIEXHpR0XL0Kg1d2jtpI
+edition_id: yNPXl88OkUPHQPqzGFLmK
+toc_id: oPPsiPxbjJaLdBdn5qpLy
 previous_library_ids: "text_id LlXVQaLZDGKnW3ToDbSMF, edition_id A067O36fZXJdhI0pJguEn, toc_id 3lrw7sTenNm9W161vrZZF (as English root, before the 2026-12-07 re-rooting)"
+translation_of: LlXVQaLZDGKnW3ToDbSMF
+aligned_to_edition_id: A067O36fZXJdhI0pJguEn
 ---
 
 # The Words of the Lord Mahasiddha ^0

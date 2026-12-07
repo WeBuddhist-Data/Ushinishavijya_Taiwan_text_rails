@@ -20,9 +20,9 @@ upstream_sources:
   - https://www.lotsawahouse.org/bo/topics/seven-line-prayer/
 category_id: LCorCb2K98p3TICt3UCDm
 status: 0-raw
-text_id:
-edition_id:
-toc_id:
+text_id: FpGtH0Grw4mwRCmQQgrk8
+edition_id: ccD51gEv5yPU3mATqzh0H
+toc_id: gHS9BqNw6ejldkWdOWxcE
 raw_sources:
   - {file: 0-INBOX/raw-data/drive-2026-12-05/藏文字幕.docx, sha1: 202449d8753f5a5ac2ba48f6d471b602a246316f}
 editorial_notes:
@@ -39,6 +39,8 @@ editorial_notes:
   - "^7-1: Ed: recited 5 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
   - "^8-12: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
   - "^10-3: Ed: recited 3 times in the source document (Drive subtitle file); the repetitions are collapsed into this one block."
+translation_of: rA4VKr2wNW3S2cut8xnMQ
+aligned_to_edition_id: yUo0w5hE268IK9rBQ5iNC
 ---
 
 # 無垢摩尼 འཆི་མེད་འཕགས་མའི་སྙིང་ཐིག་གི་ཆ་ལག་གཙུག་ཏོར་རྣམ་པར་རྒྱལ་མའི་གཟུངས་སྒྲུབ་དང་མཆོད་པའི་ཆོག་བསྡུས་གསལ་དུ་བཀོད་པ་དྲི་མེད་ནོར་བུ་ཞེས་བྱ་བ་བཞུགས་སོ།། ^0

@@ -16,9 +16,9 @@ copyright: "Siddhartha's Intent Taiwan"
 edition_type: critical
 category_id: LCorCb2K98p3TICt3UCDm
 status: 0-raw
-text_id:
-edition_id:
-toc_id:
+text_id: gg1KdJFKdj87hlYvg6Pzu
+edition_id: fyJBmNQTznJuPvkgnbNcB
+toc_id: G5laie9ruYbp7DasGr6vn
 previous_library_ids: "text_id Xz7ntf6g7ymBMqnCR7fPO, edition_id 4UqlbsIXAIJGBWCJflaQc, toc_id VsRCjEmBCQFfKKfYn91Ec (as Chinese translation)"
 raw_sources:
   - {file: 0-INBOX/raw-data/drive-2026-12-05/中文字幕.docx, sha1: 512bcc2fd8c70e9752ee2b179afae7a5c2e77d07}
