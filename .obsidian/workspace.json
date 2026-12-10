@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md",
+                "file": "1-SOURCES/Text/zh-immaculate-jewel.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "zh-unceasing-melody-of-deathlessness"
+              "title": "zh-immaculate-jewel"
             }
           }
         ]
@@ -199,6 +199,8 @@
   },
   "active": "a99fc0a341b15e43",
   "lastOpenFiles": [
+    "1-SOURCES/Text/zh-words-of-the-lord-mahasiddha.md",
+    "1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md",
     "1-SOURCES/Translations/en-immaculate-jewel.md",
     "4-SYSTEM/scripts/linter-root-text/output/zh-immaculate-jewel.lint.json",
     "4-SYSTEM/scripts/linter-root-text/output/en-unceasing-melody-of-deathlessness.lint.json",
@@ -227,13 +229,11 @@
     "4-SYSTEM/How-to guides/Start a vault and format texts.md",
     "1-SOURCES/Translations/en-words-of-the-lord-mahasiddha.md",
     "1-SOURCES/Translations/en-melodious-speech-that-gathers-auspiciousness.md",
-    "1-SOURCES/Text/zh-words-of-the-lord-mahasiddha.md",
     "1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness.md",
     "1-SOURCES/Text/zh-immaculate-jewel.md",
     "1-SOURCES/Translations/zh-melodious-speech-that-gathers-auspiciousness.md",
     "0-INBOX/drive-intake-2026-12-05-report.md",
     "1-SOURCES/Translations/bo-unceasing-melody-of-deathlessness.md",
-    "1-SOURCES/Translations/bo-immaculate-jewel.md",
-    "1-SOURCES/Translations/en-unceasing-melody-of-deathlessness.md"
+    "1-SOURCES/Translations/bo-immaculate-jewel.md"
   ]
 }
