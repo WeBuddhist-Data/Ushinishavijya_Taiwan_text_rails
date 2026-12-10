@@ -3,7 +3,7 @@
 A segment runs from the previous ^id tag or heading to its ^id tag and may span lines. Segments wider than --max
 columns get ' ↩️' at the end of each piece; pieces aim for --min..--max columns and cut at the strongest break
 available: sentence ends, then ; : –, then commas, elisions, line ends, list commas (、), word gaps; never inside a
-word. Where a cut may go and how wide a piece is are the same for every script (breaks.py): word gaps where the
+word, and inside parentheses only when nothing else fits. Where a cut may go and how wide a piece is are the same for every script (breaks.py): word gaps where the
 script has spaces, after punctuation where it has none (Chinese 。，、, Tibetan ། ། …), and line ends. Columns count a
 wide (CJK) character as two and a combining mark as none. Removing every ' ↩️' restores the input; the file's line
 ends (LF or CRLF) are kept.
@@ -65,6 +65,9 @@ def process(idxs):
         for k, (t, _) in enumerate(ats):
             toks.append((li, k, t, k == len(ats) - 1))
     n = len(toks); L = [B.width(t[2]) for t in toks]
+    depth, d = [], 0                 # inside ( ) or （ ）: a cut there splits a note or an aside (+30)
+    for t in toks:
+        d = max(0, d + t[2].count('(') + t[2].count('（') - t[2].count(')') - t[2].count('）')); depth.append(d)
     if sum(L) <= MAX:
         chunks.append(sum(L)); return
     INF = 1e9; best = [INF] * (n + 1); back = [0] * (n + 1); best[0] = 0
@@ -74,6 +77,8 @@ def process(idxs):
             c = cut_cost(toks[j - 1][2], toks[j][2], toks[j - 1][3])
             if c is None:
                 continue
+            if depth[j - 1] > 0:
+                c += 30
         else:
             c = 0
         ln = 0
@@ -87,6 +92,7 @@ def process(idxs):
         for j in range(1, n + 1):
             c = 0 if j == n else cut_cost(toks[j - 1][2], toks[j][2], toks[j - 1][3])
             if c is None: continue
+            if j < n and depth[j - 1] > 0: c += 30
             for i in range(j - 1, -1, -1):
                 if best[i] >= INF: continue
                 ln = sum(L[i:j])

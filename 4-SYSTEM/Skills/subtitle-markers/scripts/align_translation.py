@@ -108,8 +108,9 @@ for sid,idxs,emb in segs(TL,True):
     INF=1e18; m_=len(cand)
     def cost(r,ci):
         g,c,bt=cand[ci]; d=(cum[g]-fr[r])*100
-        if types[r]=='L':
-            match=-20 if toks[g][3] else 0
+        if types[r]=='L':   # the root cuts at a verse line end: so should the translation, but not at a hard wrap
+            wrap=bt=='L' and FN.sub('',toks[g+1][2])[:1].islower()
+            match=-20 if toks[g][3] and not wrap else 0
         else:
             match=(-12 if bt in 'SDE;' else -4) if (bt==types[r] or (bt=='L' and types[r]=='S')) else 0
         return d*d*0.15+c+match

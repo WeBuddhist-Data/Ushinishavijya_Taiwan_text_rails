@@ -90,7 +90,9 @@ def main():
     if langs:
         top = max(p90, key=p90.get)
         print(f'widest: {top} (9 in 10 units up to {p90[top]:.2f}× the root)')
-        if screen:
+        if screen and not p90[top]:
+            print(f'no root segment is wider than --max {wmax:.0f}: nothing to measure (pass --max with the root window)')
+        elif screen:
             mx = screen / p90[top]
             print(f'proposed root window for a screen of {screen:.0f} columns: {round(mx * .75)}–{round(mx)} '
                   f'(= {screen:.0f} ÷ {p90[top]:.2f}); a person confirms it')
