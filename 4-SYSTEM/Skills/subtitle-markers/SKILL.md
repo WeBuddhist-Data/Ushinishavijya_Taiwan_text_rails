@@ -23,7 +23,14 @@ Cuts prefer, strongest first: a sentence end, `;` `:`, a dash, an elision, a com
 
 **Width is measured in columns**, the same on screen in every script: a wide character (Chinese, Japanese, Korean) is two columns, a combining mark (Devanāgarī vowel signs, Tibetan subjoined letters) none, any other character one. Spaces, footnote labels and markers don't count. A window of 90–120 columns is about 90–120 Pāḷi letters or 45–60 Chinese characters.
 
-**Language profiles** hold what only one language needs. On the root side they are in `breaks.PROFILES`, chosen by the root's `lang_tag`: Pāḷi treats `ti` after punctuation as part of the sentence end, and its particles `vā ca pi` as weak cut points. On the translation side they are the aligners in `scripts/lang/` (Rule 6).
+**Language profiles** hold what only one root language needs; the root (base) text decides which applies. On the root side they are in `breaks.PROFILES`, chosen by the root's `lang_tag`, and may also set the default window (`min`, `max`):
+
+| Profile | Learned from | What it does |
+|---|---|---|
+| `pi` | Abhidhamma roots | `ti` after punctuation stays with the sentence end; the particles `vā ca pi` are weak cut points. Window 90–120. |
+| `zh` | the two Chinese roots a reviewer marked by hand (Ushnishavijaya vault, 2026-12: 無垢摩尼, 無死恆常妙音); it reproduces 196 of their 207 segments | Window 40–66 for prose. A segment of several lines is **line-structured verse**: cut only at line ends; a single stanza (up to 5 lines and 76 columns) stays whole unless a sentence ends inside it; longer verse goes in even pieces of at most 4 lines and 72 columns (a short header line such as `嗡` rides with the first piece), and a sentence end `。！？` at a line end is the preferred cut. Lines set apart by internal space runs (mantras, spaced half-lines) go 2 by 2, up to 96 columns, and a mantra of up to 3 lines stays whole. A line wider than the maximum (prose) is cut inside at punctuation as usual. |
+
+A profile is learned from a person's review: compare the reviewed markers with `split_root.py`'s output on the unmarked text, and keep only rules that hold across the text. Before re-splitting a root that is already reviewed or uploaded with a new or changed profile, ask (Rule 10). On the translation side profiles are the aligners in `scripts/lang/` (Rule 6).
 
 The scripts keep each file's own line ends (LF or CRLF), so a vault checked out with CRLF round-trips byte for byte.
 
@@ -130,7 +137,7 @@ Set `S=4-SYSTEM/Skills/subtitle-markers/scripts` and work in `W=0-INBOX/temp/pip
       - A person confirms the window; record it in the vault annex.
    b. **Width check, after step 4, and again whenever a translation is added:** add `--overflow`. It lists every piece, per language, wider than the screen, with its block ID. Report them; they are not re-cut, because a translation can't get a cut the root doesn't have.
 2. **Mark the root.** Check the starting state with `grep -c '↩' <file>`; if the root already has markers, keep them (Inputs 1) and go to step 3.
-   `python -I -X utf8 $S/split_root.py <unmarked root.md> $W/<root>.md --min 90 --max 120`
+   `python -I -X utf8 $S/split_root.py <unmarked root.md> $W/<root>.md [--min 90 --max 120]` (without `--min`/`--max`, the profile's window, else 90–120)
    It prints the segments split, the markers, the maximum and average piece width, and the pieces under `--min` and over `--max` (with their IDs). Over `--max` should be none. The only exceptions are stretches with no cut point at all (e.g. a long hyphenated compound, or Chinese with no punctuation); report them.
    Widths are in columns for every script (see the top of this file), so the window from step 1 is used as it is, whatever the root's script. The language profile comes from the root's `lang_tag`; `--lang` overrides it.
 3. **Mark each translation** with the profile from Rule 6, the marked root as first argument, and the printed JSON saved as the log:

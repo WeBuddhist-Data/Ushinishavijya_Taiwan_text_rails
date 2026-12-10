@@ -49,8 +49,21 @@ NOSPACE = set('。！？；：，、｡､') | set('།༎༏༐༑༔')
 # May start a piece although it is punctuation: opening brackets and quotes, Tibetan head marks.
 START_OK = set('"\'*_([{«“‘„「『（〔【〈《〖〘〚') | set('༄༅༆༇༈༉༊')
 
+# A root's profile, by its lang_tag. Keys (all optional):
+#   quote_suffix, particles  word-level hints for the cut cost (Pāḷi).
+#   min, max                 default window in columns when --min/--max are not given.
+#   lines                    line-structured verse (split_root): a segment of several lines is cut only at line ends,
+#                            on stanza boundaries, and a single stanza stays whole. See split_root.py.
 PROFILES = {
     'pi': {'quote_suffix': 'ti', 'particles': {'vā', 'ca', 'pi'}},
+    # Chinese liturgy (learned from the two Ushnishavijaya roots reviewed by a person, 無垢摩尼 and 無死恆常妙音, 2026-12-10): stanzas of 4 lines of 7-9
+    # characters stay whole; longer verse is cut at line ends every 4 lines (a lone 嗡/吙/阿 header line not
+    # counted); spaced lines (mantras, half-lines set apart by spaces) go 2 by 2, and a mantra of up to 3 lines
+    # stays whole; among line ends a sentence end (。！？) beats a comma; a line wider than max (prose) is cut inside
+    # at punctuation as usual.
+    'zh': {'min': 40, 'max': 66,
+           'lines': {'whole': (76, 5), 'stanza': 4, 'max': 72, 'header_max': 4,
+                     'spaced': {'whole': (100, 3), 'stanza': 2, 'max': 96}}},
 }
 
 
