@@ -3,7 +3,8 @@
 into one block per piece, with letter-suffixed block IDs (^1-1 -> ^1-1a, ^1-1b, ...; after z
 come aa, ab, ...). Blocks without markers keep their ID. Headings are never split.
 
-The frontmatter is copied without the library ids (text_id, edition_id, toc_id) and with the
+The frontmatter is copied without the library ids (text_id, edition_id, toc_id, previous_library_ids),
+with related_translations pointing at the translations' subtitle copies and the
 title replaced by --title. The source note is not changed.
 
 Checks (the build stops on any failure):
@@ -29,7 +30,8 @@ sys.stdout.reconfigure(encoding="utf-8")
 
 MARK = " ↩️"
 REF_RE = re.compile(r"\s*(\^[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*)\s*$")
-DROP_KEYS = ("text_id", "edition_id", "toc_id")
+# previous_library_ids records the SOURCE note's history (other texts' ids): not the copy's.
+DROP_KEYS = ("text_id", "edition_id", "toc_id", "previous_library_ids")
 
 
 def letters(n):
@@ -62,13 +64,19 @@ def split_frontmatter(text):
 
 
 def new_frontmatter(fm, title):
-    out, seen_title = [], False
+    out, seen_title, in_rel = [], False, False
     for line in fm.split("\n"):
         key = line.split(":", 1)[0].strip()
-        if key in DROP_KEYS and not line.startswith(" "):
+        top = not line.startswith(" ")
+        if top:
+            in_rel = key == "related_translations"
+        if key in DROP_KEYS and top:
             continue
-        if key == "title" and not line.startswith(" "):
+        if key == "title" and top:
             line, seen_title = f"title: {title}", True
+        elif in_rel and not top:
+            # the copy's translations are the translations' subtitle copies
+            line = re.sub(r"(?<!-subtitle)\.md\b", "-subtitle.md", line)
         out.append(line)
     if not seen_title:
         sys.exit("no title in frontmatter")

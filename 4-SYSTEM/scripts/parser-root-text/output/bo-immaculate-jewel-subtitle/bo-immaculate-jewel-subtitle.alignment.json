@@ -1,0 +1,1272 @@
+{
+  "alignments": [
+    {
+      "source_segment_reference": "1-1",
+      "target_segment_reference": "1-1"
+    },
+    {
+      "source_segment_reference": "1-2",
+      "target_segment_reference": "1-2"
+    },
+    {
+      "source_segment_reference": "1-3",
+      "target_segment_reference": "1-3"
+    },
+    {
+      "source_segment_reference": "1-4",
+      "target_segment_reference": "1-4"
+    },
+    {
+      "source_segment_reference": "1-5",
+      "target_segment_reference": "1-5"
+    },
+    {
+      "source_segment_reference": "1-6",
+      "target_segment_reference": "1-6"
+    },
+    {
+      "source_segment_reference": "1-7",
+      "target_segment_reference": "1-7"
+    },
+    {
+      "source_segment_reference": "1-8",
+      "target_segment_reference": "1-8"
+    },
+    {
+      "source_segment_reference": "1-9",
+      "target_segment_reference": "1-9"
+    },
+    {
+      "source_segment_reference": "1-10",
+      "target_segment_reference": "1-10"
+    },
+    {
+      "source_segment_reference": "1-11",
+      "target_segment_reference": "1-11"
+    },
+    {
+      "source_segment_reference": "1-12",
+      "target_segment_reference": "1-12"
+    },
+    {
+      "source_segment_reference": "1-13",
+      "target_segment_reference": "1-13"
+    },
+    {
+      "source_segment_reference": "1-14",
+      "target_segment_reference": "1-14"
+    },
+    {
+      "source_segment_reference": "1-15",
+      "target_segment_reference": "1-15"
+    },
+    {
+      "source_segment_reference": "1-16a",
+      "target_segment_reference": "1-16a"
+    },
+    {
+      "source_segment_reference": "1-16b",
+      "target_segment_reference": "1-16b"
+    },
+    {
+      "source_segment_reference": "1-16c",
+      "target_segment_reference": "1-16c"
+    },
+    {
+      "source_segment_reference": "1-16d",
+      "target_segment_reference": "1-16d"
+    },
+    {
+      "source_segment_reference": "1-17a",
+      "target_segment_reference": "1-17a"
+    },
+    {
+      "source_segment_reference": "1-17b",
+      "target_segment_reference": "1-17b"
+    },
+    {
+      "source_segment_reference": "1-17c",
+      "target_segment_reference": "1-17c"
+    },
+    {
+      "source_segment_reference": "1-17d",
+      "target_segment_reference": "1-17d"
+    },
+    {
+      "source_segment_reference": "1-18a",
+      "target_segment_reference": "1-18a"
+    },
+    {
+      "source_segment_reference": "1-18b",
+      "target_segment_reference": "1-18b"
+    },
+    {
+      "source_segment_reference": "1-18c",
+      "target_segment_reference": "1-18c"
+    },
+    {
+      "source_segment_reference": "2-1",
+      "target_segment_reference": "2-1"
+    },
+    {
+      "source_segment_reference": "2-2a",
+      "target_segment_reference": "2-2a"
+    },
+    {
+      "source_segment_reference": "2-2b",
+      "target_segment_reference": "2-2b"
+    },
+    {
+      "source_segment_reference": "2-2c",
+      "target_segment_reference": "2-2c"
+    },
+    {
+      "source_segment_reference": "2-2d",
+      "target_segment_reference": "2-2d"
+    },
+    {
+      "source_segment_reference": "2-2e",
+      "target_segment_reference": "2-2e"
+    },
+    {
+      "source_segment_reference": "2-2f",
+      "target_segment_reference": "2-2f"
+    },
+    {
+      "source_segment_reference": "2-2g",
+      "target_segment_reference": "2-2g"
+    },
+    {
+      "source_segment_reference": "2-2h",
+      "target_segment_reference": "2-2h"
+    },
+    {
+      "source_segment_reference": "2-2i",
+      "target_segment_reference": "2-2i"
+    },
+    {
+      "source_segment_reference": "2-2j",
+      "target_segment_reference": "2-2j"
+    },
+    {
+      "source_segment_reference": "2-3a",
+      "target_segment_reference": "2-3a"
+    },
+    {
+      "source_segment_reference": "2-3b",
+      "target_segment_reference": "2-3b"
+    },
+    {
+      "source_segment_reference": "2-3c",
+      "target_segment_reference": "2-3c"
+    },
+    {
+      "source_segment_reference": "2-3d",
+      "target_segment_reference": "2-3d"
+    },
+    {
+      "source_segment_reference": "2-4a",
+      "target_segment_reference": "2-4a"
+    },
+    {
+      "source_segment_reference": "2-4b",
+      "target_segment_reference": "2-4b"
+    },
+    {
+      "source_segment_reference": "3-1",
+      "target_segment_reference": "3-1"
+    },
+    {
+      "source_segment_reference": "3-2a",
+      "target_segment_reference": "3-2a"
+    },
+    {
+      "source_segment_reference": "3-2b",
+      "target_segment_reference": "3-2b"
+    },
+    {
+      "source_segment_reference": "4-1",
+      "target_segment_reference": "4-1"
+    },
+    {
+      "source_segment_reference": "4-2",
+      "target_segment_reference": "4-2"
+    },
+    {
+      "source_segment_reference": "4-3",
+      "target_segment_reference": "4-3"
+    },
+    {
+      "source_segment_reference": "4-4",
+      "target_segment_reference": "4-4"
+    },
+    {
+      "source_segment_reference": "4-5",
+      "target_segment_reference": "4-5"
+    },
+    {
+      "source_segment_reference": "4-6",
+      "target_segment_reference": "4-6"
+    },
+    {
+      "source_segment_reference": "4-7",
+      "target_segment_reference": "4-7"
+    },
+    {
+      "source_segment_reference": "4-8",
+      "target_segment_reference": "4-8"
+    },
+    {
+      "source_segment_reference": "4-9",
+      "target_segment_reference": "4-9"
+    },
+    {
+      "source_segment_reference": "4-10",
+      "target_segment_reference": "4-10"
+    },
+    {
+      "source_segment_reference": "4-11",
+      "target_segment_reference": "4-11"
+    },
+    {
+      "source_segment_reference": "4-12",
+      "target_segment_reference": "4-12"
+    },
+    {
+      "source_segment_reference": "4-13a",
+      "target_segment_reference": "4-13a"
+    },
+    {
+      "source_segment_reference": "4-13b",
+      "target_segment_reference": "4-13b"
+    },
+    {
+      "source_segment_reference": "4-13c",
+      "target_segment_reference": "4-13c"
+    },
+    {
+      "source_segment_reference": "4-13d",
+      "target_segment_reference": "4-13d"
+    },
+    {
+      "source_segment_reference": "5-1",
+      "target_segment_reference": "5-1"
+    },
+    {
+      "source_segment_reference": "5-2",
+      "target_segment_reference": "5-2"
+    },
+    {
+      "source_segment_reference": "5-3",
+      "target_segment_reference": "5-3"
+    },
+    {
+      "source_segment_reference": "5-4",
+      "target_segment_reference": "5-4"
+    },
+    {
+      "source_segment_reference": "5-5",
+      "target_segment_reference": "5-5"
+    },
+    {
+      "source_segment_reference": "5-6",
+      "target_segment_reference": "5-6"
+    },
+    {
+      "source_segment_reference": "5-7",
+      "target_segment_reference": "5-7"
+    },
+    {
+      "source_segment_reference": "5-8",
+      "target_segment_reference": "5-8"
+    },
+    {
+      "source_segment_reference": "5-9",
+      "target_segment_reference": "5-9"
+    },
+    {
+      "source_segment_reference": "5-10",
+      "target_segment_reference": "5-10"
+    },
+    {
+      "source_segment_reference": "5-11",
+      "target_segment_reference": "5-11"
+    },
+    {
+      "source_segment_reference": "5-12",
+      "target_segment_reference": "5-12"
+    },
+    {
+      "source_segment_reference": "5-13",
+      "target_segment_reference": "5-13"
+    },
+    {
+      "source_segment_reference": "5-14",
+      "target_segment_reference": "5-14"
+    },
+    {
+      "source_segment_reference": "5-15",
+      "target_segment_reference": "5-15"
+    },
+    {
+      "source_segment_reference": "5-16",
+      "target_segment_reference": "5-16"
+    },
+    {
+      "source_segment_reference": "5-17",
+      "target_segment_reference": "5-17"
+    },
+    {
+      "source_segment_reference": "5-18",
+      "target_segment_reference": "5-18"
+    },
+    {
+      "source_segment_reference": "5-19",
+      "target_segment_reference": "5-19"
+    },
+    {
+      "source_segment_reference": "5-20a",
+      "target_segment_reference": "5-20a"
+    },
+    {
+      "source_segment_reference": "5-20b",
+      "target_segment_reference": "5-20b"
+    },
+    {
+      "source_segment_reference": "5-21a",
+      "target_segment_reference": "5-21a"
+    },
+    {
+      "source_segment_reference": "5-21b",
+      "target_segment_reference": "5-21b"
+    },
+    {
+      "source_segment_reference": "5-21c",
+      "target_segment_reference": "5-21c"
+    },
+    {
+      "source_segment_reference": "5-21d",
+      "target_segment_reference": "5-21d"
+    },
+    {
+      "source_segment_reference": "5-22a",
+      "target_segment_reference": "5-22a"
+    },
+    {
+      "source_segment_reference": "5-22b",
+      "target_segment_reference": "5-22b"
+    },
+    {
+      "source_segment_reference": "5-22c",
+      "target_segment_reference": "5-22c"
+    },
+    {
+      "source_segment_reference": "5-23a",
+      "target_segment_reference": "5-23a"
+    },
+    {
+      "source_segment_reference": "5-23b",
+      "target_segment_reference": "5-23b"
+    },
+    {
+      "source_segment_reference": "5-23c",
+      "target_segment_reference": "5-23c"
+    },
+    {
+      "source_segment_reference": "5-24a",
+      "target_segment_reference": "5-24a"
+    },
+    {
+      "source_segment_reference": "5-24b",
+      "target_segment_reference": "5-24b"
+    },
+    {
+      "source_segment_reference": "5-25",
+      "target_segment_reference": "5-25"
+    },
+    {
+      "source_segment_reference": "5-26",
+      "target_segment_reference": "5-26"
+    },
+    {
+      "source_segment_reference": "5-27",
+      "target_segment_reference": "5-27"
+    },
+    {
+      "source_segment_reference": "5-28",
+      "target_segment_reference": "5-28"
+    },
+    {
+      "source_segment_reference": "5-29",
+      "target_segment_reference": "5-29"
+    },
+    {
+      "source_segment_reference": "5-30",
+      "target_segment_reference": "5-30"
+    },
+    {
+      "source_segment_reference": "5-31",
+      "target_segment_reference": "5-31"
+    },
+    {
+      "source_segment_reference": "5-32",
+      "target_segment_reference": "5-32"
+    },
+    {
+      "source_segment_reference": "5-33",
+      "target_segment_reference": "5-33"
+    },
+    {
+      "source_segment_reference": "5-34a",
+      "target_segment_reference": "5-34a"
+    },
+    {
+      "source_segment_reference": "5-34b",
+      "target_segment_reference": "5-34b"
+    },
+    {
+      "source_segment_reference": "5-34c",
+      "target_segment_reference": "5-34c"
+    },
+    {
+      "source_segment_reference": "5-35a",
+      "target_segment_reference": "5-35a"
+    },
+    {
+      "source_segment_reference": "5-35b",
+      "target_segment_reference": "5-35b"
+    },
+    {
+      "source_segment_reference": "5-35c",
+      "target_segment_reference": "5-35c"
+    },
+    {
+      "source_segment_reference": "5-36",
+      "target_segment_reference": "5-36"
+    },
+    {
+      "source_segment_reference": "5-37a",
+      "target_segment_reference": "5-37a"
+    },
+    {
+      "source_segment_reference": "5-37b",
+      "target_segment_reference": "5-37b"
+    },
+    {
+      "source_segment_reference": "5-37c",
+      "target_segment_reference": "5-37c"
+    },
+    {
+      "source_segment_reference": "5-38",
+      "target_segment_reference": "5-38"
+    },
+    {
+      "source_segment_reference": "5-39a",
+      "target_segment_reference": "5-39a"
+    },
+    {
+      "source_segment_reference": "5-39b",
+      "target_segment_reference": "5-39b"
+    },
+    {
+      "source_segment_reference": "5-39c",
+      "target_segment_reference": "5-39c"
+    },
+    {
+      "source_segment_reference": "5-40",
+      "target_segment_reference": "5-40"
+    },
+    {
+      "source_segment_reference": "5-41a",
+      "target_segment_reference": "5-41a"
+    },
+    {
+      "source_segment_reference": "5-41b",
+      "target_segment_reference": "5-41b"
+    },
+    {
+      "source_segment_reference": "5-41c",
+      "target_segment_reference": "5-41c"
+    },
+    {
+      "source_segment_reference": "5-42",
+      "target_segment_reference": "5-42"
+    },
+    {
+      "source_segment_reference": "5-43a",
+      "target_segment_reference": "5-43a"
+    },
+    {
+      "source_segment_reference": "5-43b",
+      "target_segment_reference": "5-43b"
+    },
+    {
+      "source_segment_reference": "5-43c",
+      "target_segment_reference": "5-43c"
+    },
+    {
+      "source_segment_reference": "5-44",
+      "target_segment_reference": "5-44"
+    },
+    {
+      "source_segment_reference": "5-45a",
+      "target_segment_reference": "5-45a"
+    },
+    {
+      "source_segment_reference": "5-45b",
+      "target_segment_reference": "5-45b"
+    },
+    {
+      "source_segment_reference": "5-45c",
+      "target_segment_reference": "5-45c"
+    },
+    {
+      "source_segment_reference": "5-46",
+      "target_segment_reference": "5-46"
+    },
+    {
+      "source_segment_reference": "5-47a",
+      "target_segment_reference": "5-47a"
+    },
+    {
+      "source_segment_reference": "5-47b",
+      "target_segment_reference": "5-47b"
+    },
+    {
+      "source_segment_reference": "5-47c",
+      "target_segment_reference": "5-47c"
+    },
+    {
+      "source_segment_reference": "5-48",
+      "target_segment_reference": "5-48"
+    },
+    {
+      "source_segment_reference": "5-49a",
+      "target_segment_reference": "5-49a"
+    },
+    {
+      "source_segment_reference": "5-49b",
+      "target_segment_reference": "5-49b"
+    },
+    {
+      "source_segment_reference": "5-49c",
+      "target_segment_reference": "5-49c"
+    },
+    {
+      "source_segment_reference": "5-50",
+      "target_segment_reference": "5-50"
+    },
+    {
+      "source_segment_reference": "5-51a",
+      "target_segment_reference": "5-51a"
+    },
+    {
+      "source_segment_reference": "5-51b",
+      "target_segment_reference": "5-51b"
+    },
+    {
+      "source_segment_reference": "5-51c",
+      "target_segment_reference": "5-51c"
+    },
+    {
+      "source_segment_reference": "5-52",
+      "target_segment_reference": "5-52"
+    },
+    {
+      "source_segment_reference": "5-53a",
+      "target_segment_reference": "5-53a"
+    },
+    {
+      "source_segment_reference": "5-53b",
+      "target_segment_reference": "5-53b"
+    },
+    {
+      "source_segment_reference": "5-53c",
+      "target_segment_reference": "5-53c"
+    },
+    {
+      "source_segment_reference": "5-54",
+      "target_segment_reference": "5-54"
+    },
+    {
+      "source_segment_reference": "5-55",
+      "target_segment_reference": "5-55"
+    },
+    {
+      "source_segment_reference": "5-56",
+      "target_segment_reference": "5-56"
+    },
+    {
+      "source_segment_reference": "5-57",
+      "target_segment_reference": "5-57"
+    },
+    {
+      "source_segment_reference": "5-58",
+      "target_segment_reference": "5-58"
+    },
+    {
+      "source_segment_reference": "5-59",
+      "target_segment_reference": "5-59"
+    },
+    {
+      "source_segment_reference": "5-60",
+      "target_segment_reference": "5-60"
+    },
+    {
+      "source_segment_reference": "5-61",
+      "target_segment_reference": "5-61"
+    },
+    {
+      "source_segment_reference": "5-62",
+      "target_segment_reference": "5-62"
+    },
+    {
+      "source_segment_reference": "5-63",
+      "target_segment_reference": "5-63"
+    },
+    {
+      "source_segment_reference": "5-64",
+      "target_segment_reference": "5-64"
+    },
+    {
+      "source_segment_reference": "6-1",
+      "target_segment_reference": "6-1"
+    },
+    {
+      "source_segment_reference": "6-2",
+      "target_segment_reference": "6-2"
+    },
+    {
+      "source_segment_reference": "6-3a",
+      "target_segment_reference": "6-3a"
+    },
+    {
+      "source_segment_reference": "6-3b",
+      "target_segment_reference": "6-3b"
+    },
+    {
+      "source_segment_reference": "6-3c",
+      "target_segment_reference": "6-3c"
+    },
+    {
+      "source_segment_reference": "7-1a",
+      "target_segment_reference": "7-1a"
+    },
+    {
+      "source_segment_reference": "7-1b",
+      "target_segment_reference": "7-1b"
+    },
+    {
+      "source_segment_reference": "7-1c",
+      "target_segment_reference": "7-1c"
+    },
+    {
+      "source_segment_reference": "7-1d",
+      "target_segment_reference": "7-1d"
+    },
+    {
+      "source_segment_reference": "7-1e",
+      "target_segment_reference": "7-1e"
+    },
+    {
+      "source_segment_reference": "7-1f",
+      "target_segment_reference": "7-1f"
+    },
+    {
+      "source_segment_reference": "7-1g",
+      "target_segment_reference": "7-1g"
+    },
+    {
+      "source_segment_reference": "7-1h",
+      "target_segment_reference": "7-1h"
+    },
+    {
+      "source_segment_reference": "7-1i",
+      "target_segment_reference": "7-1i"
+    },
+    {
+      "source_segment_reference": "7-1j",
+      "target_segment_reference": "7-1j"
+    },
+    {
+      "source_segment_reference": "7-1k",
+      "target_segment_reference": "7-1k"
+    },
+    {
+      "source_segment_reference": "7-1l",
+      "target_segment_reference": "7-1l"
+    },
+    {
+      "source_segment_reference": "7-1m",
+      "target_segment_reference": "7-1m"
+    },
+    {
+      "source_segment_reference": "7-1n",
+      "target_segment_reference": "7-1n"
+    },
+    {
+      "source_segment_reference": "7-1o",
+      "target_segment_reference": "7-1o"
+    },
+    {
+      "source_segment_reference": "7-1p",
+      "target_segment_reference": "7-1p"
+    },
+    {
+      "source_segment_reference": "7-1q",
+      "target_segment_reference": "7-1q"
+    },
+    {
+      "source_segment_reference": "7-1r",
+      "target_segment_reference": "7-1r"
+    },
+    {
+      "source_segment_reference": "7-1s",
+      "target_segment_reference": "7-1s"
+    },
+    {
+      "source_segment_reference": "7-1t",
+      "target_segment_reference": "7-1t"
+    },
+    {
+      "source_segment_reference": "7-1u",
+      "target_segment_reference": "7-1u"
+    },
+    {
+      "source_segment_reference": "7-1v",
+      "target_segment_reference": "7-1v"
+    },
+    {
+      "source_segment_reference": "7-1w",
+      "target_segment_reference": "7-1w"
+    },
+    {
+      "source_segment_reference": "7-1x",
+      "target_segment_reference": "7-1x"
+    },
+    {
+      "source_segment_reference": "7-1y",
+      "target_segment_reference": "7-1y"
+    },
+    {
+      "source_segment_reference": "7-1z",
+      "target_segment_reference": "7-1z"
+    },
+    {
+      "source_segment_reference": "7-1aa",
+      "target_segment_reference": "7-1aa"
+    },
+    {
+      "source_segment_reference": "7-2a",
+      "target_segment_reference": "7-2a"
+    },
+    {
+      "source_segment_reference": "7-2b",
+      "target_segment_reference": "7-2b"
+    },
+    {
+      "source_segment_reference": "7-2c",
+      "target_segment_reference": "7-2c"
+    },
+    {
+      "source_segment_reference": "7-2d",
+      "target_segment_reference": "7-2d"
+    },
+    {
+      "source_segment_reference": "7-2e",
+      "target_segment_reference": "7-2e"
+    },
+    {
+      "source_segment_reference": "7-3",
+      "target_segment_reference": "7-3a"
+    },
+    {
+      "source_segment_reference": "7-3",
+      "target_segment_reference": "7-3b"
+    },
+    {
+      "source_segment_reference": "7-4",
+      "target_segment_reference": "7-4"
+    },
+    {
+      "source_segment_reference": "7-5",
+      "target_segment_reference": "7-5"
+    },
+    {
+      "source_segment_reference": "7-6",
+      "target_segment_reference": "7-6"
+    },
+    {
+      "source_segment_reference": "7-7",
+      "target_segment_reference": "7-7"
+    },
+    {
+      "source_segment_reference": "7-8a",
+      "target_segment_reference": "7-8a"
+    },
+    {
+      "source_segment_reference": "7-8b",
+      "target_segment_reference": "7-8b"
+    },
+    {
+      "source_segment_reference": "7-9",
+      "target_segment_reference": "7-9"
+    },
+    {
+      "source_segment_reference": "7-10",
+      "target_segment_reference": "7-10"
+    },
+    {
+      "source_segment_reference": "8-1",
+      "target_segment_reference": "8-1"
+    },
+    {
+      "source_segment_reference": "8-2",
+      "target_segment_reference": "8-2"
+    },
+    {
+      "source_segment_reference": "8-3",
+      "target_segment_reference": "8-3"
+    },
+    {
+      "source_segment_reference": "8-4",
+      "target_segment_reference": "8-4"
+    },
+    {
+      "source_segment_reference": "8-5a",
+      "target_segment_reference": "8-5a"
+    },
+    {
+      "source_segment_reference": "8-5b",
+      "target_segment_reference": "8-5b"
+    },
+    {
+      "source_segment_reference": "8-6a",
+      "target_segment_reference": "8-6a"
+    },
+    {
+      "source_segment_reference": "8-6b",
+      "target_segment_reference": "8-6b"
+    },
+    {
+      "source_segment_reference": "8-7a",
+      "target_segment_reference": "8-7a"
+    },
+    {
+      "source_segment_reference": "8-7b",
+      "target_segment_reference": "8-7b"
+    },
+    {
+      "source_segment_reference": "8-8a",
+      "target_segment_reference": "8-8a"
+    },
+    {
+      "source_segment_reference": "8-8b",
+      "target_segment_reference": "8-8b"
+    },
+    {
+      "source_segment_reference": "8-9",
+      "target_segment_reference": "8-9"
+    },
+    {
+      "source_segment_reference": "8-10",
+      "target_segment_reference": "8-10"
+    },
+    {
+      "source_segment_reference": "8-11",
+      "target_segment_reference": "8-11"
+    },
+    {
+      "source_segment_reference": "8-12a",
+      "target_segment_reference": "8-12a"
+    },
+    {
+      "source_segment_reference": "8-12b",
+      "target_segment_reference": "8-12b"
+    },
+    {
+      "source_segment_reference": "8-12c",
+      "target_segment_reference": "8-12c"
+    },
+    {
+      "source_segment_reference": "8-12d",
+      "target_segment_reference": "8-12d"
+    },
+    {
+      "source_segment_reference": "8-12e",
+      "target_segment_reference": "8-12e"
+    },
+    {
+      "source_segment_reference": "8-13a",
+      "target_segment_reference": "8-13a"
+    },
+    {
+      "source_segment_reference": "8-13b",
+      "target_segment_reference": "8-13b"
+    },
+    {
+      "source_segment_reference": "8-13c",
+      "target_segment_reference": "8-13c"
+    },
+    {
+      "source_segment_reference": "8-14",
+      "target_segment_reference": "8-14"
+    },
+    {
+      "source_segment_reference": "8-15a",
+      "target_segment_reference": "8-15a"
+    },
+    {
+      "source_segment_reference": "8-15b",
+      "target_segment_reference": "8-15b"
+    },
+    {
+      "source_segment_reference": "8-15c",
+      "target_segment_reference": "8-15c"
+    },
+    {
+      "source_segment_reference": "8-16",
+      "target_segment_reference": "8-16"
+    },
+    {
+      "source_segment_reference": "8-17a",
+      "target_segment_reference": "8-17a"
+    },
+    {
+      "source_segment_reference": "8-17b",
+      "target_segment_reference": "8-17b"
+    },
+    {
+      "source_segment_reference": "8-17c",
+      "target_segment_reference": "8-17c"
+    },
+    {
+      "source_segment_reference": "8-18",
+      "target_segment_reference": "8-18"
+    },
+    {
+      "source_segment_reference": "8-19a",
+      "target_segment_reference": "8-19a"
+    },
+    {
+      "source_segment_reference": "8-19b",
+      "target_segment_reference": "8-19b"
+    },
+    {
+      "source_segment_reference": "8-19c",
+      "target_segment_reference": "8-19c"
+    },
+    {
+      "source_segment_reference": "8-20",
+      "target_segment_reference": "8-20"
+    },
+    {
+      "source_segment_reference": "8-21a",
+      "target_segment_reference": "8-21a"
+    },
+    {
+      "source_segment_reference": "8-21b",
+      "target_segment_reference": "8-21b"
+    },
+    {
+      "source_segment_reference": "8-21c",
+      "target_segment_reference": "8-21c"
+    },
+    {
+      "source_segment_reference": "8-22",
+      "target_segment_reference": "8-22"
+    },
+    {
+      "source_segment_reference": "8-23a",
+      "target_segment_reference": "8-23a"
+    },
+    {
+      "source_segment_reference": "8-23b",
+      "target_segment_reference": "8-23b"
+    },
+    {
+      "source_segment_reference": "8-23c",
+      "target_segment_reference": "8-23c"
+    },
+    {
+      "source_segment_reference": "8-24",
+      "target_segment_reference": "8-24"
+    },
+    {
+      "source_segment_reference": "8-25a",
+      "target_segment_reference": "8-25a"
+    },
+    {
+      "source_segment_reference": "8-25b",
+      "target_segment_reference": "8-25b"
+    },
+    {
+      "source_segment_reference": "8-25c",
+      "target_segment_reference": "8-25c"
+    },
+    {
+      "source_segment_reference": "8-26",
+      "target_segment_reference": "8-26"
+    },
+    {
+      "source_segment_reference": "8-27a",
+      "target_segment_reference": "8-27a"
+    },
+    {
+      "source_segment_reference": "8-27b",
+      "target_segment_reference": "8-27b"
+    },
+    {
+      "source_segment_reference": "8-27c",
+      "target_segment_reference": "8-27c"
+    },
+    {
+      "source_segment_reference": "8-28",
+      "target_segment_reference": "8-28"
+    },
+    {
+      "source_segment_reference": "8-29a",
+      "target_segment_reference": "8-29a"
+    },
+    {
+      "source_segment_reference": "8-29b",
+      "target_segment_reference": "8-29b"
+    },
+    {
+      "source_segment_reference": "8-29c",
+      "target_segment_reference": "8-29c"
+    },
+    {
+      "source_segment_reference": "8-30",
+      "target_segment_reference": "8-30"
+    },
+    {
+      "source_segment_reference": "8-31a",
+      "target_segment_reference": "8-31a"
+    },
+    {
+      "source_segment_reference": "8-31b",
+      "target_segment_reference": "8-31b"
+    },
+    {
+      "source_segment_reference": "8-31c",
+      "target_segment_reference": "8-31c"
+    },
+    {
+      "source_segment_reference": "8-32",
+      "target_segment_reference": "8-32"
+    },
+    {
+      "source_segment_reference": "8-33",
+      "target_segment_reference": "8-33"
+    },
+    {
+      "source_segment_reference": "8-34",
+      "target_segment_reference": "8-34"
+    },
+    {
+      "source_segment_reference": "8-35",
+      "target_segment_reference": "8-35"
+    },
+    {
+      "source_segment_reference": "8-36",
+      "target_segment_reference": "8-36"
+    },
+    {
+      "source_segment_reference": "8-37",
+      "target_segment_reference": "8-37"
+    },
+    {
+      "source_segment_reference": "8-38",
+      "target_segment_reference": "8-38"
+    },
+    {
+      "source_segment_reference": "8-39",
+      "target_segment_reference": "8-39"
+    },
+    {
+      "source_segment_reference": "8-40",
+      "target_segment_reference": "8-40"
+    },
+    {
+      "source_segment_reference": "10-1",
+      "target_segment_reference": "10-1"
+    },
+    {
+      "source_segment_reference": "10-2",
+      "target_segment_reference": "10-2"
+    },
+    {
+      "source_segment_reference": "10-3a",
+      "target_segment_reference": "10-3a"
+    },
+    {
+      "source_segment_reference": "10-3b",
+      "target_segment_reference": "10-3b"
+    },
+    {
+      "source_segment_reference": "10-3c",
+      "target_segment_reference": "10-3c"
+    },
+    {
+      "source_segment_reference": "10-3d",
+      "target_segment_reference": "10-3d"
+    },
+    {
+      "source_segment_reference": "10-4",
+      "target_segment_reference": "10-4"
+    },
+    {
+      "source_segment_reference": "10-5",
+      "target_segment_reference": "10-5"
+    },
+    {
+      "source_segment_reference": "10-6",
+      "target_segment_reference": "10-6"
+    },
+    {
+      "source_segment_reference": "10-7",
+      "target_segment_reference": "10-7"
+    },
+    {
+      "source_segment_reference": "10-8",
+      "target_segment_reference": "10-8"
+    },
+    {
+      "source_segment_reference": "10-9",
+      "target_segment_reference": "10-9"
+    },
+    {
+      "source_segment_reference": "10-10",
+      "target_segment_reference": "10-10"
+    },
+    {
+      "source_segment_reference": "10-11",
+      "target_segment_reference": "10-11"
+    },
+    {
+      "source_segment_reference": "10-12",
+      "target_segment_reference": "10-12"
+    },
+    {
+      "source_segment_reference": "10-13",
+      "target_segment_reference": "10-13"
+    },
+    {
+      "source_segment_reference": "10-14",
+      "target_segment_reference": "10-14"
+    },
+    {
+      "source_segment_reference": "10-15a",
+      "target_segment_reference": "10-15a"
+    },
+    {
+      "source_segment_reference": "10-15b",
+      "target_segment_reference": "10-15b"
+    },
+    {
+      "source_segment_reference": "10-16",
+      "target_segment_reference": "10-16"
+    },
+    {
+      "source_segment_reference": "10-17",
+      "target_segment_reference": "10-17"
+    },
+    {
+      "source_segment_reference": "10-18",
+      "target_segment_reference": "10-18"
+    },
+    {
+      "source_segment_reference": "10-19",
+      "target_segment_reference": "10-19"
+    },
+    {
+      "source_segment_reference": "10-20",
+      "target_segment_reference": "10-20"
+    },
+    {
+      "source_segment_reference": "10-21",
+      "target_segment_reference": "10-21"
+    },
+    {
+      "source_segment_reference": "10-22",
+      "target_segment_reference": "10-22"
+    },
+    {
+      "source_segment_reference": "10-23",
+      "target_segment_reference": "10-23"
+    },
+    {
+      "source_segment_reference": "10-24a",
+      "target_segment_reference": "10-24a"
+    },
+    {
+      "source_segment_reference": "10-24b",
+      "target_segment_reference": "10-24b"
+    },
+    {
+      "source_segment_reference": "10-24c",
+      "target_segment_reference": "10-24c"
+    },
+    {
+      "source_segment_reference": "10-25a",
+      "target_segment_reference": "10-25a"
+    },
+    {
+      "source_segment_reference": "10-25b",
+      "target_segment_reference": "10-25b"
+    },
+    {
+      "source_segment_reference": "10-25c",
+      "target_segment_reference": "10-25c"
+    },
+    {
+      "source_segment_reference": "10-26a",
+      "target_segment_reference": "10-26a"
+    },
+    {
+      "source_segment_reference": "10-26b",
+      "target_segment_reference": "10-26b"
+    },
+    {
+      "source_segment_reference": "10-26c",
+      "target_segment_reference": "10-26c"
+    },
+    {
+      "source_segment_reference": "10-27a",
+      "target_segment_reference": "10-27a"
+    },
+    {
+      "source_segment_reference": "10-27b",
+      "target_segment_reference": "10-27b"
+    },
+    {
+      "source_segment_reference": "10-27c",
+      "target_segment_reference": "10-27c"
+    },
+    {
+      "source_segment_reference": "10-28",
+      "target_segment_reference": "10-28"
+    },
+    {
+      "source_segment_reference": "10-29a",
+      "target_segment_reference": "10-29a"
+    },
+    {
+      "source_segment_reference": "10-29b",
+      "target_segment_reference": "10-29b"
+    },
+    {
+      "source_segment_reference": "10-30",
+      "target_segment_reference": "10-30"
+    },
+    {
+      "source_segment_reference": "10-31",
+      "target_segment_reference": "10-31"
+    },
+    {
+      "source_segment_reference": "10-32",
+      "target_segment_reference": "10-32"
+    }
+  ]
+}

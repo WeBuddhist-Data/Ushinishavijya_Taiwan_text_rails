@@ -14,7 +14,7 @@ For every translation unit (its transclusions + its block):
     transclusions of all of P, so it is aligned to every root piece it covers.
 Headings, footnote definitions and anything else without transclusions are copied as they are.
 The frontmatter points root_text at the subtitle copy, drops the library ids (text_id,
-edition_id, toc_id, aligned_to_edition_id, translation_of) and adds a suffix to the title; when the root's subtitle copy
+edition_id, toc_id, aligned_to_edition_id, translation_of, previous_library_ids) and adds a suffix to the title; when the root's subtitle copy
 has a text_id (it is in the library), translation_of is set to it.
 
 Checks (the build stops on any failure): each split unit rejoins to its block without markers;
@@ -38,7 +38,7 @@ MARK = " ↩️"
 REF_RE = re.compile(r"\s*(\^[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*)\s*$")
 TR_RE = re.compile(r"^\s*!\[\[([^#\]]+)#\^([A-Za-z0-9-]+)\]\]\s*$")
 ID_LINE_RE = re.compile(r"(\^[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*)\s*$", re.M)
-DROP_KEYS = ("text_id", "edition_id", "toc_id", "aligned_to_edition_id", "translation_of")
+DROP_KEYS = ("text_id", "edition_id", "toc_id", "aligned_to_edition_id", "translation_of", "previous_library_ids")
 
 
 def letters(n):

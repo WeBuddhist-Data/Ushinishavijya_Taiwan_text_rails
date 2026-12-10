@@ -1,0 +1,35 @@
+{
+  "status": "ok",
+  "source": "1-SOURCES/Translations/en-melodious-speech-that-gathers-auspiciousness-subtitle.md",
+  "validated_at": "2026-12-10T13:22:09.953205+00:00",
+  "notes": [
+    "wiki: not set (optional)",
+    "date: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: '1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness-subtitle.md'",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://siddharthasintent.org/liturgies/ushnisha-vijaya/'",
+    "durchens: 0 from 0 durchen definition(s); footnotes: 20 from 20 footnote definition(s), placed by position",
+    "toc: 2 headers found"
+  ],
+  "warnings": [
+    "contributions: author/translator missing — ignored for now",
+    "alt_titles: missing — ignored for now"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": null,
+    "title": {
+      "en": "The Melodious Speech that Gathers Auspiciousness (subtitles)"
+    },
+    "alt_titles": null,
+    "language": "en",
+    "commentary_of": null,
+    "translation_of": "7aDbzjaSNaeojdKW92aCG",
+    "category_id": "LCorCb2K98p3TICt3UCDm",
+    "license": "cc0",
+    "contributions": null,
+    "tag_ids": null
+  }
+}
