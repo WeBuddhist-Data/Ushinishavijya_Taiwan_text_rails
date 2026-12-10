@@ -385,6 +385,10 @@ Grades one plan day file against the plan's declared session shape, its groundin
 
 ## 13. Publishing
 
+### `subtitle-markers`
+Marks subtitle cut points (` ↩️`) in a root text in any language or script (the root is the base), gives every translation exactly the same number of pieces per segment, checks them in number and content, and builds the subtitle copies (one block per piece) for the library, so the root and a translation can be shown together, piece by piece, under a chanting video.
+→ [`subtitle-markers/SKILL.md`](subtitle-markers/SKILL.md)
+
 ### `library-upload`
 Keeps the library in step with the vault, per environment (dev, prod, …): each note's state, then push what is missing, patch what changed in place, re-segment under a developer gate, delete annotations or alignments, verify — for root texts, translations and commentaries (text, edition, table of contents, yigchungs, durchens, footnotes, alignment) and audio (audio, recordings, cues). Payloads come from the vault's own linter and parser. Plans first; nothing is sent without explicit confirmation. The root goes first: its translations and commentaries need its ids.
 → [`library-upload/SKILL.md`](library-upload/SKILL.md)

@@ -468,6 +468,8 @@ Skills are reusable, step-by-step procedures stored in `4-SYSTEM/Skills/`. Each 
 | Check a translation against the commentary tradition | `commentary-fact-check` |
 | Check a translation's block alignment | `translation-alignment-check` |
 | QA a plan day file | `plan-day-qa` |
+| **Publishing** | |
+| Add subtitle break markers (↩️) to a root text and its translations, and build their subtitle copies | `subtitle-markers` |
 | **System** | |
 | Create a new skill (with full registration) | `create-skill` |
 | Audit vault integrity (weekly maintenance) | `vault-audit` |
