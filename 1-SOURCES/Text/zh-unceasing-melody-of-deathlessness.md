@@ -11,10 +11,13 @@ related_translations:
   - 1-SOURCES/Translations/bo-unceasing-melody-of-deathlessness.md
 source_description: "Built 2026-12-05 from the Google Doc '中文字幕' (https://docs.google.com/document/d/1qzbwqlPUEbKtKNUGygy7Scp0fsotpzZB8HHcTsHOb4w), downloaded by the contributor as 中文字幕.docx into 0-INBOX/raw-data/drive-2026-12-05/ (sha1 512bcc2fd8c70e9752ee2b179afae7a5c2e77d07). Covers the lineage prayer 'The Unceasing Melody of Deathlessness' in tab 3 (祈請文) of the Drive Doc. Repetitions written out in full in the Doc (subtitle layout) are collapsed into one block with an [Ed:] note giving the count, at the contributor's request (2026-12-05). Blocks are the Doc's own blank-line groups, split or joined only at existing line breaks where needed to align the three languages; no wording changed. Root text of the zh/en/bo set: en and bo files transclude these block IDs. Replaces the previous English-rooted files (backup in 0-INBOX/migration-backups/2026-12-05/); the earlier Chinese file credited the translation to 周威龍、馬君美."
 source: https://docs.google.com/document/d/1qzbwqlPUEbKtKNUGygy7Scp0fsotpzZB8HHcTsHOb4w
-license: unknown
+license: cc0
 copyright: "Siddhartha's Intent Taiwan"
 edition_type: critical
 category_id: LCorCb2K98p3TICt3UCDm
+tag_ids:
+  - ZPcgMZgVJxAMQ7rpfW72a
+  - FZ5STsdU0eLvo7Nb2CpvH
 status: 0-raw
 text_id: gg1KdJFKdj87hlYvg6Pzu
 edition_id: fyJBmNQTznJuPvkgnbNcB

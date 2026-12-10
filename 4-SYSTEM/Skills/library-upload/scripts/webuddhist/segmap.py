@@ -41,7 +41,11 @@ import difflib
 import re
 
 MIN_SHARE = 0.2
-TOKEN = re.compile(r"[^\s༄-༔༺-༽.,;:!?\"'()\[\]«»“”‘’—–-]+")
+# Scripts written without spaces (Chinese, Japanese kana, …) are one token per character:
+# as runs they would make a whole passage one token, and any moved space would unmatch it.
+_CJK = "⺀-⿟々-〇〡-〩぀-ヿ㄀-ㄯㆠ-ㆿ㐀-䶿一-鿿豈-﫿\U00020000-\U0003134f"
+_PUNCT = "　-〄〈-〠︐-︟︰-﹏！-／：-＠［-｀｛-･"
+TOKEN = re.compile(rf"[{_CJK}]|[^\s{_CJK}{_PUNCT}༄-༔༺-༽.,;:!?\"'()\[\]«»“”‘’—–-]+")
 KINDS = ("1:1", "split", "merge", "regroup", "delete", "new")
 
 

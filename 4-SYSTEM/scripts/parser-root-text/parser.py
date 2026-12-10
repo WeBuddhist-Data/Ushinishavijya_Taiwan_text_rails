@@ -64,6 +64,9 @@ def _is_empty(value):
     return False
 
 
+_SUBTITLE_MARK_RE = re.compile(" ?\u21a9\ufe0f?")
+
+
 def _read_source(path):
     try:
         import yaml
@@ -74,7 +77,9 @@ def _read_source(path):
     if not m:
         raise ValueError("no YAML properties found")
     data = yaml.safe_load(m.group(1)) or {}
-    body = text[m.end():]
+    # Subtitle markers (" ↩️", subtitle-markers skill) stay in the notes and are never part of
+    # a text: dropped here, so the edition, TOC and alignment are those of the unmarked note.
+    body = _SUBTITLE_MARK_RE.sub("", text[m.end():])
     return data, body
 
 

@@ -10,7 +10,7 @@ root_text: 1-SOURCES/Text/zh-immaculate-jewel.md
 covers_verses: 1-1–10-32
 source_description: "Built 2026-12-05 from the Google Doc '英文字幕' (https://docs.google.com/document/d/1A0IJoHTgvUBoVioHyEdXJnWqb1jXq2Txo7kfpLS8Yj4), downloaded by the contributor as 英文字幕.docx into 0-INBOX/raw-data/drive-2026-12-05/ (sha1 4086321d155ba4e5fbb3e4747446dd31d0c70b44). Covers tabs 1–10 of the Drive Doc except the lineage prayer in tab 3 (which is 1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md); each tab is a ## section. Repetitions written out in full in the Doc (subtitle layout) are collapsed into one block with an [Ed:] note giving the count, at the contributor's request (2026-12-05). Blocks are the Doc's own blank-line groups, split or joined only at existing line breaks where needed to align the three languages; no wording changed. Block IDs follow the Chinese root; each block transcludes the root block with the same ID. The tab 2 name is cut off in the Doc ('The Sūtra of the Recollection of the Noble Three …'); the heading uses the full title from the tab's first line."
 source: https://docs.google.com/document/d/1A0IJoHTgvUBoVioHyEdXJnWqb1jXq2Txo7kfpLS8Yj4
-license: unknown
+license: cc0
 copyright: "Khyentse Vision Project"
 edition_type: critical
 category_id: LCorCb2K98p3TICt3UCDm
@@ -129,9 +129,9 @@ Just as the previous tathāgatas, arhats, and perfectly complete buddhas were li
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^1-17]]
 
 From now on, I will not take the lives of others or take their wealth.
-I shall not indulge in sexual activities or speak untruthful words.
-I will entirely give up alcohol, the source of many faults, and will not sit on a high seat or throne. ↩️
-Likewise, I shall refrain from food after midday, perfumes, garlands, ornaments,
+I shall not indulge in sexual activities or speak untruthful words. ↩️
+I will entirely give up alcohol, the source of many faults, and will not sit on a high seat or throne.
+Likewise, I shall refrain from food after midday, perfumes, garlands, ornaments, ↩️
 Dancing, singing, and so on.
 Just as the arhats always avoid taking the lives of others and so on,
 I will give up killing and the rest. ↩️
@@ -141,11 +141,11 @@ From this infinite ocean of saṃsāra. ^1-17
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^1-18]]
 
-Recite the Dhāraṇī of Immaculate Discipline seven or twenty-one times: ↩️
-OṂ AMOGHA ŚĪLA SAMBHĀRA SAMBHĀRA | BHARA BHARA | MAHĀŚUDDA SATTVA
-PADMA VIBHŪṢITE BHUJA | DHARA DHARA | SAMANTA | AVALOKITE HŪṂ PHAṬ SVĀHĀ ↩️
-Without any faults of discipline,
-Possessing perfect discipline, ↩️
+Recite the Dhāraṇī of Immaculate Discipline seven or twenty-one times:
+OṂ AMOGHA ŚĪLA SAMBHĀRA SAMBHĀRA | BHARA BHARA | MAHĀŚUDDA SATTVA ↩️
+PADMA VIBHŪṢITE BHUJA | DHARA DHARA | SAMANTA | AVALOKITE HŪṂ PHAṬ SVĀHĀ
+Without any faults of discipline, ↩️
+Possessing perfect discipline,
 And by practicing discipline without grasping,
 May I accomplish perfect discipline. ^1-18
 
@@ -259,7 +259,7 @@ Like those of Samantabhadra, pervade the whole of space! ༔ ^4-11
 
 NAMO RATNA TRAYĀYA | OṂ NAMO BHAGAVATE VAJRASĀRA PRAMARDANE | TATHĀGATĀYA ↩️
 ARHATE SAMYAKSAṂBUDDHĀYA | TADYATHĀ | OṂ VAJRE VAJRE | MAHĀVAJRE | MAHĀTEJAVAJRE | ↩️
-MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE | ↩️ MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ ^4-13
+MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE | MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA ↩️ KARMA ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ ^4-13
 
 ## 5. THE MAIN PRACTICE ^5-0
 
@@ -271,7 +271,7 @@ Self-Visualization ^5-1
 
 A ༔
 Out of unconditioned emptiness, ༔
-The door of the unborn dhāraṇī, ༔ ↩️
+The door of the unborn dhāraṇī, ༔
 Through dependent arising without characteristics,
 My mind arises in the form of a golden syllable BHRŪṂ. ༔ ^5-2
 
@@ -325,7 +325,7 @@ OṂ AMṚTA ĀYUR DADE SVĀHĀ ༔ ^5-9
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-10]]
 
 Reciting the Activity Mantra
-OṂ RATNA AMṚTA ĀYUR DADE SARVA PĀPAṂ ĀVARAṆA VIŚODHANE ↩️
+OṂ RATNA AMṚTA ĀYUR DADE SARVA PĀPAṂ ĀVARAṆA VIŚODHANE
 SARVA PUṆYE ĀYUR JÑĀNA PUṢṬIṂ KURU SVĀHĀ ༔ ^5-10
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-11]]
@@ -342,7 +342,7 @@ Accept these offerings and grant the accomplishment of deathlessness. ༔ ^5-12
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-13]]
 
-OṂ SARVA TATHĀGATA UṢṆĪṢAVIJAYE ARGHAṂ PĀDYAM PUṢPE DHŪPE ↩️
+OṂ SARVA TATHĀGATA UṢṆĪṢAVIJAYE ARGHAṂ PĀDYAM PUṢPE DHŪPE
 ĀLOKE GANDHE NAIVEDYE ŚABDA PRATĪCCHA SVĀHĀ ༔ ^5-13
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-14]]
@@ -375,7 +375,7 @@ OṂ SVABHĀVA ŚUDDHĀḤ SARVADHARMĀḤ SVABHĀVA ŚUDDHO ’HAM ^5-18
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-19]]
 
 From the expanse of emptiness, the ground before me ༔
-Is earth formed of many kinds of precious jewels, ༔ ↩️
+Is earth formed of many kinds of precious jewels, ༔
 Smooth like the palm of a hand, ༔
 With abundant wish-fulfilling trees, pools of amṛta, ༔
 And inconceivable clouds of delightful offerings. ༔ ^5-19
@@ -499,7 +499,7 @@ Making Offerings ^5-33
 
 NAMO RATNA TRAYĀYA | OṂ NAMO BHAGAVATE VAJRASĀRA PRAMARDANE | TATHĀGATĀYA ↩️
 ARHATE SAMYAKSAṂBUDDHĀYA | TADYATHĀ | OṂ VAJRE VAJRE | MAHĀVAJRE | MAHĀTEJAVAJRE | ↩️
-MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE | MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ↩️
+MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE | MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA
 ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ ^5-34
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^5-35]]
@@ -592,8 +592,8 @@ OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA ALOKE PRATĪCCHA SVĀHĀ �
 OṂ ༔
 From all the boundless buddha fields of the ten directions, ༔
 Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ↩️
-Of all the gods and humans ༔
+Of the victors and their heirs, accomplished through the merit ༔
+Of all the gods and humans ༔ ↩️
 Soothing, fragrant, gentle, rains of amrita sprinkle down. ༔
 Offerings material and emanated by mind, ༔ ↩️
 I offer to the Noble Lady and her retinue. ༔
@@ -746,11 +746,11 @@ They strike the hearts of the deities in front, ༔ invoking their bodhisattva v
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^6-2]]
 
-The dhāraṇī of patience is the unborn mind; ༔ the dhāraṇī of Dharma is knowing all that is to be known; ༔ The dhāraṇī of ultimate meaning is realizing nonduality; ༔ ↩️ the dhāraṇī of words is the extraordinary magical display ༔ of the limitless melody of samādhi. ༔ ^6-2
+The dhāraṇī of patience is the unborn mind; ༔ the dhāraṇī of Dharma is knowing all that is to be known; ༔ The dhāraṇī of ultimate meaning is realizing nonduality; ༔ the dhāraṇī of words is the extraordinary magical display ༔ of the limitless melody of samādhi. ༔ ^6-2
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^6-3]]
 
-With sounds of mantras, light rays emanate ༔ from the heart of the principal deity along with her retinue, ༔ pervading all the infinite buddha fields of the ten directions, ༔ making offerings to the noble ones and reminding them of their samaya, ༔ ↩️ purifying the negative karma and obscurations of all beings, ༔ increasing lifespan, merit, abundance, wealth, and wisdom, ༔ ↩️ and gathering the essence of saṃsāra and nirvāṇa. ༔ This dissolves into me, and I receive the two accomplishments ༔ as a stream of amṛta flows from the deities ༔ that fills the vase completely. ༔ ^6-3
+With sounds of mantras, light rays emanate ༔ from the heart of the principal deity along with her retinue, ༔ pervading all the infinite buddha fields of the ten directions, ༔ making offerings to the noble ones and reminding them of their samaya, ༔ ↩️ purifying the negative karma and obscurations of all beings, ༔ increasing lifespan, merit, abundance, wealth, and wisdom, ༔ and gathering the essence of saṃsāra and nirvāṇa. ༔ This dissolves into me, and I receive the two accomplishments ༔ ↩️ as a stream of amṛta flows from the deities ༔ that fills the vase completely. ༔ ^6-3
 
 ## 7. Recitation of the Dharani ^7-0
 
@@ -760,9 +760,9 @@ OṂ NAMO BHAGAVATE SARVA TRAILOKYA
 PRATI VIŚIṢṬĀYA BUDDHĀYA TE NAMAḤ | ↩️
 TADYATHĀ | OṂ BHRŪṂ BHRŪṂ BHRŪṂ | ↩️
 ŚODHAYA ŚODHAYA | VIŚODHAYA VIŚODHAYA |
-ASAMA SAMANTA AVABHĀSA SPHARAṆA GATI ↩️
-GAGANA SVABHĀVA VIŚUDDHE | ABHIṢIÑCANTU MĀṂ
-SARVA TATHĀGATĀḤ SUGATA VARA VACANA AMṚITA ABHIṢEKAIR ↩️
+ASAMA SAMANTA AVABHĀSA SPHARAṆA GATI
+GAGANA SVABHĀVA VIŚUDDHE | ABHIṢIÑCANTU MĀṂ ↩️
+SARVA TATHĀGATĀḤ SUGATA VARA VACANA AMṚITA ABHIṢEKAIR
 MAHĀMUDRĀ MANTRA PADAIḤ | ĀHARA ĀHARA ↩️
 MAMA ĀYUḤ SANDHĀRAṆI ŚODHAYA ŚODHAYA |
 VIŚODHAYA VIŚODHAYA | GAGANA SVABHĀVA VIŚUDDHE | ↩️
@@ -797,16 +797,16 @@ MUDRE MUDRE MAHĀ MUDRE MAHĀMUDRĀ MANTRA PADAIḤ SVĀHĀ ^7-1
 OṂ ༔
 From all the boundless buddha fields of the ten directions, ༔
 Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ↩️
-Of all the gods and humans ༔
+Of the victors and their heirs, accomplished through the merit ༔
+Of all the gods and humans ༔ ↩️
 Drinking water pours down like a rain of nectar ༔
 Washing water pooling like a purifying ocean. ༔
 Beautiful gardens appear of exquisite flowers.
 The fragrance of sweet incense fills all the ten directions. ༔ ↩️
 The light of lamps shine and blaze with clarity and radiance. ༔
 Soothing, fragrant, gentle, rains of amrita sprinkle down. ༔
-Delicious nourishment appears in great abundance. ༔ ↩️
-The sounds of flutes, the beat of drums and plucking of stringed instruments; ༔
+Delicious nourishment appears in great abundance. ༔
+The sounds of flutes, the beat of drums and plucking of stringed instruments; ༔ ↩️
 Shaded by fine parasols and beautiful canopies; ༔
 The victory banner is raised of goodness and auspiciousness. ༔
 Offerings material and emanated by mind, ༔ ↩️
@@ -936,7 +936,7 @@ Like those of Samantabhadra, pervade the whole of space! ༔ ^8-11
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^8-12]]
 
 NAMO RATNA TRAYĀYA | OṂ NAMO BHAGAVATE VAJRASĀRA PRAMARDANE | TATHĀGATĀYA ↩️
-ARHATE SAMYAKSAṂBUDDHĀYA | TADYATHĀ | OṂ VAJRE VAJRE | MAHĀVAJRE | MAHĀTEJAVAJRE | ↩️
+ARHATE SAMYAKSAṂBUDDHĀYA | TADYATHĀ | ↩️ OṂ VAJRE VAJRE | MAHĀVAJRE | MAHĀTEJAVAJRE | ↩️
 MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE | ↩️ MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ ^8-12
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^8-13]]
@@ -1175,7 +1175,7 @@ A Supplication to Wei-Tuo by Dzongsar Jamyang Khyentse Rinpoche ^9-1
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^9-2]]
 
-In the beginning, which is now, there is only emptiness. In the expanse of emptiness, ↩️ there is no now. Yet, in the expanse of emptiness, everything appears. ^9-2
+In the beginning, which is now, there is only emptiness. ↩️ In the expanse of emptiness, there is no now. Yet, in the expanse of emptiness, everything appears. ^9-2
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^9-3]]
 
@@ -1191,11 +1191,11 @@ Today at this very moment in volatile and tumultuous times, I recall you. ↩️
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^9-6]]
 
-Remembering the oath you took with Avalokitesvara, I invoke you: Be not idle. Appear swiftly and reside in this infinite mansion I have imagined. ↩️ Sit on this jeweled throne. With prostrations I offer my obeisance. ↩️ With deep gratitude I offer my veneration. With imaginable and unimaginable infinite offerings, I shall please you. ^9-6
+Remembering the oath you took with Avalokitesvara, I invoke you: Be not idle. Appear swiftly and reside in this infinite mansion I have imagined. ↩️ Sit on this jeweled throne. With prostrations I offer my obeisance. With deep gratitude I offer my veneration. ↩️ With imaginable and unimaginable infinite offerings, I shall please you. ^9-6
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^9-7]]
 
-Fresh water from the Himalayas to Peru, flowers from England to the Amazon, ↩️ perfumes from Paris to Marrakesh, lamps from Moscow to Kyoto, ↩️ a vast variety of jewels from Varanasi to Madagascar, delicacies from Istanbul to Canton, silks from Baghdad to Xi'an: ↩️ All these myriad offerings I shall heap like a mountain in front of you. ↩️ With drinks like Pu'erh and Moutai I shall celebrate your victory over the maras. ^9-7
+Fresh water from the Himalayas to Peru, flowers from England to the Amazon, ↩️ perfumes from Paris to Marrakesh, lamps from Moscow to Kyoto, ↩️ a vast variety of jewels from Varanasi to Madagascar, delicacies from Istanbul to Canton, silks from Baghdad to Xi'an: All these myriad offerings I shall heap like a mountain in front of you. ↩️ With drinks like Pu'erh and Moutai I shall celebrate your victory over the maras. ^9-7
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^9-8]]
 
@@ -1203,7 +1203,7 @@ This volatile time, when the Tathagatha's teachings are being destroyed, manipul
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^9-9]]
 
-Protect the dharma and us followers with your infinite manifestations. ↩️ Especially protect this land of Manjushri and Avalokitesvara. Protect this land of Mahachina. Uphold the lineage of Kumārajīva, ↩️ Bodhidharma and Xuanzang. Fulfil the aspirations of this land's countless masters such as Huineng. ^9-9
+Protect the dharma and us followers with your infinite manifestations. Especially protect this land of Manjushri and Avalokitesvara. ↩️ Protect this land of Mahachina. Uphold the lineage of Kumārajīva, Bodhidharma and Xuanzang. ↩️ Fulfil the aspirations of this land's countless masters such as Huineng. ^9-9
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^9-10]]
 
@@ -1298,28 +1298,28 @@ Prayers of Auspiciousness ^10-16
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^10-17]]
 
 Through the blessings of the Victor, the sun-like Lord of Dharma,
-The unsurpassable, exalted teacher, greatest of the great, ↩️
+The unsurpassable, exalted teacher, greatest of the great,
 The harmful influences of māras and obstacle makers are pacified,
 May glory and auspiciousness always remain day and night! ^10-17
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^10-18]]
 
 Through blessings of the truth of the nectar-like sacred Dharma,
-The matchless, supreme Dharma of reality, ↩️
+The matchless, supreme Dharma of reality,
 Pacifies the tormenting enemies, the five poisons, the afflictive emotions.
 May glory and auspiciousness always remain day and night! ^10-18
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^10-19]]
 
 Through blessings of the truth of the bodhisattvas’ beneficial actions,
-The Saṅgha blazing with the splendor of precious qualities, ↩️
+The Saṅgha blazing with the splendor of precious qualities,
 Unvirtuous activities are eliminated and virtues increase.
 May glory and auspiciousness always remain day and night! ^10-19
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^10-20]]
 
 Whatever sentient beings exist, moving or still,
-May auspiciousness arise right here and now! ↩️
+May auspiciousness arise right here and now!
 We prostrate to the Buddha, the supreme and sublime teacher, worthy of offerings by gods and humans.
 May auspiciousness arise right here and now! ^10-20
 
@@ -1327,13 +1327,13 @@ May auspiciousness arise right here and now! ^10-20
 
 Whatever beings exist, moving or still,
 May they all instantaneously be happy!
-I prostrate to the Dharma, ↩️ peaceful and free from emotion, worthy of offerings by gods and humans.
+I prostrate to the Dharma, peaceful and free from emotion, worthy of offerings by gods and humans.
 May auspiciousness arise right here and now! ^10-21
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^10-22]]
 
 Whatever beings exist, moving or still,
-May they all instantaneously be happy! ↩️
+May they all instantaneously be happy!
 I prostrate to the Saṅgha, the sublime assembly, worthy of offerings by gods and humans.
 May auspiciousness arise right here and now! ^10-22
 
@@ -1396,17 +1396,17 @@ The root of existence into great vajra bliss, subjugator of apparent phenomena, 
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^10-30]]
 
-Fearless lord of speech, you are the vajra-holder of the profound secret treasures of wisdom and compassion; ↩️
+Fearless lord of speech, you are the vajra-holder of the profound secret treasures of wisdom and compassion;
 Victorious one of all-pervading activity, may your three secrets remain indestructible and everlasting. ^10-30
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^10-31]]
 
-As vowed by Vimalamitra and King Trisong Detsen to constantly manifest out of compassion, ↩️
+As vowed by Vimalamitra and King Trisong Detsen to constantly manifest out of compassion,
 You came as a warrior to protect the doctrine and all beings in this dark age;
 May you remain forever as the unchanging vajra essence. ^10-31
 
 ![[1-SOURCES/Text/zh-immaculate-jewel.md#^10-32]]
 
 May the virtuous seed of this supplication,
-Warmed and moistened by the undeceiving two truths, ↩️
+Warmed and moistened by the undeceiving two truths,
 Ripen into a splendid fruit that beautifies the three worlds with utmost auspiciousness. ^10-32

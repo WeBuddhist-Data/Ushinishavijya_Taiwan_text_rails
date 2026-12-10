@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "1-SOURCES/Translations/bo-immaculate-jewel.md",
-  "validated_at": "2026-12-07T09:43:39.461949+00:00",
+  "validated_at": "2026-12-10T12:40:02.403419+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
@@ -28,7 +28,7 @@
     "commentary_of": null,
     "translation_of": "rA4VKr2wNW3S2cut8xnMQ",
     "category_id": "LCorCb2K98p3TICt3UCDm",
-    "license": "public",
+    "license": "cc0",
     "contributions": null,
     "tag_ids": null
   }

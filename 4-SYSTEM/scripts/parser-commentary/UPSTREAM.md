@@ -25,3 +25,7 @@ Same note as parser-root-text on `output/`.
 ## Template changes
 
 None yet.
+
+## Changes made in this vault
+
+- 2026-12-10: **subtitle markers.** `_read_source()` drops the subtitle markers (" ↩️", the `subtitle-markers` skill's cut points for the chanting videos), so the edition, TOC and alignment are built from the unmarked note; the markers stay in the notes. Ported from abhidhamma-rails commit `634c32bb` (there in `_clean_text()`). Offer it to rails-template.
