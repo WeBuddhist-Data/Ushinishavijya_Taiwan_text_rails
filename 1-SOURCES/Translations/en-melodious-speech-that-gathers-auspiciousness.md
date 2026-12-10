@@ -36,7 +36,7 @@ Omniscient Jamyang Khyentse Wangpo
 
 Knowing all there is to be known, how it is and how it appears,
 Through non-referential compassion, thinking of beings as if your own
-children, ↩️
+children,
 You are the dharma king who churns the depths of saṃsāra.
 To noble Khyentse Wangpo, I supplicate. ^1-1
 
@@ -44,14 +44,14 @@ To noble Khyentse Wangpo, I supplicate. ^1-1
 
 Sole father of the victorious ones, noble Mañjushrī,
 Among your emanations that pervade the dharmadhātu to tame beings through
-various means, ↩️
+various means,
 You took birth through intention as the glorious protector
 Of the teachings and beings in this dark age. To you, I supplicate. ^1-2
 
 ![[1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness.md#^1-3]]
 
 In the medicinal valley of the ten virtues of the four regions of Domed[^f1],
-At the miraculous place of taming beings through activity, ↩️
+At the miraculous place of taming beings through activity,
 Through the five sublime considerations, such as an excellent blood-line and
 so on—
 To the one who appears as the nirmāṇakāya, I supplicate. ^1-3
@@ -59,7 +59,7 @@ To the one who appears as the nirmāṇakāya, I supplicate. ^1-3
 ![[1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness.md#^1-4]]
 
 The sublime guides who have attained wisdom
-With one voice prophesied you as a noble being ↩️
+With one voice prophesied you as a noble being
 Since you transcend the ordinary conduct of all gods and humans.
 To the one who is praised as the lord of beings, I supplicate. ^1-4
 
@@ -67,14 +67,14 @@ To the one who is praised as the lord of beings, I supplicate. ^1-4
 
 Travelling throughout Ü, Tsang and greater Tibet[^f2],
 You served under more than one hundred masters through the three ways of
-Pleasing[^f3], ↩️
+Pleasing[^f3],
 Thoroughly searching without weariness for the sublime dharma.
 To you whose intention is boundless, I supplicate. ^1-5
 
 ![[1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness.md#^1-6]]
 
 When meditating at the Cave of Sachen[^f4],
-The mudrā of the yidam deity dissolved into your heart, ↩️
+The mudrā of the yidam deity dissolved into your heart,
 Completely liberating the eight great treasures of eloquence.
 To the one who has perfected the great power of the two knowledges, I
 supplicate. ^1-6
@@ -82,7 +82,7 @@ supplicate. ^1-6
 ![[1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness.md#^1-7]]
 
 Sanskrit, logic, arts, medicine, mathematics, poetry and so on,
-The five areas of knowledge along with their branches— ↩️
+The five areas of knowledge along with their branches—
 Because you have perfected these,
 To you whose fame as learned has pervaded the Land of Snows, I supplicate. ^1-7
 
@@ -90,7 +90,7 @@ To you whose fame as learned has pervaded the Land of Snows, I supplicate. ^1-7
 
 By merely looking at them you understood in depth
 All of the vinaya, abhidharma, madhyamaka, prajñāpāramitā and tantras of
-secret mantra, ↩️
+secret mantra,
 Having attained the retention of non-forgetting.
 To you who displays, without concealing, the qualities of the Unchanging
 Wheel[^f5], I supplicate. ^1-8
@@ -99,42 +99,42 @@ Wheel[^f5], I supplicate. ^1-8
 
 Graceful with the precious adornment of unstained discipline,
 You magnetise the minds of fortunate ones with your white smile of
-meditation, ↩️
+meditation,
 And move the three worlds to delight with your charming music of prajñā.
 To the sovereign of the three trainings, I supplicate. ^1-9
 
 ![[1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness.md#^1-10]]
 
 Your dharma eyes of profound and vast knowledge are free from dust.
-Teaching, debating and composing without obstruction or hindrance, ↩️
+Teaching, debating and composing without obstruction or hindrance,
 You have exhausted the stains of faults in all activities.
 To the one in whom gods and humans have faith, I supplicate. ^1-10
 
 ![[1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness.md#^1-11]]
 
 Hiding your own qualities like treasure in the ocean,
-You praised and respected the meagre qualities of others. ↩️
+You praised and respected the meagre qualities of others.
 To the one who to benefit the teachings and beings gave away, as if grass,
 Even his most cherished possessions, I supplicate. ^1-11
 
 ![[1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness.md#^1-12]]
 
 Possessing an ocean of recollection, meditation and clairvoyance,
-Although qualified as an object for offerings of the three worlds, ↩️
+Although qualified as an object for offerings of the three worlds,
 You are without pride or arrogance. To you who suffered great pains
 For the sake of a single word of sublime dharma, I supplicate. ^1-12
 
 ![[1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness.md#^1-13]]
 
 Administration and the like, related to superficial dharma—
-Since you never relied on such ordinary activities, ↩️
+Since you never relied on such ordinary activities,
 Like a fearless lion, your conduct was perfect.
 To the one beyond compare on this earth, I supplicate. ^1-13
 
 ![[1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness.md#^1-14]]
 
 All the rivers of scripture, explanation and pith instruction, without exception,
-Of the tradition of the eight great chariots of the practice lineages ↩️
+Of the tradition of the eight great chariots of the practice lineages
 Are gathered in the ocean of your heart.
 To the one who joins the life nāḍī of the teachings through the flow of the
 stream of ripening and liberation,[^f6] I supplicate. ^1-14
