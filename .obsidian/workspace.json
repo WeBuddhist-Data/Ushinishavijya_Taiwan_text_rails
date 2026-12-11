@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness.md",
+                "file": "1-SOURCES/Text/zh-immaculate-jewel.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "zh-melodious-speech-that-gathers-auspiciousness"
+              "title": "zh-immaculate-jewel"
             }
           }
         ]
@@ -186,6 +186,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "footnote-list:Open footnote list": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -199,6 +200,7 @@
   },
   "active": "a99fc0a341b15e43",
   "lastOpenFiles": [
+    "1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness.md",
     "4-SYSTEM/scripts/linter-root-text/output/zh-immaculate-jewel-subtitle.lint.json",
     "4-SYSTEM/scripts/linter-root-text/output/en-immaculate-jewel-subtitle.lint.json",
     "0-INBOX/library-delete-request-subtitle-copies.md",
@@ -210,7 +212,6 @@
     "4-SYSTEM/scripts/parser-root-text/output/zh-immaculate-jewel-subtitle/zh-immaculate-jewel-subtitle.toc.json",
     "4-SYSTEM/scripts/parser-root-text/output/zh-immaculate-jewel-subtitle/zh-immaculate-jewel-subtitle.edition.json",
     "4-SYSTEM/scripts/parser-root-text/output/zh-immaculate-jewel-subtitle",
-    "4-SYSTEM/scripts/parser-root-text/output/en-words-of-the-lord-mahasiddha-subtitle/en-words-of-the-lord-mahasiddha-subtitle.toc.json",
     "1-SOURCES/Translations/en-words-of-the-lord-mahasiddha-subtitle.md",
     "1-SOURCES/Translations/en-melodious-speech-that-gathers-auspiciousness-subtitle.md",
     "1-SOURCES/Translations/en-immaculate-jewel-subtitle.md",
