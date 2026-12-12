@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/zh-immaculate-jewel.md",
+                "file": "1-SOURCES/Text/zh-words-of-the-lord-mahasiddha.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "zh-immaculate-jewel"
+              "title": "zh-words-of-the-lord-mahasiddha"
             }
           }
         ]
@@ -200,6 +200,7 @@
   },
   "active": "a99fc0a341b15e43",
   "lastOpenFiles": [
+    "1-SOURCES/Text/zh-immaculate-jewel.md",
     "1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness.md",
     "4-SYSTEM/scripts/linter-root-text/output/zh-immaculate-jewel-subtitle.lint.json",
     "4-SYSTEM/scripts/linter-root-text/output/en-immaculate-jewel-subtitle.lint.json",
@@ -219,7 +220,6 @@
     "1-SOURCES/Text/zh-words-of-the-lord-mahasiddha-subtitle.md",
     "1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness-subtitle.md",
     "1-SOURCES/Text/zh-immaculate-jewel-subtitle.md",
-    "1-SOURCES/Text/zh-immaculate-jewel.md",
     "1-SOURCES/Text/zh-words-of-the-lord-mahasiddha.md",
     "1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md",
     "1-SOURCES/Translations/en-immaculate-jewel.md",
