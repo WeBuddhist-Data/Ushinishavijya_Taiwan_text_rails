@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Translations/en-immaculate-jewel.md",
+                "file": "1-SOURCES/Translations/en-immaculate-jewel-subtitle.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "en-immaculate-jewel"
+              "title": "en-immaculate-jewel-subtitle"
             }
           }
         ]
@@ -200,6 +200,7 @@
   },
   "active": "a99fc0a341b15e43",
   "lastOpenFiles": [
+    "1-SOURCES/Translations/en-immaculate-jewel.md",
     "1-SOURCES/Text/zh-immaculate-jewel.md",
     "1-SOURCES/Translations/bo-unceasing-melody-of-deathlessness.md",
     "1-SOURCES/Translations/bo-immaculate-jewel-subtitle.md",
@@ -224,7 +225,6 @@
     "1-SOURCES/Text/zh-words-of-the-lord-mahasiddha-subtitle.md",
     "1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness-subtitle.md",
     "1-SOURCES/Text/zh-immaculate-jewel-subtitle.md",
-    "1-SOURCES/Translations/en-immaculate-jewel.md",
     "4-SYSTEM/Skills/template-sync/SKILL.md",
     "4-SYSTEM/Skills/otr-to-mapping/SKILL.md",
     "0-INBOX/migration-backups/2026-12-07/Translations/zh-melodious-speech-that-gathers-auspiciousness.md",
