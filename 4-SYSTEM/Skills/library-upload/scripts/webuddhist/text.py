@@ -241,9 +241,15 @@ class Ctx:
 
 
 def _segments(client, eid):
+    """The edition's live segments; [] when it has no segmentation (a replace stopped after its DELETE)."""
     out, off = [], 0
     while True:
-        page = client.get(f"/v2/editions/{eid}/segmentation/segments?limit=200&offset={off}")
+        try:
+            page = client.get(f"/v2/editions/{eid}/segmentation/segments?limit=200&offset={off}")
+        except ApiError as exc:
+            if exc.status == 404 and off == 0 and "Segmentation for edition" in str(exc):
+                return []
+            raise
         out += page.get("items", [])
         if not page.get("has_more") or not page.get("items"):
             return out
@@ -847,6 +853,8 @@ def _patch_content(it, ctx):
 
 
 def _reseg_delete(it, ctx):
+    if not it.live_segs and ctx.client.get_or_none(f"/v2/editions/{it.edition_id}/segmentation") is None:
+        return "no segmentation there: already deleted by the stopped run"
     ctx.client.delete(f"/v2/editions/{it.edition_id}/segmentation")
     left = ctx.client.get_or_none(f"/v2/editions/{it.edition_id}/segmentation")
     if left and left.get("id"):
