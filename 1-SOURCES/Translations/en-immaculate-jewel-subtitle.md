@@ -69,53 +69,73 @@ Each one bowing in prostration to all buddhas. ^1-4
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-5]]
 
-In every atom dwell buddhas, as many as atoms, and around them bodhisattva heirs.
-I am certain the entire dharmadhātu without exception is completely filled with buddhas. ^1-5
+In every atom dwell buddhas, as many as atoms,
+and around them bodhisattva heirs.
+I am certain the entire dharmadhātu without exception
+is completely filled with buddhas. ^1-5
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-6]]
 
-With an endless ocean of praise, with all sounds making a melodious sea,
-I proclaim the enlightened qualities of all victors and praise all sugatas. ^1-6
+With an endless ocean of praise,
+with all sounds making a melodious sea,
+I proclaim the enlightened qualities of all victors
+and praise all sugatas. ^1-6
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-7]]
 
-To every buddha, I make offerings—the loveliest flowers, beautiful garlands,
-Music, perfumes, the best of parasols, the brightest lamps, and the finest incense. ^1-7
+To every buddha, I make offerings—
+the loveliest flowers, beautiful garlands,
+Music, perfumes, the best of parasols,
+the brightest lamps, and the finest incense. ^1-7
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-8]]
 
-To every buddha, I make offerings—exquisite garments, the most fragrant scents,
-And powdered incense heaped as high as Mount Meru, arranged in perfect symmetry. ^1-8
+To every buddha, I make offerings—
+exquisite garments, the most fragrant scents,
+And powdered incense heaped as high as Mount Meru,
+arranged in perfect symmetry. ^1-8
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-9]]
 
-Whatever vast and unsurpassable offerings—inspired by my devotion to all buddhas,
-And moved by the power of my faith in Good Action—I prostrate and offer to all victorious ones. ^1-9
+Whatever vast and unsurpassable offerings—
+inspired by my devotion to all buddhas,
+And moved by the power of my faith in Good Action—
+I prostrate and offer to all victorious ones. ^1-9
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-10]]
 
-Whatever negative acts I have committed while driven by desire, hatred, and ignorance,
-With my body, speech, and mind, I confess and purify each and every one of them. ^1-10
+Whatever negative acts I have committed
+while driven by desire, hatred, and ignorance,
+With my body, speech, and mind,
+I confess and purify each and every one of them. ^1-10
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-11]]
 
-I rejoice in the vast merit of all buddhas and bodhisattvas of the ten directions,
-Pratyekabuddhas, those in training and those beyond training, and of all beings. ^1-11
+I rejoice in the vast merit
+of all buddhas and bodhisattvas of the ten directions,
+Pratyekabuddhas, those in training and those beyond training,
+and of all beings. ^1-11
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-12]]
 
-Illuminators of the worlds in the ten directions, who have passed through the stages of awakening,
-Protectors who attained buddhahood, free of all attachment—I urge you all to turn the supreme wheel of Dharma! ^1-12
+Illuminators of the worlds in the ten directions,
+who have passed through the stages of awakening,
+Protectors who attained buddhahood, free of all attachment—
+I urge you all to turn the supreme wheel of Dharma! ^1-12
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-13]]
 
-Joining my palms together, I pray to those who intend to pass into nirvāṇa—
-Remain for as many eons as atoms in this world and bring wellbeing and happiness to all beings. ^1-13
+Joining my palms together, I pray
+to those who intend to pass into nirvāṇa—
+Remain for as many eons as atoms in this world
+and bring wellbeing and happiness to all beings. ^1-13
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-14]]
 
-What little virtue I have gathered through my homage, through offering, confession, and rejoicing,
-Through exhortation and prayer, I dedicate it all to the enlightenment of all beings! ^1-14
+What little virtue I have gathered through my homage,
+through offering, confession, and rejoicing,
+Through exhortation and prayer,
+I dedicate it all to the enlightenment of all beings! ^1-14
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-15]]
 
@@ -123,38 +143,61 @@ Homage to all the buddhas and bodhisattvas! ^1-15
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-16a]]
 
-Just as the previous tathāgatas, arhats, and perfectly complete buddhas were like great steeds and great elephants—who did what had to be done and accomplished what had to be accomplished, who laid down their burden, ^1-16a
+Just as the previous tathāgatas, arhats, and perfectly complete buddhas
+were like great steeds and great elephants—
+who did what had to be done
+and accomplished what had to be accomplished,
+who laid down their burden, ^1-16a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-16b]]
 
-who attained for their own benefit, who exhausted the bonds binding them to existence, and who were endowed with perfect speech, completely liberated minds, and completely liberated wisdom, ^1-16b
+who attained for their own benefit,
+who exhausted the bonds binding them to existence,
+and who were endowed with perfect speech,
+completely liberated minds,
+and completely liberated wisdom, ^1-16b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-16c]]
 
-who truly embraced the precepts of mending broken vows and purifying defilements and transgressions for the sake of all beings, for the sake of benefiting them, for the sake of liberating them, for the sake of their not being sick, ^1-16c
+who truly embraced the precepts
+of mending broken vows and purifying defilements and transgressions
+for the sake of all beings,
+for the sake of benefiting them,
+for the sake of liberating them,
+for the sake of their not being sick, ^1-16c
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-16d]]
 
-for the sake of their not being hungry, and for the sake of their completely perfecting all the Dharma practices that bring about enlightenment—I, [add name], wholeheartedly embrace all the precepts from now until sunrise tomorrow. ^1-16d
+for the sake of their not being hungry,
+and for the sake of their completely perfecting
+all the Dharma practices that bring about enlightenment—
+I, [add name], wholeheartedly embrace all the precepts
+from now until sunrise tomorrow. ^1-16d
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-17a]]
 
-From now on, I will not take the lives of others or take their wealth.
-I shall not indulge in sexual activities or speak untruthful words. ^1-17a
+From now on, I will not take the lives of others
+or take their wealth.
+I shall not indulge in sexual activities
+or speak untruthful words. ^1-17a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-17b]]
 
-I will entirely give up alcohol, the source of many faults, and will not sit on a high seat or throne.
-Likewise, I shall refrain from food after midday, perfumes, garlands, ornaments, ^1-17b
+I will entirely give up alcohol,
+the source of many faults,
+and will not sit on a high seat or throne.
+Likewise, I shall refrain from food after midday, ^1-17b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-17c]]
 
+perfumes, garlands, ornaments,
 Dancing, singing, and so on.
-Just as the arhats always avoid taking the lives of others and so on,
-I will give up killing and the rest. ^1-17c
+Just as the arhats always avoid
+taking the lives of others and so on, ^1-17c
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-17d]]
 
+I will give up killing and the rest.
 May I attain unsurpassable enlightenment,
 And free all beings tormented by many sufferings.
 From this infinite ocean of saṃsāra. ^1-17d
@@ -162,15 +205,16 @@ From this infinite ocean of saṃsāra. ^1-17d
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-18a]]
 
 Recite the Dhāraṇī of Immaculate Discipline seven or twenty-one times:
-OṂ AMOGHA ŚĪLA SAMBHĀRA SAMBHĀRA | BHARA BHARA | MAHĀŚUDDA SATTVA ^1-18a
+OṂ AMOGHA ŚĪLA SAMBHĀRA SAMBHĀRA | BHARA BHARA | ^1-18a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-18b]]
 
-PADMA VIBHŪṢITE BHUJA | DHARA DHARA | SAMANTA | AVALOKITE HŪṂ PHAṬ SVĀHĀ
-Without any faults of discipline, ^1-18b
+MAHĀŚUDDA SATTVA PADMA VIBHŪṢITE BHUJA | DHARA DHARA |
+SAMANTA | AVALOKITE HŪṂ PHAṬ SVĀHĀ ^1-18b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^1-18c]]
 
+Without any faults of discipline,
 Possessing perfect discipline,
 And by practicing discipline without grasping,
 May I accomplish perfect discipline. ^1-18c
@@ -183,39 +227,54 @@ The Sūtra of the Recollection of the Noble Three Jewels ^2-1
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^2-2a]]
 
-I prostrate to the Omniscient One. Thus, the Buddha, Bhagavān, Tathāgata, Arhat, ^2-2a
+I prostrate to the Omniscient One.
+Thus, the Buddha, Bhagavān, Tathāgata, Arhat, ^2-2a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^2-2b]]
 
-Samyaksaṃbuddha, the learned and virtuous one, the Sugata, the knower of the world, the charioteer and tamer of beings, ^2-2b
+Samyaksaṃbuddha,
+the learned and virtuous one,
+the Sugata,
+the knower of the world,
+the charioteer and tamer of beings, ^2-2b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^2-2c]]
 
-the unsurpassable one, the teacher of devas and men, is the Buddha Bhagavān. ^2-2c
+the unsurpassable one,
+the teacher of devas and men,
+is the Buddha Bhagavān. ^2-2c
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^2-2d]]
 
-The Tathāgata is in accord with all merit. He does not waste the roots of virtue. ^2-2d
+The Tathāgata is in accord with all merit.
+He does not waste the roots of virtue. ^2-2d
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^2-2e]]
 
-He is completely ornamented with all patience. He is the basis of the treasure of merit. ^2-2e
+He is completely ornamented with all patience.
+He is the basis of the treasure of merit. ^2-2e
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^2-2f]]
 
-He is adorned with the minor marks. He blossoms with the flowers of the major marks. His activity is timely and appropriate. ^2-2f
+He is adorned with the minor marks.
+He blossoms with the flowers of the major marks.
+His activity is timely and appropriate. ^2-2f
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^2-2g]]
 
-Seeing him, he is without disharmony. He brings true joy to those who long with faith. ^2-2g
+Seeing him, he is without disharmony.
+He brings true joy to those who long with faith. ^2-2g
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^2-2h]]
 
-His knowledge cannot be overpowered. His strengths cannot be challenged. ^2-2h
+His knowledge cannot be overpowered.
+His strengths cannot be challenged. ^2-2h
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^2-2i]]
 
-He is the teacher of all sentient beings. He is the father of bodhisattvas. He is the king of noble ones. ^2-2i
+He is the teacher of all sentient beings.
+He is the father of bodhisattvas.
+He is the king of noble ones. ^2-2i
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^2-2j]]
 
@@ -223,27 +282,53 @@ He is the guide of those who journey to the city of nirvāṇa. ^2-2j
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^2-3a]]
 
-The holy Dharma is good at the beginning, good in the middle, and good at the end. Its meaning is excellent. Its words are excellent. It is uncorrupted. ^2-3a
+The holy Dharma is good at the beginning,
+good in the middle,
+and good at the end.
+Its meaning is excellent.
+Its words are excellent. ^2-3a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^2-3b]]
 
-It is completely perfect and completely pure.It completely purifies. The Bhagavān teaches the Dharma well. It brings complete vision. ^2-3b
+It is uncorrupted.
+It is completely perfect and completely pure.
+It completely purifies.
+The Bhagavān teaches the Dharma well. ^2-3b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^2-3c]]
 
-It is free from sickness. It is always timely. It directs one further. Seeing it fulfills one’s purpose. It brings discrimination insight for the wise. The Dharma which is taught by the Bhagavān is revealed properly in the Vinaya. ^2-3c
+It brings complete vision.
+It is free from sickness.
+It is always timely.
+It directs one further.
+Seeing it fulfills one’s purpose.
+It brings discrimination insight for the wise.
+The Dharma which is taught by the Bhagavān is revealed properly in the Vinaya. ^2-3c
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^2-3d]]
 
-It is renunciation. It causes one to arrive at perfect enlightenment. It is without contradiction. It is pithy. It is trustworthy and puts an end to the journey. ^2-3d
+It is renunciation.
+It causes one to arrive at perfect enlightenment.
+It is without contradiction.
+It is pithy.
+It is trustworthy and puts an end to the journey. ^2-3d
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^2-4a]]
 
-As for the Saṅgha of the Great Yāna, they enter completely. They enter insightfully. They enter straightforwardly. They enter harmoniously. ^2-4a
+As for the Saṅgha of the Great Yāna,
+they enter completely.
+They enter insightfully.
+They enter straightforwardly.
+They enter harmoniously. ^2-4a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^2-4b]]
 
-They are worthy of veneration and joined palms. They are worthy of receiving prostration. They are a field of glorious merit. They are completely capable of receiving all gifts. They are an object of generosity. They are a great object of complete generosity. ^2-4b
+They are worthy of veneration and joined palms.
+They are worthy of receiving prostration.
+They are a field of glorious merit.
+They are completely capable of receiving all gifts.
+They are an object of generosity.
+They are a great object of complete generosity. ^2-4b
 
 ## 3. Prayers ^3-0
 
@@ -253,8 +338,7 @@ The Seven-Line Prayer to Guru Padmasambhava ^3-1
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^3-2a]]
 
-HŪṂ༔
-On the northwest border of the land of Uḍḍiyāṇa ༔
+HŪṂ༔ On the northwest border of the land of Uḍḍiyāṇa ༔
 On the pistil of a lotus flower and stem ༔
 You attained supreme wondrous siddhi ༔
 Renowned as Padmākara ༔ ^3-2a
@@ -299,19 +383,23 @@ Accumulating Merit Through the Seven-Branch Offering ^4-5
 HOḤ ༔
 To the lotus feet of the buddhas and bodhisattvas of the ten directions, ༔
 And to Uṣṇīṣavijayā, Victorious Mother, ༔
-With devotion I prostrate with body, speech, and mind ༔ Multiplied as many times as atoms in the universe. ༔ ^4-6
+With devotion I prostrate with body, speech, and mind ༔
+Multiplied as many times as atoms in the universe. ༔ ^4-6
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^4-7]]
 
-Unsurpassable clouds of Samantabhadra offerings, ༔ Outer, inner, and secret, I offer. ༔
-All my negative actions, defilements, faults, and downfalls ༔ I openly admit and confess. ༔
+Unsurpassable clouds of Samantabhadra offerings, ༔
+Outer, inner, and secret, I offer. ༔
+All my negative actions, defilements, faults, and downfalls ༔
+I openly admit and confess. ༔
 In the practice of the two accumulations, I rejoice. ༔ ^4-7
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^4-8]]
 
 Turn the wheel of the Dharma, I pray, ༔
 And do not pass into the state beyond suffering. ༔
-All the merit necessary for attaining the essence of enlightenment, I dedicate. ༔
+All the merit necessary for attaining the essence of enlightenment,
+I dedicate. ༔
 May I swiftly attain buddhahood for the benefit of all beings. ༔ ^4-8
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^4-9]]
@@ -338,19 +426,22 @@ Like those of Samantabhadra, pervade the whole of space! ༔ ^4-11
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^4-13a]]
 
-NAMO RATNA TRAYĀYA | OṂ NAMO BHAGAVATE VAJRASĀRA PRAMARDANE | TATHĀGATĀYA ^4-13a
+NAMO RATNA TRAYĀYA |
+OṂ NAMO BHAGAVATE VAJRASĀRA PRAMARDANE | ^4-13a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^4-13b]]
 
-ARHATE SAMYAKSAṂBUDDHĀYA | TADYATHĀ | OṂ VAJRE VAJRE | MAHĀVAJRE | MAHĀTEJAVAJRE | ^4-13b
+TATHĀGATĀYA ARHATE SAMYAKSAṂBUDDHĀYA |
+TADYATHĀ | OṂ VAJRE VAJRE | MAHĀVAJRE | MAHĀTEJAVAJRE | ^4-13b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^4-13c]]
 
-MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE | MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA ^4-13c
+MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE |
+MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ^4-13c
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^4-13d]]
 
-KARMA ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ ^4-13d
+ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ ^4-13d
 
 ## 5. THE MAIN PRACTICE ^5-0
 
@@ -405,7 +496,8 @@ As they reconverge, the life and abundance of saṃsāra and nirvāṇa ༔ ^5-7
 
 Are gathered and dissolved into the mantra garland. ༔
 A stream of amṛta flows from the mantra syllables, filling my body. ༔
-Sickness, harmful spirits, and the defilements of negative actions are purified, ༔
+Sickness, harmful spirits,
+and the defilements of negative actions are purified, ༔
 And life, abundance, and wisdom are increased. ༔ ^5-8
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^5-9]]
@@ -433,8 +525,9 @@ Accept these offerings and grant the accomplishment of deathlessness. ༔ ^5-12
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^5-13]]
 
-OṂ SARVA TATHĀGATA UṢṆĪṢAVIJAYE ARGHAṂ PĀDYAM PUṢPE DHŪPE
-ĀLOKE GANDHE NAIVEDYE ŚABDA PRATĪCCHA SVĀHĀ ༔ ^5-13
+OṂ SARVA TATHĀGATA UṢṆĪṢAVIJAYE ARGHAṂ
+PĀDYAM PUṢPE DHŪPE ĀLOKE GANDHE NAIVEDYE ŚABDA
+PRATĪCCHA SVĀHĀ ༔ ^5-13
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^5-14]]
 
@@ -480,7 +573,8 @@ With which excellent divine substances are sprinkled. ༔ ^5-20a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^5-20b]]
 
-Upon it is a great stūpa, symbolizing the dharmakāya, ༔
+Upon it is a great stūpa,
+symbolizing the dharmakāya, ༔
 As unstained wisdom, the applications of mindfulness, and so on, ༔
 Blazing with the color of refined gold. ༔ ^5-20b
 
@@ -495,11 +589,11 @@ The light is then reabsorbed, blending the essence ༔ ^5-21a
 
 Of saṃsāra and nirvāṇa into indestructible amṛta, ༔
 Instantly I arise from that as great, precious Uṣṇīṣavijayā, ༔
-Her complexion as radiant as the rising sun, ༔ ^5-21b
+Her complexion as radiant as the rising sun, ༔
+With one face, two arms, and a peaceful, smiling expression. ༔ ^5-21b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^5-21c]]
 
-With one face, two arms, and a peaceful, smiling expression. ༔
 She is adorned with silks, precious jewels, and flowers. ༔
 With her right hand in the mudrā of supreme giving, ༔
 She summons life and abundance with a jeweled hook. ༔ ^5-21c
@@ -516,11 +610,11 @@ She abides in an expanse of light rays. ༔ ^5-21d
 In the four directions, sitting on moon-disc seats, ༔
 Are blue Vajra Uṣṇīṣa in the east, ༔
 White Buddha Uṣṇīṣa in the south, ༔
-Red Padma Uṣṇīṣa in the west, ༔
-And green Karma Uṣṇīṣa in the north. ^5-22a
+Red Padma Uṣṇīṣa in the west, ༔ ^5-22a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^5-22b]]
 
+And green Karma Uṣṇīṣa in the north.
 In their right hand, each has a hook with the symbol of their family, ༔
 And in their left hand an exquisite vase filled with amṛta. ༔ ^5-22b
 
@@ -591,7 +685,8 @@ Receiving empowerment, I visualize the sovereign families adorning my crown. ༔
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^5-29]]
 
-TRĀṂ HŪṂ OṂ HRĪḤ ĀḤ SARVATATHĀGATA ABHIṢEKATE SAMAYA ŚRĪ HŪṂ ༔ ^5-29
+TRĀṂ HŪṂ OṂ HRĪḤ ĀḤ
+SARVATATHĀGATA ABHIṢEKATE SAMAYA ŚRĪ HŪṂ ༔ ^5-29
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^5-30]]
 
@@ -615,16 +710,18 @@ Making Offerings ^5-33
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^5-34a]]
 
-NAMO RATNA TRAYĀYA | OṂ NAMO BHAGAVATE VAJRASĀRA PRAMARDANE | TATHĀGATĀYA ^5-34a
+NAMO RATNA TRAYĀYA |
+OṂ NAMO BHAGAVATE VAJRASĀRA PRAMARDANE | ^5-34a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^5-34b]]
 
-ARHATE SAMYAKSAṂBUDDHĀYA | TADYATHĀ | OṂ VAJRE VAJRE | MAHĀVAJRE | MAHĀTEJAVAJRE | ^5-34b
+TATHĀGATĀYA ARHATE SAMYAKSAṂBUDDHĀYA |
+TADYATHĀ | OṂ VAJRE VAJRE | MAHĀVAJRE | MAHĀTEJAVAJRE | ^5-34b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^5-34c]]
 
-MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE | MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA
-ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ ^5-34c
+MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE |
+MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ ^5-34c
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^5-35a]]
 
@@ -925,109 +1022,124 @@ And cause our wisdom to grow, I pray. ༔ ^5-64
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^6-1]]
 
-From my heart emanate clouds of light rays ༔ like the radiance of the sun at daybreak. ༔
-They strike the hearts of the deities in front, ༔ invoking their bodhisattva vows. ༔ ^6-1
+From my heart emanate clouds of light rays ༔
+like the radiance of the sun at daybreak. ༔
+They strike the hearts of the deities in front, ༔
+invoking their bodhisattva vows. ༔ ^6-1
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^6-2]]
 
-The dhāraṇī of patience is the unborn mind; ༔ the dhāraṇī of Dharma is knowing all that is to be known; ༔ The dhāraṇī of ultimate meaning is realizing nonduality; ༔ the dhāraṇī of words is the extraordinary magical display ༔ of the limitless melody of samādhi. ༔ ^6-2
+The dhāraṇī of patience is the unborn mind; ༔
+the dhāraṇī of Dharma is knowing all that is to be known; ༔
+The dhāraṇī of ultimate meaning is realizing nonduality; ༔
+the dhāraṇī of words is the extraordinary magical display ༔
+of the limitless melody of samādhi. ༔ ^6-2
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^6-3a]]
 
-With sounds of mantras, light rays emanate ༔ from the heart of the principal deity along with her retinue, ༔ pervading all the infinite buddha fields of the ten directions, ༔ making offerings to the noble ones and reminding them of their samaya, ༔ ^6-3a
+With sounds of mantras, light rays emanate ༔
+from the heart of the principal deity along with her retinue, ༔
+pervading all the infinite buddha fields of the ten directions, ༔
+making offerings to the noble ones and reminding them of their samaya, ༔ ^6-3a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^6-3b]]
 
-purifying the negative karma and obscurations of all beings, ༔ increasing lifespan, merit, abundance, wealth, and wisdom, ༔ and gathering the essence of saṃsāra and nirvāṇa. ༔ This dissolves into me, and I receive the two accomplishments ༔ ^6-3b
+purifying the negative karma and obscurations of all beings, ༔
+increasing lifespan, merit, abundance, wealth, and wisdom, ༔
+and gathering the essence of saṃsāra and nirvāṇa. ༔
+This dissolves into me, and I receive the two accomplishments ༔ ^6-3b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^6-3c]]
 
-as a stream of amṛta flows from the deities ༔ that fills the vase completely. ༔ ^6-3c
+as a stream of amṛta flows from the deities ༔
+that fills the vase completely. ༔ ^6-3c
 
 ## 7. Recitation of the Dharani ^7-0
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1a]]
 
-OṂ NAMO BHAGAVATE SARVA TRAILOKYA
-PRATI VIŚIṢṬĀYA BUDDHĀYA TE NAMAḤ | ^7-1a
+OṂ NAMO BHAGAVATE SARVA TRAILOKYA PRATI VIŚIṢṬĀYA ^7-1a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1b]]
 
-TADYATHĀ | OṂ BHRŪṂ BHRŪṂ BHRŪṂ | ^7-1b
+BUDDHĀYA TE NAMAḤ |
+TADYATHĀ | OṂ BHRŪṂ BHRŪṂ BHRŪṂ | ŚODHAYA ŚODHAYA | ^7-1b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1c]]
 
-ŚODHAYA ŚODHAYA | VIŚODHAYA VIŚODHAYA |
-ASAMA SAMANTA AVABHĀSA SPHARAṆA GATI
+VIŚODHAYA VIŚODHAYA | ASAMA SAMANTA AVABHĀSA SPHARAṆA GATI
 GAGANA SVABHĀVA VIŚUDDHE | ABHIṢIÑCANTU MĀṂ ^7-1c
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1d]]
 
 SARVA TATHĀGATĀḤ SUGATA VARA VACANA AMṚITA ABHIṢEKAIR
-MAHĀMUDRĀ MANTRA PADAIḤ | ĀHARA ĀHARA ^7-1d
+MAHĀMUDRĀ MANTRA PADAIḤ | ^7-1d
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1e]]
 
-MAMA ĀYUḤ SANDHĀRAṆI ŚODHAYA ŚODHAYA |
-VIŚODHAYA VIŚODHAYA | GAGANA SVABHĀVA VIŚUDDHE | ^7-1e
+ĀHARA ĀHARA MAMA ĀYUḤ SANDHĀRAṆI
+ŚODHAYA ŚODHAYA | VIŚODHAYA VIŚODHAYA | ^7-1e
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1f]]
 
-UṢṆĪṢAVIJAYĀ PARI ŚUDDHE | SAHASRA RAŚMI SAṂCODITE | ^7-1f
+GAGANA SVABHĀVA VIŚUDDHE | UṢṆĪṢAVIJAYĀ PARI ŚUDDHE | ^7-1f
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1g]]
 
-SARVA TATHĀGATA AVALOKINI | ṢAṬ PĀRAMITĀ PARI PŪRAṆI | ^7-1g
+SAHASRA RAŚMI SAṂCODITE | SARVA TATHĀGATA AVALOKINI | ^7-1g
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1h]]
 
-SARVA TATHĀGATA MĀTE DAŚA BHŪMI PRATIṢṬHITE | ^7-1h
+ṢAṬ PĀRAMITĀ PARI PŪRAṆI | SARVA TATHĀGATA MĀTE ^7-1h
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1i]]
 
-SARVA TATHĀGATA HṚIDAYA ADHIṢṬHĀNA ADHIṢṬHITE | ^7-1i
+DAŚA BHŪMI PRATIṢṬHITE | SARVA TATHĀGATA HṚIDAYA ^7-1i
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1j]]
 
-MUDRE MUDRE MAHĀMUDRE | VAJRAKĀYA SAṂHATANA PARI ŚUDDHE | ^7-1j
+ADHIṢṬHĀNA ADHIṢṬHITE | MUDRE MUDRE MAHĀMUDRE | ^7-1j
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1k]]
 
-SARVA KARMA AVARAṆA VIŚUDDHE |
-PRATI NIVARTAYA MAMA ĀYUR VIŚUDDHE | ^7-1k
+VAJRAKĀYA SAṂHATANA PARI ŚUDDHE |
+SARVA KARMA AVARAṆA VIŚUDDHE | ^7-1k
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1l]]
 
-SARVA TATHĀGATA SAMAYA ADHIṢṬHĀNA ADHIṢṬHITE | ^7-1l
+PRATI NIVARTAYA MAMA ĀYUR VIŚUDDHE | SARVA TATHĀGATA ^7-1l
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1m]]
 
-OṂ MUNI MUNI MAHĀMUNI | VIMUNI VIMUNI MAHĀVIMUNI | ^7-1m
+SAMAYA ADHIṢṬHĀNA ADHIṢṬHITE | OṂ MUNI MUNI MAHĀMUNI | ^7-1m
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1n]]
 
-MATI MATI MAHĀMATI MAMATI SUMATI |
-TATHATĀ BHŪTA KOṬI PARI ŚUDDHE | VISPHUṬA BUDDHI ŚUDDHE | ^7-1n
+VIMUNI VIMUNI MAHĀVIMUNI | MATI MATI MAHĀMATI
+MAMATI SUMATI | TATHATĀ ^7-1n
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1o]]
 
-HE HE | JAYA JAYA | VIJAYA VIJAYA | SMARA SMARA SPHARA SPHARA | ^7-1o
+BHŪTA KOṬI PARI ŚUDDHE |
+VISPHUṬA BUDDHI ŚUDDHE | HE HE | JAYA JAYA | ^7-1o
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1p]]
 
-SPHĀRAYA SPHĀRAYA | SARVA BUDDHA ADHIṢṬHĀNA ADHIṢṬHITE | ^7-1p
+VIJAYA VIJAYA | SMARA SMARA SPHARA SPHARA | ^7-1p
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1q]]
 
-ŚUDDHE ŚUDDHE | BUDDHE BUDDHE | VAJRE VAJRE ^7-1q
+SPHĀRAYA SPHĀRAYA | SARVA BUDDHA ADHIṢṬHĀNA ADHIṢṬHITE | ^7-1q
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1r]]
 
-MAHĀVAJRE SUVAJRE | VAJRA GARBHE | JAYA GARBHE | VIJAYA GARBHE | ^7-1r
+ŚUDDHE ŚUDDHE | BUDDHE BUDDHE |
+VAJRE VAJRE MAHĀVAJRE SUVAJRE | VAJRA GARBHE | JAYA GARBHE | ^7-1r
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1s]]
 
-VAJRA JVĀLĀ GARBHE | VAJRODBHAVE | VAJRA SAṂBHAVE | ^7-1s
+VIJAYA GARBHE | VAJRA JVĀLĀ GARBHE |
+VAJRODBHAVE | VAJRA SAṂBHAVE | ^7-1s
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1t]]
 
@@ -1035,20 +1147,22 @@ VAJRE | VAJRIṆI | VAJRAṂ BHAVATU MAMA ŚARĪRAṂ ^7-1t
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1u]]
 
-SARVA SATTVĀNĀÑ CA KĀYA PARI ŚUDDHIR BHAVATU | ^7-1u
+SARVA SATTVĀNĀÑ CA KĀYA PARI ŚUDDHIR BHAVATU | ME SADĀ ^7-1u
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1v]]
 
-ME SADĀ SARVA GATI PARI ŚUDDHIŚ CA | SARVA TATHĀGATĀŚ CA MĀM | ^7-1v
+SARVA GATI PARI ŚUDDHIŚ CA |
+SARVA TATHĀGATĀŚ CA MĀM | SAMĀŚVĀSAYANTU | ^7-1v
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1w]]
 
-SAMĀŚVĀSAYANTU | BUDHYA BUDHYA | SIDHYA SIDHYA |
-BODHAYA BODHAYA | VIBODHAYA VIBODHAYA | MOCAYA MOCAYA | ^7-1w
+BUDHYA BUDHYA | SIDHYA SIDHYA | BODHAYA BODHAYA |
+VIBODHAYA VIBODHAYA | ^7-1w
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1x]]
 
-VIMOCAYA VIMOCAYA | ŚODHAYA ŚODHAYA | VIŚODHAYA VIŚODHAYA | ^7-1x
+MOCAYA MOCAYA | VIMOCAYA VIMOCAYA |
+ŚODHAYA ŚODHAYA | VIŚODHAYA VIŚODHAYA | ^7-1x
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-1y]]
 
@@ -1098,11 +1212,13 @@ Cause the light of wisdom to expand! ༔ ^7-2e
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-3a]]
 
-OM SARVA TATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA ARGHAṂ PĀDYAṂ PUṢPE ^7-3a
+OM SARVA TATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA ARGHAṂ ^7-3a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-3b]]
 
-DHŪPE ĀLOKE GANDHE NAIVEDYA ŚABDA CHATRAṂGA PATĀṂGA PRATĪCCHA SVĀHĀ ༔ ^7-3b
+PĀDYAṂ PUṢPE DHŪPE ĀLOKE GANDHE NAIVEDYA
+ŚABDA CHATRAṂGA PATĀṂGA PRATĪCCHA SVĀHĀ ༔ ^7-3b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^7-4]]
 
@@ -1177,7 +1293,8 @@ From the syllable OṂ, a spacious container appears. ༔
 In the container, from the syllable ĀḤ ༔
 Arises the torma of the essence of amṛta. ༔
 The syllable HŪṂ transforms the torma, ༔
-So that they possess the excellent qualities of color, smell, taste, and power. ༔ ^8-3
+So that they possess the excellent qualities
+of color, smell, taste, and power. ༔ ^8-3
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^8-4]]
 
@@ -1190,34 +1307,50 @@ OṂ AKĀRO MUKHAṂ SARVA DHARMĀṆĀM ĀDYANUTPANNATVĀT | ^8-5a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^8-5b]]
 
-OṂ ĀḤ HŪṂ PHAṬ SVĀHĀ (Recite seven times.) ^8-5b
+OṂ ĀḤ HŪṂ PHAṬ SVĀHĀ
+(Recite seven times.) ^8-5b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^8-6a]]
 
 OṂ ༔
-Made from divine sacred substances, ༔ and emanated through the power of samādhi, ༔ I offer these gifts and offerings of excellent tormas, ༔ ^8-6a
+Made from divine sacred substances, ༔
+and emanated through the power of samādhi, ༔
+I offer these gifts and offerings of excellent tormas, ༔ ^8-6a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^8-6b]]
 
-possessing all extraordinary qualities that satisfy all desires, ༔ to the deities of the maṇḍala. ༔
+possessing all extraordinary qualities that satisfy all desires, ༔
+to the deities of the maṇḍala. ༔
 Grant siddhis of activity and wisdom. ༔ ^8-6b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^8-7a]]
 
-Accept these gifts and offerings of tormas, ༔ free us yogis and our retinues from sickness, ༔ and bestow long life, the power to magnetize, ༔ abundance, fame, good fortune, ༔ ^8-7a
+Accept these gifts and offerings of tormas, ༔
+free us yogis and our retinues from sickness, ༔
+and bestow long life, the power to magnetize, ༔ ^8-7a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^8-7b]]
 
-and the attainment of extensive wealth. ༔ Grant the siddhis of the activities, ༔ pacifying, increasing, and so on. ༔ ^8-7b
+abundance, fame, good fortune, ༔
+and the attainment of extensive wealth. ༔
+Grant the siddhis of the activities, ༔
+pacifying, increasing, and so on. ༔ ^8-7b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^8-8a]]
 
-Samaya holders, protect us! ༔ Assist us by granting siddhis. ༔
-Annihilate diseases, untimely death, ༔ harmful spirits and obstacle makers, ༔ and eliminate bad dreams and bad omens ༔ and negative deeds and actions. ༔ ^8-8a
+Samaya holders, protect us! ༔
+Assist us by granting siddhis. ༔
+Annihilate diseases, untimely death, ༔
+harmful spirits and obstacle makers, ༔ ^8-8a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^8-8b]]
 
-May the world be filled with happiness, peace, and good harvests, ༔ and may grain and livestock be plentiful. ༔ May the source of all that is auspicious ༔ and all our wishes be fulfilled. ༔ ^8-8b
+and eliminate bad dreams and bad omens ༔
+and negative deeds and actions. ༔
+May the world be filled with happiness, peace, and good harvests, ༔
+and may grain and livestock be plentiful. ༔
+May the source of all that is auspicious ༔
+and all our wishes be fulfilled. ༔ ^8-8b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^8-9]]
 
@@ -1239,19 +1372,23 @@ Like those of Samantabhadra, pervade the whole of space! ༔ ^8-11
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^8-12a]]
 
-NAMO RATNA TRAYĀYA | OṂ NAMO BHAGAVATE VAJRASĀRA PRAMARDANE | TATHĀGATĀYA ^8-12a
+NAMO RATNA TRAYĀYA |
+OṂ NAMO BHAGAVATE ^8-12a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^8-12b]]
 
-ARHATE SAMYAKSAṂBUDDHĀYA | TADYATHĀ | ^8-12b
+VAJRASĀRA PRAMARDANE |
+TATHĀGATĀYA ARHATE SAMYAKSAṂBUDDHĀYA | ^8-12b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^8-12c]]
 
-OṂ VAJRE VAJRE | MAHĀVAJRE | MAHĀTEJAVAJRE | ^8-12c
+TADYATHĀ | OṂ VAJRE VAJRE |
+MAHĀVAJRE | MAHĀTEJAVAJRE | ^8-12c
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^8-12d]]
 
-MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE | ^8-12d
+MAHĀVIDYĀVAJRE |
+MAHĀBODHICITTAVAJRE | ^8-12d
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^8-12e]]
 
@@ -1553,87 +1690,129 @@ A Supplication to Wei-Tuo by Dzongsar Jamyang Khyentse Rinpoche ^9-1
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-2a]]
 
-In the beginning, which is now, there is only emptiness. ^9-2a
+In the beginning, which is now,
+there is only emptiness. ^9-2a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-2b]]
 
-In the expanse of emptiness, there is no now. Yet, in the expanse of emptiness, everything appears. ^9-2b
+In the expanse of emptiness,
+there is no now.
+Yet, in the expanse of emptiness,
+everything appears. ^9-2b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-3]]
 
-Amidst this display of everything, you appear as the protector of Sakyamuni's teaching. But in truth you are the Tathagatha Anantotsaha. ^9-3
+Amidst this display of everything,
+you appear as the protector of Sakyamuni's teaching.
+But in truth
+you are the Tathagatha Anantotsaha. ^9-3
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-4]]
 
-We who are obsessed with labelling, have labelled you as Wei-tuo. We who lack imagination, have imagined you as a warrior. ^9-4
+We who are obsessed with labelling,
+have labelled you as Wei-tuo.
+We who lack imagination,
+have imagined you as a warrior. ^9-4
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-5a]]
 
-Today at this very moment in volatile and tumultuous times, I recall you. ^9-5a
+Today at this very moment in volatile and tumultuous times,
+I recall you. ^9-5a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-5b]]
 
-With devotion to Sakyamuni, with adoration to you who protects Muni’s teaching, I beseech you to be present now. ^9-5b
+With devotion to Sakyamuni,
+with adoration to you who protects Muni’s teaching,
+I beseech you to be present now. ^9-5b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-6a]]
 
-Remembering the oath you took with Avalokitesvara, I invoke you: Be not idle. Appear swiftly and reside in this infinite mansion I have imagined. ^9-6a
+Remembering the oath you took with Avalokitesvara,
+I invoke you: Be not idle.
+Appear swiftly and reside
+in this infinite mansion I have imagined. ^9-6a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-6b]]
 
-Sit on this jeweled throne. With prostrations I offer my obeisance. With deep gratitude I offer my veneration. ^9-6b
+Sit on this jeweled throne.
+With prostrations I offer my obeisance.
+With deep gratitude
+I offer my veneration. ^9-6b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-6c]]
 
-With imaginable and unimaginable infinite offerings, I shall please you. ^9-6c
+With imaginable and unimaginable infinite offerings,
+I shall please you. ^9-6c
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-7a]]
 
-Fresh water from the Himalayas to Peru, flowers from England to the Amazon, ^9-7a
+Fresh water from the Himalayas to Peru,
+flowers from England to the Amazon, ^9-7a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-7b]]
 
-perfumes from Paris to Marrakesh, lamps from Moscow to Kyoto, ^9-7b
+perfumes from Paris to Marrakesh,
+lamps from Moscow to Kyoto, ^9-7b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-7c]]
 
-a vast variety of jewels from Varanasi to Madagascar, delicacies from Istanbul to Canton, silks from Baghdad to Xi'an: All these myriad offerings I shall heap like a mountain in front of you. ^9-7c
+a vast variety of jewels from Varanasi to Madagascar,
+delicacies from Istanbul to Canton,
+silks from Baghdad to Xi'an: ^9-7c
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-7d]]
 
-With drinks like Pu'erh and Moutai I shall celebrate your victory over the maras. ^9-7d
+All these myriad offerings
+I shall heap like a mountain in front of you.
+With drinks like Pu'erh and Moutai
+I shall celebrate your victory over the maras. ^9-7d
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-8a]]
 
-This volatile time, when the Tathagatha's teachings are being destroyed, manipulated and plagiarized, when the splendour of the Three Jewels is veiled and obscured, ^9-8a
+This volatile time,
+when the Tathagatha's teachings are being destroyed,
+manipulated and plagiarized,
+when the splendour of the Three Jewels is veiled and obscured, ^9-8a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-8b]]
 
-and when people put power over integrity, hypocrisy over genuineness, and selfishness over compassion, I beseech you to arise with compassion. ^9-8b
+and when people put power over integrity,
+hypocrisy over genuineness,
+and selfishness over compassion,
+I beseech you to arise with compassion. ^9-8b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-9a]]
 
-Protect the dharma and us followers with your infinite manifestations. Especially protect this land of Manjushri and Avalokitesvara. ^9-9a
+Protect the dharma and us followers
+with your infinite manifestations.
+Especially protect this land
+of Manjushri and Avalokitesvara. ^9-9a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-9b]]
 
-Protect this land of Mahachina. Uphold the lineage of Kumārajīva, Bodhidharma and Xuanzang. ^9-9b
+Protect this land of Mahachina.
+Uphold the lineage of Kumārajīva, Bodhidharma and Xuanzang. ^9-9b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-9c]]
 
-Fulfil the aspirations of this land's countless masters such as Huineng. ^9-9c
+Fulfil the aspirations
+of this land's countless masters such as Huineng. ^9-9c
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-10]]
 
-May dharma students understand the two truths. May Chan practitioners actualize nonduality. ^9-10
+May dharma students understand the two truths.
+May Chan practitioners actualize nonduality. ^9-10
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-11a]]
 
-Make the sangha flourish in study and practice. Help the dharma patrons attain prosperity and success. ^9-11a
+Make the sangha flourish in study and practice.
+Help the dharma patrons attain prosperity and success. ^9-11a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^9-11b]]
 
-Make human beings believe in decency. Shower the blessings of longevity and good health on us. Inspire us to follow the path of bodhicitta. ^9-11b
+Make human beings believe in decency.
+Shower the blessings of longevity and good health on us.
+Inspire us to follow the path of bodhicitta. ^9-11b
 
 ## 10. Confession, Wheel of Protection and Dedication ^10-0
 
@@ -1643,24 +1822,30 @@ Confession ^10-1
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-2]]
 
-Whatever was inadequate or incomplete, whatever through my confused and deluded mind
-I have done or caused others to do—for all of these may the protectors grant forgiveness. ^10-2
+Whatever was inadequate or incomplete,
+whatever through my confused and deluded mind
+I have done or caused others to do—
+for all of these may the protectors grant forgiveness. ^10-2
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-3a]]
 
-OṂ VAJRASATTVA SAMAYAM ANUPĀLAYA | VAJRASATTVA- TVENOPA TIṢHṬHA | DṚIḌHO ME BHAVA | ^10-3a
+OṂ VAJRASATTVA SAMAYAM ANUPĀLAYA |
+VAJRASATTVA- TVENOPA TIṢHṬHA | DṚIḌHO ME BHAVA | ^10-3a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-3b]]
 
-SUTOṢHYO ME BHAVA | SUPOṢHYO ME BHAVA | ANURAKTO ME BHAVA | SARVA-SIDDHI ME PRAYACCHA | ^10-3b
+SUTOṢHYO ME BHAVA | SUPOṢHYO ME BHAVA |
+ANURAKTO ME BHAVA | SARVA-SIDDHI ME PRAYACCHA | ^10-3b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-3c]]
 
-SARVAKARMASU CHA ME | CHITTAṂ SHREYAḤ KURU HŪṂ HA HA HA HA HOḤ | BHAGAVAN ^10-3c
+SARVAKARMASU CHA ME | CHITTAṂ SHREYAḤ
+KURU HŪṂ HA HA HA HA HOḤ | BHAGAVAN ^10-3c
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-3d]]
 
-SARVA-TATHĀGATA-VAJRA | MĀ ME MUÑCHA | VAJRĪ BHAVA MAHĀSAMAYASATTVA ĀḤ ^10-3d
+SARVA-TATHĀGATA-VAJRA | MĀ ME MUÑCHA |
+VAJRĪ BHAVA MAHĀSAMAYASATTVA ĀḤ ^10-3d
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-4]]
 
@@ -1757,21 +1942,24 @@ May glory and auspiciousness always remain day and night! ^10-19
 
 Whatever sentient beings exist, moving or still,
 May auspiciousness arise right here and now!
-We prostrate to the Buddha, the supreme and sublime teacher, worthy of offerings by gods and humans.
+We prostrate to the Buddha, the supreme and sublime teacher,
+worthy of offerings by gods and humans.
 May auspiciousness arise right here and now! ^10-20
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-21]]
 
 Whatever beings exist, moving or still,
 May they all instantaneously be happy!
-I prostrate to the Dharma, peaceful and free from emotion, worthy of offerings by gods and humans.
+I prostrate to the Dharma, peaceful and free from emotion,
+worthy of offerings by gods and humans.
 May auspiciousness arise right here and now! ^10-21
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-22]]
 
 Whatever beings exist, moving or still,
 May they all instantaneously be happy!
-I prostrate to the Saṅgha, the sublime assembly, worthy of offerings by gods and humans.
+I prostrate to the Saṅgha, the sublime assembly,
+worthy of offerings by gods and humans.
 May auspiciousness arise right here and now! ^10-22
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-23]]
@@ -1787,11 +1975,11 @@ Guardian of Life, Amitābha, the unobstructed supreme speech, ^10-24a
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-24b]]
 
 Boundless Life, Akṣobhya, the undeluded supreme mind,
-The long life deities of the ratna and karma maṇḍalas who are the essence ^10-24b
+The long life deities of the ratna and karma maṇḍalas who are the essence
+Of the spontaneously accomplished qualities and unobstructed buddha activities. ^10-24b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-24c]]
 
-Of the spontaneously accomplished qualities and unobstructed buddha activities.
 Grant your blessings to make the guru’s life firm.
 OṂ AMĀRANI JĪVANṬIYE SVĀHĀ ^10-24c
 
@@ -1803,8 +1991,8 @@ Is the root guru in the form of Uḍḍiyāṇa Amitāyus. ^10-25a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-25b]]
 
-From his body light radiates out which gathers back the life essence of saṃsāra and
-nirvāṇa,
+From his body light radiates out
+which gathers back the life essence of saṃsāra and nirvāṇa,
 All the buddhas and bodhisattvas confer on him the empowerment of immortality, ^10-25b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-25c]]
@@ -1821,27 +2009,28 @@ Who swiftly dispel all the obstacles, enemies and hindrances to the guru’s lif
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-26b]]
 
 By the merit of liberating the enemies of the guru,
-I also attain victory over the legions of demonic obstacles and ^10-26b
+I also attain victory over the legions of demonic obstacles and
+Raise the victory banner of the dharma through teaching and practice. ^10-26b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-26c]]
 
-Raise the victory banner of the dharma through teaching and practice.
 OṂ VAJRA KĪLI KĪLAYA SARVA VIGHNĀN VAṂ HŪṂ PHAṬ ^10-26c
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-27a]]
 
-Ārya Tārā appears in the sky in front; the unchanging bright purple light of dawn
-Radiates out from the utpala flower she holds. ^10-27a
+Ārya Tārā appears in the sky in front;
+the unchanging bright purple light of dawn
+Radiates out from the utpala flower she holds.
+As it falls upon master and students simultaneously, ^10-27a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-27b]]
 
-As it falls upon master and students simultaneously,
 All our wishes are swiftly accomplished and
-We attain the immortal vajra life force. ^10-27b
+We attain the immortal vajra life force.
+May we perpetually uphold and propagate the buddhadharma, ^10-27b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-27c]]
 
-May we perpetually uphold and propagate the buddhadharma,
 Spreading benefit and happiness to all sentient beings.
 OṂ TĀRE TUTTĀRE TURE SARVA ARTHA SIDDHI SIDDHI KURU SVĀHĀ ^10-27c
 
@@ -1852,20 +2041,26 @@ Long Life Supplication for Dzongsar Khyentse Rinpoche ^10-28
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-29a]]
 
 OṂ SVASTI
-Skull-Garland Lotus Heruka, conqueror of māras, whose deathless natural wisdom mind has transformed ^10-29a
+Skull-Garland Lotus Heruka, conqueror of māras,
+whose deathless natural wisdom mind has transformed ^10-29a
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-29b]]
 
-The root of existence into great vajra bliss, subjugator of apparent phenomena, please shower the blessings of immortality. ^10-29b
+The root of existence into great vajra bliss,
+subjugator of apparent phenomena, please shower the blessings of immortality. ^10-29b
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-30]]
 
-Fearless lord of speech, you are the vajra-holder of the profound secret treasures of wisdom and compassion;
-Victorious one of all-pervading activity, may your three secrets remain indestructible and everlasting. ^10-30
+Fearless lord of speech,
+you are the vajra-holder
+of the profound secret treasures of wisdom and compassion;
+Victorious one of all-pervading activity,
+may your three secrets remain indestructible and everlasting. ^10-30
 
 ![[1-SOURCES/Text/zh-immaculate-jewel-subtitle.md#^10-31]]
 
-As vowed by Vimalamitra and King Trisong Detsen to constantly manifest out of compassion,
+As vowed by Vimalamitra and King Trisong Detsen
+to constantly manifest out of compassion,
 You came as a warrior to protect the doctrine and all beings in this dark age;
 May you remain forever as the unchanging vajra essence. ^10-31
 
@@ -1873,5 +2068,6 @@ May you remain forever as the unchanging vajra essence. ^10-31
 
 May the virtuous seed of this supplication,
 Warmed and moistened by the undeceiving two truths,
-Ripen into a splendid fruit that beautifies the three worlds with utmost auspiciousness. ^10-32
+Ripen into a splendid fruit
+that beautifies the three worlds with utmost auspiciousness. ^10-32
 
