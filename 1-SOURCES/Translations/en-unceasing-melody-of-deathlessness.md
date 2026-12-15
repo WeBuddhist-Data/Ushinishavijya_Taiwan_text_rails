@@ -49,18 +49,22 @@ I pray—grant me the great bliss of deathlessness! ^1-2
 
 To Śrī Siṃha, who obtained the deathless awareness display empowerment,
 Vimalamitra, who attained the deathless body of great transference,
-And the Lotus-Born, chief of the deathless siddhas, I pray—grant me the great bliss of deathlessness! ^1-3
+And the Lotus-Born, chief of the deathless siddhas,
+I pray—grant me the great bliss of deathlessness! ^1-3
 
 ![[1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md#^1-4]]
 
 To the sovereign lords who hold the treasury of the deathless teachings,
 Vairocana, Namkhe Nyingpo, and Nubchen Sangye Yeshe, who actualized deathlessness,
-The deathless ḍākinī Tsogyal, and Gyalwa Chokyang, I pray—grant me the great bliss of deathlessness! ^1-4
+The deathless ḍākinī Tsogyal, and Gyalwa Chokyang,
+I pray—grant me the great bliss of deathlessness! ^1-4
 
 ![[1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md#^1-5]]
 
-To Do Ngak Lingpa, source of the deathless teachings, treasury of the deathless vidyādharas’ oceanic wisdom,
-And cared for by deathless deities and ḍākinīs, I pray—grant me the great bliss of deathlessness! ^1-5
+To Do Ngak Lingpa, source of the deathless teachings,
+treasury of the deathless vidyādharas’ oceanic wisdom,
+And cared for by deathless deities and ḍākinīs,
+I pray—grant me the great bliss of deathlessness! ^1-5
 
 ![[1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md#^1-6]]
 
