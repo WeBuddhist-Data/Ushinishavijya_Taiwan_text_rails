@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Translations/bo-immaculate-jewel-subtitle.md",
+                "file": "1-SOURCES/Translations/en-immaculate-jewel-subtitle.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "bo-immaculate-jewel-subtitle"
+              "title": "en-immaculate-jewel-subtitle"
             }
           }
         ]
@@ -200,8 +200,8 @@
   },
   "active": "a99fc0a341b15e43",
   "lastOpenFiles": [
-    "1-SOURCES/Translations/en-immaculate-jewel-subtitle.md",
     "1-SOURCES/Translations/bo-immaculate-jewel-subtitle.md",
+    "1-SOURCES/Translations/en-immaculate-jewel-subtitle.md",
     "1-SOURCES/Translations/en-immaculate-jewel.md",
     "1-SOURCES/Text/zh-immaculate-jewel.md",
     "1-SOURCES/Translations/bo-unceasing-melody-of-deathlessness.md",
