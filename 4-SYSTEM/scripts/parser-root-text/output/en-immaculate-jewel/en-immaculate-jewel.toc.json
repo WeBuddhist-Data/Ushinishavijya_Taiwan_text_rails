@@ -6,7 +6,7 @@
       },
       "span": {
         "start": 0,
-        "end": 41904
+        "end": 41680
       },
       "subsections": [
         {
@@ -15,7 +15,7 @@
           },
           "span": {
             "start": 0,
-            "end": 4141
+            "end": 4101
           }
         },
         {
@@ -23,8 +23,8 @@
             "en": "2. The Sūtra of the Recollection of the Noble Three Jewels"
           },
           "span": {
-            "start": 4141,
-            "end": 6174
+            "start": 4101,
+            "end": 6081
           }
         },
         {
@@ -32,8 +32,8 @@
             "en": "3. Prayers"
           },
           "span": {
-            "start": 6174,
-            "end": 6513
+            "start": 6081,
+            "end": 6421
           }
         },
         {
@@ -41,8 +41,8 @@
             "en": "4. THE PRELIMINARY PRACTICE"
           },
           "span": {
-            "start": 6513,
-            "end": 8395
+            "start": 6421,
+            "end": 8295
           }
         },
         {
@@ -50,8 +50,8 @@
             "en": "5. THE MAIN PRACTICE"
           },
           "span": {
-            "start": 8395,
-            "end": 20859
+            "start": 8295,
+            "end": 20753
           }
         },
         {
@@ -59,8 +59,8 @@
             "en": "6. Meditative Absorption"
           },
           "span": {
-            "start": 20859,
-            "end": 21860
+            "start": 20753,
+            "end": 21739
           }
         },
         {
@@ -68,8 +68,8 @@
             "en": "7. Recitation of the Dharani"
           },
           "span": {
-            "start": 21860,
-            "end": 25697
+            "start": 21739,
+            "end": 25571
           }
         },
         {
@@ -77,8 +77,8 @@
             "en": "8. THE CONCLUSION"
           },
           "span": {
-            "start": 25697,
-            "end": 34012
+            "start": 25571,
+            "end": 33860
           }
         },
         {
@@ -86,8 +86,8 @@
             "en": "9. A Supplication to Wei-Tuo"
           },
           "span": {
-            "start": 34012,
-            "end": 36369
+            "start": 33860,
+            "end": 36164
           }
         },
         {
@@ -95,8 +95,8 @@
             "en": "10. Confession, Wheel of Protection and Dedication"
           },
           "span": {
-            "start": 36369,
-            "end": 41904
+            "start": 36164,
+            "end": 41680
           }
         }
       ]
