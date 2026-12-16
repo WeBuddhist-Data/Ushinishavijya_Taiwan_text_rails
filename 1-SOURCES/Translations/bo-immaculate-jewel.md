@@ -22,7 +22,7 @@ category_id: LCorCb2K98p3TICt3UCDm
 status: 0-raw
 text_id: FpGtH0Grw4mwRCmQQgrk8
 edition_id: ccD51gEv5yPU3mATqzh0H
-toc_id: 23iXxMmtBIPO2j6kf8gh6
+toc_id: KTzaHhw2T6aEA3j9B12aZ
 raw_sources:
   - {file: 0-INBOX/raw-data/drive-2026-12-05/藏文字幕.docx, sha1: 202449d8753f5a5ac2ba48f6d471b602a246316f}
 editorial_notes:
