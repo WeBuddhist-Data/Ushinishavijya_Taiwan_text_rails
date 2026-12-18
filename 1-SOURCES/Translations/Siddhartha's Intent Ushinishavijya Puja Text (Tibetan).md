@@ -19,9 +19,9 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 
 # Siddhartha's Intent Ushinishavijya Puja Text (Tibetan) ^0
 
-## 受戒 · Taking the Precepts ^1-0
+## གསོ་སྦྱོང་སྡོམ་ཆོག ^1-0
 
-### 皈依發心 · Taking Refuge and Generating Bodhicitta ^1-1-0
+### སྐྱབས་འགྲོ་སེམས་བསྐྱེད ^1-1-0
 
 གསོ་སྦྱོང་སྡོམ་ཆོག་ནི། ^1-1-1
 
@@ -30,7 +30,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 བདག་གི་སྦྱིན་སོགས་བགྱིས་པའི་བསོད་ནམས་ཀྱིས། །
 འགྲོ་ལ་ཕན་ཕྱིར་སངས་རྒྱས་འགྲུབ་པར་ཤོག ། ^1-1-2
 
-### 七支祈請文 · Seven-Branch Prayer ^1-2-0
+### བཟང་པོ་སྤྱོད་པའི་སྨོན་ལམ ^1-2-0
 
 ཇི་སྙེད་སུ་དག་ཕྱོགས་བཅུའི་འཇིག་རྟེན་ན། །
 དུས་གསུམ་གཤེགས་པ་མི་ཡི་སེང་གེ་ཀུན། །
@@ -92,7 +92,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 དགེ་བ་ཅུང་ཟད་བདག་གིས་ཅི་བསགས་པ། །
 ཐམས་ཅད་བདག་གིས་བྱང་ཆུབ་ཕྱིར་བསྔོའོ། ། ^1-2-12
 
-### 受戒 · Taking the Precepts ^1-3-0
+### གསོ་སྦྱོང་བླང་བ ^1-3-0
 
 སངས་རྒྱས་དང་བྱང་ཆུབ་སེམས་དཔའ་ཐམས་ཅད་ལ་ཕྱག་འཚལ་ལོ། ། ^1-3-1
 
@@ -153,7 +153,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 རློམ་སེམས་མེད་པའི་ཚུལ་ཁྲིམས་ཀྱིས། །
 ཚུལ་ཁྲིམས་ཕ་རོལ་ཕྱིན་རྫོགས་ཤོག ། ^1-3-12
 
-## 隨念三寶經 · The Sūtra of the Recollection of the Noble Three Jewels ^2-0
+## འཕགས་པ་དཀོན་མཆོག་གསུམ་རྗེས་སུ་དྲན་པའི་མདོ ^2-0
 
 ༄༅། །འཕགས་པ་དཀོན་མཆོག་གསུམ་རྗེས་སུ་དྲན་པའི་མདོ་ནི། ^2-1
 
@@ -259,7 +259,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 ཀུན་ཏུ་ཡང་སྦྱིན་པའི་གནས་སུ་གྱུར་པ་ཆེན་པོའོ།།
 འཕགས་པ་དཀོན་མཆོག་གསུམ་རྗེས་སུ་དྲན་པའི་མདོ་རྫོགས་སོ།། ^2-17
 
-## 祈請文 · Prayers ^3-0
+## གསོལ་འདེབས ^3-0
 
 ༄༅། །ཚིག་བདུན་གསོལ་འདེབས། ^3-1
 
@@ -273,7 +273,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 བྱིན་གྱིས་བརླབ་ཕྱིར་གཤེགས་སུ་གསོལ༔
 གུ་རུ་པདྨ་སིདྡྷི་ཧཱུྃ༔ ^3-3
 
-## 無死恆常妙音 · The Melody of Unceasing Deathlessness ^4-0
+## འཆི་མེད་རྟག་པའི་དབྱངས་སྙན ^4-0
 
 ༄༅།   །འཆི་མེད་འཕགས་མའི་སྙིང་ཐིག་གི་ཆ་ལག་རྣམ་རྒྱལ་རིགས་ལྔའི་སྟོང་མཆོད་ཀྱི་བརྒྱུད་འདེབས་འཆི་མེད་རྟག་པའི་དབྱངས་སྙན་བཞུགས་སོ། ^4-1
 
@@ -322,7 +322,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 འཆི་མེད་རྟག་པ་དམ་པའི་ཕྲིན་ལས་ཀྱི། །
 འཆི་མེད་སྣང་བས་ས་གསུམ་མཛེས་གྱུར་ཅིག ། ^4-10
 
-## 前行 · The Preliminary Practice ^5-0
+## སྔོན་འགྲོ ^5-0
 
 སྐྱབས་འགྲོ་ནི། ^5-1
 
@@ -384,9 +384,9 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 
 ཨཱཝརཎ་བིཤོདྷན་བཛྲེ་སྭཱཧཱ། ^5-16
 
-## 正行 · The Main Practice ^6-0
+## དངོས་གཞི ^6-0
 
-### 自觀本尊、持誦事業咒、供養讚頌 · Self-Visualization, Activity Mantra, Offering and Praise ^6-1-0
+### བདག་བསྐྱེད་དང་མཆོད་བསྟོད་ཕྲིན་ལས་གསོལ་བ ^6-1-0
 
 བདག་བསྐྱེད་ནི། ^6-1-1
 
@@ -452,7 +452,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 ཚེ་དཔལ་འབྱོར་པ་འཕེལ་བ་དང་༔
 ཡེ་ཤེས་རྒྱས་པར་མཛད་དུ་གསོལ༔ ^6-1-14
 
-### 主要觀想 · The Main Visualization ^6-2-0
+### མདུན་རྟེན ^6-2-0
 
 མདུན་རྟེན་ནི། ^6-2-1
 
@@ -532,7 +532,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 དེ་ལས་འཕྲོས་པའི་འོད་ཟེར་གྱིས༔ ཡེ་ཤེས་པ་ཀུན་སྤྱན་དྲངས་གྱུར༔
 ཅེས་དམ་ཚིག་པ་བསྐྱེད། ^6-2-18
 
-### 迎請 · Invocation ^6-3-0
+### ཡེ་ཤེས་ཀྱི་འཁོར་ལོ་སྤྱན་འདྲེན་པ ^6-3-0
 
 ཡེ་ཤེས་ཀྱི་འཁོར་ལོ་སྤྱན་འདྲེན་པ་ནི། ^6-3-1
 
@@ -553,7 +553,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 ཏྲཱྃ་ཧཱུྃ་ཨོཾ་ཧྲཱིཿཨཱཿ༔
 ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨབྷི་ཥེ་ཀ་ཏེ་ས་མ་ཡ་ཤྲཱི་ཧཱུྃ༔ ^6-3-5
 
-### 頂禮 · Offer Prostrations ^6-4-0
+### ཕྱག་འཚལ་བ ^6-4-0
 
 ཕྱག་འཚལ་བ་ནི། ^6-4-1
 
@@ -565,7 +565,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 
 ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་པྲ་ཎ་མི་བནྡ་ནཾ་ཀ་རོ་མི༔ ^6-4-3
 
-### 供養：供養雲海陀羅尼、十供 · Make Offerings: Dharani of the Clouds of Offerings, Ten Offerings ^6-5-0
+### མཆོད་པ་འབུལ་བ ^6-5-0
 
 མཆོད་པ་འབུལ་བ་ནི། ^6-5-1
 
@@ -731,7 +731,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 
 ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་པ་ཏཾ་ག་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^6-5-44
 
-### 讚頌 · Offering Praise ^6-6-0
+### བསྟོད་པ ^6-6-0
 
 བསྟོད་པ་ནི། ^6-6-1
 
@@ -771,7 +771,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 ཕྱོགས་དུས་རྒྱལ་བ་སྲས་དང་བཅས༔
 དཀྱིལ་འཁོར་ལྷ་ཚོགས་ཀུན་ལ་བསྟོད༔ ^6-6-8
 
-### 祈請本尊執行事業 · Requesting the Deities to Act ^6-7-0
+### ཕྲིན་ལས་གསོལ་བ ^6-7-0
 
 དྲུག་པ་ཕྲིན་ལས་གསོལ་བ་ནི། ^6-7-1
 
@@ -780,7 +780,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 ཚེ་དཔལ་འབྱོར་པ་འཕེལ་བ་དང་༔
 ཡེ་ཤེས་རྒྱས་པར་མཛད་དུ་གསོལ༔ ^6-7-2
 
-## 專注修持 · Meditative Absorption ^7-0
+## ཏིང་ངེ་འཛིན ^7-0
 
 རང་གི་ཐུགས་ནས་འོད་ཟེར་སྤྲིན༔
 ཉི་མ་འཆར་ཁའི་མདངས་ལྟར་འཕྲོས༔
@@ -806,7 +806,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 ལྷ་ལས་བདུད་རྩིའི་རྒྱུན་བབས་པས༔
 བུམ་པ་ཡོངས་སུ་གང་བར་གྱུར༔ ^7-5
 
-## 持誦陀羅尼 · Recitation of the Dharani ^8-0
+## གཟུངས་བཟླས ^8-0
 
 ཨོཾ་ནམོ་བྷགཝཏེ་སརྦ་ཏྲཻལོཀྱ་པྲཏི་བིཤིཥྚཡ། ^8-1
 
@@ -943,9 +943,9 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 ཚེ་དཔལ་འབྱོར་པ་འཕེལ་བ་དང་༔
 ཡེ་ཤེས་རྒྱས་པར་མཛད་དུ་གསོལ༔ ^8-42
 
-## 結行 · The Conclusion ^9-0
+## རྗེས་ཆོག ^9-0
 
-### 結行：加持陀羅尼食子 · Conclusion: Blessing the Dharani Torma ^9-1-0
+### གཟུངས་གཏོར་བྱིན་རླབས ^9-1-0
 
 གཟུངས་གཏོར་བྱིན་རླབས་ནི། ^9-1-1
 
@@ -990,7 +990,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 འབྲུ་རྣམས་འཕེལ་ཞིང་ཕྱུགས་འཕེལ་བ༔
 དགེ་ལེགས་ཐམས་ཅད་འབྱུང་བའི་གནས༔ ཡིད་ལ་འདོད་པ་ཀུན་འགྲུབ་མཛོད༔ ^9-1-12
 
-### 加持供物、供養雲海陀羅尼、十供 · Bless the Offering Substances, Dharani of the Clouds of Offerings, Ten Offerings ^9-2-0
+### སླར་ཡང་བྱིན་རླབས་མཆོད་བསྟོད་སོགས ^9-2-0
 
 སླར་ཡང་བྱིན་རླབས་མཆོད་བསྟོད་སོགས་ནི། ^9-2-1
 
@@ -1170,7 +1170,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 
 ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་པ་ཏཾ་ག་པྲ་ཏཱིཙྪ་སྭཱ་ཧཱ༔ ^9-2-48
 
-### 讚頌、祈請本尊執行事業 · Offering Praise, Requesting the Deities to Act ^9-3-0
+### བསྟོད་པ་དང་ཕྲིན་ལས་གསོལ་བ ^9-3-0
 
 ཨོཾ༔
 རིན་ཆེན་ལས་སྐྱེས་རིན་ཆེན་བདག༔
@@ -1213,9 +1213,9 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 ཚེ་དཔལ་འབྱོར་པ་འཕེལ་བ་དང་༔
 ཡེ་ཤེས་རྒྱས་པར་མཛད་དུ་གསོལ༔ ^9-3-8
 
-## 懺悔、保護輪及迴向功德 · Confession, Wheel of Protection and Dedication ^11-0
+## བཤགས་པ་དང་སྲུང་འཁོར་དགེ་བ་བསྔོ་བ ^11-0
 
-### 懺悔、百字明、祈請安住、保護輪、迴向、發願 · Confession, Hundred-Syllable Mantra, Requesting to Remain, Wheel of Protection, Dedication, Aspiration ^11-1-0
+### བཤགས་པ། བརྟན་བཞུགས། སྲུང་འཁོར། དགེ་བ་བསྔོ་བ། སྨོན་ལམ། ^11-1-0
 
 བཤགས་པ་ནི། ^11-1-1
 
@@ -1270,7 +1270,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 ཚེ་དང་ཡེ་ཤེས་དངོས་གྲུབ་ཀྱིས༔
 རང་གཞན་དོན་གཉིས་ལྷུན་གྲུབ་ཤོག༔ ^11-1-16
 
-### 緣起咒 · Dependent-Arising Mantra ^11-2-0
+### རྟེན་འབྲེལ་སྙིང་པོ ^11-2-0
 
 རྟེན་འབྲེལ་སྙིང་པོ། ^11-2-1
 
@@ -1278,7 +1278,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 
 ཏེ་ཥཱཉྩ་ཡོ་ནི་རོ་དྷ་ཨེ་ཝཾ་བཱ་དཱི་མ་ཧཱ་ཤྲ་མ་ཎ་ཡེ་སྭཱ་ཧཱ། ^11-2-3
 
-### 吉祥頌 · Prayers of Auspiciousness ^11-3-0
+### བཀྲ་ཤིས ^11-3-0
 
 བཀྲ་ཤིས་ནི། ^11-3-1
 
@@ -1312,7 +1312,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 ཚོགས་ཀྱི་དམ་པ་ལྷ་མིའི་མཆོད་འོས་པ།	།
 དགེ་འདུན་ཕྱག་འཚལ་དེང་འདིར་བདེ་ལེགས་ཤོག ། ^11-3-7
 
-### 長壽祈請文：成就無死金剛之活力 · Long-Life Supplication (A) ^11-4-0
+### འཆི་མེད་རྡོ་རྗེར་གྲུབ་པའི་ལང་ཚོ ^11-4-0
 
 ༄༅། །ཡུལ་དམ་པ་རྣམས་ལ་བརྟན་བཞུགས་བདེན་ཚིགས་སུ་བསྩལ་བ་འཆི་མེད་རྡོ་རྗེར་གྲུབ་པའི་ལང་ཚོ་ཞེས་བྱ་བ་བཞུགས་སོ། ། ^11-4-1
 
@@ -1358,7 +1358,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 འགྲོ་བ་རྣམས་ལ་ཕན་བདེ་སྤེལ་བར་ཤོག །
 ཨོཾ་ཏཱ་རེ་ཏུཏྟཱ་རེ་ཏུ་རེ་སརྦ་ཨརྠ་སིདྡྷི་སིདྡྷིཀུ་རུ་སྭཱ་ཧཱ། ^11-4-13
 
-### 宗薩欽哲仁波切長壽祈請文 · Long-Life Supplication for Dzongsar Khyentse Rinpoche (B) ^11-5-0
+### འཇམ་དབྱངས་མཁྱེན་བརྩེ་རིན་པོ་ཆེ་ཐུབ་བསྟན་ཆོས་ཀྱི་རྒྱ་མཚོ་མཆོག་གི་ཞབས་བརྟན་སྨོན་ཚིག ^11-5-0
 
 ༄༅། །འཇམ་དབྱངས་མཁྱེན་བརྩེ་རིན་པོ་ཆེ་ཐུབ་བསྟན་ཆོས་ཀྱི་རྒྱ་མཚོ་མཆོག་གི་ཞབས་བརྟན་སྨོན་ཚིག ^11-5-1
 

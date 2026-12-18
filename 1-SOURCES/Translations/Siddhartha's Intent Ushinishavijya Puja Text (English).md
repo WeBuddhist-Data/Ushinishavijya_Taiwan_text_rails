@@ -19,9 +19,9 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 
 # Siddhartha's Intent Ushinishavijya Puja Text (English) ^0
 
-## 受戒 · Taking the Precepts ^1-0
+## Taking the Precepts ^1-0
 
-### 皈依發心 · Taking Refuge and Generating Bodhicitta ^1-1-0
+### Taking Refuge and Generating Bodhicitta ^1-1-0
 
 The Precepts ^1-1-1
 
@@ -30,7 +30,7 @@ I take refuge until I reach enlightenment.
 Through the merit of practicing generosity and the other pāramitās,
 May I attain buddhahood to benefit sentient beings. ^1-1-2
 
-### 七支祈請文 · Seven-Branch Prayer ^1-2-0
+### Seven-Branch Prayer ^1-2-0
 
 To all buddhas, lions among humans,
 In all directions of the universe, past, present, and future,
@@ -92,7 +92,7 @@ through offering, confession, and rejoicing,
 Through exhortation and prayer,
 I dedicate it all to the enlightenment of all beings! ^1-2-12
 
-### 受戒 · Taking the Precepts ^1-3-0
+### Taking the Precepts ^1-3-0
 
 Homage to all the buddhas and bodhisattvas! ^1-3-1
 
@@ -152,7 +152,7 @@ Possessing perfect discipline,
 And by practicing discipline without grasping,
 May I accomplish perfect discipline. ^1-3-12
 
-## 隨念三寶經 · The Sūtra of the Recollection of the Noble Three Jewels ^2-0
+## The Sūtra of the Recollection of the Noble Three Jewels ^2-0
 
 The Sūtra of the Recollection of the Noble Three Jewels ^2-1
 
@@ -229,7 +229,7 @@ They are completely capable of receiving all gifts.
 They are an object of generosity.
 They are a great object of complete generosity. ^2-17
 
-## 祈請文 · Prayers ^3-0
+## Prayers ^3-0
 
 The Seven-Line Prayer to Guru Padmasambhava ^3-1
 
@@ -243,7 +243,7 @@ Following you, I reach accomplishment ༔
 Please come and grant your blessings ༔
 GURU PADMA SIDDHI HŪṂ༔ ^3-3
 
-## 無死恆常妙音 · The Melody of Unceasing Deathlessness ^4-0
+## The Melody of Unceasing Deathlessness ^4-0
 
 The Melody of Unceasing Deathlessness: The Lineage Prayer for the Thousand Offerings to the Five Uṣṇīṣavijayā Deities from The Heart Essence of Deathless Ārya Tārā (Chimé Pagme Nyingtik) ^4-1
 
@@ -292,7 +292,7 @@ Through inconceivable wisdom and the deathless enlightened body,
 May the three worlds be beautified through the deathless manifestation
 Of pure enlightened activity, unceasing deathlessness! ^4-10
 
-## 前行 · The Preliminary Practice ^5-0
+## The Preliminary Practice ^5-0
 
 Taking Refuge ^5-1
 
@@ -353,9 +353,9 @@ MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ^5-15
 
 ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ ^5-16
 
-## 正行 · The Main Practice ^6-0
+## The Main Practice ^6-0
 
-### 自觀本尊、持誦事業咒、供養讚頌 · Self-Visualization, Activity Mantra, Offering and Praise ^6-1-0
+### Self-Visualization, Activity Mantra, Offering and Praise ^6-1-0
 
 Self-Visualization ^6-1-1
 
@@ -425,7 +425,7 @@ Of myself and limitless beings, ༔
 Increase our lifespan, abundance, and wealth, ༔
 And cause our wisdom to grow, I pray. ༔ ^6-1-14
 
-### 主要觀想 · The Main Visualization ^6-2-0
+### The Main Visualization ^6-2-0
 
 Main Visualization ^6-2-1
 
@@ -506,7 +506,7 @@ Emanating boundless light rays, ༔
 They invoke the jñānasattvas. ༔
 Thus generate the samayasattva. ^6-2-18
 
-### 迎請 · Invocation ^6-3-0
+### Invocation ^6-3-0
 
 Invocation ^6-3-1
 
@@ -527,7 +527,7 @@ Receiving empowerment, I visualize the sovereign families adorning my crown. ༔
 TRĀṂ HŪṂ OṂ HRĪḤ ĀḤ
 SARVATATHĀGATA ABHIṢEKATE SAMAYA ŚRĪ HŪṂ ༔ ^6-3-5
 
-### 頂禮 · Offer Prostrations ^6-4-0
+### Offer Prostrations ^6-4-0
 
 Offering Prostrations ^6-4-1
 
@@ -539,7 +539,7 @@ To Uṣṇīṣavijayā, I prostrate. ༔ ^6-4-2
 
 OṂ SARVA TATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PRAṆAMI BANDANAṂ KAROMI ༔ ^6-4-3
 
-### 供養：供養雲海陀羅尼、十供 · Make Offerings: Dharani of the Clouds of Offerings, Ten Offerings ^6-5-0
+### Make Offerings: Dharani of the Clouds of Offerings, Ten Offerings ^6-5-0
 
 Making Offerings ^6-5-1
 
@@ -702,7 +702,7 @@ Cause the light of wisdom to expand! ༔ ^6-5-43
 
 OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PATĀṂGA PRATĪCCHA SVAHA ༔ ^6-5-44
 
-### 讚頌 · Offering Praise ^6-6-0
+### Offering Praise ^6-6-0
 
 Offering Praise ^6-6-1
 
@@ -742,7 +742,7 @@ Emanating ceaseless forms, ༔
 Buddhas and heirs, from all times and directions— ༔
 All deities of the maṇḍala, I bow to you! ༔ ^6-6-8
 
-### 祈請本尊執行事業 · Requesting the Deities to Act ^6-7-0
+### Requesting the Deities to Act ^6-7-0
 
 Requesting the Deities to Act ^6-7-1
 
@@ -751,7 +751,7 @@ Of myself and limitless beings, ༔
 Increase our lifespan, abundance, and wealth, ༔
 And cause our wisdom to grow, I pray. ༔ ^6-7-2
 
-## 專注修持 · Meditative Absorption ^7-0
+## Meditative Absorption ^7-0
 
 From my heart emanate clouds of light rays ༔
 like the radiance of the sun at daybreak. ༔
@@ -777,7 +777,7 @@ This dissolves into me, and I receive the two accomplishments ༔ ^7-4
 as a stream of amṛta flows from the deities ༔
 that fills the vase completely. ༔ ^7-5
 
-## 持誦陀羅尼 · Recitation of the Dharani ^8-0
+## Recitation of the Dharani ^8-0
 
 OṂ NAMO BHAGAVATE SARVA TRAILOKYA PRATI VIŚIṢṬĀYA ^8-1
 
@@ -916,9 +916,9 @@ Of myself and limitless beings, ༔
 Increase our lifespan, abundance, and wealth, ༔
 And cause our wisdom to grow, I pray. ༔ ^8-42
 
-## 結行 · The Conclusion ^9-0
+## The Conclusion ^9-0
 
-### 結行：加持陀羅尼食子 · Conclusion: Blessing the Dharani Torma ^9-1-0
+### Conclusion: Blessing the Dharani Torma ^9-1-0
 
 Blessing the Dhāraṇī Torma ^9-1-1
 
@@ -969,7 +969,7 @@ and may grain and livestock be plentiful. ༔
 May the source of all that is auspicious ༔
 and all our wishes be fulfilled. ༔ ^9-1-12
 
-### 加持供物、供養雲海陀羅尼、十供 · Bless the Offering Substances, Dharani of the Clouds of Offerings, Ten Offerings ^9-2-0
+### Bless the Offering Substances, Dharani of the Clouds of Offerings, Ten Offerings ^9-2-0
 
 Blessing the Offering Substances ^9-2-1
 
@@ -1147,7 +1147,7 @@ Cause the light of wisdom to expand! ༔ ^9-2-47
 
 OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PATĀṂGA PRATĪCCHA SVAHA ༔ ^9-2-48
 
-### 讚頌、祈請本尊執行事業 · Offering Praise, Requesting the Deities to Act ^9-3-0
+### Offering Praise, Requesting the Deities to Act ^9-3-0
 
 OṂ ༔
 Born of ratna, queen of ratna, ༔
@@ -1190,7 +1190,7 @@ Of myself and limitless beings, ༔
 Increase our lifespan, abundance, and wealth, ༔
 And cause our wisdom to grow, I pray. ༔ ^9-3-8
 
-## 韋陀菩薩祈願文 · A Supplication to Wei-Tuo ^10-0
+## A Supplication to Wei-Tuo ^10-0
 
 A Call of Victory
 A Supplication to Wei-Tuo by Dzongsar Jamyang Khyentse Rinpoche ^10-1
@@ -1279,9 +1279,9 @@ Make human beings believe in decency.
 Shower the blessings of longevity and good health on us.
 Inspire us to follow the path of bodhicitta. ^10-22
 
-## 懺悔、保護輪及迴向功德 · Confession, Wheel of Protection and Dedication ^11-0
+## Confession, Wheel of Protection and Dedication ^11-0
 
-### 懺悔、百字明、祈請安住、保護輪、迴向、發願 · Confession, Hundred-Syllable Mantra, Requesting to Remain, Wheel of Protection, Dedication, Aspiration ^11-1-0
+### Confession, Hundred-Syllable Mantra, Requesting to Remain, Wheel of Protection, Dedication, Aspiration ^11-1-0
 
 Confession ^11-1-1
 
@@ -1336,7 +1336,7 @@ May I be cared for by the supreme Noble Lady, ༔
 And through the siddhis of long life and wisdom, ༔
 May I spontaneously accomplish the two benefits for myself and others. ༔ ^11-1-16
 
-### 緣起咒 · Dependent-Arising Mantra ^11-2-0
+### Dependent-Arising Mantra ^11-2-0
 
 Essence of Dependent Origination dharani ^11-2-1
 
@@ -1344,7 +1344,7 @@ OṂ YE DHARMĀ HETU PRABHĀVĀ HETUṂ TEṢĀṂ TATHĀGATO HYAVADAT | ^11-2-2
 
 TEṢĀṂ CA YO NIRODHA EVAṂ VĀDĪ MAHĀŚRAMAṆAḤ SVĀHĀ ^11-2-3
 
-### 吉祥頌 · Prayers of Auspiciousness ^11-3-0
+### Prayers of Auspiciousness ^11-3-0
 
 Prayers of Auspiciousness ^11-3-1
 
@@ -1381,7 +1381,7 @@ I prostrate to the Saṅgha, the sublime assembly,
 worthy of offerings by gods and humans.
 May auspiciousness arise right here and now! ^11-3-7
 
-### 長壽祈請文：成就無死金剛之活力 · Long-Life Supplication (A) ^11-4-0
+### Long-Life Supplication (A) ^11-4-0
 
 The Vitality That Accomplishes the Deathless Vajra State ^11-4-1
 
@@ -1429,7 +1429,7 @@ May we perpetually uphold and propagate the buddhadharma, ^11-4-12
 Spreading benefit and happiness to all sentient beings.
 OṂ TĀRE TUTTĀRE TURE SARVA ARTHA SIDDHI SIDDHI KURU SVĀHĀ ^11-4-13
 
-### 宗薩欽哲仁波切長壽祈請文 · Long-Life Supplication for Dzongsar Khyentse Rinpoche (B) ^11-5-0
+### Long-Life Supplication for Dzongsar Khyentse Rinpoche (B) ^11-5-0
 
 Long Life Supplication for Dzongsar Khyentse Rinpoche ^11-5-1
 
