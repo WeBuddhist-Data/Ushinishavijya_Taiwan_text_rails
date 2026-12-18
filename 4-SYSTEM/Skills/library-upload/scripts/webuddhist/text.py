@@ -1294,8 +1294,9 @@ def plan_push(states, ctx, only):
         if not any(want.values()) and not forget_only:
             continue
         p.problem = (None if forget else _blocked(it)) or (f"root-not-on-env: {f['root-not-on-env']}" if "root-not-on-env" in f else None)
-        if not p.problem and new and not forget_only and not (want["text"] and want["edition"]):
-            p.problem = "a new text needs both `text` and `edition` in --only"
+        if not p.problem and new and not forget_only and not want["text"] and not (it.resume_id or it.text_id):
+            # A text alone is fine now: push resumes a text with no edition (it.resume_id / recorded id).
+            p.problem = "a new text needs `text` in --only (the edition and the rest go to that text)"
         if not p.problem and new:
             p.problem = _creation_problem(it, ctx)
         if not p.problem and want["alignment"] and it.pairs is None:
