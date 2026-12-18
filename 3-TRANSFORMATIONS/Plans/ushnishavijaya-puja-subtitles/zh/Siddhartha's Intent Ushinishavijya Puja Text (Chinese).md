@@ -9,7 +9,7 @@ date: 2026-12-18
 sources:
   - 1-SOURCES/Text/zh-immaculate-jewel-subtitle.md
   - 1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md
-description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compiled 2026-12-18 in the order of the running order (rundown v4 and the recitation team's note). Each block is copied verbatim from the source files; every block appears once (repeats and the dharani loop are handled in the control panel). Block IDs ^N-M are identical in the zh, en and bo files: N = running-order step (## heading ^N-0), M = block within the step. Source block for each ID: see About ushnishavijaya-puja-subtitles.md. Steps with no subtitles keep their heading only. The Chinese of the Ushnishavijaya Dharani (^18-1 – ^18-27) follows the Traditional Chinese print UV_Dharani繁體版.pdf (0-INBOX/raw-data/), split to the same 27 screens as en and bo; syllables printed small there are marked <small>…</small>. Step headings carry the repeat counts in <small> text (blocks to repeat and how many times); the repeats themselves are run from the subtitle controller. ^9-9 holds the ten-syllable root mantra and the activity mantra together on one screen (source ^5-9 + ^5-10); the subtitle operator holds on it during the recitation and Rinpoche's teaching, and presses Next only when the teaching has ended."
+description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compiled 2026-12-18 in the order of the running order (rundown v4 and the recitation team's note). Each block is copied verbatim from the source files; every block appears once (repeats and the dharani loop are handled in the control panel). Block IDs ^N-M are identical in the zh, en and bo files: N = running-order step (## heading ^N-0), M = block within the step. Source block for each ID: see About ushnishavijaya-puja-subtitles.md. Steps with no subtitles keep their heading only. The Chinese of the Ushnishavijaya Dharani (^18-1 – ^18-27) follows the Traditional Chinese print UV_Dharani繁體版.pdf (0-INBOX/raw-data/), split to the same 27 screens and the same line breaks as en and bo; syllables printed small there are marked <small>…</small>. Step headings carry the repeat counts in <small> text (blocks to repeat and how many times); the repeats themselves are run from the subtitle controller. ^9-9 holds the ten-syllable root mantra and the activity mantra together on one screen (source ^5-9 + ^5-10); the subtitle operator holds on it during the recitation and Rinpoche's teaching, and presses Next only when the teaching has ended."
 ---
 
 ## 1. 三頂禮 · Three Prostrations to the Mandala ^1-0
@@ -719,78 +719,65 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 
 ## 18. 持誦陀羅尼（循環） · Recitation of the Dharani (cycle) <small>(^18-1–^18-27 ×5 per round · round ^18-1–^18-42 · morning 5 rounds · afternoon 4 + 1 + 5 rounds)</small> ^18-0
 
-嗡 納謨 巴嘎瓦迭 薩<small>兒</small>瓦 特洛迦
-普惹諦 維濕希達亞 ^18-1
+嗡 納謨 巴嘎瓦迭 薩<small>兒</small>瓦 特洛迦 普惹諦 維濕希達亞 ^18-1
 
 布達耶 迭 納謨
-達雅他 嗡 布魯<small>姆</small> 布魯<small>姆</small> 布魯<small>姆</small>
-修達亞 修達亞 ^18-2
+達雅他 嗡 布魯<small>姆</small> 布魯<small>姆</small> 布魯<small>姆</small> 修達亞 修達亞 ^18-2
 
-維修達亞 維修達亞
-阿薩瑪 薩曼達 阿瓦巴哈薩 斯巴惹納 嘎帝
+維修達亞 維修達亞 阿薩瑪 薩曼達 阿瓦巴哈薩 斯巴惹納 嘎帝
 嘎嘎那 斯瓦巴瓦 維修迭 阿比希<small>因</small>羌杜 瑪<small>姆</small> ^18-3
 
 薩<small>兒</small>瓦 達他嘎達 蘇嘎達 瓦惹 瓦匝那 阿彌<small>兒</small>達 阿比希嘎<small>爾</small>
 瑪哈穆達拉 曼陀拉 巴達<small>依</small> ^18-4
 
-阿哈惹 阿哈惹
-麻麻 阿尤 薩<small>姆</small>達若尼 修達亞 修達亞
-維修達亞 維修達亞 ^18-5
+阿哈惹 阿哈惹 麻麻 阿尤 薩<small>姆</small>達若尼
+修達亞 修達亞 維修達亞 維修達亞 ^18-5
 
-嘎嘎那 斯瓦巴瓦 維修迭
-烏<small>斯</small>尼夏維嘉雅 巴日<small>依</small>修迭 ^18-6
+嘎嘎那 斯瓦巴瓦 維修迭 烏<small>斯</small>尼夏維嘉雅 巴日<small>依</small>修迭 ^18-6
 
-夏哈<small>斯</small>拉 惹<small>思</small>米 薩<small>姆</small>佐帝迭
-薩<small>兒</small>瓦 達他嘎達 阿瓦洛吉尼 ^18-7
+夏哈<small>斯</small>拉 惹<small>思</small>米 薩<small>姆</small>佐帝迭 薩<small>兒</small>瓦 達他嘎達 阿瓦洛吉尼 ^18-7
 
-夏<small>特</small> 巴惹米達 巴日<small>依</small> 布惹尼
-薩<small>兒</small>瓦 達他嘎達 瑪迭 ^18-8
+夏<small>特</small> 巴惹米達 巴日<small>依</small> 布惹尼 薩<small>兒</small>瓦 達他嘎達 瑪迭 ^18-8
 
-達夏 布米 巴惹帝<small>斯</small>提得
-薩<small>兒</small>瓦 達他嘎達 赫利達耶 ^18-9
+達夏 布米 巴惹帝<small>斯</small>提得 薩<small>兒</small>瓦 達他嘎達 赫利達耶 ^18-9
 
-阿提<small>斯</small>坦那 阿提<small>斯</small>提迭
-穆得瑞 穆得瑞 瑪哈穆得瑞 ^18-10
+阿提<small>斯</small>坦那 阿提<small>斯</small>提迭 穆得瑞 穆得瑞 瑪哈穆得瑞 ^18-10
 
 瓦吉惹嘎亞 薩<small>姆</small>哈塔那 巴日<small>依</small> 修迭
 薩<small>兒</small>瓦 嘎<small>爾</small>瑪 阿瓦惹納 維修迭 ^18-11
 
-巴惹帝 尼瓦<small>爾</small>達亞 瑪瑪 阿尤 維修迭
-薩<small>兒</small>瓦 達他嘎達 ^18-12
+巴惹帝 尼瓦<small>爾</small>達亞 瑪瑪 阿尤 維修迭 薩<small>兒</small>瓦 達他嘎達 ^18-12
 
-薩瑪雅 阿提<small>斯</small>坦那 阿提<small>斯</small>提迭
-嗡 穆尼 穆尼 瑪哈穆尼 ^18-13
+薩瑪雅 阿提<small>斯</small>坦那 阿提<small>斯</small>提迭 嗡 穆尼 穆尼 瑪哈穆尼 ^18-13
 
-維穆尼 維穆尼 瑪哈維穆尼
-瑪諦 瑪諦 瑪哈瑪諦 瑪瑪諦 蘇瑪諦
-達達塔 ^18-14
+維穆尼 維穆尼 瑪哈維穆尼 瑪諦 瑪諦 瑪哈瑪諦
+瑪瑪諦 蘇瑪諦 達達塔 ^18-14
 
-布達 寇帝 巴日<small>依</small> 修迭 維<small>斯</small>普達 布迪 修迭
-嘿嘿 嘉亞 嘉亞 ^18-15
+布達 寇帝 巴日<small>依</small> 修迭
+維<small>斯</small>普達 布迪 修迭 嘿嘿 嘉亞 嘉亞 ^18-15
 
 維嘉亞 維嘉亞 斯瑪惹 斯瑪惹 斯帕惹 斯帕惹 ^18-16
 
 斯帕惹耶 斯帕惹耶 薩<small>兒</small>瓦 布達 阿提<small>斯</small>坦那 阿提<small>斯</small>提迭 ^18-17
 
-修迭 修迭 布迭 布迭 瓦吉瑞 瓦吉瑞
-瑪哈瓦吉瑞 蘇瓦吉瑞 瓦吉惹 嘎<small>爾</small>貝 嘉亞 嘎<small>爾</small>貝 ^18-18
+修迭 修迭 布迭 布迭
+瓦吉瑞 瓦吉瑞 瑪哈瓦吉瑞 蘇瓦吉瑞 瓦吉惹 嘎<small>爾</small>貝 嘉亞 嘎<small>爾</small>貝 ^18-18
 
-維嘉亞 嘎<small>爾</small>貝
-瓦吉惹 爪拉 嘎<small>爾</small>貝 瓦吉若巴威 瓦吉惹 薩<small>姆</small>巴瓦 ^18-19
+維嘉亞 嘎<small>爾</small>貝 瓦吉惹 爪拉 嘎<small>爾</small>貝
+瓦吉若巴威 瓦吉惹 薩<small>姆</small>巴瓦 ^18-19
 
 瓦吉惹 瓦吉瑞尼 瓦吉惹<small>姆</small> 巴瓦圖 瑪瑪 夏利拉<small>姆</small> ^18-20
 
-薩<small>兒</small>瓦 薩<small>特</small>瓦南 乍 嘎亞 巴日<small>依</small> 修迭 巴瓦圖
-美 薩達 ^18-21
+薩<small>兒</small>瓦 薩<small>特</small>瓦南 乍 嘎亞 巴日<small>依</small> 修迭 巴瓦圖 美 薩達 ^18-21
 
-薩<small>兒</small>瓦 嘎提 巴日<small>依</small> 修帝<small>什</small> 匝 薩<small>兒</small>瓦 達他嘎達斯 匝 嗎<small>姆</small>
-薩馬<small>斯</small>瓦夏延杜 ^18-22
+薩<small>兒</small>瓦 嘎提 巴日<small>依</small> 修帝<small>什</small> 匝
+薩<small>兒</small>瓦 達他嘎達斯 匝 嗎<small>姆</small> 薩馬<small>斯</small>瓦夏延杜 ^18-22
 
-布迪亞 布迪亞 悉帝亞 悉帝亞
-波達亞 波達亞 維波達亞 維波達亞 ^18-23
+布迪亞 布迪亞 悉帝亞 悉帝亞 波達亞 波達亞
+維波達亞 維波達亞 ^18-23
 
-莫恰亞 莫恰亞
-維莫恰亞 維莫恰亞 修達亞 修達亞 維修達亞 維修達亞 ^18-24
+莫恰亞 莫恰亞 維莫恰亞 維莫恰亞
+修達亞 修達亞 維修達亞 維修達亞 ^18-24
 
 薩曼坦 莫恰亞 莫恰亞 薩曼塔 拉希米 巴日<small>依</small> 修帝 ^18-25
 
