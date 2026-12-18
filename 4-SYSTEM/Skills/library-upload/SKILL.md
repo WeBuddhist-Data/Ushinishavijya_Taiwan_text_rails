@@ -159,7 +159,7 @@ dev audio and recording belongs to which note** — keep a backup.
 | `root-not-on-env` | push the root text to that environment first |
 | `link-differs` | `translation_of` / `commentary_of` points elsewhere; settable only at creation → stop, ask a developer |
 | `blocked` | the linter or parser refused the note (reason quoted) → fix the note, never the check |
-| `gone` / `edition-mismatch` | the server and the records disagree → stop and report. On testing (or dev) right after a refresh from prod, `gone` is expected for whatever was pushed only there; say so, and leave the ledger alone (Rule 11) |
+| `gone` / `edition-mismatch` | the server and the records disagree → stop and report. When the server answered that a recorded text does not exist (deleted on purpose, e.g. an empty text left by a stopped push), `push` refuses and names the dead ids; **ask the person**, and only after they approve add `--confirm-forget-gone`: the plan then clears those ids (the ledger keeps them under `deleted`, the frontmatter drops them) and creates the text again. Never clear them by hand (Rule 11). On testing (or dev) right after a refresh from prod, `gone` is expected for whatever was pushed only there; say so, and leave the ledger alone (Rule 11) |
 | `ids-stale` | (frontmatter environment only) a frontmatter id is gone from the server and one clear successor is there — e.g. the `toc_id` after a TOC was replaced → `update --only ids`, which writes only that frontmatter line and the ledger (Rule 13) |
 
 Audio: `new`, `partial`, `cues-pending` / `cues-changed` / `cues-extra`, `file-changed`,

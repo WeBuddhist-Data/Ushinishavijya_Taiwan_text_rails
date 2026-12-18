@@ -84,7 +84,9 @@ FIX = {
     "alignment-blocked": "fix the note's transclusions / block ids, or re-segment the root first",
     "root-not-on-env": "push the root text to this environment first",
     "link-differs": "cannot be patched (set only at creation): ask a developer",
-    "edition-mismatch": "check by hand (verify)", "gone": "check by hand (verify)", "blocked": "fix the note",
+    "edition-mismatch": "check by hand (verify)", "blocked": "fix the note",
+    "gone": "check by hand (verify); if the text was deleted on the server on purpose: push shows the dead ids, "
+            "and after the person approves, push --confirm-forget-gone clears them and creates the text again",
     "ids-stale": "update --only ids",
     "tags-extra": "delete --only tags (ask first: a tag may have been attached outside the vault on purpose)",
     "title-taken": "check by hand: another text holds this title in this language (verify)",
@@ -125,6 +127,7 @@ class Item:
     stale_fm: dict = field(default_factory=dict)  # frontmatter key -> (id there, id on the server now)
     same_title: list = field(default_factory=list)  # texts on the env with this note's title and language (no ids recorded)
     resume_id: str | None = None             # an existing text with no edition that push takes over
+    dead_ids: dict = field(default_factory=dict)  # recorded ids whose text the server no longer has (404)
 
     @property
     def link(self):
@@ -241,6 +244,7 @@ class Ctx:
     full_replace: bool = False   # developer: re-segment every named note, even when in-place patching would do
     seg_map: bool | None = None  # replace: the person said the old -> new segment id map is needed (True) or not
     unsupported: set = field(default_factory=set)   # annotation kinds this environment's API lacks
+    confirm_forget: bool = False  # push: the person approved clearing the ids of a text deleted on the server
 
 
 def _segments(client, eid):
@@ -641,6 +645,7 @@ def _classify(it: Item, ctx: Ctx):
             it.ids = {}
         else:
             f["gone"] = f"text {it.text_id} is recorded ({it.id_source}) but not on {ctx.env.name}"
+            it.dead_ids = dict(it.ids)        # the server answered: no such text (not a read error)
         return
     if it.link_field and it.live_text.get(it.link_field) != it.root_ids[0]:
         f["link-differs"] = f"{it.link_field} is {it.live_text.get(it.link_field)}, the root is {it.root_ids[0]}"
@@ -719,6 +724,27 @@ def _resume_text(it, ctx):
         raise ApiError(f"text {it.resume_id} has editions now {x['editions']}: not taken over")
     it.ids["text_id"] = it.resume_id
     return f"text {it.resume_id} taken over" + _record(it, ctx, text_id=it.resume_id, note=it.key)
+
+
+def _forget_dead(it, ctx):
+    """Clear the ids of a text the server no longer has (approved by the person): the ledger moves them
+    into its `deleted` history, the frontmatter drops exactly those values. Re-checks the server first."""
+    tid = it.dead_ids.get("text_id")
+    if tid and ctx.client.get_or_none(f"/v2/texts/{tid}") is not None:
+        raise ApiError(f"text {tid} is on {ctx.env.name} again: nothing cleared")
+    e = ctx.ledger.entry(it.key)
+    held = {k: e.pop(k) for k in ("text_id", "edition_id", "toc_id") if e.get(k)}
+    if held:
+        e.setdefault("deleted", []).append(dict(held, what="text gone from the server",
+                                                date=time.strftime("%Y-%m-%d")))
+    ctx.ledger.save()
+    msg = ""
+    if ctx.env.name == FRONTMATTER_ENV:
+        removed = FM.clear_ids(it.path, it.dead_ids)
+        if removed:
+            msg = f" (frontmatter: {', '.join(removed)} removed)"
+    it.ids = {}
+    return f"cleared {', '.join(held) or 'nothing in the ledger'}" + msg
 
 
 def _stale_frontmatter(it: Item, ctx: Ctx) -> dict:
@@ -1241,11 +1267,19 @@ def plan_push(states, ctx, only):
             p.problem = f"root-not-on-env: {f['root-not-on-env']} — push the root text first"
             plans.append(p)
             continue
+        forget = "gone" in f and bool(it.dead_ids)
+        if forget and not ctx.confirm_forget:
+            dead = ", ".join(f"{k} {v}" for k, v in it.dead_ids.items())
+            p.problem = (f"gone: {f['gone']}. The records still hold {dead}. If the text was deleted on purpose, "
+                         f"ask the person; only after they approve, add --confirm-forget-gone: push then clears "
+                         f"these ids (ledger history keeps them, frontmatter loses them) and creates the text again")
+            plans.append(p)
+            continue
         if "title-taken" in f:
             p.problem = f"title-taken: {f['title-taken']}"
             plans.append(p)
             continue
-        new = "new" in f
+        new = "new" in f or forget
         want = {
             "text": new and "text" in only,
             "edition": new and "edition" in only,
@@ -1258,7 +1292,7 @@ def plan_push(states, ctx, only):
                        and (new or f"{a}-missing" in f))
         if not any(want.values()):
             continue
-        p.problem = _blocked(it) or (f"root-not-on-env: {f['root-not-on-env']}" if "root-not-on-env" in f else None)
+        p.problem = (None if forget else _blocked(it)) or (f"root-not-on-env: {f['root-not-on-env']}" if "root-not-on-env" in f else None)
         if not p.problem and new and not (want["text"] and want["edition"]):
             p.problem = "a new text needs both `text` and `edition` in --only"
         if not p.problem and new:
@@ -1269,10 +1303,14 @@ def plan_push(states, ctx, only):
             p.problem = "the edition's references differ from the note's: re-segment first (developer)"
         if not p.problem:
             title = next(iter((it.p.get("text") or {}).get("title", {"?": it.title}).values()))
+            if forget and want["text"]:
+                dead = ", ".join(f"{k} {v}" for k, v in it.dead_ids.items())
+                p.steps.append(Step(f"FORGET {dead}  (deleted on {ctx.env.name}; approved)",
+                                    lambda it=it: _forget_dead(it, ctx)))
             if want["text"] and it.resume_id:
                 p.steps.append(Step(f"TAKE OVER text {it.resume_id}  ({title[:40]}: on the server with no edition)",
                                     lambda it=it: _resume_text(it, ctx)))
-            elif want["text"] and it.text_id:
+            elif want["text"] and it.text_id and not forget:
                 pass                                # recorded text with no edition: only the rest is sent
             elif want["text"]:
                 link = f", {it.link_field} {it.root_ids[0]}" if it.link_field else ""

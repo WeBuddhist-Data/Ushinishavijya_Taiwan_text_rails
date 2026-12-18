@@ -155,6 +155,9 @@ def main(argv=None):
     ap.add_argument("--confirm", help="repeat the environment's name to write to a protected one (prod)")
     ap.add_argument("--confirm-remove-tags", action="store_true",
                     help="delete --only tags: the person has read the warning and confirmed removing the tags")
+    ap.add_argument("--confirm-forget-gone", action="store_true",
+                    help="push: the person approved clearing the recorded ids of a text deleted on the server "
+                         "(state gone), so it is created again")
     ap.add_argument("--report", nargs="?", const="", metavar="FILE",
                     help="write a Markdown report (default: 4-SYSTEM/reports/<env>/<kind>-<command>.md)")
     a = ap.parse_args(argv)
@@ -188,6 +191,8 @@ def main(argv=None):
             raise SystemExit("Refused: removing tags needs the person's confirmation. Show them the plan "
                              "(run without --yes) and this warning; only after they confirm, add "
                              "--confirm-remove-tags.")
+    if a.confirm_forget_gone and (a.command != "push" or a.kind == "audio"):
+        raise SystemExit("--confirm-forget-gone goes only with `text|translation|commentary push`")
     run_info ="library.py " + " ".join(sys.argv[1:] if argv is None else argv)
     sections, outcome = [], None
     sending = a.command in WRITE and a.yes
@@ -206,7 +211,7 @@ def main(argv=None):
     else:
         from webuddhist import text as T
         ctx = T.Ctx(env=env, client=Client(env), ledger=Ledger(env.name, "texts"), dev=a.dev,
-                    full_replace=a.full_replace, seg_map=a.seg_map)
+                    full_replace=a.full_replace, seg_map=a.seg_map, confirm_forget=a.confirm_forget_gone)
         states = T.assess_all(a.kind, a.paths, ctx, keep_edits=sending)
         mod, fix = T, T.FIX
 

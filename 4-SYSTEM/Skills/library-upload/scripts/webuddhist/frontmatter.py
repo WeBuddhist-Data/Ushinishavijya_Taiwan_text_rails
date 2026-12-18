@@ -36,6 +36,29 @@ def ids(path) -> dict:
     return {k: str(fm[k]).strip() for k in ID_KEYS if fm.get(k) not in (None, "")}
 
 
+def clear_ids(path, gone: dict) -> list:
+    """Remove id keys whose value is exactly the id in `gone` (ids confirmed deleted on the server).
+    -> list of keys removed. A key holding any other id is left alone."""
+    path = Path(path)
+    raw = path.read_bytes().decode("utf-8-sig")
+    nl = "\r\n" if "\r\n" in raw else "\n"
+    lines = raw.replace("\r\n", "\n").split("\n")
+    if lines[0] != "---":
+        raise ValueError(f"{path.name}: no frontmatter")
+    end = lines.index("---", 1)
+    removed, keep = [], []
+    for i, line in enumerate(lines):
+        if 0 < i < end:
+            m = re.match(r"^([A-Za-z_]+):\s*(.*)$", line)
+            if m and m.group(1) in gone and m.group(2).strip().strip("'\"") == str(gone[m.group(1)]):
+                removed.append(m.group(1))
+                continue
+        keep.append(line)
+    if removed:
+        path.write_bytes(nl.join(keep).encode("utf-8"))
+    return removed
+
+
 def write_ids(path, supersedes=None, **values) -> list:
     """Set id keys in the frontmatter. -> list of keys written. Raises if a key holds another id,
     unless that id is in supersedes[key] (ids confirmed gone from the server)."""
