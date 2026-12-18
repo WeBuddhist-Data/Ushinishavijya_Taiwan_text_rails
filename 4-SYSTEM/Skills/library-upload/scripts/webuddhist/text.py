@@ -644,6 +644,16 @@ def _classify(it: Item, ctx: Ctx):
         return
     if it.link_field and it.live_text.get(it.link_field) != it.root_ids[0]:
         f["link-differs"] = f"{it.link_field} is {it.live_text.get(it.link_field)}, the root is {it.root_ids[0]}"
+    if not it.edition_id and not it.live_text.get("editions"):
+        # Recorded text, no edition anywhere: an earlier push stopped after creating the text.
+        diff = _details_diff(it)
+        if diff:
+            f["edition-mismatch"] = (f"text {it.text_id} has no edition, and its details differ from the note: "
+                                     + ", ".join(diff))
+        else:
+            f["new"] = (f"text {it.text_id} is on {ctx.env.name} with no edition (a push that stopped after "
+                        f"creating it): push sends the edition and the rest")
+        return
     if it.edition_id not in (it.live_text.get("editions") or []):
         f["edition-mismatch"] = f"edition {it.edition_id} is not among {it.live_text.get('editions')}"
         return
@@ -1262,6 +1272,8 @@ def plan_push(states, ctx, only):
             if want["text"] and it.resume_id:
                 p.steps.append(Step(f"TAKE OVER text {it.resume_id}  ({title[:40]}: on the server with no edition)",
                                     lambda it=it: _resume_text(it, ctx)))
+            elif want["text"] and it.text_id:
+                pass                                # recorded text with no edition: only the rest is sent
             elif want["text"]:
                 link = f", {it.link_field} {it.root_ids[0]}" if it.link_field else ""
                 p.steps.append(Step(f"POST /v2/texts  ({title[:40]}{link})", lambda it=it: _post_text(it, ctx)))

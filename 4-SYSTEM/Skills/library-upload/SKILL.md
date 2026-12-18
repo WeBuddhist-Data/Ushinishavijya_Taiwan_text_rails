@@ -145,7 +145,7 @@ dev audio and recording belongs to which note** — keep a backup.
 | State | Meaning → what to do |
 |-------|----------------------|
 | `ok` | matches the note |
-| `new` | not on this environment → `push`. When the note has no ids yet, `status` first looks for a text with the same title and language: if exactly one is there, with no edition and the note's details and link (a push that stopped right after `POST /v2/texts`), `push` takes it over — records its id, then sends the edition and the rest — instead of creating a second one |
+| `new` | not on this environment → `push`. When the note has no ids yet, `status` first looks for a text with the same title and language: if exactly one is there, with no edition and the note's details and link (a push that stopped right after `POST /v2/texts`), `push` takes it over — records its id, then sends the edition and the rest — instead of creating a second one. A note whose recorded text is there with no edition at all (and the note's details) is also `new`: `push` sends the edition and the rest to that text |
 | `title-taken` | the note has no ids, and the environment already holds this title in this language: a text with editions, several texts, or one whose details or link differ → stop and report; never rename the note to get round it |
 | `details-changed` | title / alt titles / license / category / bdrc / date / authors, or tags the note has and the library lacks → `update --only details` (tags are only ever added) |
 | `content-patchable` | content edits that keep every segment boundary (the server's own span arithmetic, replayed) → `update --only content` |
