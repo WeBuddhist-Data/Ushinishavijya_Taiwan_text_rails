@@ -22,9 +22,9 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 
 # Siddhartha's Intent Ushinishavijya Puja Text (Chinese) ^0
 
-## 1. 受戒 · Taking the Precepts ^1-0
+## 受戒 · Taking the Precepts ^1-0
 
-### 1.1 皈依發心 · Taking Refuge and Generating Bodhicitta ^1-1-0
+### 皈依發心 · Taking Refuge and Generating Bodhicitta ^1-1-0
 
 律儀 ^1-1-1
 
@@ -33,7 +33,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 以我所修施等善
 為利眾生願成佛 ^1-1-2
 
-### 1.2 七支祈請文 · Seven-Branch Prayer ^1-2-0
+### 七支祈請文 · Seven-Branch Prayer ^1-2-0
 
 所有十方世界中
 三世一切人師子
@@ -95,7 +95,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 隨喜懺悔諸善根
 迴向眾生及佛道 ^1-2-12
 
-### 1.3 受戒 · Taking the Precepts ^1-3-0
+### 受戒 · Taking the Precepts ^1-3-0
 
 頂禮一切佛陀與菩薩 ^1-3-1
 
@@ -124,7 +124,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 我願離殺等    速得無上覺
 解脫三有海    諸苦惱世間 ^1-3-9
 
-淨戒陀羅尼(唸誦七或二十一遍)
+**淨戒陀羅尼**
 嗡   阿摩噶   希拉   桑拔日阿  桑拔日阿   拔日阿   拔日阿 ^1-3-10
 
 瑪哈修達   薩埵   帕瑪   畢不希答   不   雜   達日阿 
@@ -135,7 +135,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 無憍舉心持戒故
 願圓持戒波羅蜜 ^1-3-12
 
-## 2. 隨念三寶經 · The Sūtra of the Recollection of the Noble Three Jewels ^2-0
+## 隨念三寶經 · The Sūtra of the Recollection of the Noble Three Jewels ^2-0
 
 隨念三寶經 ^2-1
 
@@ -171,7 +171,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 
 所應合掌，所應禮敬。清淨功德，淨諸信施。所應惠施，普應惠施。 ^2-17
 
-## 3. 祈請文 · Prayers ^3-0
+## 祈請文 · Prayers ^3-0
 
 蓮師七句祈請文 ^3-1
 
@@ -185,7 +185,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 請速降臨賜加持
 咕嚕貝瑪悉地吽 ^3-3
 
-## 4. 無死恆常妙音 · The Melody of Unceasing Deathlessness ^4-0
+## 無死恆常妙音 · The Melody of Unceasing Deathlessness ^4-0
 
 無死聖度母心要之支分 五種姓佛頂尊勝佛母千供 傳承祈請文 —— 無死恆常妙音 ^4-1
 
@@ -234,7 +234,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 殊勝恆常無死之事業
 無死現前莊嚴諸三界 ^4-10
 
-## 5. 前行 · The Preliminary Practice ^5-0
+## 前行 · The Preliminary Practice ^5-0
 
 皈依 ^5-1
 
@@ -293,9 +293,9 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 
 阿哇日阿那   比修   達那   瓦墜   梭哈 ^5-16
 
-## 6. 正行 · The Main Practice ^6-0
+## 正行 · The Main Practice ^6-0
 
-### 6.1 自觀本尊、持誦事業咒、供養讚頌 · Self-Visualization, Activity Mantra, Offering and Praise ^6-1-0
+### 自觀本尊、持誦事業咒、供養讚頌 · Self-Visualization, Activity Mantra, Offering and Praise ^6-1-0
 
 自觀本尊 ^6-1-1
 
@@ -364,7 +364,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 增長壽量及資財
 增長威光俱生智 ^6-1-14
 
-### 6.2 主要觀想 · The Main Visualization ^6-2-0
+### 主要觀想 · The Main Visualization ^6-2-0
 
 主要觀想 ^6-2-1
 
@@ -444,7 +444,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 放光迎請智慧尊
 *（如上觀想三昧耶尊）* ^6-2-18
 
-### 6.3 迎請 · Invocation ^6-3-0
+### 迎請 · Invocation ^6-3-0
 
 迎請 ^6-3-1
 
@@ -465,7 +465,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 帳   吽   嗡   啥   阿
 嗡   薩哇   達它嘎達   阿比些卡得ㄝ   撒瑪呀   師利   吽 ^6-3-5
 
-### 6.4 頂禮 · Offer Prostrations ^6-4-0
+### 頂禮 · Offer Prostrations ^6-4-0
 
 頂禮 ^6-4-1
 
@@ -478,7 +478,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 嗡   薩哇   達它嘎達   烏師尼夏維加耶   薩帕日衣哇日阿
 帕那蜜   班達南   卡洛   米 ^6-4-3
 
-### 6.5 供養：供養雲海陀羅尼、十供 · Make Offerings: Dharani of the Clouds of Offerings, Ten Offerings ^6-5-0
+### 供養：供養雲海陀羅尼、十供 · Make Offerings: Dharani of the Clouds of Offerings, Ten Offerings ^6-5-0
 
 供養 ^6-5-1
 
@@ -652,7 +652,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 嗡   薩哇   達它嘎達   烏師尼夏維加耶   薩帕日衣哇日阿
 帕湯嘎   帕替夏  梭哈 ^6-5-44
 
-### 6.6 讚頌 · Offering Praise ^6-6-0
+### 讚頌 · Offering Praise ^6-6-0
 
 讚頌 ^6-6-1
 
@@ -692,7 +692,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 十方三世佛菩薩
 壇城諸尊我頂禮 ^6-6-8
 
-### 6.7 祈請本尊執行事業 · Requesting the Deities to Act ^6-7-0
+### 祈請本尊執行事業 · Requesting the Deities to Act ^6-7-0
 
 祈請本尊執行事業 ^6-7-1
 
@@ -701,7 +701,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 增長壽量與資財
 增長威光俱生智 ^6-7-2
 
-## 7. 專注修持 · Meditative Absorption ^7-0
+## 專注修持 · Meditative Absorption ^7-0
 
 自心放出大光明
 猶如朝陽之光芒
@@ -727,7 +727,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 諸尊不斷流甘露
 全然充滿珍寶瓶 ^7-5
 
-## 8. 持誦陀羅尼 · Recitation of the Dharani ^8-0
+## 持誦陀羅尼 · Recitation of the Dharani ^8-0
 
 嗡 納謨 巴嘎瓦迭 薩<small>兒</small>瓦 特洛迦 普惹諦 維濕希達亞 ^8-1
 
@@ -866,9 +866,9 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 增長壽量與資財
 增長威光俱生智 ^8-42
 
-## 9. 結行 · The Conclusion ^9-0
+## 結行 · The Conclusion ^9-0
 
-### 9.1 結行：加持陀羅尼食子 · Conclusion: Blessing the Dharani Torma ^9-1-0
+### 結行：加持陀羅尼食子 · Conclusion: Blessing the Dharani Torma ^9-1-0
 
 加持陀羅尼食子 ^9-1-1
 
@@ -913,7 +913,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 穀物豐饒牲畜多
 吉祥希求皆滿願 ^9-1-12
 
-### 9.2 加持供物、供養雲海陀羅尼、十供 · Bless the Offering Substances, Dharani of the Clouds of Offerings, Ten Offerings ^9-2-0
+### 加持供物、供養雲海陀羅尼、十供 · Bless the Offering Substances, Dharani of the Clouds of Offerings, Ten Offerings ^9-2-0
 
 加持供物 ^9-2-1
 
@@ -1102,7 +1102,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 嗡   薩哇   達它嘎達   烏師尼夏維加耶   薩帕日衣哇日阿
 帕湯嘎   帕替夏  梭哈 ^9-2-48
 
-### 9.3 讚頌、祈請本尊執行事業 · Offering Praise, Requesting the Deities to Act ^9-3-0
+### 讚頌、祈請本尊執行事業 · Offering Praise, Requesting the Deities to Act ^9-3-0
 
 嗡
 珍寶所生珍寶主
@@ -1145,7 +1145,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 增長壽量與資財
 增長威光俱生智 ^9-3-8
 
-## 10. 韋陀菩薩祈願文 · A Supplication to Wei-Tuo ^10-0
+## 韋陀菩薩祈願文 · A Supplication to Wei-Tuo ^10-0
 
 勝利之召喚——韋陀菩薩祈願文
 宗薩蔣揚欽哲仁波切 作 ^10-1
@@ -1234,9 +1234,9 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 遍灑健康壽加持，
 引我邁向菩提道。 ^10-22
 
-## 11. 懺悔、保護輪及迴向功德 · Confession, Wheel of Protection and Dedication ^11-0
+## 懺悔、保護輪及迴向功德 · Confession, Wheel of Protection and Dedication ^11-0
 
-### 11.1 懺悔、百字明、祈請安住、保護輪、迴向、發願 · Confession, Hundred-Syllable Mantra, Requesting to Remain, Wheel of Protection, Dedication, Aspiration ^11-1-0
+### 懺悔、百字明、祈請安住、保護輪、迴向、發願 · Confession, Hundred-Syllable Mantra, Requesting to Remain, Wheel of Protection, Dedication, Aspiration ^11-1-0
 
 懺悔 ^11-1-1
 
@@ -1291,7 +1291,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 證得長壽智慧果
 自他二利任運成 ^11-1-16
 
-### 11.2 緣起咒 · Dependent-Arising Mantra ^11-2-0
+### 緣起咒 · Dependent-Arising Mantra ^11-2-0
 
 緣起咒 ^11-2-1
 
@@ -1301,7 +1301,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 得桑 卡又 尼若答 
 艾溫 哇第 瑪哈薩嘛那 娑哈 ^11-2-3
 
-### 11.3 吉祥頌 · Prayers of Auspiciousness ^11-3-0
+### 吉祥頌 · Prayers of Auspiciousness ^11-3-0
 
 吉祥頌 ^11-3-1
 
@@ -1335,7 +1335,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 卓越僧伽人天所應供
 頂禮僧伽願吉祥速顯 ^11-3-7
 
-### 11.4 長壽祈請文：成就無死金剛之活力 · Long-Life Supplication (A) ^11-4-0
+### 長壽祈請文：成就無死金剛之活力 · Long-Life Supplication (A) ^11-4-0
 
 成就無死金剛之活力－
 祈請聖眾恆常住世真實語 ^11-4-1
@@ -1383,7 +1383,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 散布利樂予無量有情
 嗡 大咧 都大咧 都咧 薩爾瓦 阿塔 悉地 悉地 咕如 娑哈 ^11-4-13
 
-### 11.5 宗薩欽哲仁波切長壽祈請文 · Long-Life Supplication for Dzongsar Khyentse Rinpoche (B) ^11-5-0
+### 宗薩欽哲仁波切長壽祈請文 · Long-Life Supplication for Dzongsar Khyentse Rinpoche (B) ^11-5-0
 
 宗薩欽哲仁波切長壽祈請文 ^11-5-1
 
