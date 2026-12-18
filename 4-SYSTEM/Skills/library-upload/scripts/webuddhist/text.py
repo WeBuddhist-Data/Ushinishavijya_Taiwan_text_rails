@@ -87,12 +87,13 @@ FIX = {
     "edition-mismatch": "check by hand (verify)", "gone": "check by hand (verify)", "blocked": "fix the note",
     "ids-stale": "update --only ids",
     "tags-extra": "delete --only tags (ask first: a tag may have been attached outside the vault on purpose)",
+    "title-taken": "check by hand: another text holds this title in this language (verify)",
 }
 for _a in ANNOTATIONS:
     FIX[f"{_a}-missing"] = f"push --only {_a}"
     FIX[f"{_a}-differs"] = f"update --only {_a}"
     FIX[f"{_a}-extra"] = f"delete --only {_a} (ask first)"
-NO_WRITE = ("blocked", "gone", "edition-mismatch", "link-differs")
+NO_WRITE = ("blocked", "gone", "edition-mismatch", "link-differs", "title-taken")
 
 
 # ------------------------------------------------------------------ items
@@ -122,6 +123,8 @@ class Item:
     live_ann: dict = field(default_factory=dict)
     ops: list | None = None
     stale_fm: dict = field(default_factory=dict)  # frontmatter key -> (id there, id on the server now)
+    same_title: list = field(default_factory=list)  # texts on the env with this note's title and language (no ids recorded)
+    resume_id: str | None = None             # an existing text with no edition that push takes over
 
     @property
     def link(self):
@@ -286,11 +289,35 @@ def _ids_on_env(ctx, key, path):
     return {}, None
 
 
+def _same_title_texts(c, text: dict) -> list:
+    """Texts on the environment with exactly this title in this language (full records)."""
+    lang = text.get("language")
+    title = (text.get("title") or {}).get(lang)
+    if not title:
+        return []
+    from urllib.parse import quote
+    try:
+        found = items(c.get(f"/v2/texts?title={quote(title)}"))
+    except ApiError as exc:
+        if exc.status in (404, 405, 422):
+            return []
+        raise
+    out = []
+    for x in found:
+        if x.get("language") == lang and (x.get("title") or {}).get(lang) == title:
+            out.append(c.get_or_none(f"/v2/texts/{x['id']}") or x)
+    return out
+
+
 def _fetch(it: Item, ctx: Ctx):
     c = ctx.client
     it.ids, it.id_source = _ids_on_env(ctx, it.key, it.path)
     if it.text_id:
         it.live_text = c.get_or_none(f"/v2/texts/{it.text_id}")
+    elif it.p.get("text"):
+        # No ids recorded: a push stopped right after POST /v2/texts leaves a text with no
+        # edition that the records do not know. Look for it, so push can resume (not duplicate).
+        it.same_title = _same_title_texts(c, it.p["text"])
     if it.kind in LINKED_KINDS and it.root_path:
         rids, _ = _ids_on_env(ctx, it.root_key, it.root_path)
         if rids.get("text_id") and c.get_or_none(f"/v2/texts/{rids['text_id']}") is not None:
@@ -599,7 +626,14 @@ def _classify(it: Item, ctx: Ctx):
             return
         _make_pairs(it, ctx)
     if not it.text_id:
-        f["new"] = f"not on {ctx.env.name}"
+        problem = _resume_problem(it, ctx)
+        if problem:
+            f["title-taken"] = problem
+        elif it.resume_id:
+            f["new"] = (f"text {it.resume_id} is on {ctx.env.name} with this title and the note's details but no "
+                        f"edition (a push that stopped after creating it): push takes it over and sends the rest")
+        else:
+            f["new"] = f"not on {ctx.env.name}"
         return
     if it.live_text is None:
         if it.id_source == "frontmatter" and ctx.env.name != FRONTMATTER_ENV:
@@ -641,6 +675,40 @@ def _classify(it: Item, ctx: Ctx):
                                                     for k, (a, b) in it.stale_fm.items())
     if not f:
         f["ok"] = ""
+
+
+def _resume_problem(it: Item, ctx: Ctx):
+    """With no ids recorded: None if nothing holds the title, or if exactly one text does and it is
+    this note's own unfinished push (no edition, same details and link) -> it.resume_id; else why not."""
+    if not it.same_title:
+        return None
+    ids = [x.get("id") for x in it.same_title]
+    if len(it.same_title) > 1:
+        return f"{len(ids)} texts on {ctx.env.name} hold this title: {', '.join(ids)}"
+    x = it.same_title[0]
+    if x.get("editions"):
+        return f"text {x['id']} on {ctx.env.name} holds this title and has editions {x['editions']}: not created twice"
+    if it.link_field and x.get(it.link_field) != (it.root_ids or (None,))[0]:
+        return f"text {x['id']} holds this title, but its {it.link_field} is {x.get(it.link_field)}"
+    saved = it.live_text
+    it.live_text = x
+    try:
+        diff = _details_diff(it)
+    finally:
+        it.live_text = saved
+    if diff:
+        return f"text {x['id']} holds this title, has no edition, but differs from the note: {', '.join(diff)}"
+    it.resume_id = x["id"]
+    return None
+
+
+def _resume_text(it, ctx):
+    """Take over the text an earlier push created and did not finish: re-check it, then record its id."""
+    x = ctx.client.get(f"/v2/texts/{it.resume_id}")
+    if x.get("editions"):
+        raise ApiError(f"text {it.resume_id} has editions now {x['editions']}: not taken over")
+    it.ids["text_id"] = it.resume_id
+    return f"text {it.resume_id} taken over" + _record(it, ctx, text_id=it.resume_id, note=it.key)
 
 
 def _stale_frontmatter(it: Item, ctx: Ctx) -> dict:
@@ -1163,6 +1231,10 @@ def plan_push(states, ctx, only):
             p.problem = f"root-not-on-env: {f['root-not-on-env']} — push the root text first"
             plans.append(p)
             continue
+        if "title-taken" in f:
+            p.problem = f"title-taken: {f['title-taken']}"
+            plans.append(p)
+            continue
         new = "new" in f
         want = {
             "text": new and "text" in only,
@@ -1187,7 +1259,10 @@ def plan_push(states, ctx, only):
             p.problem = "the edition's references differ from the note's: re-segment first (developer)"
         if not p.problem:
             title = next(iter((it.p.get("text") or {}).get("title", {"?": it.title}).values()))
-            if want["text"]:
+            if want["text"] and it.resume_id:
+                p.steps.append(Step(f"TAKE OVER text {it.resume_id}  ({title[:40]}: on the server with no edition)",
+                                    lambda it=it: _resume_text(it, ctx)))
+            elif want["text"]:
                 link = f", {it.link_field} {it.root_ids[0]}" if it.link_field else ""
                 p.steps.append(Step(f"POST /v2/texts  ({title[:40]}{link})", lambda it=it: _post_text(it, ctx)))
             if want["edition"]:
