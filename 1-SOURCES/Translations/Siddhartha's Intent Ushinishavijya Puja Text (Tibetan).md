@@ -3,7 +3,7 @@ title: "Siddhartha's Intent Ushinishavijya Puja Text (Tibetan)"
 language: Tibetan
 lang_tag: bo
 file_type: translation
-root_text: 1-SOURCES/Text/zh-ushnishavijaya-puja-subtitles.md
+root_text: "1-SOURCES/Text/Siddhartha's Intent Ushinishavijya Puja Text (Chinese).md"
 source: https://docs.google.com/document/d/1E5Bnjutm3VHnsk_H0JVXq35QMjnvfoYxuFI7S-1DFHY
 license: cc0
 edition_type: critical

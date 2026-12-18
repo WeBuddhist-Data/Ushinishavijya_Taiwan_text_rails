@@ -3,7 +3,7 @@ title: "Siddhartha's Intent Ushinishavijya Puja Text (English)"
 language: English
 lang_tag: en
 file_type: translation
-root_text: 1-SOURCES/Text/zh-ushnishavijaya-puja-subtitles.md
+root_text: "1-SOURCES/Text/Siddhartha's Intent Ushinishavijya Puja Text (Chinese).md"
 source: https://docs.google.com/document/d/1A0IJoHTgvUBoVioHyEdXJnWqb1jXq2Txo7kfpLS8Yj4
 license: cc0
 edition_type: critical

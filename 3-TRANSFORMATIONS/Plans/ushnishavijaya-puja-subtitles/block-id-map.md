@@ -2,9 +2,9 @@
 
 The puja text was copied into `1-SOURCES/` for upload (2026-12-18) and its headings nested under the sections of the uploaded texts 無垢摩尼 and 無死恆常妙音. The block IDs changed. This table gives, for every block ID used in the plan files and in `About ushnishavijaya-puja-subtitles.md`, the ID it has in:
 
-- `1-SOURCES/Text/zh-ushnishavijaya-puja-subtitles.md`
-- `1-SOURCES/Translations/en-ushnishavijaya-puja-subtitles.md`
-- `1-SOURCES/Translations/bo-ushnishavijaya-puja-subtitles.md` (no step 26: no Tibetan text)
+- `1-SOURCES/Text/Siddhartha's Intent Ushinishavijya Puja Text (Chinese).md`
+- `1-SOURCES/Translations/Siddhartha's Intent Ushinishavijya Puja Text (English).md`
+- `1-SOURCES/Translations/Siddhartha's Intent Ushinishavijya Puja Text (Tibetan).md` (no step 26: no Tibetan text)
 
 The text of every block is unchanged. Steps 1, 16, 19, 22, 24, 25 and 29 (no subtitles) are not in the 1-SOURCES copies.
 
