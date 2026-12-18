@@ -1,9 +1,9 @@
 ---
-title: "Siddhartha's Intent Ushinishavijya Puja Text (Tibetan)"
+title: "སིད་དྷཱར་ཐའི་དགོངས་པ། གཙུག་ཏོར་རྣམ་པར་རྒྱལ་མའི་མཆོད་ཆོག"
 language: Tibetan
 lang_tag: bo
 file_type: translation
-root_text: "1-SOURCES/Text/Siddhartha's Intent Ushinishavijya Puja Text (Chinese).md"
+root_text: "1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md"
 source: https://docs.google.com/document/d/1E5Bnjutm3VHnsk_H0JVXq35QMjnvfoYxuFI7S-1DFHY
 license: cc0
 edition_type: critical
@@ -17,7 +17,7 @@ sources:
 description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compiled 2026-12-18 in the order of the running order (rundown v4 and the recitation team's note). Each block is copied verbatim from the source files; every block appears once (repeats and the dharani loop are handled in the control panel). Headings follow the sections of the uploaded texts (無垢摩尼 and 無死恆常妙音); a section with several running-order steps has them as ### subsections. Block IDs are identical in the zh, en and bo files; the earlier running-order IDs (^step-block, used in About ushnishavijaya-puja-subtitles.md) map to these as listed in block-id-map.md in the plan folder. Steps with no subtitles are left out. ^6-1-9 holds the ten-syllable root mantra and the activity mantra together on one screen (source ^5-9 + ^5-10). Section 10 (韋陀菩薩祈願文, the Wei Tuo supplication) has no Tibetan text and is left out."
 ---
 
-# Siddhartha's Intent Ushinishavijya Puja Text (Tibetan) ^0
+# སིད་དྷཱར་ཐའི་དགོངས་པ། གཙུག་ཏོར་རྣམ་པར་རྒྱལ་མའི་མཆོད་ཆོག ^0
 
 ## གསོ་སྦྱོང་སྡོམ་ཆོག ^1-0
 
