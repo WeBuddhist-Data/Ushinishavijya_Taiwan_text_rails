@@ -200,6 +200,8 @@
   },
   "active": "a99fc0a341b15e43",
   "lastOpenFiles": [
+    "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/zh/assets/佛頂尊勝佛母千供法會_法本.pdf",
+    "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/zh/assets/佛頂尊勝佛母千供_字幕流程表_v5.pdf",
     "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/About ushnishavijaya-puja-subtitles.md",
     "1-SOURCES/Translations/bo-unceasing-melody-of-deathlessness.md",
     "1-SOURCES/Translations/bo-immaculate-jewel-subtitle.md",
@@ -221,7 +223,6 @@
     "4-SYSTEM/scripts/parser-root-text/output/zh-immaculate-jewel-subtitle/zh-immaculate-jewel-subtitle.text.json",
     "4-SYSTEM/scripts/parser-root-text/output/zh-immaculate-jewel-subtitle/zh-immaculate-jewel-subtitle.toc.json",
     "4-SYSTEM/scripts/parser-root-text/output/zh-immaculate-jewel-subtitle/zh-immaculate-jewel-subtitle.edition.json",
-    "4-SYSTEM/scripts/parser-root-text/output/zh-immaculate-jewel-subtitle",
     "1-SOURCES/Translations/en-words-of-the-lord-mahasiddha-subtitle.md",
     "1-SOURCES/Translations/en-melodious-speech-that-gathers-auspiciousness-subtitle.md",
     "1-SOURCES/Text/zh-words-of-the-lord-mahasiddha-subtitle.md",
@@ -234,7 +235,6 @@
     "0-INBOX/migration-backups/2026-12-07/Text/en-melodious-speech-that-gathers-auspiciousness.md",
     "4-SYSTEM/scripts/uploader-root-text/UPSTREAM.md",
     "4-SYSTEM/scripts/uploader-root-text/README.md",
-    "4-SYSTEM/scripts/linter-audio/README.md",
-    "4-SYSTEM/Skills/subtitle-markers/SKILL.md"
+    "4-SYSTEM/scripts/linter-audio/README.md"
   ]
 }
