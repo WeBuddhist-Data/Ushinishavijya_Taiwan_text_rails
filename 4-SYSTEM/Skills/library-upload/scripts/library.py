@@ -71,7 +71,7 @@ ONLY = {
 }
 for _k in TEXT_KINDS:
     _push = ("text", "edition", *ANN) + (("alignment",) if _k != "text" else ())
-    ONLY[(_k, "push")] = (_push, _push)
+    ONLY[(_k, "push")] = (_push + ("forget",), _push)   # forget: only with --confirm-forget-gone
     ONLY[(_k, "update")] = (("details", "content", *ANN, "ids"), ("details", "content", *ANN, "ids"))
     ONLY[(_k, "delete")] = ((*ANN, "tags") + (("alignment",) if _k != "text" else ()), ())
 
@@ -193,6 +193,9 @@ def main(argv=None):
                              "--confirm-remove-tags.")
     if a.confirm_forget_gone and (a.command != "push" or a.kind == "audio"):
         raise SystemExit("--confirm-forget-gone goes only with `text|translation|commentary push`")
+    if a.command == "push" and "forget" in only and not a.confirm_forget_gone:
+        raise SystemExit("--only forget clears the ids of a text deleted on the server: ask the person, and "
+                         "add --confirm-forget-gone only after they approve")
     run_info ="library.py " + " ".join(sys.argv[1:] if argv is None else argv)
     sections, outcome = [], None
     sending = a.command in WRITE and a.yes

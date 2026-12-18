@@ -1290,10 +1290,11 @@ def plan_push(states, ctx, only):
         for a in ANNOTATIONS:
             want[a] = (a in only and bool(it.p.get(a)) and a not in ctx.unsupported
                        and (new or f"{a}-missing" in f))
-        if not any(want.values()):
+        forget_only = forget and "forget" in only and not any(want.values())
+        if not any(want.values()) and not forget_only:
             continue
         p.problem = (None if forget else _blocked(it)) or (f"root-not-on-env: {f['root-not-on-env']}" if "root-not-on-env" in f else None)
-        if not p.problem and new and not (want["text"] and want["edition"]):
+        if not p.problem and new and not forget_only and not (want["text"] and want["edition"]):
             p.problem = "a new text needs both `text` and `edition` in --only"
         if not p.problem and new:
             p.problem = _creation_problem(it, ctx)
@@ -1303,7 +1304,7 @@ def plan_push(states, ctx, only):
             p.problem = "the edition's references differ from the note's: re-segment first (developer)"
         if not p.problem:
             title = next(iter((it.p.get("text") or {}).get("title", {"?": it.title}).values()))
-            if forget and want["text"]:
+            if forget and (want["text"] or "forget" in only):
                 dead = ", ".join(f"{k} {v}" for k, v in it.dead_ids.items())
                 p.steps.append(Step(f"FORGET {dead}  (deleted on {ctx.env.name}; approved)",
                                     lambda it=it: _forget_dead(it, ctx)))
