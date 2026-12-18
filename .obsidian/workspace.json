@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Translations/bo-unceasing-melody-of-deathlessness.md",
+                "file": "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/zh/Siddhartha's Intent Ushinishavijya Puja Text (Chinese).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "bo-unceasing-melody-of-deathlessness"
+              "title": "Siddhartha's Intent Ushinishavijya Puja Text (Chinese)"
             }
           }
         ]
@@ -200,13 +200,14 @@
   },
   "active": "a99fc0a341b15e43",
   "lastOpenFiles": [
+    "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/About ushnishavijaya-puja-subtitles.md",
+    "1-SOURCES/Translations/bo-unceasing-melody-of-deathlessness.md",
     "1-SOURCES/Translations/bo-immaculate-jewel-subtitle.md",
     "1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md",
     "1-SOURCES/Text/zh-immaculate-jewel-subtitle.md",
     "1-SOURCES/Translations/en-immaculate-jewel-subtitle.md",
     "1-SOURCES/Translations/en-immaculate-jewel.md",
     "1-SOURCES/Text/zh-immaculate-jewel.md",
-    "1-SOURCES/Translations/bo-unceasing-melody-of-deathlessness.md",
     "1-SOURCES/Translations/bo-immaculate-jewel.md",
     "1-SOURCES/Text/zh-words-of-the-lord-mahasiddha.md",
     "1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness.md",
@@ -234,7 +235,6 @@
     "4-SYSTEM/scripts/uploader-root-text/UPSTREAM.md",
     "4-SYSTEM/scripts/uploader-root-text/README.md",
     "4-SYSTEM/scripts/linter-audio/README.md",
-    "4-SYSTEM/Skills/subtitle-markers/SKILL.md",
-    "4-SYSTEM/Skills/segment-mapping/SKILL.md"
+    "4-SYSTEM/Skills/subtitle-markers/SKILL.md"
   ]
 }
