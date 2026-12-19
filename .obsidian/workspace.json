@@ -11,14 +11,10 @@
             "id": "a99fc0a341b15e43",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1-SOURCES/Translations/Siddhartha's Intent Ushinishavijya Puja Text (Tibetan).md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Siddhartha's Intent Ushinishavijya Puja Text (Tibetan)"
+              "title": "New tab"
             }
           }
         ]
@@ -200,11 +196,14 @@
   },
   "active": "a99fc0a341b15e43",
   "lastOpenFiles": [
-    "1-SOURCES/Translations/Siddhartha's Intent Ushinishavijya Puja Text (English).md",
     "1-SOURCES/Text/Siddhartha's Intent Ushinishavijya Puja Text (Chinese).md",
+    "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).md",
+    "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (English).md",
+    "1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md",
+    "1-SOURCES/Translations/Siddhartha's Intent Ushinishavijya Puja Text (English).md",
+    "1-SOURCES/Translations/Siddhartha's Intent Ushinishavijya Puja Text (Tibetan).md",
     "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/zh/Siddhartha's Intent Ushinishavijya Puja Text (Chinese).md",
     "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/block-id-map.md",
-    "1-SOURCES/Translations/Siddhartha's Intent Ushinishavijya Puja Text (Tibetan).md",
     "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/zh/assets/佛頂尊勝佛母千供法會_法本.pdf",
     "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/zh/assets/佛頂尊勝佛母千供_字幕流程表_v5.pdf",
     "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/About ushnishavijaya-puja-subtitles.md",
@@ -232,9 +231,6 @@
     "1-SOURCES/Text/zh-words-of-the-lord-mahasiddha-subtitle.md",
     "1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness-subtitle.md",
     "4-SYSTEM/Skills/template-sync/SKILL.md",
-    "4-SYSTEM/Skills/otr-to-mapping/SKILL.md",
-    "0-INBOX/migration-backups/2026-12-07/Translations/zh-melodious-speech-that-gathers-auspiciousness.md",
-    "0-INBOX/migration-backups/2026-12-07/Translations/zh-words-of-the-lord-mahasiddha.md",
-    "0-INBOX/migration-backups/2026-12-07/Text/en-words-of-the-lord-mahasiddha.md"
+    "4-SYSTEM/Skills/otr-to-mapping/SKILL.md"
   ]
 }
