@@ -11,10 +11,14 @@
             "id": "a99fc0a341b15e43",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (English).md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Siddhartha's Intent Ushnishavijaya Puja Text (English)"
             }
           }
         ]
@@ -196,10 +200,10 @@
   },
   "active": "a99fc0a341b15e43",
   "lastOpenFiles": [
-    "1-SOURCES/Text/Siddhartha's Intent Ushinishavijya Puja Text (Chinese).md",
     "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).md",
     "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (English).md",
     "1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md",
+    "1-SOURCES/Text/Siddhartha's Intent Ushinishavijya Puja Text (Chinese).md",
     "1-SOURCES/Translations/Siddhartha's Intent Ushinishavijya Puja Text (English).md",
     "1-SOURCES/Translations/Siddhartha's Intent Ushinishavijya Puja Text (Tibetan).md",
     "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/zh/Siddhartha's Intent Ushinishavijya Puja Text (Chinese).md",
