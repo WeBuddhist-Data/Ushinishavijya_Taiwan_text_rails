@@ -186,7 +186,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "footnote-list:Open footnote list": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -195,11 +194,16 @@
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
       "obsidian-git:Open Git source control": false,
-      "gemini-scribe:Gemini Scribe: Agent Mode": false
+      "gemini-scribe:Gemini Scribe: Agent Mode": false,
+      "footnote-list:Open footnote list": false
     }
   },
   "active": "a99fc0a341b15e43",
   "lastOpenFiles": [
+    "gemini-scribe/Scheduled-Tasks/Runs",
+    "gemini-scribe/Skills",
+    "gemini-scribe/Background-Tasks",
+    "gemini-scribe/Agent-Sessions",
     "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).md",
     "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (English).md",
     "1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md",
@@ -227,14 +231,10 @@
     "4-SYSTEM/scripts/parser-root-text/output/zh-melodious-speech-that-gathers-auspiciousness-subtitle/zh-melodious-speech-that-gathers-auspiciousness-subtitle.toc.json",
     "4-SYSTEM/scripts/parser-root-text/output/zh-melodious-speech-that-gathers-auspiciousness-subtitle/zh-melodious-speech-that-gathers-auspiciousness-subtitle.text.json",
     "4-SYSTEM/scripts/parser-root-text/output/zh-melodious-speech-that-gathers-auspiciousness-subtitle/zh-melodious-speech-that-gathers-auspiciousness-subtitle.edition.json",
-    "4-SYSTEM/scripts/parser-root-text/output/zh-melodious-speech-that-gathers-auspiciousness-subtitle",
-    "4-SYSTEM/scripts/parser-root-text/output/zh-immaculate-jewel-subtitle/zh-immaculate-jewel-subtitle.text.json",
-    "4-SYSTEM/scripts/parser-root-text/output/zh-immaculate-jewel-subtitle/zh-immaculate-jewel-subtitle.toc.json",
     "1-SOURCES/Translations/en-words-of-the-lord-mahasiddha-subtitle.md",
     "1-SOURCES/Translations/en-melodious-speech-that-gathers-auspiciousness-subtitle.md",
     "1-SOURCES/Text/zh-words-of-the-lord-mahasiddha-subtitle.md",
     "1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness-subtitle.md",
-    "4-SYSTEM/Skills/template-sync/SKILL.md",
-    "4-SYSTEM/Skills/otr-to-mapping/SKILL.md"
+    "4-SYSTEM/Skills/template-sync/SKILL.md"
   ]
 }
