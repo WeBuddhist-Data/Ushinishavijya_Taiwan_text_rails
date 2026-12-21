@@ -407,7 +407,7 @@ Of pure enlightened activity, unceasing deathlessness! ^4-1-10
 
 ## The Preliminary Practice ^5-0
 
-### The Immaculate Jewel · Taking Refuge ^5-1-0
+### Taking Refuge ^5-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-1-1]]
 
@@ -417,7 +417,7 @@ I and all beings as numerous as the sky is vast ༔
 Take refuge until enlightenment. ༔
 (recite 3 times) ^5-1-1
 
-### The Immaculate Jewel · Generating Bodhicitta ^5-2-0
+### Generating Bodhicitta ^5-2-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-2-1]]
 
