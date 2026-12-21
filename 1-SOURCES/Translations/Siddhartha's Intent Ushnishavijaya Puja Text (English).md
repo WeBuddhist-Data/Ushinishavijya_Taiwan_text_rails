@@ -26,7 +26,7 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 
 ## The Eight Precepts ^1-0
 
-### The Precepts ^1-1-0
+### Taking Refuge and Generating Bodhicitta ^1-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-1-1]]
 
@@ -121,7 +121,7 @@ through offering, confession, and rejoicing,
 Through exhortation and prayer,
 I dedicate it all to the enlightenment of all beings! ^1-2-12
 
-### The Precepts - Taking the Precepts ^1-3-0
+### Taking the Precepts ^1-3-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-3-1]]
 
