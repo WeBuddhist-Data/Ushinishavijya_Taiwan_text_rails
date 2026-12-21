@@ -11,14 +11,14 @@
             "id": "a99fc0a341b15e43",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "split-diff-view",
               "state": {
-                "file": "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (English).md",
-                "mode": "source",
-                "source": false
+                "aFile": ".obsidian/workspace.json",
+                "bFile": ".obsidian/workspace.json",
+                "aRef": ""
               },
-              "icon": "lucide-file",
-              "title": "Siddhartha's Intent Ushnishavijaya Puja Text (English)"
+              "icon": "diff",
+              "title": "Diff: workspace.json  (Working Tree)"
             }
           }
         ]
@@ -80,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 450.8333435058594
+    "width": 342.5
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -200,20 +200,24 @@
   },
   "active": "a99fc0a341b15e43",
   "lastOpenFiles": [
+    "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (English).md",
+    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan)/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).edition.json",
+    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan)/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).text.json",
+    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan)/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).toc.json",
+    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan)/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).alignment.json",
+    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan)",
+    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (English)/Siddhartha's Intent Ushnishavijaya Puja Text (English).text.json",
+    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (English)/Siddhartha's Intent Ushnishavijaya Puja Text (English).alignment.json",
+    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (English)/Siddhartha's Intent Ushnishavijaya Puja Text (English).edition.json",
+    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (English)/Siddhartha's Intent Ushnishavijaya Puja Text (English).toc.json",
+    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (English)",
     "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).md",
     "1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md",
-    "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (English).md",
-    "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks",
-    "gemini-scribe/Agent-Sessions",
     "1-SOURCES/Text/Siddhartha's Intent Ushinishavijya Puja Text (Chinese).md",
     "1-SOURCES/Translations/Siddhartha's Intent Ushinishavijya Puja Text (English).md",
     "1-SOURCES/Translations/Siddhartha's Intent Ushinishavijya Puja Text (Tibetan).md",
     "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/zh/Siddhartha's Intent Ushinishavijya Puja Text (Chinese).md",
     "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/block-id-map.md",
-    "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/zh/assets/佛頂尊勝佛母千供法會_法本.pdf",
-    "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/zh/assets/佛頂尊勝佛母千供_字幕流程表_v5.pdf",
     "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/About ushnishavijaya-puja-subtitles.md",
     "1-SOURCES/Translations/bo-unceasing-melody-of-deathlessness.md",
     "1-SOURCES/Translations/bo-immaculate-jewel-subtitle.md",
@@ -225,11 +229,7 @@
     "1-SOURCES/Translations/bo-immaculate-jewel.md",
     "1-SOURCES/Text/zh-words-of-the-lord-mahasiddha.md",
     "1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness.md",
-    "4-SYSTEM/scripts/linter-root-text/output/zh-immaculate-jewel-subtitle.lint.json",
-    "4-SYSTEM/scripts/linter-root-text/output/en-immaculate-jewel-subtitle.lint.json",
     "0-INBOX/library-delete-request-subtitle-copies.md",
-    "4-SYSTEM/scripts/parser-root-text/output/zh-melodious-speech-that-gathers-auspiciousness-subtitle/zh-melodious-speech-that-gathers-auspiciousness-subtitle.toc.json",
-    "4-SYSTEM/scripts/parser-root-text/output/zh-melodious-speech-that-gathers-auspiciousness-subtitle/zh-melodious-speech-that-gathers-auspiciousness-subtitle.text.json",
     "1-SOURCES/Translations/en-words-of-the-lord-mahasiddha-subtitle.md",
     "1-SOURCES/Translations/en-melodious-speech-that-gathers-auspiciousness-subtitle.md",
     "1-SOURCES/Text/zh-words-of-the-lord-mahasiddha-subtitle.md",
