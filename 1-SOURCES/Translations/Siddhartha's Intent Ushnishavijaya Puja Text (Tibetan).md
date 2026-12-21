@@ -442,7 +442,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 
 ## སྔོན་འགྲོ ^5-0
 
-### སྐྱབས་འགྲོ ^5-1-0
+### དྲི་མེད་ནོར་བུ · སྐྱབས་འགྲོ ^5-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-1-1]]
 
@@ -455,7 +455,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 བདག་དང་མཁའ་མཉམ་སེམས་ཅན་ཀུན༔
 བྱང་ཆུབ་བར་དུ་སྐྱབས་སུ་མཆི༔ ^5-1-2
 
-### སེམས་བསྐྱེད ^5-2-0
+### དྲི་མེད་ནོར་བུ · སེམས་བསྐྱེད ^5-2-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-2-1]]
 

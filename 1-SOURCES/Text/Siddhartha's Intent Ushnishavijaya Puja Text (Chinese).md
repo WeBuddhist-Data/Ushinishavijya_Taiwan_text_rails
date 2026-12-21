@@ -26,7 +26,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 
 ### 皈依發心 ^1-1-0
 
-律儀 ^1-1-1
+八關齋戒 ^1-1-1
 
 諸佛正法眾中尊
 直至菩提我皈依
@@ -242,7 +242,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 
 ## 前行 ^5-0
 
-### 皈依 ^5-1-0
+### 無垢摩尼 · 皈依 ^5-1-0
 
 皈依 ^5-1-1
 
@@ -251,7 +251,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 吾與等空諸眾生
 直至菩提永皈依 ^5-1-2
 
-### 發心 ^5-2-0
+### 無垢摩尼 · 發心 ^5-2-0
 
 發心 ^5-2-1
 
