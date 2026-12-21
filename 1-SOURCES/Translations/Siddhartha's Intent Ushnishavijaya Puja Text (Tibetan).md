@@ -207,109 +207,111 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 
 ## འཕགས་པ་དཀོན་མཆོག་གསུམ་རྗེས་སུ་དྲན་པའི་མདོ ^2-0
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1]]
+### འཕགས་པ་དཀོན་མཆོག་གསུམ་རྗེས་སུ་དྲན་པའི་མདོ ^2-1-0
 
-༄༅། །འཕགས་པ་དཀོན་མཆོག་གསུམ་རྗེས་སུ་དྲན་པའི་མདོ་ནི། ^2-1
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-1]]
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-2]]
+༄༅། །འཕགས་པ་དཀོན་མཆོག་གསུམ་རྗེས་སུ་དྲན་པའི་མདོ་ནི། ^2-1-1
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-2]]
 
 རྒྱ་གར་སྐད་དུ།
 ཨཱརྻ་རཏྣ་ཏྲ་ཡ་ཨ་ནུ་སྨྲྀ་ཏི་སཱུ་ཏྲ།
 བོད་སྐད་དུ།
 འཕགས་པ་དཀོན་མཆོག་གསུམ་རྗེས་སུ་དྲན་པའི་མདོ།
 ཐམས་ཅད་མཁྱེན་པ་ལ་ཕྱག་འཚལ་ལོ། །
-འདི་ལྟར་སངས་རྒྱས་བཅོམ་ལྡན་འདས་དེ་བཞིན་གཤེགས་པ་དགྲ་བཅོམ་པ་ཡང་དག་པར་རྫོགས་པའི་སངས་རྒྱས་རིག་པ་དང་ཞབས་སུ་ལྡན་པ། ^2-2
+འདི་ལྟར་སངས་རྒྱས་བཅོམ་ལྡན་འདས་དེ་བཞིན་གཤེགས་པ་དགྲ་བཅོམ་པ་ཡང་དག་པར་རྫོགས་པའི་སངས་རྒྱས་རིག་པ་དང་ཞབས་སུ་ལྡན་པ། ^2-1-2
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-3]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-3]]
 
 བདེ་བར་གཤེགས་པ།
 འཇིག་རྟེན་མཁྱེན་པ།
 སྐྱེས་བུ་འདུལ་བའི་ཁ་ལོོ་བསྒྱུར་བ།
 བླ་ན་མེད་པ།
 ལྷ་དང་མི་རྣམས་ཀྱི་སྟོན་པ།
-སངས་རྒྱས་བཅོམ་ལྡན་འདས་ཏེ། ^2-3
+སངས་རྒྱས་བཅོམ་ལྡན་འདས་ཏེ། ^2-1-3
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-4]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-4]]
 
 དེ་བཞིན་གཤེགས་པ་དེ་ནི་བསོད་ནམས་དག་གི་རྒྱུ་མཐུན་པ།
 དགེ་བའི་རྩ་བ་རྣམས་ཆུད་མི་ཟ་བ།
 བཟོད་པ་དག་གིས་རབ་ཏུ་བརྒྱན་པ།
 བསོད་ནམས་ཀྱི་གཏེར་རྣམས་ཀྱི་གཞི།
-དཔེ་བྱད་བཟང་པོ་རྣམས་ཀྱིས་སྤྲས་པ། ^2-4
+དཔེ་བྱད་བཟང་པོ་རྣམས་ཀྱིས་སྤྲས་པ། ^2-1-4
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-5]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-5]]
 
 མཚན་རྣམས་ཀྱི་མེ་ཏོག་རྒྱས་པ།
 སྤྱོད་ཡུལ་རན་པར་མཐུན་པ།
 མཐོང་ན་མི་མཐུན་པ་མེད་པ།
 དད་པས་མོས་པ་རྣམས་ལ་མངོན་པར་དགའ་བ།
 ཤེས་རབ་ཟིལ་གྱིས་མི་གནོན་པ།
-སྟོབས་རྣམས་ལ་བརྫི་བ་མེད་པ། ^2-5
+སྟོབས་རྣམས་ལ་བརྫི་བ་མེད་པ། ^2-1-5
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-6]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-6]]
 
 སེམས་ཅན་ཐམས་ཅད་ཀྱི་སྟོན་པ།
 བྱང་ཆུབ་སེམས་དཔའ་རྣམས་ཀྱི་ཡབ། །
 འཕགས་པའི་གང་ཟག་རྣམས་ཀྱི་རྒྱལ་པོ།
-མྱ་ངན་ལས་འདས་པའི་གྲོང་ཁྱེར་དུ་འགྲོ་བ་རྣམས་ཀྱི་དེད་དཔོན། ^2-6
+མྱ་ངན་ལས་འདས་པའི་གྲོང་ཁྱེར་དུ་འགྲོ་བ་རྣམས་ཀྱི་དེད་དཔོན། ^2-1-6
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-7]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-7]]
 
 ཡེ་ཤེས་དཔག་ཏུ་མེད་པ།
 སྤོབས་པ་བསམ་གྱིས་མི་ཁྱབ་པ།
 གསུང་རྣམ་པར་དག་པ།
 དབྱངས་སྙན་པ།
 སྐུ་བྱད་བལྟ་བས་ཆོག་མི་ཤེས་པ།
-སྐུ་མཚུངས་པ་མེད་པ། ^2-7
+སྐུ་མཚུངས་པ་མེད་པ། ^2-1-7
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-8]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-8]]
 
 འདོད་པ་དག་གིས་མ་གོས་པ།
 གཟུགས་དག་གིས་ཉེ་བར་མ་གོས་པ།
 གཟུགས་མེད་པ་དག་དང་མ་འདྲེས་པ།
 སྡུག་བསྔལ་ལས་རྣམ་པར་གྲོལ་བ།
 ཕུང་པོ་དག་ལས་རབ་ཏུ་རྣམ་པར་གྲོལ་བ།
-ཁམས་རྣམས་དང་མི་ལྡན་པ། ^2-8
+ཁམས་རྣམས་དང་མི་ལྡན་པ། ^2-1-8
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-9]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-9]]
 
 སྐྱེ་མཆེད་རྣམས་བསྡམས་པ།
 མདུད་པ་རྣམས་ཤིན་ཏུ་བཅད་པ།
 ཡོངས་སུ་གདུང་བ་དག་ལས་རྣམ་པར་གྲོལ་བ།
 སྲེད་པ་ལས་གྲོལ་བ།
-ཆུ་བོ་ལས་བརྒལ་བ། ^2-9
+ཆུ་བོ་ལས་བརྒལ་བ། ^2-1-9
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-10]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-10]]
 
 ཡེ་ཤེས་ཡོངས་སུ་རྫོགས་པ།
 འདས་པ་དང༌།
 མ་བྱོན་པ་དང༌།
 ད་ལྟར་བྱུང་བའི་སངས་རྒྱས་བཅོམ་ལྡན་འདས་རྣམས་ཀྱི་ཡེ་ཤེས་ལ་གནས་པ།
 མྱ་ངན་ལས་འདས་པ་ལ་མི་གནས་པ།
-ཡང་དག་པ་ཉིད་ཀྱི་མཐའ་ལ་གནས་པ། ^2-10
+ཡང་དག་པ་ཉིད་ཀྱི་མཐའ་ལ་གནས་པ། ^2-1-10
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-11]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-11]]
 
 སེམས་ཅན་ཐམས་ཅད་ལ་གཟིགས་པའི་ས་ལ་བཞུགས་པ་སྟེ།
-འདི་དག་ནི་སངས་རྒྱས་བཅོམ་ལྡན་འདས་ཀྱི་སྐུ་ཆེ་བའི་ཡོན་ཏན་ཡང་དག་པ་རྣམས་སོ། ^2-11
+འདི་དག་ནི་སངས་རྒྱས་བཅོམ་ལྡན་འདས་ཀྱི་སྐུ་ཆེ་བའི་ཡོན་ཏན་ཡང་དག་པ་རྣམས་སོ། ^2-1-11
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-12]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-12]]
 
 དམ་པའི་ཆོས་ནི་ཐོག་མར་དགེ་བ།
 བར་དུ་དགེ་བ།
 མཐའ་མར་དགེ་བ།
 དོན་བཟང་པོ།
-ཚིག་འབྲུ་བཟང་པོ། ^2-12
+ཚིག་འབྲུ་བཟང་པོ། ^2-1-12
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-13]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-13]]
 
 མ་འདྲེས་པ།
 ཡོངས་སུ་རྫོགས་པ།
 ཡོངས་སུ་དག་པ།
 ཡོངས་སུ་བྱང་བ།
-བཅོམ་ལྡན་འདས་ཀྱིས་ཆོས་ལེགས་པར་གསུངས་པ། ^2-13
+བཅོམ་ལྡན་འདས་ཀྱིས་ཆོས་ལེགས་པར་གསུངས་པ། ^2-1-13
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-14]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-14]]
 
 ཡང་དག་པར་མཐོང་བ།
 ནད་མེད་པ།
@@ -317,25 +319,25 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 ཉེ་བར་གཏོད་པ།
 འདི་མཐོང་བ་ལ་དོན་ཡོད་པ།
 མཁས་པ་རྣམས་ཀྱིས་སོ་སོར་རང་གིས་རིགས་པར་བྱ་བ།
-བཅོམ་ལྡན་འདས་ཀྱིས་གསུངས་པའི་ཆོས་འདུལ་བ་ལ་ལེགས་པར་སྟོན་པ། ^2-14
+བཅོམ་ལྡན་འདས་ཀྱིས་གསུངས་པའི་ཆོས་འདུལ་བ་ལ་ལེགས་པར་སྟོན་པ། ^2-1-14
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-15]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-15]]
 
 ངེས་པར་འབྱུང་བ།
 རྫོགས་པའི་བྱང་ཆུབ་ཏུ་འགྲོ་བར་བྱེད་པ།
 མི་མཐུན་པ་མེད་ཅིང༌།
 འདུས་པ་དང་ལྡན་པ།
-བརྟེན་པ་ཡོད་པ་རྒྱུ་བ་བཅད་པའོ། ^2-15
+བརྟེན་པ་ཡོད་པ་རྒྱུ་བ་བཅད་པའོ། ^2-1-15
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-16]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-16]]
 
 ཐེག་པ་ཆེན་པོའི་དགེ་འདུན་ནི།
 ལེགས་པར་ཞུགས་པ།
 རིག་པར་ཞུགས་པ།
 དྲང་པོར་ཞུགས་པ།
-མཐུན་པར་ཞུགས་པ། ^2-16
+མཐུན་པར་ཞུགས་པ། ^2-1-16
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-17]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-17]]
 
 ཐལ་མོ་སྦྱར་བའི་འོས་སུ་གྱུར་པ།
 ཕྱག་བྱ་བའི་འོས་སུ་གྱུར་པ།
@@ -343,190 +345,202 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 ཡོན་ཡོངས་སུ་སྦྱོང་བ་ཆེན་པོ།
 སྦྱིན་པའི་གནས་སུ་གྱུར་པ།
 ཀུན་ཏུ་ཡང་སྦྱིན་པའི་གནས་སུ་གྱུར་པ་ཆེན་པོའོ།།
-འཕགས་པ་དཀོན་མཆོག་གསུམ་རྗེས་སུ་དྲན་པའི་མདོ་རྫོགས་སོ།། ^2-17
+འཕགས་པ་དཀོན་མཆོག་གསུམ་རྗེས་སུ་དྲན་པའི་མདོ་རྫོགས་སོ།། ^2-1-17
 
 ## གསོལ་འདེབས ^3-0
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^3-1]]
+### ཚིག་བདུན་གསོལ་འདེབས ^3-1-0
 
-༄༅། །ཚིག་བདུན་གསོལ་འདེབས། ^3-1
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^3-1-1]]
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^3-2]]
+༄༅། །ཚིག་བདུན་གསོལ་འདེབས། ^3-1-1
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^3-1-2]]
 
 ཧཱུྃ༔ ཨོ་རྒྱན་ཡུལ་གྱི་ནུབ་བྱང་མཚམས༔
 པདྨ་གེ་སར་སྡོང་པོ་ལ༔
 ཡ་མཚན་མཆོག་གི་དངོས་གྲུབ་བརྙེས༔
-པདྨ་འབྱུང་གནས་ཞེས་སུ་གྲགས༔ ^3-2
+པདྨ་འབྱུང་གནས་ཞེས་སུ་གྲགས༔ ^3-1-2
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^3-3]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^3-1-3]]
 
 འཁོར་དུ་མཁའ་འགྲོ་མང་པོས་བསྐོར༔
 ཁྱེད་ཀྱི་རྗེས་སུ་བདག་བསྒྲུབ་ཀྱི༔
 བྱིན་གྱིས་བརླབ་ཕྱིར་གཤེགས་སུ་གསོལ༔
-གུ་རུ་པདྨ་སིདྡྷི་ཧཱུྃ༔ ^3-3
+གུ་རུ་པདྨ་སིདྡྷི་ཧཱུྃ༔ ^3-1-3
 
 ## འཆི་མེད་རྟག་པའི་དབྱངས་སྙན ^4-0
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1]]
+### བརྒྱུད་འདེབས ^4-1-0
 
-༄༅།   །འཆི་མེད་འཕགས་མའི་སྙིང་ཐིག་གི་ཆ་ལག་རྣམ་རྒྱལ་རིགས་ལྔའི་སྟོང་མཆོད་ཀྱི་བརྒྱུད་འདེབས་འཆི་མེད་རྟག་པའི་དབྱངས་སྙན་བཞུགས་སོ། ^4-1
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-1]]
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-2]]
+༄༅།   །འཆི་མེད་འཕགས་མའི་སྙིང་ཐིག་གི་ཆ་ལག་རྣམ་རྒྱལ་རིགས་ལྔའི་སྟོང་མཆོད་ཀྱི་བརྒྱུད་འདེབས་འཆི་མེད་རྟག་པའི་དབྱངས་སྙན་བཞུགས་སོ། ^4-1-1
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-2]]
 
 འཆི་མེད་བདུད་རྩིའི་མཆོག་བརྙེས་བདེ་གཤེགས་ཀྱི། །
 འཆི་མེད་དཔལ་གྱི་འབྱུང་གནས་གཙུག་ཏོར་ལས། །
 འཆི་མེད་བདུད་ལས་རྣམ་རྒྱལ་རིག་སྔགས་ལྷ། །
-འཆི་མེད་བདེ་ཆེན་སྩོལ་ཕྱིར་གསོལ་བ་འདེབས། ། ^4-2
+འཆི་མེད་བདེ་ཆེན་སྩོལ་ཕྱིར་གསོལ་བ་འདེབས། ། ^4-1-2
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-3]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-3]]
 
 འཆི་མེད་པདྨའི་རིགས་བདག་ཚེ་མཐའ་ཡས། །
 འཆི་མེད་མཆོག་སྦྱིན་ཡིད་བཞིན་འཁོར་ལོ་ཆེ། །
 འཆི་མེད་དཀྱིལ་འཁོར་རྒྱ་མཚོའི་ལྷ་ཚོགས་ལ། །
-འཆི་མེད་བདེ་ཆེན་སྩོལ་ཕྱིར་གསོལ་བ་འདེབས། ། ^4-3
+འཆི་མེད་བདེ་ཆེན་སྩོལ་ཕྱིར་གསོལ་བ་འདེབས། ། ^4-1-3
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-4]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-4]]
 
 འཆི་མེད་རིག་རྩལ་དབང་ཐོབ་ཤྲཱི་སིངྷ། །
 འཆི་མེད་འཕོ་ཆེན་སྐུ་བརྙེས་བི་མ་ལ། །
 འཆི་མེད་གྲུབ་པའི་ཚོགས་རྗེ་མཚོ་སྐྱེས་རྗེ། །
-འཆི་མེད་བདེ་ཆེན་སྩོལ་ཕྱིར་གསོལ་བ་འདེབས། ། ^4-4
+འཆི་མེད་བདེ་ཆེན་སྩོལ་ཕྱིར་གསོལ་བ་འདེབས། ། ^4-1-4
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-5]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-5]]
 
 འཆི་མེད་གདམས་པའི་མཛོད་འཛིན་མངའ་བདག་རྗེ། །
 འཆི་མེད་མངོན་གྱུར་བཻ་རོ་ནམ་སྙིང་གནུབས། །
 འཆི་མེད་ཌཱ་ཀི་མཚོ་རྒྱལ་རྒྱལ་མཆོག་དབྱངས། །
-འཆི་མེད་བདེ་ཆེན་སྩོལ་ཕྱིར་གསོལ་བ་འདེབས། ། ^4-5
+འཆི་མེད་བདེ་ཆེན་སྩོལ་ཕྱིར་གསོལ་བ་འདེབས། ། ^4-1-5
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-6]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-6]]
 
 འཆི་མེད་རིག་འཛིན་རྒྱ་མཚོའི་ཡེ་ཤེས་གཏེར། །
 འཆི་མེད་ལྷ་དང་ཌཱ་ཀིས་རྗེས་སུ་བཟུང༌། །
 འཆི་མེད་གདམས་པའི་སྲོལ་འབྱེད་མདོ་སྔགས་གླིང༌། །
-འཆི་མེད་བདེ་ཆེན་སྩོལ་ཕྱིར་གསོལ་བ་འདེབས། ། ^4-6
+འཆི་མེད་བདེ་ཆེན་སྩོལ་ཕྱིར་གསོལ་བ་འདེབས། ། ^4-1-6
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-7]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-7]]
 
 འཆི་མེད་མཆོག་གྲུབ་བསྟན་གཉིས་གཡུང་དྲུང་གླིང༌། །
 འཆི་མེད་གྲུབ་པའི་ཞལ་སྐྱིན་ཨཱ་ཡུའི་མཚན། །
 འཆི་མེད་རྡོ་རྗེའི་རིག་འཛིན་མ་ཏིའི་ཞབས། །
-འཆི་མེད་བདེ་ཆེན་སྩོལ་ཕྱིར་གསོལ་བ་འདེབས། ། ^4-7
+འཆི་མེད་བདེ་ཆེན་སྩོལ་ཕྱིར་གསོལ་བ་འདེབས། ། ^4-1-7
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-8]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-8]]
 
 འཆི་མེད་ཡེ་ཤེས་གཅིག་གི་རོལ་པ་ལས། །
 འཆི་མེད་རིགས་པའི་འཁོར་ལོས་བསྒྱུར་བའི་ཡུམ། །
 འཆི་མེད་གྲུབ་ལ་ལས་མཛད་ཁྲོ་བོའི་ཚུལ། །
-འཆི་མེད་དངོས་གྲུབ་སྩོལ་ཕྱིར་གསོལ་བ་འདེབས། ། ^4-8
+འཆི་མེད་དངོས་གྲུབ་སྩོལ་ཕྱིར་གསོལ་བ་འདེབས། ། ^4-1-8
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-9]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-9]]
 
 འཆི་མེད་དབང་གི་བདུད་རྩིས་སྒོ་གསུམ་སྨིན། །
 འཆི་མེད་ལྷ་ཡི་ཐུགས་རྒྱུད་ལེགས་བསྐུལ་ཕྱིར། །
 འཆི་མེད་གྲུབ་པའི་ལམ་བཟང་འདིར་འཇུག་ན། །
-འཆི་མེད་ཚེ་དང་ཡེ་ཤེས་མཆོག་སྩོལ་ཅིག ། ^4-9
+འཆི་མེད་ཚེ་དང་ཡེ་ཤེས་མཆོག་སྩོལ་ཅིག ། ^4-1-9
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-10]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-10]]
 
 འཆི་མེད་རྡོ་རྗེའི་གསང་བ་མངོན་གྱུར་ནས། །
 འཆི་མེད་སྐུ་དང་ཡེ་ཤེས་དཔག་མེད་པས། །
 འཆི་མེད་རྟག་པ་དམ་པའི་ཕྲིན་ལས་ཀྱི། །
-འཆི་མེད་སྣང་བས་ས་གསུམ་མཛེས་གྱུར་ཅིག ། ^4-10
+འཆི་མེད་སྣང་བས་ས་གསུམ་མཛེས་གྱུར་ཅིག ། ^4-1-10
 
 ## སྔོན་འགྲོ ^5-0
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-1]]
+### སྐྱབས་འགྲོ ^5-1-0
 
-སྐྱབས་འགྲོ་ནི། ^5-1
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-1-1]]
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-2]]
+སྐྱབས་འགྲོ་ནི། ^5-1-1
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-1-2]]
 
 ཡེ་ཤེས་ཡོན་ཏན་ཀུན་གྱི་གཏེར༔
 བླ་མ་སངས་རྒྱས་ཆོས་ཚོགས་ལ༔
 བདག་དང་མཁའ་མཉམ་སེམས་ཅན་ཀུན༔
-བྱང་ཆུབ་བར་དུ་སྐྱབས་སུ་མཆི༔ ^5-2
+བྱང་ཆུབ་བར་དུ་སྐྱབས་སུ་མཆི༔ ^5-1-2
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-3]]
+### སེམས་བསྐྱེད ^5-2-0
 
-གསུམ་པ་སེམས་བསྐྱེད་ནི། ^5-3
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-2-1]]
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4]]
+གསུམ་པ་སེམས་བསྐྱེད་ནི། ^5-2-1
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-2-2]]
 
 སེམས་བསྐྱེད་པ་ནི་གཞན་དོན་དུ༔
 རྫོགས་པའི་སངས་རྒྱས་ཐོབ་བྱའི་ཕྱིར༔
 ཕ་རོལ་ཕྱིན་པ་དྲུག་ལ་སོགས༔
-རྒྱལ་སྲས་སྤྱོད་པ་རླབས་ཆེན་སྤྱད༔ ^5-4
+རྒྱལ་སྲས་སྤྱོད་པ་རླབས་ཆེན་སྤྱད༔ ^5-2-2
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-5]]
+### ཡན་ལག་བདུན་གྱི་ཚོགས་བསགས ^5-3-0
 
-ཡན་ལག་བདུན་གྱི་ཚོགས་བསགས་ནི། ^5-5
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-3-1]]
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-6]]
+ཡན་ལག་བདུན་གྱི་ཚོགས་བསགས་ནི། ^5-3-1
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-3-2]]
 
 ཧོ༔
 ཕྱོགས་དུས་རྒྱལ་བ་སྲས་བཅས་དང་༔
 རྣམ་པར་རྒྱལ་མའི་ཞབས་པདྨོར༔
 ཞིང་རྡུལ་ཀུན་གྱི་གྲངས་སྙེད་ཀྱི༔
-སྒོ་གསུམ་གུས་པས་ཕྱག་འཚལ་ལོ༔ ^5-6
+སྒོ་གསུམ་གུས་པས་ཕྱག་འཚལ་ལོ༔ ^5-3-2
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-7]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-3-3]]
 
 ཕྱི་ནང་གསང་བ་བླ་མེད་པའི༔
 ཀུན་བཟང་མཆོད་སྤྲིན་རྒྱ་མཚོས་མཆོད༔
 སྡིག་སྒྲིབ་ཉེས་ལྟུང་མཐོལ་ཞིང་བཤགས༔
-ཚོགས་གཉིས་སྤྱོད་ལ་རྗེས་ཡི་རང་༔ ^5-7
+ཚོགས་གཉིས་སྤྱོད་ལ་རྗེས་ཡི་རང་༔ ^5-3-3
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-8]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-3-4]]
 
 ཆོས་ཀྱི་འཁོར་ལོ་བསྐོར་བཞིན་དུ༔
 མྱ་ངན་མི་འདའ་བཞུགས་གསོལ་འདེབས༔
 དགེ་ཚོགས་བྱང་ཆུབ་སྙིང་པོར་བསྔོ༔
-གཞན་དོན་སངས་རྒྱས་མྱུར་འགྲུབ་ཤོག༔ ^5-8
+གཞན་དོན་སངས་རྒྱས་མྱུར་འགྲུབ་ཤོག༔ ^5-3-4
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-9]]
+### མཆོད་རྫས་བྱིན་རླབས ^5-4-0
 
-མཆོད་རྫས་བྱིན་རླབས་ནི། ^5-9
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-1]]
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-10]]
+མཆོད་རྫས་བྱིན་རླབས་ནི། ^5-4-1
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-2]]
 
 ཆོས་དབྱིངས་ཤིན་ཏུ་རྣམ་དག་མཐུ༔
 ཆོས་ཅན་རྟེན་ཅིང་འབྲེལ་འབྱུང་སྟོབས༔
 རྒྱལ་བ་སྲས་དང་བཅས་རྣམས་ཀྱི༔
-ཐུགས་རྗེ་སྨོན་ལམ་བྱིན་རླབས་ལས༔ ^5-10
+ཐུགས་རྗེ་སྨོན་ལམ་བྱིན་རླབས་ལས༔ ^5-4-2
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-11]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-3]]
 
 གནས་ཡུལ་བདེ་བ་ཅན་གྱི་ཞིང་༔
 མཆོད་ཚོགས་ལྷ་རྫས་ལས་གྲུབ་པའི༔
 ཉེར་སྤྱོད་འདོད་ཡོན་བསམ་མི་ཁྱབ༔
-ཀུན་བཟང་རྣམ་ཐར་མཁའ་ཁྱབ་གྱུར༔ ^5-11
+ཀུན་བཟང་རྣམ་ཐར་མཁའ་ཁྱབ་གྱུར༔ ^5-4-3
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-12]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-4]]
 
-ཅེས་བདེན་པའི་སྟོབས་ཀྱིས་བྱིན་བརླབ། ^5-12
+ཅེས་བདེན་པའི་སྟོབས་ཀྱིས་བྱིན་བརླབ། ^5-4-4
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-13]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-5]]
 
 ན་མོ་རཏྣ་ཏྲ་ཡཱཡ།
-ཨོཾ་ན་མོ་བྷགཝཏེ་བཛྲ་སཱར་པྲམརྡནེ། ^5-13
+ཨོཾ་ན་མོ་བྷགཝཏེ་བཛྲ་སཱར་པྲམརྡནེ། ^5-4-5
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-14]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-6]]
 
 ཏཐཱགཏཱཡ་ཨརྷཏེ་སམྱཀྶཾབུདྡྷཱཡ།
 ཏདྱཐཱ།
 ཨོཾ་བཛྲེ་བཛྲེ།
 མཧཱ་བཛྲེ།
-མཧཱ་ཏེཛ་བཛྲེ། ^5-14
+མཧཱ་ཏེཛ་བཛྲེ། ^5-4-6
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-15]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-7]]
 
 མཧཱ་བིདྱཱ་བཛྲེ། མཧཱ་བོདྷི་ཙིཏྟ་བཛྲེ།
-མཧཱ་བོདྷི་མཎྜོཔསཾཀྲམཎ་སརྦ་ཀརྨ་ ^5-15
+མཧཱ་བོདྷི་མཎྜོཔསཾཀྲམཎ་སརྦ་ཀརྨ་ ^5-4-7
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-16]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-8]]
 
-ཨཱཝརཎ་བིཤོདྷན་བཛྲེ་སྭཱཧཱ། ^5-16
+ཨཱཝརཎ་བིཤོདྷན་བཛྲེ་སྭཱཧཱ། ^5-4-8
 
 ## དངོས་གཞི ^6-0
 
@@ -1114,260 +1128,268 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 
 ## ཏིང་ངེ་འཛིན ^7-0
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^7-1]]
+### ཏིང་ངེ་འཛིན ^7-1-0
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^7-1-1]]
 
 རང་གི་ཐུགས་ནས་འོད་ཟེར་སྤྲིན༔
 ཉི་མ་འཆར་ཁའི་མདངས་ལྟར་འཕྲོས༔
 མདུན་གྱི་ལྷ་ཡི་ཐུགས་ཀར་ཕོག༔
-ཐུགས་བསྐྱེད་དམ་བཅའ་རྗེས་བསྐུལ་ཏེ༔ ^7-1
+ཐུགས་བསྐྱེད་དམ་བཅའ་རྗེས་བསྐུལ་ཏེ༔ ^7-1-1
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^7-2]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^7-1-2]]
 
 ཤེས་པ་སྐྱེ་མེད་བཟོད་པའི་གཟུངས༔
 ཤེས་བྱ་ཀུན་འཛིན་ཆོས་ཀྱི་གཟུངས༔
 དབྱེར་མེད་ཐུགས་ཆུད་དོན་གྱི་གཟུངས༔
 ཏིང་འཛིན་རོལ་མོ་མཐའ་ཡས་པའི༔
-ཆོ་འཕྲུལ་རྨད་བྱུང་ཚིག་གི་གཟུངས༔ ^7-2
+ཆོ་འཕྲུལ་རྨད་བྱུང་ཚིག་གི་གཟུངས༔ ^7-1-2
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^7-3]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^7-1-3]]
 
 གཙོ་འཁོར་ཀུན་གྱི་ཐུགས་ཀ་ནས༔
 སྔགས་དང་འོད་ཟེར་སྒྲར་བཅས་འཕྲོས༔
 རབ་འབྱམས་ཕྱོགས་བཅུའི་ཞིང་ཀུན་ཁྱབ༔
-འཕགས་པ་མཆོད་ཅིང་ཐུགས་དམ་བསྐུལ༔ ^7-3
+འཕགས་པ་མཆོད་ཅིང་ཐུགས་དམ་བསྐུལ༔ ^7-1-3
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^7-4]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^7-1-4]]
 
 སེམས་ཅན་ཀུན་གྱི་སྡིག་སྒྲིབ་སྦྱངས༔
 ཚེ་བསོད་དཔལ་འབྱོར་ཡེ་ཤེས་སྤེལ༔
 སྲིད་ཞིའི་དྭངས་བཅུད་ཐམས་ཅད་བསྡུས༔
-བདག་ཐིམ་དངོས་གྲུབ་རྣམ་གཉིས་ཐོབ༔ ^7-4
+བདག་ཐིམ་དངོས་གྲུབ་རྣམ་གཉིས་ཐོབ༔ ^7-1-4
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^7-5]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^7-1-5]]
 
 ལྷ་ལས་བདུད་རྩིའི་རྒྱུན་བབས་པས༔
-བུམ་པ་ཡོངས་སུ་གང་བར་གྱུར༔ ^7-5
+བུམ་པ་ཡོངས་སུ་གང་བར་གྱུར༔ ^7-1-5
 
 ## གཟུངས་བཟླས ^8-0
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1]]
+### གཙུག་ཏོར་རྣམ་པར་རྒྱལ་མའི་གཟུངས ^8-1-0
 
-ཨོཾ་ནམོ་བྷགཝཏེ་སརྦ་ཏྲཻལོཀྱ་པྲཏི་བིཤིཥྚཡ། ^8-1
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-1]]
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-2]]
+ཨོཾ་ནམོ་བྷགཝཏེ་སརྦ་ཏྲཻལོཀྱ་པྲཏི་བིཤིཥྚཡ། ^8-1-1
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-2]]
 
 བུདྡྷཱཡ་ཏེ་ནམཿ།
-ཏདྱཐ། ཨོཾ་བྷྲཱུྃ་བྷྲཱུྃ་བྷྲཱུྃ་ཤོདྷཡ་ཤོདྷཡ། ^8-2
+ཏདྱཐ། ཨོཾ་བྷྲཱུྃ་བྷྲཱུྃ་བྷྲཱུྃ་ཤོདྷཡ་ཤོདྷཡ། ^8-1-2
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-3]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-3]]
 
 བིཤོདྷཡ་བིཤོདྷཡ། ཨསམ་སམནྟ་ཨབབྷཱས་སྥརཎ་གཏི།
-གགན་སྭབྷཱབ་བིཤུདྡྷེ། ཨབྷི་ཥིཉྩནྟུ་མཾ། ^8-3
+གགན་སྭབྷཱབ་བིཤུདྡྷེ། ཨབྷི་ཥིཉྩནྟུ་མཾ། ^8-1-3
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-4]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-4]]
 
 སརྦ་ཏཐཱགཏཿ། སུགཏ་པྲ་བ་ཙ་ན་ཨམྲྀཏ་ཨ་བྷིཥེཀཻར།
-མཧཱ་མུདྲཱ་མནྟྲ་པདཻཿ། ^8-4
+མཧཱ་མུདྲཱ་མནྟྲ་པདཻཿ། ^8-1-4
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-5]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-5]]
 
 ཨཱཧར་ཨཱཧར། མམ་ཨཱཡུསྶཾདྷཱརཎི།
-ཤོདྷཡ་ཤོདྷཡ། བིཤོདྷཡ་བིཤོདྷཡ། ^8-5
+ཤོདྷཡ་ཤོདྷཡ། བིཤོདྷཡ་བིཤོདྷཡ། ^8-1-5
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-6]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-6]]
 
-གགན་སྭབྷཱབ་བིཤུདྡྷེ། ཨུཥྞཱིཥ་བིཛཡས་པརིཤུདྡྷེ། ^8-6
+གགན་སྭབྷཱབ་བིཤུདྡྷེ། ཨུཥྞཱིཥ་བིཛཡས་པརིཤུདྡྷེ། ^8-1-6
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-7]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-7]]
 
-སཧསྲ་རཤྨི་སཉྩོདིཏེ། སརྦ་ཏཐཱགཏ་ཨབལོཀིནི། ^8-7
+སཧསྲ་རཤྨི་སཉྩོདིཏེ། སརྦ་ཏཐཱགཏ་ཨབལོཀིནི། ^8-1-7
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-8]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-8]]
 
-ཥཊྤཱརམིཏཱ་པརིཔཱུརཎི། སརྦ་ཏཐཱགཏ་མཱཏེ། ^8-8
+ཥཊྤཱརམིཏཱ་པརིཔཱུརཎི། སརྦ་ཏཐཱགཏ་མཱཏེ། ^8-1-8
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-9]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-9]]
 
-དཤ་བྷཱུམི་པྲཏིཥྛིཏེ། སརྦ་ཏཐཱགཏ་ཧྲིདཡ། ^8-9
+དཤ་བྷཱུམི་པྲཏིཥྛིཏེ། སརྦ་ཏཐཱགཏ་ཧྲིདཡ། ^8-1-9
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-10]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-10]]
 
-ཨདྷིཥྛཱན་ཨདྷིཥྛིཏེ། མུདྲེ་མུདྲེ་མཧཱ་མུདྲེ། ^8-10
+ཨདྷིཥྛཱན་ཨདྷིཥྛིཏེ། མུདྲེ་མུདྲེ་མཧཱ་མུདྲེ། ^8-1-10
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-11]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-11]]
 
 བཛྲ་ཀཱཡ་སཾཧཏན་པརིཤུདྡྷེ།
-སརྦ་ཀརྨ་ཨཱབརཎབིཤུདྡྷེ། ^8-11
+སརྦ་ཀརྨ་ཨཱབརཎབིཤུདྡྷེ། ^8-1-11
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-12]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-12]]
 
-པྲཏིནིཝརྟཡ་མམ་ཨཱཡུར། བིཤུདྡྷེ་སརྦ་ཏཐཱགཏ། ^8-12
+པྲཏིནིཝརྟཡ་མམ་ཨཱཡུར། བིཤུདྡྷེ་སརྦ་ཏཐཱགཏ། ^8-1-12
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-13]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-13]]
 
-སམཡ་ཨདྷིཥྛཱན་ཨདྷིཥྛིཏེ། ཨོཾ་མུནི་མུནི་མཧཱ་མུནི། ^8-13
+སམཡ་ཨདྷིཥྛཱན་ཨདྷིཥྛིཏེ། ཨོཾ་མུནི་མུནི་མཧཱ་མུནི། ^8-1-13
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-14]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-14]]
 
 བིམུནི་བིམུནི་མཧཱ་བིམུནི། མཏི་མཏི་མཧཱ་མཏི།
-མམཏི་སུམཏི་ཏཐཏཱ། ^8-14
+མམཏི་སུམཏི་ཏཐཏཱ། ^8-1-14
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-15]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-15]]
 
 བྷཱུཏ་ཀོཊི་པརི་ཤུདྡྷེ།
-བིསྥུཊ་བུདྡྷི་ཤུདྡྷེ། ཧེ་ཧེ་ཛཡ་ཛཡ། ^8-15
+བིསྥུཊ་བུདྡྷི་ཤུདྡྷེ། ཧེ་ཧེ་ཛཡ་ཛཡ། ^8-1-15
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-16]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-16]]
 
-བིཛཡ་བིཛཡ། སྨར་སྨར། སྥར་སྥར། ^8-16
+བིཛཡ་བིཛཡ། སྨར་སྨར། སྥར་སྥར། ^8-1-16
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-17]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-17]]
 
-སྥརཡ་སྥརཡ། སརྦ་བུདྡྷ་ཨདྷིཥྛཱན་ཨདྷིཥྛིཏེ། ^8-17
+སྥརཡ་སྥརཡ། སརྦ་བུདྡྷ་ཨདྷིཥྛཱན་ཨདྷིཥྛིཏེ། ^8-1-17
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-18]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-18]]
 
 ཤུདྡྷེ་ཤུདྡྷེ། བུདྡྷེ་བུདྡྷེ།
-བཛྲེ་བཛྲེ་མཧཱ་བཛྲེ། སུབཛྲེ་བཛྲ་གརྦྷེ་ཛཡ་གརྦྷེ། ^8-18
+བཛྲེ་བཛྲེ་མཧཱ་བཛྲེ། སུབཛྲེ་བཛྲ་གརྦྷེ་ཛཡ་གརྦྷེ། ^8-1-18
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-19]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-19]]
 
 བིཛཡ་གརྦྷེ། བཛྲ་ཛྭཱལཱ་གརྦྷེ།
-བཛྲོདྦྷབེ། བཛྲ་སཾབྷབེ། ^8-19
+བཛྲོདྦྷབེ། བཛྲ་སཾབྷབེ། ^8-1-19
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-20]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-20]]
 
-བཛྲ་བཛྲིཎི། བཛྲཾ་བྷབཏུ་མམ་ཤརཱིརཾ། ^8-20
+བཛྲ་བཛྲིཎི། བཛྲཾ་བྷབཏུ་མམ་ཤརཱིརཾ། ^8-1-20
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-21]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-21]]
 
-སརྦ་སཏྟྭཱནཱཉྩ་ཀཱཡ་པརིཤུདྷིརྦྷབཏུ། མེ་སདཱ་ ^8-21
+སརྦ་སཏྟྭཱནཱཉྩ་ཀཱཡ་པརིཤུདྷིརྦྷབཏུ། མེ་སདཱ་ ^8-1-21
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-22]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-22]]
 
 སརྦ་གཏི་པརིཤུདྡྷིཤྩ།
-སརྦ་ཏཐཱགཏཱཤྩ། མཱཾ་སམཱཤྭཱསཡནྟུ། ^8-22
+སརྦ་ཏཐཱགཏཱཤྩ། མཱཾ་སམཱཤྭཱསཡནྟུ། ^8-1-22
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-23]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-23]]
 
 བུདྡྷྱ་བུདྡྷྱ། སིདྡྷྱ་སིདྡྷྱ། བོདྷཡ་བོདྷཡ།
-བི་བོདྷཡ་བིབོདྷཡ། ^8-23
+བི་བོདྷཡ་བིབོདྷཡ། ^8-1-23
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-24]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-24]]
 
 མོཙཡ་མོཙཡ། བིམོཙཡ་བིམོཙཡ།
-ཤོདྷཡ་ཤོདྷཡ། བིཤོདྷཡབིཤོདྷཡ། ^8-24
+ཤོདྷཡ་ཤོདྷཡ། བིཤོདྷཡབིཤོདྷཡ། ^8-1-24
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-25]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-25]]
 
-སམནྟཱན་མོཙཡ་མོཙཡ། སམནྟ་རཤྨི་པརིཤུདྡྷེ། ^8-25
+སམནྟཱན་མོཙཡ་མོཙཡ། སམནྟ་རཤྨི་པརིཤུདྡྷེ། ^8-1-25
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-26]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-26]]
 
-སརྦ་ཏཐཱགཏ་ཧྲིདཡ། ཨདྷིཥྛཱན་ཨདྷིཥྛིཏེ། ^8-26
+སརྦ་ཏཐཱགཏ་ཧྲིདཡ། ཨདྷིཥྛཱན་ཨདྷིཥྛིཏེ། ^8-1-26
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-27]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-27]]
 
-མུདྲེ་མུདྲེ་མཧཱ་མུདྲེ། མཧཱ་མུདྲཱ་མནྟྲ་པདཻཿསྭཱཧཱ། ^8-27
+མུདྲེ་མུདྲེ་མཧཱ་མུདྲེ། མཧཱ་མུདྲཱ་མནྟྲ་པདཻཿསྭཱཧཱ། ^8-1-27
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-28]]
+### མཆོད་པ་འབུལ་བ ^8-2-0
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-2-1]]
 
 ཨོཾ༔
 རབ་འབྱམས་ཕྱོགས་བཅུའི་ཞིང་ཀུན་ནས༔
 རྒྱལ་བ་སྲས་དང་བཅས་པ་ཡི༔
 སྨོན་ལམ་སྟོབས་ཀྱིས་སྤྲུལ་པ་དང་༔
-ལྷ་མིའི་བསོད་ནམས་ལས་གྲུབ་པའི༔ ^8-28
+ལྷ་མིའི་བསོད་ནམས་ལས་གྲུབ་པའི༔ ^8-2-1
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-29]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-2-2]]
 
 མཆོད་ཡོན་བདུད་རྩིའི་ཆར་ཆེན་འབེབས༔
 ཞབས་བསིལ་དག་བྱེད་རྒྱ་མཚོར་བསྐྱིལ༔
 མཚར་སྡུག་ཡིད་འོང་མེ་ཏོག་ཚལ༔
-དྲི་ཞིམ་བདུག་སྤོས་ཕྱོགས་བཅུར་འགེངས༔ ^8-29
+དྲི་ཞིམ་བདུག་སྤོས་ཕྱོགས་བཅུར་འགེངས༔ ^8-2-2
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-30]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-2-3]]
 
 སྣང་གསལ་སྒྲོན་མེ་འོད་རབ་འབར༔
 བསིལ་ཞིང་དྲི་བཟང་བདུད་རྩི་སྒྲེང་༔
 ཞལ་ཟས་རོ་བཅུད་ཕུན་སུམ་ཚོགས༔
-འབུད་དཀྲོལ་བརྡུང་བའི་རོལ་མོའི་སྒྲ༔ ^8-30
+འབུད་དཀྲོལ་བརྡུང་བའི་རོལ་མོའི་སྒྲ༔ ^8-2-3
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-31]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-2-4]]
 
 རིན་ཆེན་བདུགས་མཛེས་བླ་བྲེ་བྲེས༔
 བཀྲ་ཤིས་དགེ་བའི་བ་དན་འཕྱར༔
-དངོས་འབྱོར་ཡིད་ཀྱིས་རབ་སྤྲུལ་ཏེ༔ ^8-31
+དངོས་འབྱོར་ཡིད་ཀྱིས་རབ་སྤྲུལ་ཏེ༔ ^8-2-4
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-32]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-2-5]]
 
 འཕགས་མ་འཁོར་དང་བཅས་ལ་འབུལ༔
 བཞེས་ནས་ཚེ་དཔལ་འཕེལ་བ་དང་༔
-ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^8-32
+ཡེ་ཤེས་སྣང་བ་རྒྱས་པར་མཛོད༔ ^8-2-5
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-33]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-2-6]]
 
-ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་ཨརྒྷཾ་ ^8-33
+ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞཱི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་ཨརྒྷཾ་ ^8-2-6
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-34]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-2-7]]
 
-པཱདྱཾ་པུཥྤེ་དྷཱུ་པེ་ཨཱ་ལོ་ཀེ་གནྡྷེ་ནཻ་ཝི་དྱཱ་ཤཔྡ་ཙྪཱ་ཏྲཾ་ག་པ་ཏཾ་ག་པྲ་ཏཱིཙྪ་སྭཱཧཱ༔ ^8-34
+པཱདྱཾ་པུཥྤེ་དྷཱུ་པེ་ཨཱ་ལོ་ཀེ་གནྡྷེ་ནཻ་ཝི་དྱཱ་ཤཔྡ་ཙྪཱ་ཏྲཾ་ག་པ་ཏཾ་ག་པྲ་ཏཱིཙྪ་སྭཱཧཱ༔ ^8-2-7
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-35]]
+### བསྟོད་པ་དང་ཕྲིན་ལས་གསོལ་བ ^8-3-0
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-3-1]]
 
 ཨོཾ༔
 རིན་ཆེན་ལས་སྐྱེས་རིན་ཆེན་བདག༔
 རིན་ཆེན་སྙིང་པོའི་འོད་ཟེར་གྱིས༔
 རིན་ཆེན་ཡིད་བཞིན་འཕེལ་མཛད་པ༔
-རིན་ཆེན་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^8-35
+རིན་ཆེན་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^8-3-1
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-36]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-3-2]]
 
 རྡོ་རྗེ་རང་བཞིན་རྡོ་རྗེ་དབྱངས༔
 རྡོ་རྗེ་འོད་ཟེར་མཐའ་ཡས་པའི༔
 རྡོ་རྗེ་བདུད་སྡེ་ཕམ་མཛད་པའི༔
-རྡོ་རྗེ་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^8-36
+རྡོ་རྗེ་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^8-3-2
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-37]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-3-3]]
 
 བདེ་གཤེགས་ཡུམ་གྱུར་བདེ་གཤེགས་གསུང་༔
 བདེ་གཤེགས་སྣང་བའི་འོད་ཟེར་སྤྲིན༔
 བདེ་གཤེགས་དགྱེས་པ་སྒྲུབ་མཛད་པའི༔
-བདེ་གཤེགས་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^8-37
+བདེ་གཤེགས་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^8-3-3
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-38]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-3-4]]
 
 པདྨའི་འབྱུང་གནས་པདྨའི་སྒྲ༔
 པདྨ་ཟབ་པའི་རྒྱ་མཚོའི་འོད༔
 པདྨའི་དཔལ་དུ་འགུགས་མཛད་པ༔
-པདྨའི་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^8-38
+པདྨའི་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^8-3-4
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-39]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-3-5]]
 
 ལས་ཀྱི་རོལ་པ་ལས་ཀྱི་ཐབས༔
 ལས་ཀུན་དབང་སྒྱུར་གྲུབ་པའི་འོད༔
 ལས་དང་ཡེ་ཤེས་དངོས་སྒྲུབ་སྟེར༔
-ལས་ཀྱི་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^8-39
+ལས་ཀྱི་གཙུག་ཏོར་ལ་ཕྱག་འཚལ༔ ^8-3-5
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-40]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-3-6]]
 
 ཁྲོས་པའི་སྐུར་སྣང་ཁྲོ་བོའི་གསུང་༔
 ཁྲོ་བ་བྲལ་བའི་ཡེ་ཤེས་འོད༔
 ཁྲོས་པས་བདུད་སྡེ་ཚར་གཅོད་པའི༔
-ཁྲོ་ཆེན་བཞི་ལ་ཕྱག་འཚལ་ལོ༔ ^8-40
+ཁྲོ་ཆེན་བཞི་ལ་ཕྱག་འཚལ་ལོ༔ ^8-3-6
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-41]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-3-7]]
 
 ཆོས་སྐུའི་དགོངས་པ་གཅིག་ཉིད་ལས༔
 མ་འགགས་གཟུགས་སྐུ་དུ་མར་སྟོན༔
 ཕྱོགས་དུས་རྒྱལ་བ་སྲས་དང་བཅས༔
-དཀྱིལ་འཁོར་ལྷ་ཚོགས་ཀུན་ལ་བསྟོད༔ ^8-41
+དཀྱིལ་འཁོར་ལྷ་ཚོགས་ཀུན་ལ་བསྟོད༔ ^8-3-7
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-42]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-3-8]]
 
 བདག་དང་མཐའ་ཡས་སེམས་ཅན་གྱི༔
 ལས་ཉོན་སྒྲིབ་པ་ཀུན་བྱང་ཞིང་༔
 ཚེ་དཔལ་འབྱོར་པ་འཕེལ་བ་དང་༔
-ཡེ་ཤེས་རྒྱས་པར་མཛད་དུ་གསོལ༔ ^8-42
+ཡེ་ཤེས་རྒྱས་པར་མཛད་དུ་གསོལ༔ ^8-3-8
 
 ## རྗེས་ཆོག ^9-0
 
