@@ -6,16 +6,16 @@
       },
       "span": {
         "start": 0,
-        "end": 43927
+        "end": 43445
       },
       "subsections": [
         {
           "title": {
-            "en": "Taking the Precepts"
+            "en": "The Eight Precepts"
           },
           "span": {
             "start": 0,
-            "end": 4107
+            "end": 4067
           },
           "subsections": [
             {
@@ -24,7 +24,7 @@
               },
               "span": {
                 "start": 0,
-                "end": 219
+                "end": 217
               }
             },
             {
@@ -32,8 +32,8 @@
                 "en": "Seven-Branch Prayer"
               },
               "span": {
-                "start": 219,
-                "end": 2289
+                "start": 217,
+                "end": 2287
               }
             },
             {
@@ -41,8 +41,26 @@
                 "en": "Taking the Precepts"
               },
               "span": {
-                "start": 2289,
-                "end": 4107
+                "start": 2287,
+                "end": 3770
+              }
+            },
+            {
+              "title": {
+                "en": "The Dhāraṇī of Immaculate Discipline"
+              },
+              "span": {
+                "start": 3770,
+                "end": 3922
+              }
+            },
+            {
+              "title": {
+                "en": "Aspiration Prayer"
+              },
+              "span": {
+                "start": 3922,
+                "end": 4067
               }
             }
           ]
@@ -52,28 +70,17 @@
             "en": "The Sūtra of the Recollection of the Noble Three Jewels"
           },
           "span": {
-            "start": 4107,
-            "end": 6087
-          },
-          "subsections": [
-            {
-              "title": {
-                "en": "The Sūtra of the Recollection of the Noble Three Jewels"
-              },
-              "span": {
-                "start": 4107,
-                "end": 6087
-              }
-            }
-          ]
+            "start": 4067,
+            "end": 5992
+          }
         },
         {
           "title": {
             "en": "Prayers"
           },
           "span": {
-            "start": 6087,
-            "end": 6427
+            "start": 5992,
+            "end": 6305
           },
           "subsections": [
             {
@@ -81,8 +88,8 @@
                 "en": "The Seven-Line Prayer to Guru Padmasambhava"
               },
               "span": {
-                "start": 6087,
-                "end": 6427
+                "start": 5992,
+                "end": 6305
               }
             }
           ]
@@ -92,8 +99,8 @@
             "en": "The Melody of Unceasing Deathlessness"
           },
           "span": {
-            "start": 6427,
-            "end": 8670
+            "start": 6305,
+            "end": 8548
           },
           "subsections": [
             {
@@ -101,8 +108,8 @@
                 "en": "The Lineage Prayer"
               },
               "span": {
-                "start": 6427,
-                "end": 8670
+                "start": 6305,
+                "end": 8548
               }
             }
           ]
@@ -112,26 +119,26 @@
             "en": "The Preliminary Practice"
           },
           "span": {
-            "start": 8670,
-            "end": 10544
+            "start": 8548,
+            "end": 10368
           },
           "subsections": [
             {
               "title": {
-                "en": "The Immaculate Jewel · Taking Refuge"
+                "en": "Taking Refuge"
               },
               "span": {
-                "start": 8670,
-                "end": 8851
+                "start": 8548,
+                "end": 8732
               }
             },
             {
               "title": {
-                "en": "The Immaculate Jewel · Generating Bodhicitta"
+                "en": "Generating Bodhicitta"
               },
               "span": {
-                "start": 8851,
-                "end": 9044
+                "start": 8732,
+                "end": 8920
               }
             },
             {
@@ -139,8 +146,8 @@
                 "en": "Accumulating Merit Through the Seven-Branch Offering"
               },
               "span": {
-                "start": 9044,
-                "end": 9786
+                "start": 8920,
+                "end": 9626
               }
             },
             {
@@ -148,8 +155,8 @@
                 "en": "Blessing the Offering Substances"
               },
               "span": {
-                "start": 9786,
-                "end": 10544
+                "start": 9626,
+                "end": 10368
               }
             }
           ]
@@ -159,17 +166,17 @@
             "en": "The Main Practice"
           },
           "span": {
-            "start": 10544,
-            "end": 23002
+            "start": 10368,
+            "end": 22714
           },
           "subsections": [
             {
               "title": {
-                "en": "Self-Visualization, Activity Mantra, Offering and Praise"
+                "en": "Self-Visualization"
               },
               "span": {
-                "start": 10544,
-                "end": 12885
+                "start": 10368,
+                "end": 12691
               }
             },
             {
@@ -177,8 +184,8 @@
                 "en": "The Main Visualization"
               },
               "span": {
-                "start": 12885,
-                "end": 15748
+                "start": 12691,
+                "end": 15536
               }
             },
             {
@@ -186,8 +193,8 @@
                 "en": "Invocation"
               },
               "span": {
-                "start": 15748,
-                "end": 16249
+                "start": 15536,
+                "end": 16027
               }
             },
             {
@@ -195,17 +202,17 @@
                 "en": "Offer Prostrations"
               },
               "span": {
-                "start": 16249,
-                "end": 16501
+                "start": 16027,
+                "end": 16258
               }
             },
             {
               "title": {
-                "en": "Make Offerings: Dharani of the Clouds of Offerings, Ten Offerings"
+                "en": "Make Offerings"
               },
               "span": {
-                "start": 16501,
-                "end": 21851
+                "start": 16258,
+                "end": 21607
               }
             },
             {
@@ -213,8 +220,8 @@
                 "en": "Offering Praise"
               },
               "span": {
-                "start": 21851,
-                "end": 22804
+                "start": 21607,
+                "end": 22545
               }
             },
             {
@@ -222,8 +229,8 @@
                 "en": "Requesting the Deities to Act"
               },
               "span": {
-                "start": 22804,
-                "end": 23002
+                "start": 22545,
+                "end": 22714
               }
             }
           ]
@@ -233,28 +240,17 @@
             "en": "Meditative Absorption"
           },
           "span": {
-            "start": 23002,
-            "end": 23988
-          },
-          "subsections": [
-            {
-              "title": {
-                "en": "Meditative Absorption"
-              },
-              "span": {
-                "start": 23002,
-                "end": 23988
-              }
-            }
-          ]
+            "start": 22714,
+            "end": 23700
+          }
         },
         {
           "title": {
             "en": "Recitation of the Dharani"
           },
           "span": {
-            "start": 23988,
-            "end": 27818
+            "start": 23700,
+            "end": 27546
           },
           "subsections": [
             {
@@ -262,8 +258,8 @@
                 "en": "Ushnishavijaya Dharani"
               },
               "span": {
-                "start": 23988,
-                "end": 25630
+                "start": 23700,
+                "end": 25358
               }
             },
             {
@@ -271,8 +267,8 @@
                 "en": "Make Offerings"
               },
               "span": {
-                "start": 25630,
-                "end": 26711
+                "start": 25358,
+                "end": 26439
               }
             },
             {
@@ -280,8 +276,8 @@
                 "en": "Offering Praise and Requesting the Deities to Act"
               },
               "span": {
-                "start": 26711,
-                "end": 27818
+                "start": 26439,
+                "end": 27546
               }
             }
           ]
@@ -291,35 +287,53 @@
             "en": "The Conclusion"
           },
           "span": {
-            "start": 27818,
-            "end": 36107
+            "start": 27546,
+            "end": 35790
           },
           "subsections": [
             {
               "title": {
-                "en": "Conclusion: Blessing the Dharani Torma"
+                "en": "Blessing the Dharani Torma"
               },
               "span": {
-                "start": 27818,
-                "end": 29239
+                "start": 27546,
+                "end": 28936
               }
             },
             {
               "title": {
-                "en": "Bless the Offering Substances, Dharani of the Clouds of Offerings, Ten Offerings"
+                "en": "Bless the Offering Substances"
               },
               "span": {
-                "start": 29239,
-                "end": 35000
+                "start": 28936,
+                "end": 29610
               }
             },
             {
               "title": {
-                "en": "Offering Praise, Requesting the Deities to Act"
+                "en": "Make Offerings"
               },
               "span": {
-                "start": 35000,
-                "end": 36107
+                "start": 29610,
+                "end": 34683
+              }
+            },
+            {
+              "title": {
+                "en": "Offering Praise"
+              },
+              "span": {
+                "start": 34683,
+                "end": 35621
+              }
+            },
+            {
+              "title": {
+                "en": "Request the Deities to Act"
+              },
+              "span": {
+                "start": 35621,
+                "end": 35790
               }
             }
           ]
@@ -329,8 +343,8 @@
             "en": "A Supplication to Wei-Tuo"
           },
           "span": {
-            "start": 36107,
-            "end": 38411
+            "start": 35790,
+            "end": 38094
           },
           "subsections": [
             {
@@ -338,8 +352,8 @@
                 "en": "A Call of Victory"
               },
               "span": {
-                "start": 36107,
-                "end": 38411
+                "start": 35790,
+                "end": 38094
               }
             }
           ]
@@ -349,17 +363,53 @@
             "en": "Confession, Wheel of Protection and Dedication"
           },
           "span": {
-            "start": 38411,
-            "end": 43927
+            "start": 38094,
+            "end": 43445
           },
           "subsections": [
             {
               "title": {
-                "en": "Confession, Hundred-Syllable Mantra, Requesting to Remain, Wheel of Protection, Dedication, Aspiration"
+                "en": "Confession"
               },
               "span": {
-                "start": 38411,
-                "end": 39710
+                "start": 38094,
+                "end": 38591
+              }
+            },
+            {
+              "title": {
+                "en": "Requesting to Remain"
+              },
+              "span": {
+                "start": 38591,
+                "end": 38791
+              }
+            },
+            {
+              "title": {
+                "en": "Wheel of Protection"
+              },
+              "span": {
+                "start": 38791,
+                "end": 38937
+              }
+            },
+            {
+              "title": {
+                "en": "Dedicating the Merit"
+              },
+              "span": {
+                "start": 38937,
+                "end": 39123
+              }
+            },
+            {
+              "title": {
+                "en": "Aspiration"
+              },
+              "span": {
+                "start": 39123,
+                "end": 39330
               }
             },
             {
@@ -367,8 +417,8 @@
                 "en": "Dependent-Arising Mantra"
               },
               "span": {
-                "start": 39710,
-                "end": 39857
+                "start": 39330,
+                "end": 39453
               }
             },
             {
@@ -376,8 +426,8 @@
                 "en": "Prayers of Auspiciousness"
               },
               "span": {
-                "start": 39857,
-                "end": 41270
+                "start": 39453,
+                "end": 40841
               }
             },
             {
@@ -385,8 +435,8 @@
                 "en": "Long-Life Supplication (A)"
               },
               "span": {
-                "start": 41270,
-                "end": 43035
+                "start": 40841,
+                "end": 42606
               }
             },
             {
@@ -394,8 +444,8 @@
                 "en": "Long-Life Supplication for Dzongsar Khyentse Rinpoche (B)"
               },
               "span": {
-                "start": 43035,
-                "end": 43927
+                "start": 42606,
+                "end": 43445
               }
             }
           ]

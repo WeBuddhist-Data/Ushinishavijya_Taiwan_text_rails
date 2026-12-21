@@ -1,14 +1,14 @@
 {
   "status": "ok",
   "source": "1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md",
-  "validated_at": "2026-12-21T03:57:00.110109+00:00",
+  "validated_at": "2026-12-21T07:40:14.996689+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
     "commentary_of: not set (optional)",
     "translation_of: not set (optional)",
     "source: source = 'https://docs.google.com/document/d/1qzbwqlPUEbKtKNUGygy7Scp0fsotpzZB8HHcTsHOb4w'",
-    "toc: 42 headers found"
+    "toc: 48 headers found"
   ],
   "warnings": [
     "contributions: author/translator missing — ignored for now",
