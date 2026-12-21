@@ -190,25 +190,22 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 སྡུག་བསྔལ་མང་དཀྲུགས་འཇིག་རྟེན་འདི། །
 སྲིད་པའི་མཚོ་ལས་སྒྲོལ་བར་ཤོག ། ^1-3-9
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-3-10]]
+### ཚུལ་ཁྲིམས་རྣམ་དག་གི་གཟུངས ^1-4-0
 
-ཨོཾ་ཨ་མོ་གྷ་ཤཱི་ལ་སཾབྷར་སཾབྷར།
-བྷར་བྷར། ^1-3-10
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-4-1]]
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-3-11]]
+ཨོཾ་ཨ་མོ་གྷ་ཤཱི་ལ་སཾབྷར་སཾབྷར། བྷར་བྷར།
+མཧཱ་ཤུདྡྷ་སཏྟྭ། པདྨ་བིབྷཱུཥིཏ་བྷུཛ། དྷར་དྷར།
+ས་མནྟ་ཨཝལོཀིཏེ་ཧཱུྃ་ཕཊ་སྭཧཱ། ^1-4-1
 
-མཧཱ་ཤུདྡྷ་སཏྟྭ།
-པདྨ་བིབྷཱུཥིཏ་བྷུཛ།
-དྷར་དྷར།
-ས་མནྟ་ཨཝལོཀིཏེ་ཧཱུྃ་ཕཊ་སྭཧཱ།
-ཞེས་ཚུལ་ཁྲིམས་རྣམ་དག་གི་གཟུངས་བདུན་ནམ་ཉེར་གཅིག་བཟླ། ^1-3-11
+### སྨོན་ལམ ^1-5-0
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-3-12]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-5-1]]
 
 ཁྲིམས་ཀྱི་ཚུལ་ཁྲིམས་སྐྱོན་མེད་ཅིང༌།
 ཁྲིམས་རྣམ་པར་དག་དང་ལྡན། །
 རློམ་སེམས་མེད་པའི་ཚུལ་ཁྲིམས་ཀྱིས། །
-ཚུལ་ཁྲིམས་ཕ་རོལ་ཕྱིན་རྫོགས་ཤོག ། ^1-3-12
+ཚུལ་ཁྲིམས་ཕ་རོལ་ཕྱིན་རྫོགས་ཤོག ། ^1-5-1
 
 ## འཕགས་པ་དཀོན་མཆོག་གསུམ་རྗེས་སུ་དྲན་པའི་མདོ ^2-0
 

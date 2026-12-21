@@ -192,22 +192,22 @@ May I attain unsurpassable enlightenment,
 And free all beings tormented by many sufferings.
 From this infinite ocean of saṃsāra. ^1-3-9
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-3-10]]
+### The Dhāraṇī of Immaculate Discipline ^1-4-0
 
-Recite the Dhāraṇī of Immaculate Discipline seven or twenty-one times:
-OṂ AMOGHA ŚĪLA SAMBHĀRA SAMBHĀRA | BHARA BHARA | ^1-3-10
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-4-1]]
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-3-11]]
-
+OṂ AMOGHA ŚĪLA SAMBHĀRA SAMBHĀRA | BHARA BHARA |
 MAHĀŚUDDA SATTVA PADMA VIBHŪṢITE BHUJA | DHARA DHARA |
-SAMANTA | AVALOKITE HŪṂ PHAṬ SVĀHĀ ^1-3-11
+SAMANTA | AVALOKITE HŪṂ PHAṬ SVĀHĀ ^1-4-1
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-3-12]]
+### Aspiration Prayer ^1-5-0
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-5-1]]
 
 Without any faults of discipline,
 Possessing perfect discipline,
 And by practicing discipline without grasping,
-May I accomplish perfect discipline. ^1-3-12
+May I accomplish perfect discipline. ^1-5-1
 
 ## The Sūtra of the Recollection of the Noble Three Jewels ^2-0
 
