@@ -25,7 +25,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-1-1]]
 
-The Precepts ^1-1-1
+The Eight Precepts ^1-1-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-1-2]]
 
