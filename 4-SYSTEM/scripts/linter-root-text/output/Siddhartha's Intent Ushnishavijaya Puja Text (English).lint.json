@@ -1,0 +1,34 @@
+{
+  "status": "ok",
+  "source": "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (English).md",
+  "validated_at": "2026-12-21T03:56:49.723716+00:00",
+  "notes": [
+    "bdrc_work_id: not set (optional)",
+    "wiki: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: \"1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md\"",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://docs.google.com/document/d/1A0IJoHTgvUBoVioHyEdXJnWqb1jXq2Txo7kfpLS8Yj4'",
+    "toc: 42 headers found"
+  ],
+  "warnings": [
+    "contributions: author/translator missing — ignored for now",
+    "alt_titles: missing — ignored for now"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": "2026-12-18",
+    "title": {
+      "en": "Siddhartha's Intent Ushnishavijaya Puja Text"
+    },
+    "alt_titles": null,
+    "language": "en",
+    "commentary_of": null,
+    "translation_of": "DVo3SZ63GTTILEsYzQRWe",
+    "category_id": "LCorCb2K98p3TICt3UCDm",
+    "license": "cc0",
+    "contributions": null,
+    "tag_ids": null
+  }
+}
