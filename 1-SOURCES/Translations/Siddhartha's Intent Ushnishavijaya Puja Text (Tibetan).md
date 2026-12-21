@@ -209,8 +209,6 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 
 ## འཕགས་པ་དཀོན་མཆོག་གསུམ་རྗེས་སུ་དྲན་པའི་མདོ ^2-0
 
-### འཕགས་པ་དཀོན་མཆོག་གསུམ་རྗེས་སུ་དྲན་པའི་མདོ ^2-1-0
-
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-1]]
 
 རྒྱ་གར་སྐད་དུ།
@@ -1077,8 +1075,6 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 ཡེ་ཤེས་རྒྱས་པར་མཛད་དུ་གསོལ༔ ^6-7-1
 
 ## ཏིང་ངེ་འཛིན ^7-0
-
-### ཏིང་ངེ་འཛིན ^7-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^7-1-1]]
 

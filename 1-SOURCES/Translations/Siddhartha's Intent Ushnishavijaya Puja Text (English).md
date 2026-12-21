@@ -211,8 +211,6 @@ May I accomplish perfect discipline. ^1-5-1
 
 ## The Sūtra of the Recollection of the Noble Three Jewels ^2-0
 
-### The Sūtra of the Recollection of the Noble Three Jewels ^2-1-0
-
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-1]]
 
 I prostrate to the Omniscient One.
@@ -1051,8 +1049,6 @@ Increase our lifespan, abundance, and wealth, ༔
 And cause our wisdom to grow, I pray. ༔ ^6-7-1
 
 ## Meditative Absorption ^7-0
-
-### Meditative Absorption ^7-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^7-1-1]]
 
