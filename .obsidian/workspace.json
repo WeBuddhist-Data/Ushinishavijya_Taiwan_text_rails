@@ -11,14 +11,14 @@
             "id": "a99fc0a341b15e43",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": ".obsidian/workspace.json",
-                "bFile": ".obsidian/workspace.json",
-                "aRef": ""
+                "file": "1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "diff",
-              "title": "Diff: workspace.json  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "Siddhartha's Intent Ushnishavijaya Puja Text (Chinese)"
             }
           }
         ]
@@ -198,7 +198,7 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "a99fc0a341b15e43",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
     "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (English).md",
     "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan)/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).edition.json",
