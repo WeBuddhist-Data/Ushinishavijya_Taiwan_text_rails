@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).md",
+                "file": "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (English).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan)"
+              "title": "Siddhartha's Intent Ushnishavijaya Puja Text (English)"
             }
           }
         ]
@@ -198,8 +198,9 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "a99fc0a341b15e43",
   "lastOpenFiles": [
+    "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).md",
     "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (English).md",
     "1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md",
     "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/zh/assets/佛頂尊勝佛母千供_字幕流程表_v6.pdf",
@@ -212,7 +213,6 @@
     "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (English)/Siddhartha's Intent Ushnishavijaya Puja Text (English).alignment.json",
     "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (English)/Siddhartha's Intent Ushnishavijaya Puja Text (English).edition.json",
     "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (English)/Siddhartha's Intent Ushnishavijaya Puja Text (English).toc.json",
-    "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).md",
     "1-SOURCES/Text/Siddhartha's Intent Ushinishavijya Puja Text (Chinese).md",
     "1-SOURCES/Translations/Siddhartha's Intent Ushinishavijya Puja Text (English).md",
     "1-SOURCES/Translations/Siddhartha's Intent Ushinishavijya Puja Text (Tibetan).md",
