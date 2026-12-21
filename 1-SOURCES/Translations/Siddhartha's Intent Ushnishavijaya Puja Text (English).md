@@ -26,14 +26,15 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 
 ## The Eight Precepts ^1-0
 
-### Taking Refuge and Generating Bodhicitta <sub>(3 times)</sub> ^1-1-0
+### Taking Refuge and Generating Bodhicitta ^1-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-1-1]]
 
 In the supreme Buddha, Dharma, and Saṅgha
 I take refuge until I reach enlightenment.
 Through the merit of practicing generosity and the other pāramitās,
-May I attain buddhahood to benefit sentient beings. ^1-1-1
+May I attain buddhahood to benefit sentient beings.
+(recite 3 times) ^1-1-1
 
 ### Seven-Branch Prayer ^1-2-0
 
@@ -186,15 +187,17 @@ taking the lives of others and so on, ^1-3-8
 I will give up killing and the rest.
 May I attain unsurpassable enlightenment,
 And free all beings tormented by many sufferings.
-From this infinite ocean of saṃsāra.   (recite 3 times) ^1-3-9
+From this infinite ocean of saṃsāra.
+(recite 3 times) ^1-3-9
 
-### The Dhāraṇī of Immaculate Discipline <sub>(7 times)</sub> ^1-4-0
+### The Dhāraṇī of Immaculate Discipline ^1-4-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-4-1]]
 
 OṂ AMOGHA ŚĪLA SAMBHĀRA SAMBHĀRA | BHARA BHARA |
 MAHĀŚUDDA SATTVA PADMA VIBHŪṢITE BHUJA | DHARA DHARA |
-SAMANTA | AVALOKITE HŪṂ PHAṬ SVĀHĀ ^1-4-1
+SAMANTA | AVALOKITE HŪṂ PHAṬ SVĀHĀ
+(recite 7 times) ^1-4-1
 
 ### Aspiration Prayer ^1-5-0
 
@@ -314,7 +317,7 @@ They are a great object of complete generosity. ^2-1-16
 
 ## Prayers ^3-0
 
-### The Seven-Line Prayer to Guru Padmasambhava <sub>(3 times)</sub> ^3-1-0
+### The Seven-Line Prayer to Guru Padmasambhava ^3-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^3-1-1]]
 
@@ -328,7 +331,8 @@ Renowned as Padmākara ༔ ^3-1-1
 Surrounded by a retinue of many ḍākinīs ༔
 Following you, I reach accomplishment ༔
 Please come and grant your blessings ༔
-GURU PADMA SIDDHI HŪṂ༔ ^3-1-2
+GURU PADMA SIDDHI HŪṂ༔
+(recite 3 times) ^3-1-2
 
 ## The Melody of Unceasing Deathlessness ^4-0
 
@@ -403,25 +407,27 @@ Of pure enlightened activity, unceasing deathlessness! ^4-1-10
 
 ## The Preliminary Practice ^5-0
 
-### The Immaculate Jewel · Taking Refuge <sub>(3 times)</sub> ^5-1-0
+### The Immaculate Jewel · Taking Refuge ^5-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-1-1]]
 
 In the Guru, Buddha, Dharma, and Saṅgha, ༔
 The treasury of all wisdom and qualities, ༔
 I and all beings as numerous as the sky is vast ༔
-Take refuge until enlightenment. ༔ ^5-1-1
+Take refuge until enlightenment. ༔
+(recite 3 times) ^5-1-1
 
-### The Immaculate Jewel · Generating Bodhicitta <sub>(3 times)</sub> ^5-2-0
+### The Immaculate Jewel · Generating Bodhicitta ^5-2-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-2-1]]
 
 I generate the aspiration to practice ༔
 The vast conduct of the bodhisattvas, ༔
 Such as the six pāramitās and so on, ༔
-To obtain buddhahood so that I may benefit all beings. ༔ ^5-2-1
+To obtain buddhahood so that I may benefit all beings. ༔
+(recite 3 times) ^5-2-1
 
-### Accumulating Merit Through the Seven-Branch Offering <sub>(3 times)</sub> ^5-3-0
+### Accumulating Merit Through the Seven-Branch Offering ^5-3-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-3-1]]
 
@@ -445,7 +451,8 @@ Turn the wheel of the Dharma, I pray, ༔
 And do not pass into the state beyond suffering. ༔
 All the merit necessary for attaining the essence of enlightenment,
 I dedicate. ༔
-May I swiftly attain buddhahood for the benefit of all beings. ༔ ^5-3-3
+May I swiftly attain buddhahood for the benefit of all beings. ༔
+(recite 3 times) ^5-3-3
 
 ### Blessing the Offering Substances ^5-4-0
 
@@ -484,7 +491,8 @@ MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ^5-4-6
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-7]]
 
-ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ   (recite 3 times) ^5-4-7
+ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ
+(recite 3 times) ^5-4-7
 
 ## The Main Practice ^6-0
 
@@ -755,7 +763,8 @@ MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ^6-5-3
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-4]]
 
-ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ   (recite 3 times) ^6-5-4
+ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ
+(recite 3 times) ^6-5-4
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-5]]
 
@@ -1086,7 +1095,7 @@ that fills the vase completely. ༔ ^7-1-5
 
 ## Recitation of the Dharani ^8-0
 
-### Ushnishavijaya Dharani <sub>(5 times)</sub> ^8-1-0
+### Ushnishavijaya Dharani ^8-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-1]]
 
@@ -1206,7 +1215,8 @@ SARVA TATHĀGATA HṚIDAYA ADHIṢṬHĀNA ADHIṢṬHITE | ^8-1-26
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-27]]
 
-MUDRE MUDRE MAHĀ MUDRE MAHĀMUDRĀ MANTRA PADAIḤ SVĀHĀ ^8-1-27
+MUDRE MUDRE MAHĀ MUDRE MAHĀMUDRĀ MANTRA PADAIḤ SVĀHĀ
+(recite 5 times) ^8-1-27
 
 ### Make Offerings ^8-2-0
 
@@ -1341,7 +1351,8 @@ OṂ AKĀRO MUKHAṂ SARVA DHARMĀṆĀM ĀDYANUTPANNATVĀT | ^9-1-4
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-5]]
 
-OṂ ĀḤ HŪṂ PHAṬ SVĀHĀ   (recite 7 times) ^9-1-5
+OṂ ĀḤ HŪṂ PHAṬ SVĀHĀ
+(recite 7 times) ^9-1-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-6]]
 
@@ -1418,7 +1429,8 @@ MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ^9-2-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-2-6]]
 
-ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ   (recite 3 times) ^9-2-6
+ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ
+(recite 3 times) ^9-2-6
 
 ### Make Offerings ^9-3-0
 
@@ -1877,7 +1889,8 @@ KURU HŪṂ HA HA HA HA HOḤ | BHAGAVAN ^11-1-4
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-1-5]]
 
 SARVA-TATHĀGATA-VAJRA | MĀ ME MUÑCHA |
-VAJRĪ BHAVA MAHĀSAMAYASATTVA ĀḤ   (recite 3 times) ^11-1-5
+VAJRĪ BHAVA MAHĀSAMAYASATTVA ĀḤ
+(recite 3 times) ^11-1-5
 
 ### Requesting to Remain ^11-2-0
 
@@ -1925,7 +1938,7 @@ May I be cared for by the supreme Noble Lady, ༔
 And through the siddhis of long life and wisdom, ༔
 May I spontaneously accomplish the two benefits for myself and others. ༔ ^11-5-1
 
-### Dependent-Arising Mantra <sub>(3 times)</sub> ^11-6-0
+### Dependent-Arising Mantra ^11-6-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-6-1]]
 
@@ -1933,7 +1946,8 @@ OṂ YE DHARMĀ HETU PRABHĀVĀ HETUṂ TEṢĀṂ TATHĀGATO HYAVADAT | ^11-6-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-6-2]]
 
-TEṢĀṂ CA YO NIRODHA EVAṂ VĀDĪ MAHĀŚRAMAṆAḤ SVĀHĀ ^11-6-2
+TEṢĀṂ CA YO NIRODHA EVAṂ VĀDĪ MAHĀŚRAMAṆAḤ SVĀHĀ
+(recite 3 times) ^11-6-2
 
 ### Prayers of Auspiciousness ^11-7-0
 
