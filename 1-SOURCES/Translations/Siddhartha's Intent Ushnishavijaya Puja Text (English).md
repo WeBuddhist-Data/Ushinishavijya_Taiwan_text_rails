@@ -121,7 +121,7 @@ through offering, confession, and rejoicing,
 Through exhortation and prayer,
 I dedicate it all to the enlightenment of all beings! ^1-2-12
 
-### Taking the Precepts <sub>(vows 3 times)</sub> ^1-3-0
+### Taking the Precepts ^1-3-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-3-1]]
 
@@ -186,7 +186,7 @@ taking the lives of others and so on, ^1-3-8
 I will give up killing and the rest.
 May I attain unsurpassable enlightenment,
 And free all beings tormented by many sufferings.
-From this infinite ocean of saṃsāra. ^1-3-9
+From this infinite ocean of saṃsāra.   (recite 3 times) ^1-3-9
 
 ### The Dhāraṇī of Immaculate Discipline <sub>(7 times)</sub> ^1-4-0
 
@@ -447,7 +447,7 @@ All the merit necessary for attaining the essence of enlightenment,
 I dedicate. ༔
 May I swiftly attain buddhahood for the benefit of all beings. ༔ ^5-3-3
 
-### Blessing the Offering Substances <sub>(dhāraṇī 3 times)</sub> ^5-4-0
+### Blessing the Offering Substances ^5-4-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-1]]
 
@@ -484,7 +484,7 @@ MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ^5-4-6
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-7]]
 
-ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ ^5-4-7
+ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ   (recite 3 times) ^5-4-7
 
 ## The Main Practice ^6-0
 
@@ -736,7 +736,7 @@ To Uṣṇīṣavijayā, I prostrate. ༔ ^6-4-1
 
 OṂ SARVA TATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PRAṆAMI BANDANAṂ KAROMI ༔ ^6-4-2
 
-### Make Offerings <sub>(dhāraṇī 3 times)</sub> ^6-5-0
+### Make Offerings ^6-5-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-1]]
 
@@ -751,7 +751,7 @@ TADYATHĀ | OṂ VAJRE VAJRE | MAHĀVAJRE | MAHĀTEJAVAJRE | ^6-5-2
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-3]]
 
 MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE |
-MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ ^6-5-3
+MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ   (recite 3 times) ^6-5-3
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-4]]
 
@@ -1311,7 +1311,7 @@ And cause our wisdom to grow, I pray. ༔ ^8-3-8
 
 ## The Conclusion ^9-0
 
-### Blessing the Dharani Torma <sub>(mantra 7 times)</sub> ^9-1-0
+### Blessing the Dharani Torma ^9-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-1]]
 
@@ -1337,8 +1337,7 @@ OṂ AKĀRO MUKHAṂ SARVA DHARMĀṆĀM ĀDYANUTPANNATVĀT | ^9-1-4
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-5]]
 
-OṂ ĀḤ HŪṂ PHAṬ SVĀHĀ
-(Recite seven times.) ^9-1-5
+OṂ ĀḤ HŪṂ PHAṬ SVĀHĀ   (recite 7 times) ^9-1-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-6]]
 
@@ -1382,7 +1381,7 @@ and may grain and livestock be plentiful. ༔
 May the source of all that is auspicious ༔
 and all our wishes be fulfilled. ༔ ^9-1-11
 
-### Bless the Offering Substances <sub>(dhāraṇī 3 times)</sub> ^9-2-0
+### Bless the Offering Substances ^9-2-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-2-1]]
 
@@ -1420,7 +1419,7 @@ MAHĀBODHICITTAVAJRE | ^9-2-6
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-2-7]]
 
-MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ ^9-2-7
+MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ   (recite 3 times) ^9-2-7
 
 ### Make Offerings ^9-3-0
 
@@ -1852,7 +1851,7 @@ Inspire us to follow the path of bodhicitta. ^10-1-22
 
 ## Confession, Wheel of Protection and Dedication ^11-0
 
-### Confession <sub>(Hundred-Syllable Mantra 3 times)</sub> ^11-1-0
+### Confession ^11-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-1-1]]
 
@@ -1879,7 +1878,7 @@ KURU HŪṂ HA HA HA HA HOḤ | BHAGAVAN ^11-1-4
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-1-5]]
 
 SARVA-TATHĀGATA-VAJRA | MĀ ME MUÑCHA |
-VAJRĪ BHAVA MAHĀSAMAYASATTVA ĀḤ ^11-1-5
+VAJRĪ BHAVA MAHĀSAMAYASATTVA ĀḤ   (recite 3 times) ^11-1-5
 
 ### Requesting to Remain ^11-2-0
 
