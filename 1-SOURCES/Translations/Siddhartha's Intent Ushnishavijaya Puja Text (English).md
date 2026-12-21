@@ -26,7 +26,7 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 
 ## The Eight Precepts ^1-0
 
-### Taking Refuge and Generating Bodhicitta ^1-1-0
+### Taking Refuge and Generating Bodhicitta <sub>(3 times)</sub> ^1-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-1-1]]
 
@@ -121,7 +121,7 @@ through offering, confession, and rejoicing,
 Through exhortation and prayer,
 I dedicate it all to the enlightenment of all beings! ^1-2-12
 
-### Taking the Precepts ^1-3-0
+### Taking the Precepts <sub>(vows 3 times)</sub> ^1-3-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-3-1]]
 
@@ -188,7 +188,7 @@ May I attain unsurpassable enlightenment,
 And free all beings tormented by many sufferings.
 From this infinite ocean of saṃsāra. ^1-3-9
 
-### The Dhāraṇī of Immaculate Discipline ^1-4-0
+### The Dhāraṇī of Immaculate Discipline <sub>(7 times)</sub> ^1-4-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-4-1]]
 
@@ -314,7 +314,7 @@ They are a great object of complete generosity. ^2-1-16
 
 ## Prayers ^3-0
 
-### The Seven-Line Prayer to Guru Padmasambhava ^3-1-0
+### The Seven-Line Prayer to Guru Padmasambhava <sub>(3 times)</sub> ^3-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^3-1-1]]
 
@@ -403,7 +403,7 @@ Of pure enlightened activity, unceasing deathlessness! ^4-1-10
 
 ## The Preliminary Practice ^5-0
 
-### The Immaculate Jewel · Taking Refuge ^5-1-0
+### The Immaculate Jewel · Taking Refuge <sub>(3 times)</sub> ^5-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-1-1]]
 
@@ -412,7 +412,7 @@ The treasury of all wisdom and qualities, ༔
 I and all beings as numerous as the sky is vast ༔
 Take refuge until enlightenment. ༔ ^5-1-1
 
-### The Immaculate Jewel · Generating Bodhicitta ^5-2-0
+### The Immaculate Jewel · Generating Bodhicitta <sub>(3 times)</sub> ^5-2-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-2-1]]
 
@@ -421,7 +421,7 @@ The vast conduct of the bodhisattvas, ༔
 Such as the six pāramitās and so on, ༔
 To obtain buddhahood so that I may benefit all beings. ༔ ^5-2-1
 
-### Accumulating Merit Through the Seven-Branch Offering ^5-3-0
+### Accumulating Merit Through the Seven-Branch Offering <sub>(3 times)</sub> ^5-3-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-3-1]]
 
@@ -447,7 +447,7 @@ All the merit necessary for attaining the essence of enlightenment,
 I dedicate. ༔
 May I swiftly attain buddhahood for the benefit of all beings. ༔ ^5-3-3
 
-### Blessing the Offering Substances ^5-4-0
+### Blessing the Offering Substances <sub>(dhāraṇī 3 times)</sub> ^5-4-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-1]]
 
@@ -736,7 +736,7 @@ To Uṣṇīṣavijayā, I prostrate. ༔ ^6-4-1
 
 OṂ SARVA TATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PRAṆAMI BANDANAṂ KAROMI ༔ ^6-4-2
 
-### Make Offerings ^6-5-0
+### Make Offerings <sub>(dhāraṇī 3 times)</sub> ^6-5-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-1]]
 
@@ -1082,7 +1082,7 @@ that fills the vase completely. ༔ ^7-1-5
 
 ## Recitation of the Dharani ^8-0
 
-### Ushnishavijaya Dharani ^8-1-0
+### Ushnishavijaya Dharani <sub>(5 times)</sub> ^8-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-1]]
 
@@ -1311,7 +1311,7 @@ And cause our wisdom to grow, I pray. ༔ ^8-3-8
 
 ## The Conclusion ^9-0
 
-### Blessing the Dharani Torma ^9-1-0
+### Blessing the Dharani Torma <sub>(mantra 7 times)</sub> ^9-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-1]]
 
@@ -1382,7 +1382,7 @@ and may grain and livestock be plentiful. ༔
 May the source of all that is auspicious ༔
 and all our wishes be fulfilled. ༔ ^9-1-11
 
-### Bless the Offering Substances ^9-2-0
+### Bless the Offering Substances <sub>(dhāraṇī 3 times)</sub> ^9-2-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-2-1]]
 
@@ -1852,7 +1852,7 @@ Inspire us to follow the path of bodhicitta. ^10-1-22
 
 ## Confession, Wheel of Protection and Dedication ^11-0
 
-### Confession ^11-1-0
+### Confession <sub>(Hundred-Syllable Mantra 3 times)</sub> ^11-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-1-1]]
 
@@ -1927,7 +1927,7 @@ May I be cared for by the supreme Noble Lady, ༔
 And through the siddhis of long life and wisdom, ༔
 May I spontaneously accomplish the two benefits for myself and others. ༔ ^11-5-1
 
-### Dependent-Arising Mantra ^11-6-0
+### Dependent-Arising Mantra <sub>(3 times)</sub> ^11-6-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-6-1]]
 

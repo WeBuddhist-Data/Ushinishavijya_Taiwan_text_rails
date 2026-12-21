@@ -26,7 +26,7 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 
 ## གསོ་སྦྱོང ^1-0
 
-### སྐྱབས་འགྲོ་སེམས་བསྐྱེད ^1-1-0
+### སྐྱབས་འགྲོ་སེམས་བསྐྱེད <sub>(ལན་གསུམ།)</sub> ^1-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-1-1]]
 
@@ -121,7 +121,7 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 དགེ་བ་ཅུང་ཟད་བདག་གིས་ཅི་བསགས་པ། །
 ཐམས་ཅད་བདག་གིས་བྱང་ཆུབ་ཕྱིར་བསྔོའོ། ། ^1-2-12
 
-### གསོ་སྦྱོང་བླང་བ ^1-3-0
+### གསོ་སྦྱོང་བླང་བ <sub>(སྡོམ་ཚིག་ལན་གསུམ།)</sub> ^1-3-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-3-1]]
 
@@ -186,7 +186,7 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 སྡུག་བསྔལ་མང་དཀྲུགས་འཇིག་རྟེན་འདི། །
 སྲིད་པའི་མཚོ་ལས་སྒྲོལ་བར་ཤོག ། ^1-3-9
 
-### ཚུལ་ཁྲིམས་རྣམ་དག་གི་གཟུངས ^1-4-0
+### ཚུལ་ཁྲིམས་རྣམ་དག་གི་གཟུངས <sub>(ལན་བདུན།)</sub> ^1-4-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-4-1]]
 
@@ -341,7 +341,7 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 
 ## གསོལ་འདེབས ^3-0
 
-### ཚིག་བདུན་གསོལ་འདེབས ^3-1-0
+### ཚིག་བདུན་གསོལ་འདེབས <sub>(ལན་གསུམ།)</sub> ^3-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^3-1-1]]
 
@@ -430,7 +430,7 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 
 ## སྔོན་འགྲོ ^5-0
 
-### དྲི་མེད་ནོར་བུ · སྐྱབས་འགྲོ ^5-1-0
+### དྲི་མེད་ནོར་བུ · སྐྱབས་འགྲོ <sub>(ལན་གསུམ།)</sub> ^5-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-1-1]]
 
@@ -439,7 +439,7 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 བདག་དང་མཁའ་མཉམ་སེམས་ཅན་ཀུན༔
 བྱང་ཆུབ་བར་དུ་སྐྱབས་སུ་མཆི༔ ^5-1-1
 
-### དྲི་མེད་ནོར་བུ · སེམས་བསྐྱེད ^5-2-0
+### དྲི་མེད་ནོར་བུ · སེམས་བསྐྱེད <sub>(ལན་གསུམ།)</sub> ^5-2-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-2-1]]
 
@@ -448,7 +448,7 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 ཕ་རོལ་ཕྱིན་པ་དྲུག་ལ་སོགས༔
 རྒྱལ་སྲས་སྤྱོད་པ་རླབས་ཆེན་སྤྱད༔ ^5-2-1
 
-### ཡན་ལག་བདུན་གྱི་ཚོགས་བསགས ^5-3-0
+### ཡན་ལག་བདུན་གྱི་ཚོགས་བསགས <sub>(ལན་གསུམ།)</sub> ^5-3-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-3-1]]
 
@@ -472,7 +472,7 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 དགེ་ཚོགས་བྱང་ཆུབ་སྙིང་པོར་བསྔོ༔
 གཞན་དོན་སངས་རྒྱས་མྱུར་འགྲུབ་ཤོག༔ ^5-3-3
 
-### མཆོད་རྫས་བྱིན་རླབས ^5-4-0
+### མཆོད་རྫས་བྱིན་རླབས <sub>(གཟུངས་ལན་གསུམ།)</sub> ^5-4-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-1]]
 
@@ -759,7 +759,7 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 
 ཨོཾ་སརྦ་ཏ་ཐཱ་ག་ཏ་ཨུཥྞི་ཥ་བི་ཛ་ཡཱེ་ས་པ་རི་ཝཱ་ར་པྲ་ཎ་མི་བནྡ་ནཾ་ཀ་རོ་མི༔ ^6-4-2
 
-### མཆོད་པ་འབུལ་བ ^6-5-0
+### མཆོད་པ་འབུལ་བ <sub>(གཟུངས་ལན་གསུམ།)</sub> ^6-5-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-1]]
 
@@ -1108,7 +1108,7 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 
 ## གཟུངས་བཟླས ^8-0
 
-### གཙུག་ཏོར་རྣམ་པར་རྒྱལ་མའི་གཟུངས ^8-1-0
+### གཙུག་ཏོར་རྣམ་པར་རྒྱལ་མའི་གཟུངས <sub>(ལན་ལྔ།)</sub> ^8-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-1]]
 
@@ -1335,7 +1335,7 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 
 ## རྗེས་ཆོག ^9-0
 
-### གཟུངས་གཏོར་བྱིན་རླབས ^9-1-0
+### གཟུངས་གཏོར་བྱིན་རླབས <sub>(སྔགས་ལན་བདུན།)</sub> ^9-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-1]]
 
@@ -1400,7 +1400,7 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 འབྲུ་རྣམས་འཕེལ་ཞིང་ཕྱུགས་འཕེལ་བ༔
 དགེ་ལེགས་ཐམས་ཅད་འབྱུང་བའི་གནས༔ ཡིད་ལ་འདོད་པ་ཀུན་འགྲུབ་མཛོད༔ ^9-1-11
 
-### མཆོད་རྫས་བྱིན་རླབས ^9-2-0
+### མཆོད་རྫས་བྱིན་རླབས <sub>(གཟུངས་ལན་གསུམ།)</sub> ^9-2-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-2-1]]
 
@@ -1737,7 +1737,7 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 
 ## བཤགས་པ་དང་སྲུང་འཁོར་དགེ་བ་བསྔོ་བ ^11-0
 
-### བཤགས་པ ^11-1-0
+### བཤགས་པ <sub>(ཡིག་བརྒྱ་ལན་གསུམ།)</sub> ^11-1-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-1-1]]
 
@@ -1812,7 +1812,7 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 ཚེ་དང་ཡེ་ཤེས་དངོས་གྲུབ་ཀྱིས༔
 རང་གཞན་དོན་གཉིས་ལྷུན་གྲུབ་ཤོག༔ ^11-5-1
 
-### རྟེན་འབྲེལ་སྙིང་པོ ^11-6-0
+### རྟེན་འབྲེལ་སྙིང་པོ <sub>(ལན་གསུམ།)</sub> ^11-6-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-6-1]]
 
