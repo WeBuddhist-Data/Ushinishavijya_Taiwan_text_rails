@@ -539,44 +539,45 @@ And life, abundance, and wisdom are increased. ༔ ^6-1-7
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-8]]
 
-With the luminous clarity of samādhi, recite:
-OṂ AMṚTA ĀYUR DADE SVĀHĀ ༔
-Reciting the Activity Mantra
-OṂ RATNA AMṚTA ĀYUR DADE SARVA PĀPAṂ ĀVARAṆA VIŚODHANE
-SARVA PUṆYE ĀYUR JÑĀNA PUṢṬIṂ KURU SVĀHĀ ༔ ^6-1-8
+OṂ AMṚTA ĀYUR DADE SVĀHĀ ༔ ^6-1-8
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-9]]
 
-Making Offerings and Praise, and Requesting the Deities to Act ^6-1-9
+OṂ RATNA AMṚTA ĀYUR DADE SARVA PĀPAṂ ĀVARAṆA VIŚODHANE
+SARVA PUṆYE ĀYUR JÑĀNA PUṢṬIṂ KURU SVĀHĀ ༔ ^6-1-9
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-10]]
+
+Making Offerings and Praise, and Requesting the Deities to Act ^6-1-10
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-11]]
 
 OṂ ༔
 All the offering substances of countless buddha fields, ༔
 Those I have gathered and those emanated by mind, ༔
 I offer to Uṣṇīṣavijayā. ༔
-Accept these offerings and grant the accomplishment of deathlessness. ༔ ^6-1-10
+Accept these offerings and grant the accomplishment of deathlessness. ༔ ^6-1-11
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-11]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-12]]
 
 OṂ SARVA TATHĀGATA UṢṆĪṢAVIJAYE ARGHAṂ
 PĀDYAM PUṢPE DHŪPE ĀLOKE GANDHE NAIVEDYE ŚABDA
-PRATĪCCHA SVĀHĀ ༔ ^6-1-11
+PRATĪCCHA SVĀHĀ ༔ ^6-1-12
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-12]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-13]]
 
 OṂ ༔
 Born of ratna, queen of ratna, ༔
 Light rays stream from your ratna heart ༔
 Wish-fulfilling jewels abound— ༔
-Ratna Uṣṇīṣa, I bow to you! ༔ ^6-1-12
+Ratna Uṣṇīṣa, I bow to you! ༔ ^6-1-13
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-13]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-14]]
 
 Purify all the karmic and emotional obscurations ༔
 Of myself and limitless beings, ༔
 Increase our lifespan, abundance, and wealth, ༔
-And cause our wisdom to grow, I pray. ༔ ^6-1-13
+And cause our wisdom to grow, I pray. ༔ ^6-1-14
 
 ### The Main Visualization ^6-2-0
 
