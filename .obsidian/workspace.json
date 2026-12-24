@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/zh-immaculate-jewel-subtitle.md",
+                "file": "0-INBOX/temp/中文字幕斷行預覽.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "zh-immaculate-jewel-subtitle"
+              "title": "中文字幕斷行預覽"
             }
           }
         ]
@@ -198,13 +198,15 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "a99fc0a341b15e43",
   "lastOpenFiles": [
+    "1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md",
+    "1-SOURCES/Text/zh-immaculate-jewel-subtitle.md",
+    "0-INBOX/temp/中文字幕斷行預覽.md",
     "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (English).md",
     "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan)/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).yigchungs.json",
     "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (English)/Siddhartha's Intent Ushnishavijaya Puja Text (English).yigchungs.json",
     "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).md",
-    "1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md",
     "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/zh/assets/佛頂尊勝佛母千供_字幕流程表_v6.pdf",
     "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan)/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).edition.json",
     "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan)/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).text.json",
@@ -222,7 +224,6 @@
     "1-SOURCES/Translations/bo-unceasing-melody-of-deathlessness.md",
     "1-SOURCES/Translations/bo-immaculate-jewel-subtitle.md",
     "1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md",
-    "1-SOURCES/Text/zh-immaculate-jewel-subtitle.md",
     "1-SOURCES/Translations/en-immaculate-jewel-subtitle.md",
     "1-SOURCES/Translations/en-immaculate-jewel.md",
     "1-SOURCES/Text/zh-immaculate-jewel.md",
