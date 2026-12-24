@@ -336,70 +336,66 @@ GURU PADMA SIDDHI HŪṂ༔ ^3-1-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-1]]
 
-The Melody of Unceasing Deathlessness: The Lineage Prayer for the Thousand Offerings to the Five Uṣṇīṣavijayā Deities from The Heart Essence of Deathless Ārya Tārā (Chimé Pagme Nyingtik) ^4-1-1
-
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-2]]
-
 To the awareness-mantra deity, victorious over the māra of death,
 Born from the uṣṇīṣa, source of the glorious deathlessness of sugatas,
 Who obtained the supreme deathless amṛta,
-I pray—grant me the great bliss of deathlessness! ^4-1-2
+I pray—grant me the great bliss of deathlessness! ^4-1-1
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-3]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-2]]
 
 To Amitāyus, sovereign of the deathless Lotus family,
 Great Wish-Fulfilling Wheel, bestower of supreme deathlessness,
 And deities of the infinite maṇḍala of deathlessness,
-I pray—grant me the great bliss of deathlessness! ^4-1-3
+I pray—grant me the great bliss of deathlessness! ^4-1-2
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-4]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-3]]
 
 To Śrī Siṃha, who obtained the deathless awareness display empowerment,
 Vimalamitra, who attained the deathless body of great transference,
 And the Lotus-Born, chief of the deathless siddhas,
-I pray—grant me the great bliss of deathlessness! ^4-1-4
+I pray—grant me the great bliss of deathlessness! ^4-1-3
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-5]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-4]]
 
 To the sovereign lords who hold the treasury of the deathless teachings,
 Vairocana, Namkhe Nyingpo, and Nubchen Sangye Yeshe, who actualized deathlessness,
 The deathless ḍākinī Tsogyal, and Gyalwa Chokyang,
-I pray—grant me the great bliss of deathlessness! ^4-1-5
+I pray—grant me the great bliss of deathlessness! ^4-1-4
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-6]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-5]]
 
 To Do Ngak Lingpa, source of the deathless teachings,
 treasury of the deathless vidyādharas’ oceanic wisdom,
 And cared for by deathless deities and ḍākinīs,
-I pray—grant me the great bliss of deathlessness! ^4-1-6
+I pray—grant me the great bliss of deathlessness! ^4-1-5
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-7]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-6]]
 
 To Tenyi Yungdrung Lingpa, who attained the deathless supreme siddhi,
 The one named Āyu, regent of the deathless siddhas,
 And exalted Mati, deathless and indestructible vidyādhara,
-I pray—grant me the great bliss of deathlessness! ^4-1-7
+I pray—grant me the great bliss of deathlessness! ^4-1-6
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-8]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-7]]
 
 To the sovereign Mother who turns the wheel of deathless awareness
 Emanated from the play of single deathless wisdom,
 In wrathful form performing activities that accomplish deathlessness,
-I pray—grant me the siddhi of deathlessness! ^4-1-8
+I pray—grant me the siddhi of deathlessness! ^4-1-7
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-9]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-8]]
 
 To mature body, speech, and mind through the amṛta of deathless empowerment
 And inspire the mindstreams of the deities of deathlessness,
 I enter this excellent path to accomplish deathlessness.
-Grant me immortality and supreme wisdom! ^4-1-9
+Grant me immortality and supreme wisdom! ^4-1-8
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-10]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-9]]
 
 Having manifested the deathless vajra secret,
 Through inconceivable wisdom and the deathless enlightened body,
 May the three worlds be beautified through the deathless manifestation
-Of pure enlightened activity, unceasing deathlessness! ^4-1-10
+Of pure enlightened activity, unceasing deathlessness! ^4-1-9
 
 ## The Preliminary Practice ^5-0
 
@@ -1337,53 +1333,50 @@ OṂ ĀḤ HŪṂ༔ ^9-1-3
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-4]]
 
 OṂ AMṚTA ĀYUR DADE SVĀHĀ ༔
-OṂ AKĀRO MUKHAṂ SARVA DHARMĀṆĀM ĀDYANUTPANNATVĀT | ^9-1-4
+OṂ AKĀRO MUKHAṂ SARVA DHARMĀṆĀM ĀDYANUTPANNATVĀT |
+OṂ ĀḤ HŪṂ PHAṬ SVĀHĀ ^9-1-4
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-5]]
-
-OṂ ĀḤ HŪṂ PHAṬ SVĀHĀ ^9-1-5
-
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-6]]
 
 OṂ ༔
 Made from divine sacred substances, ༔
 and emanated through the power of samādhi, ༔
-I offer these gifts and offerings of excellent tormas, ༔ ^9-1-6
+I offer these gifts and offerings of excellent tormas, ༔ ^9-1-5
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-7]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-6]]
 
 possessing all extraordinary qualities that satisfy all desires, ༔
 to the deities of the maṇḍala. ༔
-Grant siddhis of activity and wisdom. ༔ ^9-1-7
+Grant siddhis of activity and wisdom. ༔ ^9-1-6
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-8]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-7]]
 
 Accept these gifts and offerings of tormas, ༔
 free us yogis and our retinues from sickness, ༔
-and bestow long life, the power to magnetize, ༔ ^9-1-8
+and bestow long life, the power to magnetize, ༔ ^9-1-7
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-9]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-8]]
 
 abundance, fame, good fortune, ༔
 and the attainment of extensive wealth. ༔
 Grant the siddhis of the activities, ༔
-pacifying, increasing, and so on. ༔ ^9-1-9
+pacifying, increasing, and so on. ༔ ^9-1-8
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-10]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-9]]
 
 Samaya holders, protect us! ༔
 Assist us by granting siddhis. ༔
 Annihilate diseases, untimely death, ༔
-harmful spirits and obstacle makers, ༔ ^9-1-10
+harmful spirits and obstacle makers, ༔ ^9-1-9
 
-![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-11]]
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-10]]
 
 and eliminate bad dreams and bad omens ༔
 and negative deeds and actions. ༔
 May the world be filled with happiness, peace, and good harvests, ༔
 and may grain and livestock be plentiful. ༔
 May the source of all that is auspicious ༔
-and all our wishes be fulfilled. ༔ ^9-1-11
+and all our wishes be fulfilled. ༔ ^9-1-10
 
 ### Bless the Offering Substances ^9-2-0
 
