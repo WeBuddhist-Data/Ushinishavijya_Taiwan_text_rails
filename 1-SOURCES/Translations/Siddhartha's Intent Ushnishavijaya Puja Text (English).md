@@ -30,9 +30,9 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-1-1]]
 
-In the supreme Buddha, Dharma, and Saṅgha
-I take refuge until I reach enlightenment.
-Through the merit of practicing generosity and the other pāramitās,
+In the supreme Buddha, Dharma, and Saṅgha I take
+refuge until I reach enlightenment. Through the merit
+of practicing generosity and the other pāramitās,
 May I attain buddhahood to benefit sentient beings. ^1-1-1
 
 ### Seven-Branch Prayer ^1-2-0
@@ -46,10 +46,10 @@ With body, speech, and mind full of devotion. ^1-2-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-2-2]]
 
-Through the power of this aspiration prayer to Good Action,
-All victorious ones appear vividly in my mind;
-I multiply my body as many times as atoms in the universe,
-Each one bowing in prostration to all buddhas. ^1-2-2
+Through the power of this aspiration prayer to Good
+Action, All victorious ones appear vividly in my mind;
+I multiply my body as many times as atoms in the
+universe, Each one bowing in prostration to all buddhas. ^1-2-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-2-3]]
 
@@ -95,16 +95,16 @@ I confess and purify each and every one of them. ^1-2-8
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-2-9]]
 
-I rejoice in the vast merit
-of all buddhas and bodhisattvas of the ten directions,
-Pratyekabuddhas, those in training and those beyond training,
-and of all beings. ^1-2-9
+I rejoice in the vast merit of all buddhas
+and bodhisattvas of the ten directions,
+Pratyekabuddhas, those in training
+and those beyond training, and of all beings. ^1-2-9
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-2-10]]
 
-Illuminators of the worlds in the ten directions,
-who have passed through the stages of awakening,
-Protectors who attained buddhahood, free of all attachment—
+Illuminators of the worlds in the ten directions, who
+have passed through the stages of awakening, Protectors
+who attained buddhahood, free of all attachment—
 I urge you all to turn the supreme wheel of Dharma! ^1-2-10
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-2-11]]
@@ -129,36 +129,34 @@ Homage to all the buddhas and bodhisattvas! ^1-3-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-3-2]]
 
-Just as the previous tathāgatas, arhats, and perfectly complete buddhas
-were like great steeds and great elephants—
-who did what had to be done
-and accomplished what had to be accomplished,
-who laid down their burden, ^1-3-2
+Just as the previous tathāgatas, arhats,
+and perfectly complete buddhas were like
+great steeds and great elephants— who did
+what had to be done and accomplished what
+had to be accomplished, who laid down their burden, ^1-3-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-3-3]]
 
-who attained for their own benefit,
-who exhausted the bonds binding them to existence,
-and who were endowed with perfect speech,
-completely liberated minds,
-and completely liberated wisdom, ^1-3-3
+who attained for their own benefit, who exhausted
+the bonds binding them to existence, and who
+were endowed with perfect speech, completely
+liberated minds, and completely liberated wisdom, ^1-3-3
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-3-4]]
 
-who truly embraced the precepts
-of mending broken vows and purifying defilements and transgressions
-for the sake of all beings,
-for the sake of benefiting them,
-for the sake of liberating them,
-for the sake of their not being sick, ^1-3-4
+who truly embraced the precepts of mending
+broken vows and purifying defilements
+and transgressions for the sake of all beings,
+for the sake of benefiting them, for the sake of
+liberating them, for the sake of their not being sick, ^1-3-4
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-3-5]]
 
-for the sake of their not being hungry,
-and for the sake of their completely perfecting
-all the Dharma practices that bring about enlightenment—
-I, [add name], wholeheartedly embrace all the precepts
-from now until sunrise tomorrow. ^1-3-5
+for the sake of their not being hungry, and for the
+sake of their completely perfecting all the Dharma
+practices that bring about enlightenment—
+I, [add name], wholeheartedly embrace all the
+precepts from now until sunrise tomorrow. ^1-3-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-3-6]]
 
@@ -192,8 +190,9 @@ From this infinite ocean of saṃsāra. ^1-3-9
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-4-1]]
 
-OṂ AMOGHA ŚĪLA SAMBHĀRA SAMBHĀRA | BHARA BHARA |
-MAHĀŚUDDA SATTVA PADMA VIBHŪṢITE BHUJA | DHARA DHARA |
+OṂ AMOGHA ŚĪLA SAMBHĀRA SAMBHĀRA |
+BHARA BHARA | MAHĀŚUDDA SATTVA
+PADMA VIBHŪṢITE BHUJA | DHARA DHARA |
 SAMANTA | AVALOKITE HŪṂ PHAṬ SVĀHĀ ^1-4-1
 
 ### Aspiration Prayer ^1-5-0
@@ -214,10 +213,8 @@ Thus, the Buddha, Bhagavān, Tathāgata, Arhat, ^2-1-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-2]]
 
-Samyaksaṃbuddha,
-the learned and virtuous one,
-the Sugata,
-the knower of the world,
+Samyaksaṃbuddha, the learned and virtuous one,
+the Sugata, the knower of the world,
 the charioteer and tamer of beings, ^2-1-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-3]]
@@ -260,56 +257,48 @@ He is the king of noble ones. ^2-1-9
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-10]]
 
-He is the guide of those who journey to the city of nirvāṇa. ^2-1-10
+He is the guide of those
+who journey to the city of nirvāṇa. ^2-1-10
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-11]]
 
 The holy Dharma is good at the beginning,
-good in the middle,
-and good at the end.
-Its meaning is excellent.
-Its words are excellent. ^2-1-11
+good in the middle, and good at the end.
+Its meaning is excellent. Its words are excellent. ^2-1-11
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-12]]
 
-It is uncorrupted.
-It is completely perfect and completely pure.
-It completely purifies.
+It is uncorrupted. It is completely perfect
+and completely pure. It completely purifies.
 The Bhagavān teaches the Dharma well. ^2-1-12
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-13]]
 
-It brings complete vision.
-It is free from sickness.
-It is always timely.
-It directs one further.
-Seeing it fulfills one’s purpose.
-It brings discrimination insight for the wise.
-The Dharma which is taught by the Bhagavān is revealed properly in the Vinaya. ^2-1-13
+It brings complete vision. It is free from sickness.
+It is always timely. It directs one further.
+Seeing it fulfills one’s purpose. It brings discrimination
+insight for the wise. The Dharma which is taught
+by the Bhagavān is revealed properly in the Vinaya. ^2-1-13
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-14]]
 
-It is renunciation.
-It causes one to arrive at perfect enlightenment.
-It is without contradiction.
-It is pithy.
-It is trustworthy and puts an end to the journey. ^2-1-14
+It is renunciation. It causes one to arrive
+at perfect enlightenment. It is without
+contradiction. It is pithy. It is trustworthy
+and puts an end to the journey. ^2-1-14
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-15]]
 
 As for the Saṅgha of the Great Yāna,
-they enter completely.
-They enter insightfully.
-They enter straightforwardly.
-They enter harmoniously. ^2-1-15
+they enter completely. They enter insightfully.
+They enter straightforwardly. They enter harmoniously. ^2-1-15
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-16]]
 
 They are worthy of veneration and joined palms.
-They are worthy of receiving prostration.
-They are a field of glorious merit.
-They are completely capable of receiving all gifts.
-They are an object of generosity.
+They are worthy of receiving prostration. They are
+a field of glorious merit. They are completely capable
+of receiving all gifts. They are an object of generosity.
 They are a great object of complete generosity. ^2-1-16
 
 ## Prayers ^3-0
@@ -336,29 +325,33 @@ GURU PADMA SIDDHI HŪṂ༔ ^3-1-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-1]]
 
-To the awareness-mantra deity, victorious over the māra of death,
-Born from the uṣṇīṣa, source of the glorious deathlessness of sugatas,
+To the awareness-mantra deity, victorious
+over the māra of death, Born from the uṣṇīṣa,
+source of the glorious deathlessness of sugatas,
 Who obtained the supreme deathless amṛta,
 I pray—grant me the great bliss of deathlessness! ^4-1-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-2]]
 
-To Amitāyus, sovereign of the deathless Lotus family,
-Great Wish-Fulfilling Wheel, bestower of supreme deathlessness,
-And deities of the infinite maṇḍala of deathlessness,
+To Amitāyus, sovereign of the deathless
+Lotus family, Great Wish-Fulfilling Wheel,
+bestower of supreme deathlessness, And deities
+of the infinite maṇḍala of deathlessness,
 I pray—grant me the great bliss of deathlessness! ^4-1-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-3]]
 
-To Śrī Siṃha, who obtained the deathless awareness display empowerment,
-Vimalamitra, who attained the deathless body of great transference,
+To Śrī Siṃha, who obtained the deathless
+awareness display empowerment, Vimalamitra,
+who attained the deathless body of great transference,
 And the Lotus-Born, chief of the deathless siddhas,
 I pray—grant me the great bliss of deathlessness! ^4-1-3
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-4]]
 
-To the sovereign lords who hold the treasury of the deathless teachings,
-Vairocana, Namkhe Nyingpo, and Nubchen Sangye Yeshe, who actualized deathlessness,
+To the sovereign lords who hold the treasury of the
+deathless teachings, Vairocana, Namkhe Nyingpo, and
+Nubchen Sangye Yeshe, who actualized deathlessness,
 The deathless ḍākinī Tsogyal, and Gyalwa Chokyang,
 I pray—grant me the great bliss of deathlessness! ^4-1-4
 
@@ -371,31 +364,35 @@ I pray—grant me the great bliss of deathlessness! ^4-1-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-6]]
 
-To Tenyi Yungdrung Lingpa, who attained the deathless supreme siddhi,
-The one named Āyu, regent of the deathless siddhas,
-And exalted Mati, deathless and indestructible vidyādhara,
+To Tenyi Yungdrung Lingpa, who attained
+the deathless supreme siddhi, The one named Āyu,
+regent of the deathless siddhas, And exalted Mati,
+deathless and indestructible vidyādhara,
 I pray—grant me the great bliss of deathlessness! ^4-1-6
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-7]]
 
-To the sovereign Mother who turns the wheel of deathless awareness
-Emanated from the play of single deathless wisdom,
-In wrathful form performing activities that accomplish deathlessness,
+To the sovereign Mother who turns the wheel
+of deathless awareness Emanated from the play
+of single deathless wisdom, In wrathful form
+performing activities that accomplish deathlessness,
 I pray—grant me the siddhi of deathlessness! ^4-1-7
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-8]]
 
-To mature body, speech, and mind through the amṛta of deathless empowerment
-And inspire the mindstreams of the deities of deathlessness,
+To mature body, speech, and mind through the amṛta
+of deathless empowerment And inspire
+the mindstreams of the deities of deathlessness,
 I enter this excellent path to accomplish deathlessness.
 Grant me immortality and supreme wisdom! ^4-1-8
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^4-1-9]]
 
 Having manifested the deathless vajra secret,
-Through inconceivable wisdom and the deathless enlightened body,
-May the three worlds be beautified through the deathless manifestation
-Of pure enlightened activity, unceasing deathlessness! ^4-1-9
+Through inconceivable wisdom and the deathless
+enlightened body, May the three worlds be beautified
+through the deathless manifestation Of pure
+enlightened activity, unceasing deathlessness! ^4-1-9
 
 ## The Preliminary Practice ^5-0
 
@@ -421,27 +418,27 @@ To obtain buddhahood so that I may benefit all beings. ༔ ^5-2-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-3-1]]
 
-HOḤ ༔
-To the lotus feet of the buddhas and bodhisattvas of the ten directions, ༔
-And to Uṣṇīṣavijayā, Victorious Mother, ༔
-With devotion I prostrate with body, speech, and mind ༔
-Multiplied as many times as atoms in the universe. ༔ ^5-3-1
+HOḤ ༔ To the lotus feet of the buddhas and bodhisattvas
+of the ten directions, ༔ And to Uṣṇīṣavijayā,
+Victorious Mother, ༔ With devotion I prostrate
+with body, speech, and mind ༔ Multiplied
+as many times as atoms in the universe. ༔ ^5-3-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-3-2]]
 
-Unsurpassable clouds of Samantabhadra offerings, ༔
-Outer, inner, and secret, I offer. ༔
-All my negative actions, defilements, faults, and downfalls ༔
-I openly admit and confess. ༔
+Unsurpassable clouds of Samantabhadra
+offerings, ༔ Outer, inner, and secret, I offer. ༔
+All my negative actions, defilements, faults,
+and downfalls ༔ I openly admit and confess. ༔
 In the practice of the two accumulations, I rejoice. ༔ ^5-3-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-3-3]]
 
 Turn the wheel of the Dharma, I pray, ༔
 And do not pass into the state beyond suffering. ༔
-All the merit necessary for attaining the essence of enlightenment,
-I dedicate. ༔
-May I swiftly attain buddhahood for the benefit of all beings. ༔ ^5-3-3
+All the merit necessary for attaining the essence
+of enlightenment, I dedicate. ༔ May I swiftly
+attain buddhahood for the benefit of all beings. ༔ ^5-3-3
 
 ### Blessing the Offering Substances ^5-4-0
 
@@ -454,10 +451,11 @@ Of the victors and their heirs, ༔ ^5-4-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-2]]
 
-May this place become the buddha field of Great Bliss! ༔
-May inconceivable enjoyments and objects that please the senses, ༔
-The offerings made of divine substances, ༔
-Like those of Samantabhadra, pervade the whole of space! ༔ ^5-4-2
+May this place become the buddha field
+of Great Bliss! ༔ May inconceivable enjoyments
+and objects that please the senses, ༔ The offerings
+made of divine substances, ༔ Like those
+of Samantabhadra, pervade the whole of space! ༔ ^5-4-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-3]]
 
@@ -466,12 +464,14 @@ Like those of Samantabhadra, pervade the whole of space! ༔ ^5-4-2
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-4]]
 
 NAMO RATNA TRAYĀYA |
-OṂ NAMO BHAGAVATE VAJRASĀRA PRAMARDANE | ^5-4-4
+OṂ NAMO BHAGAVATE
+VAJRASĀRA PRAMARDANE | ^5-4-4
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-5]]
 
 TATHĀGATĀYA ARHATE SAMYAKSAṂBUDDHĀYA |
-TADYATHĀ | OṂ VAJRE VAJRE | MAHĀVAJRE | MAHĀTEJAVAJRE | ^5-4-5
+TADYATHĀ | OṂ VAJRE VAJRE |
+MAHĀVAJRE | MAHĀTEJAVAJRE | ^5-4-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-6]]
 
@@ -488,18 +488,17 @@ MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ^5-4-6
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-1]]
 
-A ༔
-Out of unconditioned emptiness, ༔
+A ༔ Out of unconditioned emptiness, ༔
 The door of the unborn dhāraṇī, ༔
 Through dependent arising without characteristics,
 My mind arises in the form of a golden syllable BHRŪṂ. ༔ ^6-1-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-2]]
 
-As the fruition without aspirations, ༔
-Boundless rays of wisdom light emanate, ༔
-Purifying all grasping at the world and beings as real. ༔
-From that arises the dharmakāya stūpa, complete with all attributes. ༔ ^6-1-2
+As the fruition without aspirations, ༔ Boundless rays
+of wisdom light emanate, ༔ Purifying all grasping
+at the world and beings as real. ༔ From that arises
+the dharmakāya stūpa, complete with all attributes. ༔ ^6-1-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-3]]
 
@@ -510,30 +509,32 @@ Her radiant complexion like the rising sun, ༔ ^6-1-3
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-4]]
 
-With one face, two arms, and a peaceful, smiling expression. ༔
-She is adorned with silks, jewels, and flowers. ༔
-With her right hand in the mudrā of supreme giving, ༔
-She summons life and abundance with a jeweled hook. ༔ ^6-1-4
+With one face, two arms, and a peaceful,
+smiling expression. ༔ She is adorned with silks,
+jewels, and flowers. ༔ With her right hand
+in the mudrā of supreme giving, ༔ She summons
+life and abundance with a jeweled hook. ༔ ^6-1-4
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-5]]
 
 With her left hand in the mudrā of equanimity, ༔
-She holds a long-life vase granting supreme accomplishment. ༔
-With her two legs in vajra posture, ༔
+She holds a long-life vase granting supreme
+accomplishment. ༔ With her two legs in vajra posture, ༔
 She abides in an expanse of light rays. ༔ ^6-1-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-6]]
 
-At her heart is a double vajra; ༔
-In its center is the syllable BHRŪṂ surrounded by a garland of mantras. ༔
-As I recite the mantra, light rays emanate in all ten directions. ༔
-As they reconverge, the life and abundance of saṃsāra and nirvāṇa ༔ ^6-1-6
+At her heart is a double vajra; ༔ In its center
+is the syllable BHRŪṂ surrounded by a garland
+of mantras. ༔ As I recite the mantra, light rays
+emanate in all ten directions. ༔ As they reconverge,
+the life and abundance of saṃsāra and nirvāṇa ༔ ^6-1-6
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-7]]
 
 Are gathered and dissolved into the mantra garland. ༔
-A stream of amṛta flows from the mantra syllables, filling my body. ༔
-Sickness, harmful spirits,
+A stream of amṛta flows from the mantra syllables,
+filling my body. ༔ Sickness, harmful spirits,
 and the defilements of negative actions are purified, ༔
 And life, abundance, and wisdom are increased. ༔ ^6-1-7
 
@@ -543,27 +544,26 @@ OṂ AMṚTA ĀYUR DADE SVĀHĀ ༔ ^6-1-8
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-9]]
 
-OṂ RATNA AMṚTA ĀYUR DADE SARVA PĀPAṂ ĀVARAṆA VIŚODHANE
+OṂ RATNA AMṚTA
+ĀYUR DADE SARVA PĀPAṂ ĀVARAṆA VIŚODHANE
 SARVA PUṆYE ĀYUR JÑĀNA PUṢṬIṂ KURU SVĀHĀ ༔ ^6-1-9
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-10]]
 
-OṂ ༔
-All the offering substances of countless buddha fields, ༔
-Those I have gathered and those emanated by mind, ༔
-I offer to Uṣṇīṣavijayā. ༔
-Accept these offerings and grant the accomplishment of deathlessness. ༔ ^6-1-10
+OṂ ༔ All the offering substances of countless buddha
+fields, ༔ Those I have gathered and those emanated
+by mind, ༔ I offer to Uṣṇīṣavijayā. ༔ Accept these offerings
+and grant the accomplishment of deathlessness. ༔ ^6-1-10
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-11]]
 
 OṂ SARVA TATHĀGATA UṢṆĪṢAVIJAYE ARGHAṂ
-PĀDYAM PUṢPE DHŪPE ĀLOKE GANDHE NAIVEDYE ŚABDA
-PRATĪCCHA SVĀHĀ ༔ ^6-1-11
+PĀDYAM PUṢPE DHŪPE ĀLOKE GANDHE
+NAIVEDYE ŚABDA PRATĪCCHA SVĀHĀ ༔ ^6-1-11
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-1-12]]
 
-OṂ ༔
-Born of ratna, queen of ratna, ༔
+OṂ ༔ Born of ratna, queen of ratna, ༔
 Light rays stream from your ratna heart ༔
 Wish-fulfilling jewels abound— ༔
 Ratna Uṣṇīṣa, I bow to you! ༔ ^6-1-12
@@ -583,43 +583,46 @@ OṂ AMṚTE HŪṂ PHAṬ༔ ^6-2-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-2-2]]
 
-OṂ SVABHĀVA ŚUDDHĀḤ SARVADHARMĀḤ SVABHĀVA ŚUDDHO ’HAM ^6-2-2
+OṂ SVABHĀVA ŚUDDHĀḤ SARVADHARMĀḤ
+SVABHĀVA ŚUDDHO ’HAM ^6-2-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-2-3]]
 
-From the expanse of emptiness, the ground before me ༔
-Is earth formed of many kinds of precious jewels, ༔
-Smooth like the palm of a hand, ༔
+From the expanse of emptiness, the ground
+before me ༔ Is earth formed of many kinds
+of precious jewels, ༔ Smooth like the palm of a hand, ༔
 With abundant wish-fulfilling trees, pools of amṛta, ༔
 And inconceivable clouds of delightful offerings. ༔ ^6-2-3
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-2-4]]
 
 At the center, on a lotus and moon-disc seat, ༔
-Is the syllable BHRŪṂ, from which arises a vase, its attributes complete, ༔
-Spacious and vast, filled with amṛta, ༔
-With which excellent divine substances are sprinkled. ༔ ^6-2-4
+Is the syllable BHRŪṂ, from which arises a vase,
+its attributes complete, ༔ Spacious and vast,
+filled with amṛta, ༔ With which excellent
+divine substances are sprinkled. ༔ ^6-2-4
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-2-5]]
 
-Upon it is a great stūpa,
-symbolizing the dharmakāya, ༔
-As unstained wisdom, the applications of mindfulness, and so on, ༔
-Blazing with the color of refined gold. ༔ ^6-2-5
+Upon it is a great stūpa, symbolizing the dharmakāya, ༔
+As unstained wisdom, the applications of mindfulness,
+and so on, ༔ Blazing with the color of refined gold. ༔ ^6-2-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-2-6]]
 
-At its center, on a multicolored lotus and moon-disc seat, ༔
-The golden syllable BHRŪṂ emanates boundless light rays, ༔
-Making offerings to the noble ones, purifying the defilements of all beings. ༔
+At its center, on a multicolored lotus and
+moon-disc seat, ༔ The golden syllable BHRŪṂ emanates
+boundless light rays, ༔ Making offerings to the noble
+ones, purifying the defilements of all beings. ༔
 The light is then reabsorbed, blending the essence ༔ ^6-2-6
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-2-7]]
 
-Of saṃsāra and nirvāṇa into indestructible amṛta, ༔
-Instantly I arise from that as great, precious Uṣṇīṣavijayā, ༔
-Her complexion as radiant as the rising sun, ༔
-With one face, two arms, and a peaceful, smiling expression. ༔ ^6-2-7
+Of saṃsāra and nirvāṇa into indestructible
+amṛta, ༔ Instantly I arise from that as great,
+precious Uṣṇīṣavijayā, ༔ Her complexion
+as radiant as the rising sun, ༔ With one face,
+two arms, and a peaceful, smiling expression. ༔ ^6-2-7
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-2-8]]
 
@@ -644,14 +647,16 @@ Red Padma Uṣṇīṣa in the west, ༔ ^6-2-10
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-2-11]]
 
 And green Karma Uṣṇīṣa in the north.
-In their right hand, each has a hook with the symbol of their family, ༔
-And in their left hand an exquisite vase filled with amṛta. ༔ ^6-2-11
+In their right hand, each has a hook
+with the symbol of their family, ༔ And in their left
+hand an exquisite vase filled with amṛta. ༔ ^6-2-11
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-2-12]]
 
 Resplendent with silks and jewel ornaments, ༔
 Their radiant faces are graced with peaceful smiles, ༔
-And they sit crossed-legged in the posture of bodhisattvas. ༔ ^6-2-12
+And they sit crossed-legged
+in the posture of bodhisattvas. ༔ ^6-2-12
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-2-13]]
 
@@ -676,9 +681,9 @@ They stand majestic amidst blazing wisdom fire. ༔ ^6-2-15
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-2-16]]
 
-Around them, as immeasurable as specks of dust in sunlight,
-Are gathered buddhas, bodhisattvas, ༔
-Deities, sages, and vidyādharas ༔
+Around them, as immeasurable as specks
+of dust in sunlight, Are gathered buddhas,
+bodhisattvas, ༔ Deities, sages, and vidyādharas ༔
 Who grant siddhis of long life and wisdom. ༔ ^6-2-16
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-2-17]]
@@ -692,54 +697,55 @@ Thus generate the samayasattva. ^6-2-17
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-3-1]]
 
-OṂ ༔
-From the dharmadhātu free of elaborations, ༔
+OṂ ༔ From the dharmadhātu free of elaborations, ༔
 Manifesting through aspiration and compassion, ༔
 Host of deities of Uṣṇīṣavijayā, ༔
 Come! I invite you to this place! ༔ ^6-3-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-3-2]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA EHYEHI ༔
-JAḤ HŪṂ BAṂ HOḤ ༔ ^6-3-2
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA EHYEHI ༔ JAḤ HŪṂ BAṂ HOḤ ༔ ^6-3-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-3-3]]
 
-Again I invite the empowerment deities.
-Filling the sky as they appear, ༔
-They cleanse all impurities with wisdom amṛta. ༔
-Receiving empowerment, I visualize the sovereign families adorning my crown. ༔ ^6-3-3
+Again I invite the empowerment deities. Filling the sky
+as they appear, ༔ They cleanse all impurities
+with wisdom amṛta. ༔ Receiving empowerment,
+I visualize the sovereign families adorning my crown. ༔ ^6-3-3
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-3-4]]
 
-TRĀṂ HŪṂ OṂ HRĪḤ ĀḤ
-SARVATATHĀGATA ABHIṢEKATE SAMAYA ŚRĪ HŪṂ ༔ ^6-3-4
+TRĀṂ HŪṂ OṂ HRĪḤ ĀḤ SARVATATHĀGATA
+ABHIṢEKATE SAMAYA ŚRĪ HŪṂ ༔ ^6-3-4
 
 ### Offer Prostrations ^6-4-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-4-1]]
 
-OṂ ༔
-Clouds of light rays from the jewel uṣṇīṣa ༔
+OṂ ༔ Clouds of light rays from the jewel uṣṇīṣa ༔
 Of the Bhagavān, Protector Amitāyus, ༔
 Appear as the wisdom form of the Noble Lady. ༔
 To Uṣṇīṣavijayā, I prostrate. ༔ ^6-4-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-4-2]]
 
-OṂ SARVA TATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PRAṆAMI BANDANAṂ KAROMI ༔ ^6-4-2
+OṂ SARVA TATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA PRAṆAMI BANDANAṂ KAROMI ༔ ^6-4-2
 
 ### Make Offerings ^6-5-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-1]]
 
 NAMO RATNA TRAYĀYA |
-OṂ NAMO BHAGAVATE VAJRASĀRA PRAMARDANE | ^6-5-1
+OṂ NAMO BHAGAVATE
+VAJRASĀRA PRAMARDANE | ^6-5-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-2]]
 
 TATHĀGATĀYA ARHATE SAMYAKSAṂBUDDHĀYA |
-TADYATHĀ | OṂ VAJRE VAJRE | MAHĀVAJRE | MAHĀTEJAVAJRE | ^6-5-2
+TADYATHĀ | OṂ VAJRE VAJRE |
+MAHĀVAJRE | MAHĀTEJAVAJRE | ^6-5-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-3]]
 
@@ -752,10 +758,10 @@ MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ^6-5-3
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-5]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ^6-5-5
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔ ^6-5-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-6]]
 
@@ -765,20 +771,21 @@ Offerings material and emanated by mind, ༔ ^6-5-6
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-7]]
 
-I offer to the Noble Lady  and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^6-5-7
+I offer to the Noble Lady and her retinue. ༔
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^6-5-7
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-8]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA ARGHAṂ PRATĪCCHA SVĀHĀ ༔ ^6-5-8
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA ARGHAṂ PRATĪCCHA SVĀHĀ ༔ ^6-5-8
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-9]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ^6-5-9
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔ ^6-5-9
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-10]]
 
@@ -789,19 +796,20 @@ Offerings material and emanated by mind, ༔ ^6-5-10
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-11]]
 
 I offer to the Noble Lady and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^6-5-11
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^6-5-11
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-12]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PADYAṂ PRATĪCCHA SVĀHĀ ༔ ^6-5-12
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA PADYAṂ PRATĪCCHA SVĀHĀ ༔ ^6-5-12
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-13]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ^6-5-13
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔ ^6-5-13
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-14]]
 
@@ -812,19 +820,20 @@ Offerings material and emanated by mind, ༔ ^6-5-14
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-15]]
 
 I offer to the Noble Lady and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^6-5-15
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^6-5-15
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-16]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PUṢPE PRATĪCCHA SVĀHĀ ༔ ^6-5-16
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA PUṢPE PRATĪCCHA SVĀHĀ ༔ ^6-5-16
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-17]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ^6-5-17
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔ ^6-5-17
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-18]]
 
@@ -835,65 +844,68 @@ Offerings material and emanated by mind, ༔ ^6-5-18
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-19]]
 
 I offer to the Noble Lady and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^6-5-19
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^6-5-19
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-20]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA DHŪPE PRATĪCCHA SVĀHĀ ༔ ^6-5-20
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA DHŪPE PRATĪCCHA SVĀHĀ ༔ ^6-5-20
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-21]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ^6-5-21
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔ ^6-5-21
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-22]]
 
-Of all the gods and humans ༔
-The light of lamps shine and blaze with clarity and radiance. ༔
+Of all the gods and humans ༔ The light of lamps
+shine and blaze with clarity and radiance. ༔
 Offerings material and emanated by mind, ༔ ^6-5-22
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-23]]
 
 I offer to the Noble Lady and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^6-5-23
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^6-5-23
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-24]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA ALOKE PRATĪCCHA SVĀHĀ ༔ ^6-5-24
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA ALOKE PRATĪCCHA SVĀHĀ ༔ ^6-5-24
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-25]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔
 Of all the gods and humans ༔ ^6-5-25
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-26]]
 
-Soothing, fragrant, gentle, rains of amrita sprinkle down. ༔
-Offerings material and emanated by mind, ༔ ^6-5-26
+Soothing, fragrant, gentle, rains of amrita sprinkle
+down. ༔ Offerings material and emanated by mind, ༔ ^6-5-26
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-27]]
 
 I offer to the Noble Lady and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^6-5-27
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^6-5-27
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-28]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA GANDHE PRATĪCCHA SVĀHĀ ༔ ^6-5-28
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA GANDHE PRATĪCCHA SVĀHĀ ༔ ^6-5-28
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-29]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ^6-5-29
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔ ^6-5-29
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-30]]
 
@@ -904,42 +916,44 @@ Offerings material and emanated by mind, ༔ ^6-5-30
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-31]]
 
 I offer to the Noble Lady and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^6-5-31
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^6-5-31
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-32]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA NAIVEDYE PRATĪCCHA SVĀHĀ ༔ ^6-5-32
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA NAIVEDYE PRATĪCCHA SVĀHĀ ༔ ^6-5-32
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-33]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ^6-5-33
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔ ^6-5-33
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-34]]
 
-Of all the gods and humans ༔
-The sounds of flutes, the beat of drums and plucking of stringed instruments; ༔
+Of all the gods and humans ༔ The sounds of flutes,
+the beat of drums and plucking of stringed instruments; ༔
 Offerings material and emanated by mind, ༔ ^6-5-34
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-35]]
 
 I offer to the Noble Lady and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^6-5-35
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^6-5-35
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-36]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA ŚABDA PRATĪCCHA SVĀHĀ ༔ ^6-5-36
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA ŚABDA PRATĪCCHA SVĀHĀ ༔ ^6-5-36
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-37]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ^6-5-37
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔ ^6-5-37
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-38]]
 
@@ -950,42 +964,43 @@ Offerings material and emanated by mind, ༔ ^6-5-38
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-39]]
 
 I offer to the Noble Lady and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^6-5-39
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^6-5-39
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-40]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA CHATRAṂGA PRATĪCCHA SVĀHĀ ༔ ^6-5-40
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA CHATRAṂGA PRATĪCCHA SVĀHĀ ༔ ^6-5-40
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-41]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ^6-5-41
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔ ^6-5-41
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-42]]
 
-Of all the gods and humans ༔
-The victory banner is raised of goodness and auspiciousness. ༔
+Of all the gods and humans ༔ The victory banner
+is raised of goodness and auspiciousness. ༔
 Offerings material and emanated by mind, ༔ ^6-5-42
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-43]]
 
 I offer to the Noble Lady and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^6-5-43
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^6-5-43
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-44]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PATĀṂGA PRATĪCCHA SVAHA ༔ ^6-5-44
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA PATĀṂGA PRATĪCCHA SVAHA ༔ ^6-5-44
 
 ### Offering Praise ^6-6-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-6-1]]
 
-OṂ ༔
-Born of ratna, queen of ratna, ༔
+OṂ ༔ Born of ratna, queen of ratna, ༔
 Light rays stream from your ratna heart ༔
 Wish-fulfilling jewels abound— ༔
 Ratna Uṣṇīṣa, I bow to you! ༔ ^6-6-1
@@ -1053,24 +1068,26 @@ invoking their bodhisattva vows. ༔ ^7-1-1
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^7-1-2]]
 
 The dhāraṇī of patience is the unborn mind; ༔
-the dhāraṇī of Dharma is knowing all that is to be known; ༔
-The dhāraṇī of ultimate meaning is realizing nonduality; ༔
-the dhāraṇī of words is the extraordinary magical display ༔
-of the limitless melody of samādhi. ༔ ^7-1-2
+the dhāraṇī of Dharma is knowing all that is to be
+known; ༔ The dhāraṇī of ultimate meaning is realizing
+nonduality; ༔ the dhāraṇī of words is the extraordinary
+magical display ༔ of the limitless melody of samādhi. ༔ ^7-1-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^7-1-3]]
 
 With sounds of mantras, light rays emanate ༔
-from the heart of the principal deity along with her retinue, ༔
-pervading all the infinite buddha fields of the ten directions, ༔
-making offerings to the noble ones and reminding them of their samaya, ༔ ^7-1-3
+from the heart of the principal deity along
+with her retinue, ༔ pervading all the infinite
+buddha fields of the ten directions, ༔ making offerings
+to the noble ones and reminding them of their samaya, ༔ ^7-1-3
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^7-1-4]]
 
-purifying the negative karma and obscurations of all beings, ༔
-increasing lifespan, merit, abundance, wealth, and wisdom, ༔
-and gathering the essence of saṃsāra and nirvāṇa. ༔
-This dissolves into me, and I receive the two accomplishments ༔ ^7-1-4
+purifying the negative karma and obscurations
+of all beings, ༔ increasing lifespan, merit, abundance,
+wealth, and wisdom, ༔ and gathering the essence
+of saṃsāra and nirvāṇa. ༔ This dissolves into me,
+and I receive the two accomplishments ༔ ^7-1-4
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^7-1-5]]
 
@@ -1083,21 +1100,24 @@ that fills the vase completely. ༔ ^7-1-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-1]]
 
-OṂ NAMO BHAGAVATE SARVA TRAILOKYA PRATI VIŚIṢṬĀYA ^8-1-1
+OṂ NAMO BHAGAVATE
+SARVA TRAILOKYA PRATI VIŚIṢṬĀYA ^8-1-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-2]]
 
-BUDDHĀYA TE NAMAḤ |
-TADYATHĀ | OṂ BHRŪṂ BHRŪṂ BHRŪṂ | ŚODHAYA ŚODHAYA | ^8-1-2
+BUDDHĀYA TE NAMAḤ | TADYATHĀ |
+OṂ BHRŪṂ BHRŪṂ BHRŪṂ | ŚODHAYA ŚODHAYA | ^8-1-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-3]]
 
-VIŚODHAYA VIŚODHAYA | ASAMA SAMANTA AVABHĀSA SPHARAṆA GATI
-GAGANA SVABHĀVA VIŚUDDHE | ABHIṢIÑCANTU MĀṂ ^8-1-3
+VIŚODHAYA VIŚODHAYA | ASAMA SAMANTA
+AVABHĀSA SPHARAṆA GATI GAGANA
+SVABHĀVA VIŚUDDHE | ABHIṢIÑCANTU MĀṂ ^8-1-3
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-4]]
 
-SARVA TATHĀGATĀḤ SUGATA VARA VACANA AMṚITA ABHIṢEKAIR
+SARVA TATHĀGATĀḤ SUGATA
+VARA VACANA AMṚITA ABHIṢEKAIR
 MAHĀMUDRĀ MANTRA PADAIḤ | ^8-1-4
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-5]]
@@ -1107,23 +1127,28 @@ MAHĀMUDRĀ MANTRA PADAIḤ | ^8-1-4
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-6]]
 
-GAGANA SVABHĀVA VIŚUDDHE | UṢṆĪṢAVIJAYĀ PARI ŚUDDHE | ^8-1-6
+GAGANA SVABHĀVA VIŚUDDHE |
+UṢṆĪṢAVIJAYĀ PARI ŚUDDHE | ^8-1-6
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-7]]
 
-SAHASRA RAŚMI SAṂCODITE | SARVA TATHĀGATA AVALOKINI | ^8-1-7
+SAHASRA RAŚMI SAṂCODITE |
+SARVA TATHĀGATA AVALOKINI | ^8-1-7
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-8]]
 
-ṢAṬ PĀRAMITĀ PARI PŪRAṆI | SARVA TATHĀGATA MĀTE ^8-1-8
+ṢAṬ PĀRAMITĀ PARI PŪRAṆI |
+SARVA TATHĀGATA MĀTE ^8-1-8
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-9]]
 
-DAŚA BHŪMI PRATIṢṬHITE | SARVA TATHĀGATA HṚIDAYA ^8-1-9
+DAŚA BHŪMI PRATIṢṬHITE |
+SARVA TATHĀGATA HṚIDAYA ^8-1-9
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-10]]
 
-ADHIṢṬHĀNA ADHIṢṬHITE | MUDRE MUDRE MAHĀMUDRE | ^8-1-10
+ADHIṢṬHĀNA ADHIṢṬHITE |
+MUDRE MUDRE MAHĀMUDRE | ^8-1-10
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-11]]
 
@@ -1132,21 +1157,24 @@ SARVA KARMA AVARAṆA VIŚUDDHE | ^8-1-11
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-12]]
 
-PRATI NIVARTAYA MAMA ĀYUR VIŚUDDHE | SARVA TATHĀGATA ^8-1-12
+PRATI NIVARTAYA MAMA ĀYUR
+VIŚUDDHE | SARVA TATHĀGATA ^8-1-12
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-13]]
 
-SAMAYA ADHIṢṬHĀNA ADHIṢṬHITE | OṂ MUNI MUNI MAHĀMUNI | ^8-1-13
+SAMAYA ADHIṢṬHĀNA ADHIṢṬHITE |
+OṂ MUNI MUNI MAHĀMUNI | ^8-1-13
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-14]]
 
-VIMUNI VIMUNI MAHĀVIMUNI | MATI MATI MAHĀMATI
+VIMUNI VIMUNI MAHĀVIMUNI |
+MATI MATI MAHĀMATI
 MAMATI SUMATI | TATHATĀ ^8-1-14
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-15]]
 
-BHŪTA KOṬI PARI ŚUDDHE |
-VISPHUṬA BUDDHI ŚUDDHE | HE HE | JAYA JAYA | ^8-1-15
+BHŪTA KOṬI PARI ŚUDDHE | VISPHUṬA
+BUDDHI ŚUDDHE | HE HE | JAYA JAYA | ^8-1-15
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-16]]
 
@@ -1154,12 +1182,14 @@ VIJAYA VIJAYA | SMARA SMARA SPHARA SPHARA | ^8-1-16
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-17]]
 
-SPHĀRAYA SPHĀRAYA | SARVA BUDDHA ADHIṢṬHĀNA ADHIṢṬHITE | ^8-1-17
+SPHĀRAYA SPHĀRAYA | SARVA BUDDHA
+ADHIṢṬHĀNA ADHIṢṬHITE | ^8-1-17
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-18]]
 
 ŚUDDHE ŚUDDHE | BUDDHE BUDDHE |
-VAJRE VAJRE MAHĀVAJRE SUVAJRE | VAJRA GARBHE | JAYA GARBHE | ^8-1-18
+VAJRE VAJRE MAHĀVAJRE SUVAJRE |
+VAJRA GARBHE | JAYA GARBHE | ^8-1-18
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-19]]
 
@@ -1168,11 +1198,13 @@ VAJRODBHAVE | VAJRA SAṂBHAVE | ^8-1-19
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-20]]
 
-VAJRE | VAJRIṆI | VAJRAṂ BHAVATU MAMA ŚARĪRAṂ ^8-1-20
+VAJRE | VAJRIṆI | VAJRAṂ
+BHAVATU MAMA ŚARĪRAṂ ^8-1-20
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-21]]
 
-SARVA SATTVĀNĀÑ CA KĀYA PARI ŚUDDHIR BHAVATU | ME SADĀ ^8-1-21
+SARVA SATTVĀNĀÑ CA KĀYA
+PARI ŚUDDHIR BHAVATU | ME SADĀ ^8-1-21
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-22]]
 
@@ -1181,8 +1213,8 @@ SARVA TATHĀGATĀŚ CA MĀM | SAMĀŚVĀSAYANTU | ^8-1-22
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-23]]
 
-BUDHYA BUDHYA | SIDHYA SIDHYA | BODHAYA BODHAYA |
-VIBODHAYA VIBODHAYA | ^8-1-23
+BUDHYA BUDHYA | SIDHYA SIDHYA |
+BODHAYA BODHAYA | VIBODHAYA VIBODHAYA | ^8-1-23
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-24]]
 
@@ -1191,24 +1223,27 @@ MOCAYA MOCAYA | VIMOCAYA VIMOCAYA |
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-25]]
 
-SAMANTĀN MOCAYA MOCAYA | SAMANTA RAŚMI PARI ŚUDDHE | ^8-1-25
+SAMANTĀN MOCAYA MOCAYA |
+SAMANTA RAŚMI PARI ŚUDDHE | ^8-1-25
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-26]]
 
-SARVA TATHĀGATA HṚIDAYA ADHIṢṬHĀNA ADHIṢṬHITE | ^8-1-26
+SARVA TATHĀGATA HṚIDAYA
+ADHIṢṬHĀNA ADHIṢṬHITE | ^8-1-26
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-1-27]]
 
-MUDRE MUDRE MAHĀ MUDRE MAHĀMUDRĀ MANTRA PADAIḤ SVĀHĀ ^8-1-27
+MUDRE MUDRE MAHĀ MUDRE
+MAHĀMUDRĀ MANTRA PADAIḤ SVĀHĀ ^8-1-27
 
 ### Make Offerings ^8-2-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-2-1]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔
 Of all the gods and humans ༔ ^8-2-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-2-2]]
@@ -1220,22 +1255,24 @@ The fragrance of sweet incense fills all the ten directions. ༔ ^8-2-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-2-3]]
 
-The light of lamps shine and blaze with clarity and radiance. ༔
-Soothing, fragrant, gentle, rains of amrita sprinkle down. ༔
-Delicious nourishment appears in great abundance. ༔
-The sounds of flutes, the beat of drums and plucking of stringed instruments; ༔ ^8-2-3
+The light of lamps shine and blaze with clarity
+and radiance. ༔ Soothing, fragrant, gentle, rains of
+amrita sprinkle down. ༔ Delicious nourishment appears
+in great abundance. ༔ The sounds of flutes, the beat
+of drums and plucking of stringed instruments; ༔ ^8-2-3
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-2-4]]
 
-Shaded by fine parasols and beautiful canopies; ༔
-The victory banner is raised of goodness and auspiciousness. ༔
+Shaded by fine parasols and beautiful
+canopies; ༔ The victory banner is raised
+of goodness and auspiciousness. ༔
 Offerings material and emanated by mind, ༔ ^8-2-4
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-2-5]]
 
 I offer to the Noble Lady and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^8-2-5
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^8-2-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-2-6]]
 
@@ -1251,8 +1288,7 @@ PĀDYAṂ PUṢPE DHŪPE ĀLOKE GANDHE NAIVEDYA
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^8-3-1]]
 
-OṂ ༔
-Born of ratna, queen of ratna, ༔
+OṂ ༔ Born of ratna, queen of ratna, ༔
 Light rays stream from your ratna heart ༔
 Wish-fulfilling jewels abound— ༔
 Ratna Uṣṇīṣa, I bow to you! ༔ ^8-3-1
@@ -1312,16 +1348,16 @@ And cause our wisdom to grow, I pray. ༔ ^8-3-8
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-1]]
 
-OṂ SVABHĀVA ŚUDDHĀḤ SARVADHARMĀḤ SVABHĀVA ŚUDDHO ’HAM ^9-1-1
+OṂ SVABHĀVA ŚUDDHĀḤ SARVADHARMĀḤ
+SVABHĀVA ŚUDDHO ’HAM ^9-1-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-2]]
 
 From the syllable OṂ, a spacious container appears. ༔
-In the container, from the syllable ĀḤ ༔
-Arises the torma of the essence of amṛta. ༔
-The syllable HŪṂ transforms the torma, ༔
-So that they possess the excellent qualities
-of color, smell, taste, and power. ༔ ^9-1-2
+In the container, from the syllable ĀḤ ༔ Arises the torma
+of the essence of amṛta. ༔ The syllable HŪṂ transforms
+the torma, ༔ So that they possess the excellent
+qualities of color, smell, taste, and power. ༔ ^9-1-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-3]]
 
@@ -1330,20 +1366,20 @@ OṂ ĀḤ HŪṂ༔ ^9-1-3
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-4]]
 
 OṂ AMṚTA ĀYUR DADE SVĀHĀ ༔
-OṂ AKĀRO MUKHAṂ SARVA DHARMĀṆĀM ĀDYANUTPANNATVĀT |
+OṂ AKĀRO MUKHAṂ SARVA DHARMĀṆĀM
+ĀDYANUTPANNATVĀT |
 OṂ ĀḤ HŪṂ PHAṬ SVĀHĀ ^9-1-4
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-5]]
 
-OṂ ༔
-Made from divine sacred substances, ༔
+OṂ ༔ Made from divine sacred substances, ༔
 and emanated through the power of samādhi, ༔
 I offer these gifts and offerings of excellent tormas, ༔ ^9-1-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-6]]
 
-possessing all extraordinary qualities that satisfy all desires, ༔
-to the deities of the maṇḍala. ༔
+possessing all extraordinary qualities that satisfy
+all desires, ༔ to the deities of the maṇḍala. ༔
 Grant siddhis of activity and wisdom. ༔ ^9-1-6
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-7]]
@@ -1369,11 +1405,10 @@ harmful spirits and obstacle makers, ༔ ^9-1-9
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-1-10]]
 
 and eliminate bad dreams and bad omens ༔
-and negative deeds and actions. ༔
-May the world be filled with happiness, peace, and good harvests, ༔
-and may grain and livestock be plentiful. ༔
-May the source of all that is auspicious ༔
-and all our wishes be fulfilled. ༔ ^9-1-10
+and negative deeds and actions. ༔ May the world be filled
+with happiness, peace, and good harvests, ༔
+and may grain and livestock be plentiful. ༔ May the source
+of all that is auspicious ༔ and all our wishes be fulfilled. ༔ ^9-1-10
 
 ### Bless the Offering Substances ^9-2-0
 
@@ -1386,20 +1421,23 @@ Of the victors and their heirs, ༔ ^9-2-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-2-2]]
 
-May this place become the buddha field of Great Bliss! ༔
-May inconceivable enjoyments and objects that please the senses, ༔
-The offerings made of divine substances, ༔
-Like those of Samantabhadra, pervade the whole of space! ༔ ^9-2-2
+May this place become the buddha field
+of Great Bliss! ༔ May inconceivable enjoyments
+and objects that please the senses, ༔ The offerings
+made of divine substances, ༔ Like those
+of Samantabhadra, pervade the whole of space! ༔ ^9-2-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-2-3]]
 
 NAMO RATNA TRAYĀYA |
-OṂ NAMO BHAGAVATE VAJRASĀRA PRAMARDANE | ^9-2-3
+OṂ NAMO BHAGAVATE
+VAJRASĀRA PRAMARDANE | ^9-2-3
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-2-4]]
 
 TATHĀGATĀYA ARHATE SAMYAKSAṂBUDDHĀYA |
-TADYATHĀ | OṂ VAJRE VAJRE | MAHĀVAJRE | MAHĀTEJAVAJRE | ^9-2-4
+TADYATHĀ | OṂ VAJRE VAJRE |
+MAHĀVAJRE | MAHĀTEJAVAJRE | ^9-2-4
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-2-5]]
 
@@ -1414,10 +1452,10 @@ MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ^9-2-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-1]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ^9-3-1
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔ ^9-3-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-2]]
 
@@ -1427,20 +1465,21 @@ Offerings material and emanated by mind, ༔ ^9-3-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-3]]
 
-I offer to the Noble Lady  and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^9-3-3
+I offer to the Noble Lady and her retinue. ༔
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^9-3-3
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-4]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA ARGHAṂ PRATĪCCHA SVĀHĀ ༔ ^9-3-4
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA ARGHAṂ PRATĪCCHA SVĀHĀ ༔ ^9-3-4
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-5]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ^9-3-5
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔ ^9-3-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-6]]
 
@@ -1451,19 +1490,20 @@ Offerings material and emanated by mind, ༔ ^9-3-6
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-7]]
 
 I offer to the Noble Lady and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^9-3-7
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^9-3-7
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-8]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PADYAṂ PRATĪCCHA SVĀHĀ ༔ ^9-3-8
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA PADYAṂ PRATĪCCHA SVĀHĀ ༔ ^9-3-8
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-9]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ^9-3-9
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔ ^9-3-9
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-10]]
 
@@ -1474,19 +1514,20 @@ Offerings material and emanated by mind, ༔ ^9-3-10
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-11]]
 
 I offer to the Noble Lady and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^9-3-11
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^9-3-11
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-12]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PUṢPE PRATĪCCHA SVĀHĀ ༔ ^9-3-12
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA PUṢPE PRATĪCCHA SVĀHĀ ༔ ^9-3-12
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-13]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ^9-3-13
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔ ^9-3-13
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-14]]
 
@@ -1497,65 +1538,68 @@ Offerings material and emanated by mind, ༔ ^9-3-14
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-15]]
 
 I offer to the Noble Lady and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^9-3-15
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^9-3-15
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-16]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA DHŪPE PRATĪCCHA SVĀHĀ ༔ ^9-3-16
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA DHŪPE PRATĪCCHA SVĀHĀ ༔ ^9-3-16
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-17]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ^9-3-17
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔ ^9-3-17
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-18]]
 
-Of all the gods and humans ༔
-The light of lamps shine and blaze with clarity and radiance. ༔
+Of all the gods and humans ༔ The light of lamps
+shine and blaze with clarity and radiance. ༔
 Offerings material and emanated by mind, ༔ ^9-3-18
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-19]]
 
 I offer to the Noble Lady and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^9-3-19
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^9-3-19
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-20]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA ALOKE PRATĪCCHA SVĀHĀ ༔ ^9-3-20
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA ALOKE PRATĪCCHA SVĀHĀ ༔ ^9-3-20
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-21]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ^9-3-21
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔ ^9-3-21
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-22]]
 
-Of all the gods and humans ༔
-Soothing, fragrant, gentle, rains of amrita sprinkle down. ༔
+Of all the gods and humans ༔ Soothing, fragrant,
+gentle, rains of amrita sprinkle down. ༔
 Offerings material and emanated by mind, ༔ ^9-3-22
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-23]]
 
 I offer to the Noble Lady and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^9-3-23
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^9-3-23
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-24]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA GANDHE PRATĪCCHA SVĀHĀ ༔ ^9-3-24
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA GANDHE PRATĪCCHA SVĀHĀ ༔ ^9-3-24
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-25]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ^9-3-25
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔ ^9-3-25
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-26]]
 
@@ -1566,42 +1610,44 @@ Offerings material and emanated by mind, ༔ ^9-3-26
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-27]]
 
 I offer to the Noble Lady and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^9-3-27
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^9-3-27
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-28]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA NAIVEDYE PRATĪCCHA SVĀHĀ ༔ ^9-3-28
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA NAIVEDYE PRATĪCCHA SVĀHĀ ༔ ^9-3-28
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-29]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ^9-3-29
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔ ^9-3-29
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-30]]
 
-Of all the gods and humans ༔
-The sounds of flutes, the beat of drums and plucking of stringed instruments; ༔
+Of all the gods and humans ༔ The sounds of flutes,
+the beat of drums and plucking of stringed instruments; ༔
 Offerings material and emanated by mind, ༔ ^9-3-30
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-31]]
 
 I offer to the Noble Lady and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^9-3-31
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^9-3-31
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-32]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA ŚABDA PRATĪCCHA SVĀHĀ ༔ ^9-3-32
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA ŚABDA PRATĪCCHA SVĀHĀ ༔ ^9-3-32
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-33]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ^9-3-33
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔ ^9-3-33
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-34]]
 
@@ -1612,42 +1658,43 @@ Offerings material and emanated by mind, ༔ ^9-3-34
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-35]]
 
 I offer to the Noble Lady and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^9-3-35
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^9-3-35
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-36]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA CHATRAṂGA PRATĪCCHA SVĀHĀ ༔ ^9-3-36
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA CHATRAṂGA PRATĪCCHA SVĀHĀ ༔ ^9-3-36
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-37]]
 
-OṂ ༔
-From all the boundless buddha fields of the ten directions, ༔
-Emanated by the power of the aspirations ༔
-Of the victors and their heirs, accomplished through the merit ༔ ^9-3-37
+OṂ ༔ From all the boundless buddha fields
+of the ten directions, ༔ Emanated by the power
+of the aspirations ༔ Of the victors and their heirs,
+accomplished through the merit ༔ ^9-3-37
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-38]]
 
-Of all the gods and humans ༔
-The victory banner is raised of goodness and auspiciousness. ༔
+Of all the gods and humans ༔ The victory banner
+is raised of goodness and auspiciousness. ༔
 Offerings material and emanated by mind, ༔ ^9-3-38
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-39]]
 
 I offer to the Noble Lady and her retinue. ༔
-Please accept these offerings, increase life and abundance. ༔
-Cause the light of wisdom to expand! ༔ ^9-3-39
+Please accept these offerings, increase life
+and abundance. ༔ Cause the light of wisdom to expand! ༔ ^9-3-39
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-3-40]]
 
-OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE SAPARIVĀRA PATĀṂGA PRATĪCCHA SVAHA ༔ ^9-3-40
+OṂ SARVATATHĀGATA UṢṆĪṢAVIJAYE
+SAPARIVĀRA PATĀṂGA PRATĪCCHA SVAHA ༔ ^9-3-40
 
 ### Offering Praise ^9-4-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-4-1]]
 
-OṂ ༔
-Born of ratna, queen of ratna, ༔
+OṂ ༔ Born of ratna, queen of ratna, ༔
 Light rays stream from your ratna heart ༔
 Wish-fulfilling jewels abound— ༔
 Ratna Uṣṇīṣa, I bow to you! ༔ ^9-4-1
@@ -1710,7 +1757,8 @@ And cause our wisdom to grow, I pray. ༔ ^9-5-1
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-1]]
 
 A Call of Victory
-A Supplication to Wei-Tuo by Dzongsar Jamyang Khyentse Rinpoche ^10-1-1
+A Supplication to Wei-Tuo
+by Dzongsar Jamyang Khyentse Rinpoche ^10-1-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-2]]
 
@@ -1740,8 +1788,8 @@ have imagined you as a warrior. ^10-1-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-6]]
 
-Today at this very moment in volatile and tumultuous times,
-I recall you. ^10-1-6
+Today at this very moment in volatile
+and tumultuous times, I recall you. ^10-1-6
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-7]]
 
@@ -1793,10 +1841,10 @@ I shall celebrate your victory over the maras. ^10-1-14
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-15]]
 
-This volatile time,
-when the Tathagatha's teachings are being destroyed,
-manipulated and plagiarized,
-when the splendour of the Three Jewels is veiled and obscured, ^10-1-15
+This volatile time, when the Tathagatha's
+teachings are being destroyed, manipulated
+and plagiarized, when the splendour
+of the Three Jewels is veiled and obscured, ^10-1-15
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-16]]
 
@@ -1814,8 +1862,8 @@ of Manjushri and Avalokitesvara. ^10-1-17
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-18]]
 
-Protect this land of Mahachina.
-Uphold the lineage of Kumārajīva, Bodhidharma and Xuanzang. ^10-1-18
+Protect this land of Mahachina. Uphold the lineage
+of Kumārajīva, Bodhidharma and Xuanzang. ^10-1-18
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-19]]
 
@@ -1873,8 +1921,7 @@ VAJRĪ BHAVA MAHĀSAMAYASATTVA ĀḤ ^11-1-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-2-1]]
 
-OṂ ༔
-Remain here, one with these images and objects,
+OṂ ༔ Remain here, one with these images and objects,
 For as long as saṃsāra exists.
 Dispel sickness, grant us long life and majesty,
 And bestow supreme auspiciousness, we pray! ^11-2-1
@@ -1900,8 +1947,7 @@ OṂ ĀḤ HŪṂ ^11-3-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-4-1]]
 
-HOḤ༔
-Primordially pure wisdom ༔
+HOḤ༔ Primordially pure wisdom ༔
 And the merit accumulated through dependent arising ༔
 Are dedicated in the expanse of unconditioned union, ༔
 The dharmadhātu heart essence of enlightenment. ༔ ^11-4-1
@@ -1910,85 +1956,91 @@ The dharmadhātu heart essence of enlightenment. ༔ ^11-4-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-5-1]]
 
-From now and in all my future lives, ༔
-May I be cared for by the supreme Noble Lady, ༔
-And through the siddhis of long life and wisdom, ༔
-May I spontaneously accomplish the two benefits for myself and others. ༔ ^11-5-1
+From now and in all my future lives, ༔ May I be cared
+for by the supreme Noble Lady, ༔ And through the
+siddhis of long life and wisdom, ༔ May I spontaneously
+accomplish the two benefits for myself and others. ༔ ^11-5-1
 
 ### Dependent-Arising Mantra ^11-6-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-6-1]]
 
-OṂ YE DHARMĀ HETU PRABHĀVĀ HETUṂ TEṢĀṂ TATHĀGATO HYAVADAT | ^11-6-1
+OṂ YE DHARMĀ HETU PRABHĀVĀ
+HETUṂ TEṢĀṂ TATHĀGATO HYAVADAT | ^11-6-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-6-2]]
 
-TEṢĀṂ CA YO NIRODHA EVAṂ VĀDĪ MAHĀŚRAMAṆAḤ SVĀHĀ ^11-6-2
+TEṢĀṂ CA YO NIRODHA
+EVAṂ VĀDĪ MAHĀŚRAMAṆAḤ SVĀHĀ ^11-6-2
 
 ### Prayers of Auspiciousness ^11-7-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-7-1]]
 
-Through the blessings of the Victor, the sun-like Lord of Dharma,
-The unsurpassable, exalted teacher, greatest of the great,
-The harmful influences of māras and obstacle makers are pacified,
-May glory and auspiciousness always remain day and night! ^11-7-1
+Through the blessings of the Victor, the sun-like Lord
+of Dharma, The unsurpassable, exalted teacher,
+greatest of the great, The harmful influences
+of māras and obstacle makers are pacified, May glory
+and auspiciousness always remain day and night! ^11-7-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-7-2]]
 
-Through blessings of the truth of the nectar-like sacred Dharma,
-The matchless, supreme Dharma of reality,
-Pacifies the tormenting enemies, the five poisons, the afflictive emotions.
-May glory and auspiciousness always remain day and night! ^11-7-2
+Through blessings of the truth of the nectar-like
+sacred Dharma, The matchless, supreme Dharma
+of reality, Pacifies the tormenting enemies,
+the five poisons, the afflictive emotions. May glory
+and auspiciousness always remain day and night! ^11-7-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-7-3]]
 
-Through blessings of the truth of the bodhisattvas’ beneficial actions,
-The Saṅgha blazing with the splendor of precious qualities,
-Unvirtuous activities are eliminated and virtues increase.
-May glory and auspiciousness always remain day and night! ^11-7-3
+Through blessings of the truth of the bodhisattvas’
+beneficial actions, The Saṅgha blazing with the splendor
+of precious qualities, Unvirtuous activities
+are eliminated and virtues increase. May glory
+and auspiciousness always remain day and night! ^11-7-3
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-7-4]]
 
 Whatever sentient beings exist, moving or still,
 May auspiciousness arise right here and now!
-We prostrate to the Buddha, the supreme and sublime teacher,
-worthy of offerings by gods and humans.
+We prostrate to the Buddha, the supreme and sublime
+teacher, worthy of offerings by gods and humans.
 May auspiciousness arise right here and now! ^11-7-4
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-7-5]]
 
 Whatever beings exist, moving or still,
-May they all instantaneously be happy!
-I prostrate to the Dharma, peaceful and free from emotion,
+May they all instantaneously be happy! I prostrate
+to the Dharma, peaceful and free from emotion,
 worthy of offerings by gods and humans.
 May auspiciousness arise right here and now! ^11-7-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-7-6]]
 
-Whatever beings exist, moving or still,
-May they all instantaneously be happy!
-I prostrate to the Saṅgha, the sublime assembly,
-worthy of offerings by gods and humans.
-May auspiciousness arise right here and now! ^11-7-6
+Whatever beings exist, moving or still, May they
+all instantaneously be happy! I prostrate to the Saṅgha,
+the sublime assembly, worthy of offerings by gods and
+humans. May auspiciousness arise right here and now! ^11-7-6
 
 ### Long-Life Supplication (A) ^11-8-0
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-1]]
 
-The Vitality That Accomplishes the Deathless Vajra State ^11-8-1
+The Vitality That Accomplishes
+the Deathless Vajra State ^11-8-1
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-2]]
 
-OṂ ĀḤ HŪṂ
-Lord of Life, Vairochana, the unchanging essence of supreme body,
-Guardian of Life, Amitābha, the unobstructed supreme speech, ^11-8-2
+OṂ ĀḤ HŪṂ Lord of Life, Vairochana, the unchanging
+essence of supreme body, Guardian of Life,
+Amitābha, the unobstructed supreme speech, ^11-8-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-3]]
 
 Boundless Life, Akṣobhya, the undeluded supreme mind,
-The long life deities of the ratna and karma maṇḍalas who are the essence
-Of the spontaneously accomplished qualities and unobstructed buddha activities. ^11-8-3
+The long life deities of the ratna and karma maṇḍalas
+who are the essence Of the spontaneously accomplished
+qualities and unobstructed buddha activities. ^11-8-3
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-4]]
 
@@ -1997,36 +2049,42 @@ OṂ AMĀRANI JĪVANṬIYE SVĀHĀ ^11-8-4
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-5]]
 
-In the supreme and stainless buddhafield of deathlessness,
-Upon a vajra throne supported by fearless lions,
-Is the root guru in the form of Uḍḍiyāṇa Amitāyus. ^11-8-5
+In the supreme and stainless buddhafield
+of deathlessness, Upon a vajra throne
+supported by fearless lions, Is the root guru
+in the form of Uḍḍiyāṇa Amitāyus. ^11-8-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-6]]
 
-From his body light radiates out
-which gathers back the life essence of saṃsāra and nirvāṇa,
-All the buddhas and bodhisattvas confer on him the empowerment of immortality, ^11-8-6
+From his body light radiates out which gathers
+back the life essence of saṃsāra and nirvāṇa,
+All the buddhas and bodhisattvas confer
+on him the empowerment of immortality, ^11-8-6
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-7]]
 
 May he remain in the state of the vajra rainbow body.
-OṂ ĀḤ HŪṂ VAJRA GURU PADMA SIDDHI ĀYUṢHE HŪṂ NṚI JAḤ SARVA SIDDHI PHALA HŪṂ ĀḤ ^11-8-7
+OṂ ĀḤ HŪṂ VAJRA GURU PADMA SIDDHI ĀYUṢHE
+HŪṂ NṚI JAḤ SARVA SIDDHI PHALA HŪṂ ĀḤ ^11-8-7
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-8]]
 
 Arising as the glorious Vajrakumāra,
-From my body emanate out countless messengers and supreme sons
-Who swiftly dispel all the obstacles, enemies and hindrances to the guru’s life. ^11-8-8
+From my body emanate out countless messengers
+and supreme sons Who swiftly dispel all the obstacles,
+enemies and hindrances to the guru’s life. ^11-8-8
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-9]]
 
-By the merit of liberating the enemies of the guru,
-I also attain victory over the legions of demonic obstacles and
-Raise the victory banner of the dharma through teaching and practice. ^11-8-9
+By the merit of liberating the enemies
+of the guru, I also attain victory over the legions
+of demonic obstacles and Raise the victory banner
+of the dharma through teaching and practice. ^11-8-9
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-10]]
 
-OṂ VAJRA KĪLI KĪLAYA SARVA VIGHNĀN VAṂ HŪṂ PHAṬ ^11-8-10
+OṂ VAJRA KĪLI KĪLAYA
+SARVA VIGHNĀN VAṂ HŪṂ PHAṬ ^11-8-10
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-11]]
 
@@ -2038,13 +2096,14 @@ As it falls upon master and students simultaneously, ^11-8-11
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-12]]
 
 All our wishes are swiftly accomplished and
-We attain the immortal vajra life force.
-May we perpetually uphold and propagate the buddhadharma, ^11-8-12
+We attain the immortal vajra life force. May we
+perpetually uphold and propagate the buddhadharma, ^11-8-12
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-13]]
 
 Spreading benefit and happiness to all sentient beings.
-OṂ TĀRE TUTTĀRE TURE SARVA ARTHA SIDDHI SIDDHI KURU SVĀHĀ ^11-8-13
+OṂ TĀRE TUTTĀRE TURE SARVA ARTHA
+SIDDHI SIDDHI KURU SVĀHĀ ^11-8-13
 
 ### Long-Life Supplication for Dzongsar Khyentse Rinpoche (B) ^11-9-0
 
@@ -2057,26 +2116,27 @@ whose deathless natural wisdom mind has transformed ^11-9-1
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-9-2]]
 
 The root of existence into great vajra bliss,
-subjugator of apparent phenomena, please shower the blessings of immortality. ^11-9-2
+subjugator of apparent phenomena,
+please shower the blessings of immortality. ^11-9-2
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-9-3]]
 
-Fearless lord of speech,
-you are the vajra-holder
-of the profound secret treasures of wisdom and compassion;
-Victorious one of all-pervading activity,
-may your three secrets remain indestructible and everlasting. ^11-9-3
+Fearless lord of speech, you are the vajra-holder of the
+profound secret treasures of wisdom and compassion;
+Victorious one of all-pervading activity, may your
+three secrets remain indestructible and everlasting. ^11-9-3
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-9-4]]
 
 As vowed by Vimalamitra and King Trisong Detsen
 to constantly manifest out of compassion,
-You came as a warrior to protect the doctrine and all beings in this dark age;
-May you remain forever as the unchanging vajra essence. ^11-9-4
+You came as a warrior to protect the doctrine
+and all beings in this dark age; May you remain
+forever as the unchanging vajra essence. ^11-9-4
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-9-5]]
 
-May the virtuous seed of this supplication,
-Warmed and moistened by the undeceiving two truths,
-Ripen into a splendid fruit
-that beautifies the three worlds with utmost auspiciousness. ^11-9-5
+May the virtuous seed of this supplication, Warmed
+and moistened by the undeceiving two truths,
+Ripen into a splendid fruit that beautifies
+the three worlds with utmost auspiciousness. ^11-9-5
