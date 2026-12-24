@@ -18,7 +18,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 translation_of: DVo3SZ63GTTILEsYzQRWe
 text_id: sWnxbAMslLbJaZmbMTWs5
 edition_id: cLezY5MqJt96Kqg63NXwO
-toc_id: egLDfC4inbBT75xbCg2JN
+toc_id: ZAjDtJvXB5uAute58bNF9
 aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 ---
 

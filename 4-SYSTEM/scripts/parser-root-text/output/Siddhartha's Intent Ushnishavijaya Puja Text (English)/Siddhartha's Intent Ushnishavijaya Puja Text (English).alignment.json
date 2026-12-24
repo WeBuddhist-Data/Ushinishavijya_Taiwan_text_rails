@@ -205,10 +205,6 @@
       "target_segment_reference": "4-1-9"
     },
     {
-      "source_segment_reference": "4-1-10",
-      "target_segment_reference": "4-1-10"
-    },
-    {
       "source_segment_reference": "5-1-1",
       "target_segment_reference": "5-1-1"
     },
@@ -835,10 +831,6 @@
     {
       "source_segment_reference": "9-1-10",
       "target_segment_reference": "9-1-10"
-    },
-    {
-      "source_segment_reference": "9-1-11",
-      "target_segment_reference": "9-1-11"
     },
     {
       "source_segment_reference": "9-2-1",
