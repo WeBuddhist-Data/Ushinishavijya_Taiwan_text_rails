@@ -182,7 +182,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 508.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -198,7 +198,7 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "a99fc0a341b15e43",
+  "active": "15014ceefa497d3c",
   "lastOpenFiles": [
     "0-INBOX/temp/en_segs.json",
     "0-INBOX/temp/bo_segs.json",
