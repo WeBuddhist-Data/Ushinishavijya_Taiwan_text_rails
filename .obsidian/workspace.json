@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/temp/中文字幕斷行預覽.md",
+                "file": "1-SOURCES/Text/zh-immaculate-jewel-subtitle.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "中文字幕斷行預覽"
+              "title": "zh-immaculate-jewel-subtitle"
             }
           }
         ]
@@ -200,9 +200,9 @@
   },
   "active": "a99fc0a341b15e43",
   "lastOpenFiles": [
+    "0-INBOX/temp/中文字幕斷行預覽.md",
     "1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md",
     "1-SOURCES/Text/zh-immaculate-jewel-subtitle.md",
-    "0-INBOX/temp/中文字幕斷行預覽.md",
     "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (English).md",
     "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan)/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).yigchungs.json",
     "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (English)/Siddhartha's Intent Ushnishavijaya Puja Text (English).yigchungs.json",
