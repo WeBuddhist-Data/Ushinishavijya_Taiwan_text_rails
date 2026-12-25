@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).md",
-  "validated_at": "2026-12-24T17:20:30.472705+00:00",
+  "validated_at": "2026-12-25T14:52:36.306311+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
@@ -9,7 +9,7 @@
     "root_text: \"1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md\"",
     "tag_ids: not set (optional)",
     "source: source = 'https://docs.google.com/document/d/1E5Bnjutm3VHnsk_H0JVXq35QMjnvfoYxuFI7S-1DFHY'",
-    "toc: 46 headers found"
+    "toc: 47 headers found"
   ],
   "warnings": [
     "contributions: author/translator missing — ignored for now",
