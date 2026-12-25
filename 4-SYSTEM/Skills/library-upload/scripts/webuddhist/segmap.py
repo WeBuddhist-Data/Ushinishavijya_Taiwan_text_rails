@@ -28,8 +28,14 @@ What happened to each group of overlapping segments is reported as:
   merge       several old -> one new; each old maps to it
   regroup     several old <-> several new (boundaries moved); each old -> the first new segment
               it overlaps, new segments no old one chose are `unmapped`
+  moved       one old -> one new with the same text at another place (e.g. two sections swapped)
   delete      an old segment whose text is not in the new content (old -> none)
   new         a new segment whose text was not in the old content (none -> new)
+
+The diff matches in reading order, so of two passages that swapped places it can follow only one.
+A second pass (`_moved`) then pairs what is left: a `delete` with a `new` that has the same tokens.
+Reworded text is never paired this way, and a segment the diff already matched is never touched.
+Where a repeated passage makes the pairing ambiguous, the segment stays a `delete`.
 
 An overlap below MIN_SHARE of both its old and its new segment (a boundary moved by a syllable
 or two) is `minor`: shown, never used.
@@ -46,7 +52,7 @@ MIN_SHARE = 0.2
 _CJK = "⺀-⿟々-〇〡-〩぀-ヿ㄀-ㄯㆠ-ㆿ㐀-䶿一-鿿豈-﫿\U00020000-\U0003134f"
 _PUNCT = "　-〄〈-〠︐-︟︰-﹏！-／：-＠［-｀｛-･"
 TOKEN = re.compile(rf"[{_CJK}]|[^\s{_CJK}{_PUNCT}༄-༔༺-༽.,;:!?\"'()\[\]«»“”‘’—–-]+")
-KINDS = ("1:1", "split", "merge", "regroup", "delete", "new")
+KINDS = ("1:1", "moved", "split", "merge", "regroup", "delete", "new")
 
 
 def segs(segments, content=None) -> list:
@@ -147,7 +153,45 @@ def judge(old_content, old_segments, new_content, new_segments) -> dict:
         kind = ("delete" if nn == 0 else "new" if no == 0 else "1:1" if no == nn == 1
                 else "split" if no == 1 else "merge" if nn == 1 else "regroup")
         groups.append({"kind": kind, "old": sorted(g["old"]), "new": sorted(g["new"])})
+    groups = _moved(old_content, old, new_content, new, edges, groups, target)
     return _finish("resegment", old, new, edges, _in_text_order(groups), target)
+
+
+def _moved(old_content, old, new_content, new, edges, groups, target) -> list:
+    """Pair each `delete` with a `new` of the same tokens (its text moved): fills `target` and `edges`,
+    -> the groups with those pairs as `moved`. A text can stand in several places, so the closest
+    pairs are made first, measured from where the segment would be had it kept its place beside its
+    nearest matched neighbour. If the closest copy already belongs to another old segment, the diff
+    may have crossed two repeated passages: that is not guessed at, the segment stays a `delete`."""
+    def text(content, s):
+        return tuple(t for a, b in s["lines"] for t, _ in _tokens(content[a:b]))
+    lost = [g["old"][0] for g in groups if g["kind"] == "delete"]
+    free = {g["new"][0] for g in groups if g["kind"] == "new"}
+    if not lost or not free:
+        return groups
+    places = {}
+    for j, s in enumerate(new):
+        places.setdefault(text(new_content, s), []).append(j)
+    matched = [(k, t) for k, t in enumerate(target) if t is not None]
+    options = []
+    for i in lost:
+        toks = text(old_content, old[i])
+        if not toks or toks not in places:
+            continue
+        k, t = min(matched, key=lambda m: (abs(m[0] - i), m[0]), default=(i, i))
+        ranked = sorted((abs(j - (t + i - k)), j) for j in places[toks])
+        if ranked[0][1] in free:
+            options += [(d, i, j) for d, j in ranked if j in free]
+    pairs = {}
+    for _, i, j in sorted(options):
+        if i not in pairs and j in free:
+            free.discard(j)
+            pairs[i] = target[i] = j
+            edges.append({"old": i, "new": j, "chars": sum(map(len, text(old_content, old[i]))), "minor": False})
+    taken = set(pairs.values())
+    kept = [g for g in groups if not (g["kind"] == "delete" and g["old"][0] in pairs)
+            and not (g["kind"] == "new" and g["new"][0] in taken)]
+    return kept + [{"kind": "moved", "old": [i], "new": [j]} for i, j in pairs.items()]
 
 
 def _in_text_order(groups):

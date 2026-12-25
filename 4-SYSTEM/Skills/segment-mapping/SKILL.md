@@ -57,11 +57,19 @@ ignored), the two token sequences are diffed, and every matched token votes for 
 its new segment is an overlap; a smaller one (a boundary moved by a syllable or two) is
 *minor*, shown and never used. Each old segment maps to the first new segment it overlaps.
 
+The diff matches in reading order, so of two passages that swapped places it can follow only one.
+A second pass then pairs what is left: a `delete` with a `new` of the same text (spaces and
+punctuation ignored) is `moved`. It never touches a segment the diff matched, and never pairs
+reworded text. When the text stands in several places the closest one wins; if the closest copy
+already belongs to another old segment (a passage repeated in two sections), the segment stays a
+`delete` rather than being guessed.
+
 What happened is reported per group of overlapping segments:
 
 | kind | what happened | how it maps |
 |---|---|---|
 | `1:1` | one old -> one new (text may be edited inside it) | old -> new |
+| `moved` | the same text now stands at another place (e.g. two sections swapped) | old -> new |
 | `split` | one old -> several new | old -> the first part; the other parts `unmapped` |
 | `merge` | several old -> one new | each old -> that new |
 | `regroup` | several old <-> several new (boundaries moved) | each old -> the first new segment it overlaps; new ones nobody chose `unmapped` |
@@ -80,7 +88,7 @@ python 4-SYSTEM/Skills/segment-mapping/scripts/segment_map.py <notes or folders>
   are not 1:1, plus a few examples for `renumber`).
 - `--report` writes `4-SYSTEM/reports/<env>/segment-maps/preview/<note>.md` + `.csv`.
 - Show the person the method and every row that is not 1:1 before anything is re-segmented.
-  Name the `delete` rows (their alignment pairs will be lost) and the `unmapped` ones.
+  Name the `delete` rows (their alignment pairs will be lost), the `moved` ones and the `unmapped` ones.
 
 ## Doing it for real
 
