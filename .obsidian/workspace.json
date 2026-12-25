@@ -15,7 +15,10 @@
               "state": {
                 "file": "1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Siddhartha's Intent Ushnishavijaya Puja Text (Chinese)"
