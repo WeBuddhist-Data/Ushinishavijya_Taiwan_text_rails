@@ -451,26 +451,22 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 
 ![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-3]]
 
-ཅེས་བདེན་པའི་སྟོབས་ཀྱིས་བྱིན་བརླབ། ^5-4-3
+ན་མོ་རཏྣ་ཏྲ་ཡཱཡ།
+ཨོཾ་ན་མོ་བྷགཝཏེ་བཛྲ་སཱར་པྲམརྡནེ། ^5-4-3
 
 ![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-4]]
 
-ན་མོ་རཏྣ་ཏྲ་ཡཱཡ།
-ཨོཾ་ན་མོ་བྷགཝཏེ་བཛྲ་སཱར་པྲམརྡནེ། ^5-4-4
+ཏཐཱགཏཱཡ་ཨརྷཏེ་སམྱཀྶཾབུདྡྷཱཡ། ཏདྱཐཱ།
+ཨོཾ་བཛྲེ་བཛྲེ། མཧཱ་བཛྲེ། མཧཱ་ཏེཛ་བཛྲེ། ^5-4-4
 
 ![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-5]]
 
-ཏཐཱགཏཱཡ་ཨརྷཏེ་སམྱཀྶཾབུདྡྷཱཡ། ཏདྱཐཱ།
-ཨོཾ་བཛྲེ་བཛྲེ། མཧཱ་བཛྲེ། མཧཱ་ཏེཛ་བཛྲེ། ^5-4-5
+མཧཱ་བིདྱཱ་བཛྲེ། མཧཱ་བོདྷི་ཙིཏྟ་བཛྲེ།
+མཧཱ་བོདྷི་མཎྜོཔསཾཀྲམཎ་སརྦ་ཀརྨ་ ^5-4-5
 
 ![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-6]]
 
-མཧཱ་བིདྱཱ་བཛྲེ། མཧཱ་བོདྷི་ཙིཏྟ་བཛྲེ།
-མཧཱ་བོདྷི་མཎྜོཔསཾཀྲམཎ་སརྦ་ཀརྨ་ ^5-4-6
-
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-7]]
-
-ཨཱཝརཎ་བིཤོདྷན་བཛྲེ་སྭཱཧཱ། ^5-4-7
+ཨཱཝརཎ་བིཤོདྷན་བཛྲེ་སྭཱཧཱ། ^5-4-6
 
 ## དངོས་གཞི ^6-0
 

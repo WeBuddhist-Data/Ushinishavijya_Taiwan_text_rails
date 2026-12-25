@@ -459,28 +459,24 @@ of Samantabhadra, pervade the whole of space! ༔ ^5-4-2
 
 ![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-3]]
 
-*Bless the offering substances with the power of truth by reciting:* ^5-4-3
+NAMO RATNA TRAYĀYA |
+OṂ NAMO BHAGAVATE
+VAJRASĀRA PRAMARDANE | ^5-4-3
 
 ![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-4]]
 
-NAMO RATNA TRAYĀYA |
-OṂ NAMO BHAGAVATE
-VAJRASĀRA PRAMARDANE | ^5-4-4
+TATHĀGATĀYA ARHATE SAMYAKSAṂBUDDHĀYA |
+TADYATHĀ | OṂ VAJRE VAJRE |
+MAHĀVAJRE | MAHĀTEJAVAJRE | ^5-4-4
 
 ![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-5]]
 
-TATHĀGATĀYA ARHATE SAMYAKSAṂBUDDHĀYA |
-TADYATHĀ | OṂ VAJRE VAJRE |
-MAHĀVAJRE | MAHĀTEJAVAJRE | ^5-4-5
+MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE |
+MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ^5-4-5
 
 ![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-6]]
 
-MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE |
-MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ^5-4-6
-
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-7]]
-
-ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ ^5-4-7
+ĀVARAṆA VIŚODHANAVAJRE SVĀHĀ ^5-4-6
 
 ## The Main Practice ^6-0
 
