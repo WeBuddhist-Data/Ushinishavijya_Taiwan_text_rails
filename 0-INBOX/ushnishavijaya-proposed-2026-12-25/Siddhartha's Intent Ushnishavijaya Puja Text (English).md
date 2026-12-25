@@ -1746,405 +1746,417 @@ Of myself and limitless beings, ༔
 Increase our lifespan, abundance, and wealth, ༔
 And cause our wisdom to grow, I pray. ༔ ^9-5-1
 
-## A Supplication to Wei-Tuo ^10-0
-
-### A Call of Victory ^10-1-0
+## The Three Roots Torma Offering ^10-0
 
 ![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-1]]
 
+Requires empowerment and oral transmission ^10-1-1
+
+## Spontaneous Prayer to Mahākāla and Mahākālī ^11-0
+
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-1-1]]
+
+Requires empowerment and oral transmission ^11-1-1
+
+## A Supplication to Wei-Tuo ^12-0
+
+### A Call of Victory ^12-1-0
+
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-1]]
+
 A Call of Victory
 A Supplication to Wei-Tuo
-by Dzongsar Jamyang Khyentse Rinpoche ^10-1-1
+by Dzongsar Jamyang Khyentse Rinpoche ^12-1-1
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-2]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-2]]
 
 In the beginning, which is now,
-there is only emptiness. ^10-1-2
+there is only emptiness. ^12-1-2
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-3]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-3]]
 
 In the expanse of emptiness,
 there is no now.
 Yet, in the expanse of emptiness,
-everything appears. ^10-1-3
+everything appears. ^12-1-3
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-4]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-4]]
 
 Amidst this display of everything,
 you appear as the protector of Sakyamuni's teaching.
 But in truth
-you are the Tathagatha Anantotsaha. ^10-1-4
+you are the Tathagatha Anantotsaha. ^12-1-4
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-5]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-5]]
 
 We who are obsessed with labelling,
 have labelled you as Wei-tuo.
 We who lack imagination,
-have imagined you as a warrior. ^10-1-5
+have imagined you as a warrior. ^12-1-5
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-6]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-6]]
 
 Today at this very moment in volatile
-and tumultuous times, I recall you. ^10-1-6
+and tumultuous times, I recall you. ^12-1-6
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-7]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-7]]
 
 With devotion to Sakyamuni,
 with adoration to you who protects Muni’s teaching,
-I beseech you to be present now. ^10-1-7
+I beseech you to be present now. ^12-1-7
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-8]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-8]]
 
 Remembering the oath you took with Avalokitesvara,
 I invoke you: Be not idle.
 Appear swiftly and reside
-in this infinite mansion I have imagined. ^10-1-8
+in this infinite mansion I have imagined. ^12-1-8
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-9]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-9]]
 
 Sit on this jeweled throne.
 With prostrations I offer my obeisance.
 With deep gratitude
-I offer my veneration. ^10-1-9
+I offer my veneration. ^12-1-9
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-10]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-10]]
 
 With imaginable and unimaginable infinite offerings,
-I shall please you. ^10-1-10
+I shall please you. ^12-1-10
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-11]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-11]]
 
 Fresh water from the Himalayas to Peru,
-flowers from England to the Amazon, ^10-1-11
+flowers from England to the Amazon, ^12-1-11
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-12]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-12]]
 
 perfumes from Paris to Marrakesh,
-lamps from Moscow to Kyoto, ^10-1-12
+lamps from Moscow to Kyoto, ^12-1-12
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-13]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-13]]
 
 a vast variety of jewels from Varanasi to Madagascar,
 delicacies from Istanbul to Canton,
-silks from Baghdad to Xi'an: ^10-1-13
+silks from Baghdad to Xi'an: ^12-1-13
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-14]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-14]]
 
 All these myriad offerings
 I shall heap like a mountain in front of you.
 With drinks like Pu'erh and Moutai
-I shall celebrate your victory over the maras. ^10-1-14
+I shall celebrate your victory over the maras. ^12-1-14
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-15]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-15]]
 
 This volatile time, when the Tathagatha's
 teachings are being destroyed, manipulated
 and plagiarized, when the splendour
-of the Three Jewels is veiled and obscured, ^10-1-15
+of the Three Jewels is veiled and obscured, ^12-1-15
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-16]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-16]]
 
 and when people put power over integrity,
 hypocrisy over genuineness,
 and selfishness over compassion,
-I beseech you to arise with compassion. ^10-1-16
+I beseech you to arise with compassion. ^12-1-16
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-17]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-17]]
 
 Protect the dharma and us followers
 with your infinite manifestations.
 Especially protect this land
-of Manjushri and Avalokitesvara. ^10-1-17
+of Manjushri and Avalokitesvara. ^12-1-17
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-18]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-18]]
 
 Protect this land of Mahachina. Uphold the lineage
-of Kumārajīva, Bodhidharma and Xuanzang. ^10-1-18
+of Kumārajīva, Bodhidharma and Xuanzang. ^12-1-18
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-19]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-19]]
 
 Fulfil the aspirations
-of this land's countless masters such as Huineng. ^10-1-19
+of this land's countless masters such as Huineng. ^12-1-19
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-20]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-20]]
 
 May dharma students understand the two truths.
-May Chan practitioners actualize nonduality. ^10-1-20
+May Chan practitioners actualize nonduality. ^12-1-20
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-21]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-21]]
 
 Make the sangha flourish in study and practice.
-Help the dharma patrons attain prosperity and success. ^10-1-21
+Help the dharma patrons attain prosperity and success. ^12-1-21
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-1-22]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-22]]
 
 Make human beings believe in decency.
 Shower the blessings of longevity and good health on us.
-Inspire us to follow the path of bodhicitta. ^10-1-22
+Inspire us to follow the path of bodhicitta. ^12-1-22
 
-### Dependent-Arising Mantra ^10-2-0
+### Dependent-Arising Mantra ^12-2-0
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-2-1]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-2-1]]
 
 OṂ YE DHARMĀ HETU PRABHĀVĀ
-HETUṂ TEṢĀṂ TATHĀGATO HYAVADAT | ^10-2-1
+HETUṂ TEṢĀṂ TATHĀGATO HYAVADAT | ^12-2-1
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^10-2-2]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-2-2]]
 
 TEṢĀṂ CA YO NIRODHA
-EVAṂ VĀDĪ MAHĀŚRAMAṆAḤ SVĀHĀ ^10-2-2
+EVAṂ VĀDĪ MAHĀŚRAMAṆAḤ SVĀHĀ ^12-2-2
 
-## Confession, Wheel of Protection and Dedication ^11-0
+## Confession, Wheel of Protection and Dedication ^13-0
 
-### Confession ^11-1-0
+### Confession ^13-1-0
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-1-1]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-1-1]]
 
 Whatever was inadequate or incomplete,
 whatever through my confused and deluded mind
 I have done or caused others to do—
-for all of these may the protectors grant forgiveness. ^11-1-1
+for all of these may the protectors grant forgiveness. ^13-1-1
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-1-2]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-1-2]]
 
 OṂ VAJRASATTVA SAMAYAM ANUPĀLAYA |
-VAJRASATTVA- TVENOPA TIṢHṬHA | DṚIḌHO ME BHAVA | ^11-1-2
+VAJRASATTVA- TVENOPA TIṢHṬHA | DṚIḌHO ME BHAVA | ^13-1-2
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-1-3]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-1-3]]
 
 SUTOṢHYO ME BHAVA | SUPOṢHYO ME BHAVA |
-ANURAKTO ME BHAVA | SARVA-SIDDHI ME PRAYACCHA | ^11-1-3
+ANURAKTO ME BHAVA | SARVA-SIDDHI ME PRAYACCHA | ^13-1-3
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-1-4]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-1-4]]
 
 SARVAKARMASU CHA ME | CHITTAṂ SHREYAḤ
-KURU HŪṂ HA HA HA HA HOḤ | BHAGAVAN ^11-1-4
+KURU HŪṂ HA HA HA HA HOḤ | BHAGAVAN ^13-1-4
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-1-5]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-1-5]]
 
 SARVA-TATHĀGATA-VAJRA | MĀ ME MUÑCHA |
-VAJRĪ BHAVA MAHĀSAMAYASATTVA ĀḤ ^11-1-5
+VAJRĪ BHAVA MAHĀSAMAYASATTVA ĀḤ ^13-1-5
 
-### Requesting to Remain ^11-2-0
+### Requesting to Remain ^13-2-0
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-2-1]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-2-1]]
 
 OṂ ༔ Remain here, one with these images and objects,
 For as long as saṃsāra exists.
 Dispel sickness, grant us long life and majesty,
-And bestow supreme auspiciousness, we pray! ^11-2-1
+And bestow supreme auspiciousness, we pray! ^13-2-1
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-2-2]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-2-2]]
 
-OṂ SUPRATIṢṬHA VAJRĀYE SVĀHĀ ^11-2-2
+OṂ SUPRATIṢṬHA VAJRĀYE SVĀHĀ ^13-2-2
 
-### Wheel of Protection ^11-3-0
+### Wheel of Protection ^13-3-0
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-3-1]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-3-1]]
 
 I am Uṣṇīṣavijayā.
 My three places are marked with OṂ ĀḤ HŪṂ.
 The wisdom of three vajras
-Protects against all obstacle makers and obstacles. ^11-3-1
+Protects against all obstacle makers and obstacles. ^13-3-1
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-3-2]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-3-2]]
 
-OṂ ĀḤ HŪṂ ^11-3-2
+OṂ ĀḤ HŪṂ ^13-3-2
 
-### Dedicating the Merit ^11-4-0
+### Dedicating the Merit ^13-4-0
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-4-1]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-4-1]]
 
 HOḤ༔ Primordially pure wisdom ༔
 And the merit accumulated through dependent arising ༔
 Are dedicated in the expanse of unconditioned union, ༔
-The dharmadhātu heart essence of enlightenment. ༔ ^11-4-1
+The dharmadhātu heart essence of enlightenment. ༔ ^13-4-1
 
-### Dependent-Arising Mantra ^11-5-0
+### Dependent-Arising Mantra ^13-5-0
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-5-1]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-5-1]]
 
 OṂ YE DHARMĀ HETU PRABHĀVĀ
-HETUṂ TEṢĀṂ TATHĀGATO HYAVADAT | ^11-5-1
+HETUṂ TEṢĀṂ TATHĀGATO HYAVADAT | ^13-5-1
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-5-2]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-5-2]]
 
 TEṢĀṂ CA YO NIRODHA
-EVAṂ VĀDĪ MAHĀŚRAMAṆAḤ SVĀHĀ ^11-5-2
+EVAṂ VĀDĪ MAHĀŚRAMAṆAḤ SVĀHĀ ^13-5-2
 
-### Aspiration ^11-6-0
+### Aspiration ^13-6-0
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-6-1]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-6-1]]
 
 From now and in all my future lives, ༔ May I be cared
 for by the supreme Noble Lady, ༔ And through the
 siddhis of long life and wisdom, ༔ May I spontaneously
-accomplish the two benefits for myself and others. ༔ ^11-6-1
+accomplish the two benefits for myself and others. ༔ ^13-6-1
 
-### Prayers of Auspiciousness ^11-7-0
+### Prayers of Auspiciousness ^13-7-0
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-7-1]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-7-1]]
 
 Through the blessings of the Victor, the sun-like Lord
 of Dharma, The unsurpassable, exalted teacher,
 greatest of the great, The harmful influences
 of māras and obstacle makers are pacified, May glory
-and auspiciousness always remain day and night! ^11-7-1
+and auspiciousness always remain day and night! ^13-7-1
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-7-2]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-7-2]]
 
 Through blessings of the truth of the nectar-like
 sacred Dharma, The matchless, supreme Dharma
 of reality, Pacifies the tormenting enemies,
 the five poisons, the afflictive emotions. May glory
-and auspiciousness always remain day and night! ^11-7-2
+and auspiciousness always remain day and night! ^13-7-2
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-7-3]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-7-3]]
 
 Through blessings of the truth of the bodhisattvas’
 beneficial actions, The Saṅgha blazing with the splendor
 of precious qualities, Unvirtuous activities
 are eliminated and virtues increase. May glory
-and auspiciousness always remain day and night! ^11-7-3
+and auspiciousness always remain day and night! ^13-7-3
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-7-4]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-7-4]]
 
 Whatever sentient beings exist, moving or still,
 May auspiciousness arise right here and now!
 We prostrate to the Buddha, the supreme and sublime
 teacher, worthy of offerings by gods and humans.
-May auspiciousness arise right here and now! ^11-7-4
+May auspiciousness arise right here and now! ^13-7-4
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-7-5]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-7-5]]
 
 Whatever beings exist, moving or still,
 May they all instantaneously be happy! I prostrate
 to the Dharma, peaceful and free from emotion,
 worthy of offerings by gods and humans.
-May auspiciousness arise right here and now! ^11-7-5
+May auspiciousness arise right here and now! ^13-7-5
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-7-6]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-7-6]]
 
 Whatever beings exist, moving or still, May they
 all instantaneously be happy! I prostrate to the Saṅgha,
 the sublime assembly, worthy of offerings by gods and
-humans. May auspiciousness arise right here and now! ^11-7-6
+humans. May auspiciousness arise right here and now! ^13-7-6
 
-### Long-Life Supplication (A) ^11-8-0
+### Long-Life Supplication (A) ^13-8-0
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-1]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-8-1]]
 
 The Vitality That Accomplishes
-the Deathless Vajra State ^11-8-1
+the Deathless Vajra State ^13-8-1
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-2]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-8-2]]
 
 OṂ ĀḤ HŪṂ Lord of Life, Vairochana, the unchanging
 essence of supreme body, Guardian of Life,
-Amitābha, the unobstructed supreme speech, ^11-8-2
+Amitābha, the unobstructed supreme speech, ^13-8-2
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-3]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-8-3]]
 
 Boundless Life, Akṣobhya, the undeluded supreme mind,
 The long life deities of the ratna and karma maṇḍalas
 who are the essence Of the spontaneously accomplished
-qualities and unobstructed buddha activities. ^11-8-3
+qualities and unobstructed buddha activities. ^13-8-3
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-4]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-8-4]]
 
 Grant your blessings to make the guru’s life firm.
-OṂ AMĀRANI JĪVANṬIYE SVĀHĀ ^11-8-4
+OṂ AMĀRANI JĪVANṬIYE SVĀHĀ ^13-8-4
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-5]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-8-5]]
 
 In the supreme and stainless buddhafield
 of deathlessness, Upon a vajra throne
 supported by fearless lions, Is the root guru
-in the form of Uḍḍiyāṇa Amitāyus. ^11-8-5
+in the form of Uḍḍiyāṇa Amitāyus. ^13-8-5
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-6]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-8-6]]
 
 From his body light radiates out which gathers
 back the life essence of saṃsāra and nirvāṇa,
 All the buddhas and bodhisattvas confer
-on him the empowerment of immortality, ^11-8-6
+on him the empowerment of immortality, ^13-8-6
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-7]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-8-7]]
 
 May he remain in the state of the vajra rainbow body.
 OṂ ĀḤ HŪṂ VAJRA GURU PADMA SIDDHI ĀYUṢHE
-HŪṂ NṚI JAḤ SARVA SIDDHI PHALA HŪṂ ĀḤ ^11-8-7
+HŪṂ NṚI JAḤ SARVA SIDDHI PHALA HŪṂ ĀḤ ^13-8-7
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-8]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-8-8]]
 
 Arising as the glorious Vajrakumāra,
 From my body emanate out countless messengers
 and supreme sons Who swiftly dispel all the obstacles,
-enemies and hindrances to the guru’s life. ^11-8-8
+enemies and hindrances to the guru’s life. ^13-8-8
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-9]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-8-9]]
 
 By the merit of liberating the enemies
 of the guru, I also attain victory over the legions
 of demonic obstacles and Raise the victory banner
-of the dharma through teaching and practice. ^11-8-9
+of the dharma through teaching and practice. ^13-8-9
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-10]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-8-10]]
 
 OṂ VAJRA KĪLI KĪLAYA
-SARVA VIGHNĀN VAṂ HŪṂ PHAṬ ^11-8-10
+SARVA VIGHNĀN VAṂ HŪṂ PHAṬ ^13-8-10
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-11]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-8-11]]
 
 Ārya Tārā appears in the sky in front;
 the unchanging bright purple light of dawn
 Radiates out from the utpala flower she holds.
-As it falls upon master and students simultaneously, ^11-8-11
+As it falls upon master and students simultaneously, ^13-8-11
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-12]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-8-12]]
 
 All our wishes are swiftly accomplished and
 We attain the immortal vajra life force. May we
-perpetually uphold and propagate the buddhadharma, ^11-8-12
+perpetually uphold and propagate the buddhadharma, ^13-8-12
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^11-8-13]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^13-8-13]]
 
 Spreading benefit and happiness to all sentient beings.
 OṂ TĀRE TUTTĀRE TURE SARVA ARTHA
-SIDDHI SIDDHI KURU SVĀHĀ ^11-8-13
+SIDDHI SIDDHI KURU SVĀHĀ ^13-8-13
 
-## Long-Life Supplication for Dzongsar Khyentse Rinpoche (B) ^12-0
+## Long-Life Supplication for Dzongsar Khyentse Rinpoche (B) ^14-0
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-1]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-1]]
 
 OṂ SVASTI
 Skull-Garland Lotus Heruka, conqueror of māras,
-whose deathless natural wisdom mind has transformed ^12-1-1
+whose deathless natural wisdom mind has transformed ^14-1-1
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-2]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-2]]
 
 The root of existence into great vajra bliss,
 subjugator of apparent phenomena,
-please shower the blessings of immortality. ^12-1-2
+please shower the blessings of immortality. ^14-1-2
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-3]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-3]]
 
 Fearless lord of speech, you are the vajra-holder of the
 profound secret treasures of wisdom and compassion;
 Victorious one of all-pervading activity, may your
-three secrets remain indestructible and everlasting. ^12-1-3
+three secrets remain indestructible and everlasting. ^14-1-3
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-4]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-4]]
 
 As vowed by Vimalamitra and King Trisong Detsen
 to constantly manifest out of compassion,
 You came as a warrior to protect the doctrine
 and all beings in this dark age; May you remain
-forever as the unchanging vajra essence. ^12-1-4
+forever as the unchanging vajra essence. ^14-1-4
 
-![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^12-1-5]]
+![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-5]]
 
 May the virtuous seed of this supplication, Warmed
 and moistened by the undeceiving two truths,
 Ripen into a splendid fruit that beautifies
-the three worlds with utmost auspiciousness. ^12-1-5
+the three worlds with utmost auspiciousness. ^14-1-5
