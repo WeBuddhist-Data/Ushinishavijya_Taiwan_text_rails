@@ -1,0 +1,79 @@
+# Buddhist and context readings that a general pinyin converter gets wrong.
+# word<TAB>pinyin (one syllable per character)<TAB>note. The longest matching word wins. Add new words here.
+佛	fó
+一	yī	own tone, no sandhi
+不	bù	own tone, no sandhi
+盡	jìn
+剎	chà
+供	gòng	offering
+阿	ā
+師子	shī zǐ
+佛子	fó zǐ
+勝子	shèng zǐ
+弟子	dì zǐ
+學子	xué zǐ
+童子	tóng zǐ
+食子	shí zǐ	torma
+種子字	zhǒng zǐ zì
+華鬘	huā mán	flower garland
+伎樂	jì yuè
+音樂	yīn yuè
+二乘	èr shèng
+重擔	zhòng dàn
+逮得	dài dé
+薄伽梵	bó qié fàn	Bhagavan
+僧伽	sēng qié	Sangha
+應供	yìng gòng	Arhat
+所應供	suǒ yīng gòng	should be offered to
+應理	yìng lǐ
+調御	tiáo yù
+調伏	tiáo fú
+福藏	fú zàng
+功德藏	gōng dé zàng
+虛空藏	xū kōng zàng
+智慧藏	zhì huì zàng
+寶藏	bǎo zàng
+間飾	jiàn shì
+間斷	jiàn duàn
+眾相	zhòng xiàng
+無相	wú xiàng
+性相	xìng xiàng
+笑相	xiào xiàng
+怒相	nù xiàng
+母相	mǔ xiàng
+無為中	wú wéi zhōng	unconditioned
+無所為	wú suǒ wéi
+成為	chéng wéi
+卻為	què wéi
+是為	shì wéi
+為實	wéi shí
+為嚴飾	wéi yán shì
+為飾	wéi shì
+菩提分	pú tí fèn	factor of awakening
+獅子	shī zǐ
+朝陽	zhāo yáng	rising sun
+長壽	cháng shòu
+滋長	zī zhǎng
+增長	zēng zhǎng	must win over 長壽 in 增長壽命
+空性	kōng xìng
+降臨	jiàng lín
+降魔	xiáng mó	to subdue
+障難	zhàng nàn
+興盛	xīng shèng
+羅什	luó shí	Kumarajiva
+惡真誠	wù zhēn chéng	to dislike
+好偽善	hào wěi shàn	to like
+匱乏	kuì fá
+秘魯	bì lǔ	Peru
+根為	gēn wéi
+轉輪迴	zhuǎn lún huí
+咕嚕	gū lū
+# seed syllables: Sanskrit, not Chinese
+嗡	oṃ	seed
+吽	hūṃ	seed
+吙	hoḥ	seed
+嗡阿吽	oṃ āḥ hūṃ	seed
+嗡啊吽	oṃ āḥ hūṃ	seed
+阿成	āḥ chéng	seed
+「布」	bhrūṃ	seed, only when quoted
+吽卡日阿	hōng kǎ rì ā	name: Humkara

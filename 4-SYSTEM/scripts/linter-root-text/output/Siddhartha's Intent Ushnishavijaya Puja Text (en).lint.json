@@ -1,0 +1,21 @@
+{
+  "status": "ok",
+  "source": "Siddhartha's Intent Ushnishavijaya Puja Text (en).md",
+  "validated_at": "2026-12-26T13:04:14.381090+00:00",
+  "file_type": "transliteration",
+  "notes": [
+    "script: Latn (Latin)",
+    "phonetics_for: en (for the frontend, sent as written)",
+    "transliteration_of: Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md (root-text)",
+    "block ids: all 370 found in the root text",
+    "source: source = 'https://docs.google.com/document/d/1qzbwqlPUEbKtKNUGygy7Scp0fsotpzZB8HHcTsHOb4w'"
+  ],
+  "warnings": [],
+  "transliteration": {
+    "script": "Latn",
+    "phonetics_for": "en",
+    "transliteration_of": "1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md",
+    "root_text_id": "DVo3SZ63GTTILEsYzQRWe",
+    "root_edition_id": "cwCmIbS4nMQVmxIP9LjgL"
+  }
+}
