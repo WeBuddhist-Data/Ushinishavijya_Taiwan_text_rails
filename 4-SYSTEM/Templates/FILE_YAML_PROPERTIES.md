@@ -252,6 +252,22 @@ license: public
 
 ---
 
+## 5. Transliteration (`file_type: transliteration`)
+
+The root text written in another script (phonetics, romanisation). The library stores it as an edition of the root text, so title, category, license and tags come from the root. Human-made files live in `1-SOURCES/Transliteration/`, AI-made ones in `3-TRANSFORMATIONS/Transliteration/<track>/`.
+
+| Property | Required | Description | Example |
+|----------|----------|-------------|---------|
+| `file_type` | yes | Must be `transliteration` | `file_type: transliteration` |
+| `script` | yes | ISO 15924 code, in place of `language` | `script: Latn` |
+| `transliteration_of` | yes | Vault path of the root text | `transliteration_of: 1-SOURCES/Text/bo-root-text.md` |
+| `source` | yes | URL of the source used | `source: https://...` |
+| `phonetics_for` | no | The readers it is written for; sent as written | `phonetics_for: english` |
+
+Block IDs must be the root text's, in the root's order.
+
+---
+
 ## Body Format (all types)
 
 Headers must be properly structured: start with level 1 (`#`) and do not skip levels.

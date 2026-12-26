@@ -19,7 +19,8 @@ from constants import (
     load_languages, LANGUAGE_VALUES, LANGUAGE_CODE_TO_NAME, LANG_TAG_MAP,
 )
 from validate import validate_text_input, validate_edition, validate_toc, resolve_language
-from build import write_output, write_edition_output
+from build import write_output, write_edition_output, write_transliteration_output
+import transliteration
 
 YAML_PROPS_RE = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n?", re.DOTALL)
 
@@ -164,6 +165,28 @@ def main(argv=None):
                         print(f"  WARN root_text: could not read {resolved_root}: {exc}", file=sys.stderr)
                 else:
                     print(f"  WARN root_text: {root_text_val!r} could not be resolved to a file", file=sys.stderr)
+
+        if file_type == "transliteration":
+            # An edition of the root text in another script: no text-level fields,
+            # script instead of language, transliteration_of -> the root text.
+            items, info = transliteration.validate(doc_info, body, path, extract_doc_info)
+            items += validate_edition(doc_info, body)
+            out_path = write_transliteration_output(path, items, info)
+            errors = [m for l, m in items if l == "ERROR"]
+            if errors:
+                had_errors = True
+                print(f"FAIL  {path}  ->  {out_path}")
+                for msg in errors:
+                    print(f"  ERROR {msg}")
+            else:
+                print(f"OK    {path}  ->  {out_path}")
+                for l, msg in items:
+                    if l == "INFO":
+                        print(f"  INFO {msg}")
+            for l, msg in items:
+                if l == "WARN":
+                    print(f"  WARN {msg}")
+            continue
 
         if file_type in ("root-text", "edition", "translation"):
             items = validate_text_input(doc_info)

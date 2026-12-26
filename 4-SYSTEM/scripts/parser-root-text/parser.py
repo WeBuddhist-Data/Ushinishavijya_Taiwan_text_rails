@@ -140,7 +140,7 @@ def _is_verse_shape(content_lines):
 
 # Inline formatting used for interlinear glosses in the sources. The gloss
 # text stays in the edition; only the tags are dropped.
-INLINE_TAG_RE = re.compile(r"</?small>", re.IGNORECASE)
+INLINE_TAG_RE = re.compile(r"</?small>|<span class=\"ann-[a-z]+\"[^>]*>|</span>", re.IGNORECASE)
 
 
 def _strip_inline_tags(text):
@@ -157,9 +157,18 @@ SMALL_TAG_RE = re.compile(r"<(/?)small>", re.IGNORECASE)
 # Everything the edition drops from a line: <small> tags (yigchung) and
 # footnote markers [^dN] / [^fN] (durchen / footnote). One pass, so both get
 # offsets into the same cleaned text.
+# Other annotations (mantra, repeat, xref, emphasis, page …: template delta,
+# see UPSTREAM.md) are written <span class="ann-TYPE" data-…>…</span>. They
+# nest with <small> and with each other, and close on the line they open on.
+# An empty span is a point annotation (start == end).
+ANN_OPEN_RE = r'<span class="ann-([a-z]+)"((?:\s+data-[a-z-]+="[^"]*")*)\s*>'
+ANN_ATTR_RE = re.compile(r'data-([a-z-]+)="([^"]*)"')
 INLINE_MARK_RE = re.compile(
-    SMALL_TAG_RE.pattern + "|" + durchen.FOOTNOTE_MARK_RE.pattern, re.IGNORECASE
+    SMALL_TAG_RE.pattern + "|" + durchen.FOOTNOTE_MARK_RE.pattern + "|" + ANN_OPEN_RE + "|(</span>)",
+    re.IGNORECASE,
 )
+# annotations found by the last _build_content_and_segmentation call
+LAST_ANNOTATIONS = []
 
 
 def _tag_context(line, m, width=12):
@@ -168,7 +177,7 @@ def _tag_context(line, m, width=12):
     return ("…" if a else "") + line[a:b] + ("…" if b < len(line) else "")
 
 
-def _strip_yigchung(line, in_small, error):
+def _strip_yigchung(line, in_small, error, anns=None):
     """Drop <small> tags and footnote markers from one line, and find the
     yigchung runs and durchen markers in it.
 
@@ -178,11 +187,13 @@ def _strip_yigchung(line, in_small, error):
     in_small says whether a run is still open at the end of the line, and
     marks are (offset, label) for each footnote marker.
     The text is identical to _strip_inline_tags(line).
+    anns, when given, receives (start, end, type, {attrs}) for each
+    <span class="ann-…"> on the line.
 
     A stray tag — </small> with no open run, or <small> inside an open
     run — is passed to error(message); the caller stops the build.
     """
-    out, runs, marks = [], [], []
+    out, runs, marks, stack = [], [], [], []
     pos = 0
     run_start = 0 if in_small else None
     last = 0
@@ -194,6 +205,17 @@ def _strip_yigchung(line, in_small, error):
         last = m.end()
         if m.group(2) is not None:
             marks.append((pos, m.group(2)))
+            continue
+        if m.group(3) is not None:
+            stack.append((pos, m.group(3).lower(), dict(ANN_ATTR_RE.findall(m.group(4) or ""))))
+            continue
+        if m.group(5) is not None:
+            if not stack:
+                error(f"stray </span> (no annotation span is open): {_tag_context(line, m)!r}")
+                continue
+            a_start, a_type, a_attrs = stack.pop()
+            if anns is not None:
+                anns.append((a_start, pos, a_type, a_attrs))
             continue
         closing = bool(m.group(1))
         if not closing:
@@ -212,6 +234,8 @@ def _strip_yigchung(line, in_small, error):
     pos += len(piece)
     if run_start is not None:
         runs.append([run_start, pos])  # carried to the next line, if any
+    for a_start, a_type, _ in stack:
+        error(f"annotation span ann-{a_type} not closed on its line")
     text = "".join(out)
     return text, runs, run_start is not None, marks
 
@@ -352,6 +376,25 @@ def extract_text_input(lint_path, source_stem=None):
     return out_path
 
 
+def write_transliteration_link(lint_path, source_stem):
+    """file_type: transliteration -> <stem>.transliteration.json: which root text this
+    edition belongs to (vault path, and its text/edition ids when its frontmatter has
+    them), its script and phonetics_for (for the frontend, as written). The edition itself is
+    matched to the root segment by segment through the shared block ids."""
+    data = json.loads(lint_path.read_bytes().replace(b'\x00', b'').decode("utf-8", errors="replace"))
+    if data.get("status") != "ok":
+        raise ValueError(f"{lint_path.name}: lint status is {data.get('status')!r}")
+    info = data.get("transliteration") or {}
+    for key in ("script", "transliteration_of"):
+        if not info.get(key):
+            raise ValueError(f"{lint_path.name}: no {key} in the lint output")
+    out = {k: info[k] for k in ("script", "phonetics_for", "transliteration_of",
+                                "root_text_id", "root_edition_id") if info.get(k)}
+    out_path = _out_dir(source_stem) / f"{source_stem}.transliteration.json"
+    out_path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+    return out_path
+
+
 # ---------------------------------------------------------------------------
 # Function 2: build edition
 # ---------------------------------------------------------------------------
@@ -388,6 +431,7 @@ def _build_content_and_segmentation(blocks, doc_default, notes=None):
     seg_list = []
     headings = []
     yigchungs = []
+    LAST_ANNOTATIONS.clear()
     marks = []
     dropped = set()
     tag_errors = []
@@ -473,7 +517,8 @@ def _build_content_and_segmentation(blocks, doc_default, notes=None):
             def _err(msg, _ref=ref, _n=block_num, _line=i + 1):
                 tag_errors.append(f"block {_n} ({_ref}), line {_line}: {msg}")
 
-            text, runs, in_small, line_marks = _strip_yigchung(raw_line.rstrip(), in_small, _err)
+            line_anns = []
+            text, runs, in_small, line_marks = _strip_yigchung(raw_line.rstrip(), in_small, _err, line_anns)
             if i == last_nonempty_idx:
                 ref_idx = text.rfind(ref)
                 if ref_idx != -1:
@@ -488,6 +533,10 @@ def _build_content_and_segmentation(blocks, doc_default, notes=None):
             parts.append(text)
             pos += len(text)
             line_spans.append({"start": start, "end": start + len(text)})
+            for a_s, a_e, a_type, a_attrs in line_anns:
+                a_s, a_e = start + min(a_s, len(text)), start + min(a_e, len(text))
+                LAST_ANNOTATIONS.append({"type": a_type, "start": a_s, "end": a_e,
+                                         "attributes": a_attrs, "reference": ref_no_caret})
             for s, e in runs:
                 s, e = start + min(s, len(text)), start + min(e, len(text))
                 if s >= e:
@@ -617,6 +666,14 @@ def build_edition(source_path, lint_path):
         fm.get("source") or fm.get("source_url") or ""
     )
     metadata = {"type": edition_type, "source": source_url}
+    # A transliteration is an edition of the root text in another script:
+    # its metadata names the script (ISO 15924), not a language.
+    if file_type == "transliteration":
+        metadata["type"] = "transliteration"   # the library's edition type for it
+        metadata["script"] = str(fm.get("script") or "").strip()
+        # For the frontend, as written: not matched against the language API.
+        if fm.get("phonetics_for") is not None and str(fm["phonetics_for"]).strip():
+            metadata["phonetics_for"] = str(fm["phonetics_for"]).strip()
 
     out = {
         "metadata": metadata,
@@ -630,6 +687,7 @@ def build_edition(source_path, lint_path):
     yig_path, _ = write_yigchungs(stem, content_str, yigchungs)
     dur_path, _ = write_durchens(stem, content_str, durchens)
     fn_path, _ = write_footnotes(stem, content_str, footnotes)
+    write_annotations(stem, content_str, LAST_ANNOTATIONS)
     return out_path, out, headings, yig_path, yigchungs, dur_path, durchens, fn_path, footnotes
 
 
@@ -657,6 +715,27 @@ def write_yigchungs(stem, content, yigchungs):
             {"span": {"start": y["start"], "end": y["end"]}} for y in yigchungs
         ],
     }
+    out_path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+    return out_path, out
+
+
+def write_annotations(stem, content, annotations):
+    """Template delta (UPSTREAM.md): the annotations the library has no type
+    for yet — mantra, repeat, xref, emphasis, script, hidden, page — one item
+    per <span class="ann-…">, sorted by span. A point annotation has
+    start == end. Nothing uploads this file until the library has the types;
+    it keeps them with offsets into the edition content."""
+    out_path = _out_dir(stem) / f"{stem}.annotations.json"
+    if not annotations:
+        out_path.unlink(missing_ok=True)
+        return None, None
+    items = sorted(annotations, key=lambda a: (a["start"], -a["end"], a["type"]))
+    for a in items:
+        if not (0 <= a["start"] <= a["end"] <= len(content)):
+            raise ValueError(f"annotation span out of range: {a}")
+    out = {"annotations": [
+        {"type": a["type"], "span": {"start": a["start"], "end": a["end"]},
+         "attributes": a["attributes"], "reference": a["reference"]} for a in items]}
     out_path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
     return out_path, out
 
@@ -854,12 +933,21 @@ def main(argv=None):
         print(f"ERROR reading source: {exc}", file=sys.stderr)
         sys.exit(1)
 
-    try:
-        text_out = extract_text_input(lint_path, source_path.stem)
-        print(f"OK    {lint_path}  ->  {text_out}")
-    except Exception as exc:
-        print(f"ERROR text_input: {exc}", file=sys.stderr)
-        had_error = True
+    if source_file_type == "transliteration":
+        # No text of its own: write the link to the root text instead of text_input.
+        try:
+            link_out = write_transliteration_link(lint_path, source_path.stem)
+            print(f"OK    {lint_path}  ->  {link_out}")
+        except Exception as exc:
+            print(f"ERROR transliteration: {exc}", file=sys.stderr)
+            had_error = True
+    else:
+        try:
+            text_out = extract_text_input(lint_path, source_path.stem)
+            print(f"OK    {lint_path}  ->  {text_out}")
+        except Exception as exc:
+            print(f"ERROR text_input: {exc}", file=sys.stderr)
+            had_error = True
 
     edition_result = None
     try:
@@ -885,11 +973,17 @@ def main(argv=None):
         if fn_out:
             print(f"OK    {source_path}  ->  {fn_out}")
         print(f"  footnotes        : {len(footnotes)}" + ("" if fn_out else " (no file written)"))
+        if LAST_ANNOTATIONS:
+            from collections import Counter as _C
+            print(f"  annotations      : {len(LAST_ANNOTATIONS)} "
+                  f"({', '.join(f'{k} {v}' for k, v in sorted(_C(a['type'] for a in LAST_ANNOTATIONS).items()))})")
     except Exception as exc:
         print(f"ERROR edition: {exc}", file=sys.stderr)
         had_error = True
 
-    if edition_result is not None:
+    if edition_result is not None and source_file_type == "transliteration":
+        print("  INFO toc: not built — a transliteration uses its root text's table of contents")
+    elif edition_result is not None:
         try:
             toc_out, toc_result = build_toc(source_path, edition_result, headings)
             sections = toc_result["sections"]

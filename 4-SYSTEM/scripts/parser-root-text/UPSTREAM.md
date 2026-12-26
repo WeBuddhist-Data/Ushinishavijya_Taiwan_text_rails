@@ -24,8 +24,6 @@ The parser writes to `output/<stem>/` beside itself, not to `0-INBOX/`. That is 
 
 ## Template changes
 
-None yet.
-
-## Changes made in this vault
-
 - 2026-12-10: **subtitle markers.** `_read_source()` drops the subtitle markers (" ↩️", the `subtitle-markers` skill's cut points for the chanting videos), so the edition, TOC and alignment are built from the unmarked note; the markers stay in the notes. Ported from abhidhamma-rails commit `634c32bb` (there in `_clean_text()`). Offer it to rails-template.
+- 2026-12-09: **annotations the library has no type for yet** (Kagyu Monlam ebooks). Besides `<small>` (yigchung) a line may carry `<span class="ann-TYPE" data-…>…</span>`: mantra, repeat, xref, emphasis, script, hidden, page. They nest with `<small>` and with each other and close on the line they open on; an empty span is a point annotation. `_strip_yigchung()` drops them with the other inline marks (so yigchung, footnote and annotation offsets are into the same cleaned text) and records them; `INLINE_TAG_RE` strips them from heading titles. `write_annotations()` writes `<stem>.annotations.json` (`{"annotations": [{"type", "span": {"start", "end"}, "attributes": {data-…}, "reference"}]}`). Nothing uploads it until the library has these types; the decision table is `4-SYSTEM/scripts/kagyu-monlam-epub/ANNOTATIONS.md` in Kagyu-monlam-rails. A text without such spans is parsed exactly as before. Offer it back to Nalanda-texts-rails once the library types exist.
+- 2026-12-11: **transliterations** (Kagyu Monlam phonetics). New `file_type: transliteration`: `script` (ISO 15924) in place of `language`, `transliteration_of` (vault path of the root text), optional `phonetics_for`. Parser: writes `<stem>.transliteration.json` instead of `text.json`, adds `script` to the edition metadata, builds no TOC. Root-text output unchanged (checked byte for byte on two texts). Written in Kagyu-monlam-rails; in rails-template since 2026-12-14.

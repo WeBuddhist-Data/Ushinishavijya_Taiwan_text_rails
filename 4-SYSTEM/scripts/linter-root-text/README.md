@@ -11,7 +11,7 @@ Use it for root texts, editions and translations. Commentaries have their own li
    - sets `translation_of` from that file's `text_id` (warning if it has none)
    - copies its `category_id` when the translation has none
 3. Validates the text metadata (see [Rules](#rules))
-4. For `file_type` `root-text`, `edition` or `translation`, also validates the edition body and the table of contents. Other file types get the metadata check only
+4. For `file_type` `root-text`, `edition` or `translation`, also validates the edition body and the table of contents. For `file_type: transliteration` see [Transliterations](#transliterations). Other file types get the metadata check only
 5. Adds each author/translator that has a `[bdrc:ID]` or `[op:ID]` tag to `contributions`. Names are never looked up: anyone without an id is left out with a warning
 6. Writes `output/<stem>.lint.json` on success, or `output/<stem>.lint.errors.json` on failure
 7. Patches the source file's frontmatter in place: `language` (code → name) and `lang_tag` (set from `language`)
@@ -93,6 +93,28 @@ alt_titles:
 - **Every language key is checked against the language list from the API** (`/v2/languages`, the same list used for `language` and `lang_tag`). A key that is not a known code — `bod` instead of `bo`, `english` instead of `en` — is an error naming the field, the bad key and the valid codes. A script-suffixed key is checked on its base (`sa-x-iast` → `sa`). If the API cannot be reached, the run says so and falls back to the cached list in `languages.py`, which may not know a recently added code
 - Tibetan titles written in Wylie (e.g. `kun dpal spyod 'jug`) are converted to Unicode (needs `pyewts`)
 
+## Transliterations
+
+`file_type: transliteration` is the root text written in another script (phonetics, romanisation, Sanskrit in Tibetan script …). It is an edition of the root text, matched to it segment by segment through the block IDs, so it has no text-level fields of its own (title, category, license and tags are the root text's). Checked in `transliteration.py`:
+
+| Field | Rule |
+|---|---|
+| `script` | Required, in place of `language`. An ISO 15924 code: `Latn`, `Cyrl`, `Hant`, `Hans`, `Tibt`, `Deva` … A label such as "English phonetics" is an ERROR; a well-formed code not in the built-in list is a WARN |
+| `transliteration_of` | Required. The vault path of the root text, e.g. `"1-SOURCES/Text/<folder>/<file>.md"`. It must exist and have `file_type` `root-text` or `edition` |
+| `phonetics_for` | Optional (e.g. `french`): who the phonetics are written for, a reference for the frontend. It is not the text's language: not checked, not converted, sent as written |
+| `language` | Not used: a WARN asks to remove it |
+| `source` | Required URL, as for an edition |
+
+The body gets the edition checks (block IDs, `<small>`, annotation spans, footnotes, characters), and every block ID must exist in the root text, in the root's order. No table-of-contents check: the transliteration uses the root's. The frontmatter is never patched. The output has a `transliteration` block (`script`, `transliteration_of`, `phonetics_for`, and the root's `text_id` / `edition_id` when its frontmatter has them) instead of `text_input`.
+
+```yaml
+file_type: transliteration
+script: Latn
+phonetics_for: english
+transliteration_of: "1-SOURCES/Text/<folder>/<root-text>-bo.md"
+source: https://example.org
+```
+
 ## Output
 
 ```
@@ -110,6 +132,7 @@ The `text_input` block is what gets submitted to the API to create the text.
 | `lint_text_input.py` | Entry point — reads the file, runs validation, writes output, patches the source |
 | `build.py` | Builds the `text_input` payload |
 | `validate.py` | Validation rules |
+| `transliteration.py` | Rules for `file_type: transliteration` (script, transliteration_of, block IDs against the root) |
 | `lookup.py` | Person lookups via the persons API / BDRC — no longer used |
 | `constants.py` | API endpoints, allowed values, field lists |
 | `languages.py` | Language codes/names, refreshed from the API on each run |

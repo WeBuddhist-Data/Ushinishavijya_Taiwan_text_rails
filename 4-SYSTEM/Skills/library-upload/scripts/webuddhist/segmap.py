@@ -15,7 +15,8 @@ The method is chosen from the data, never assumed:
   identical   same content, same spans, same references     nothing moves
   renumber    same content, same spans, references differ   1:1 by span: segment i -> segment i
   resegment   boundaries and/or content differ              by content: both contents are
-              tokenised (Tibetan syllables / words; spaces and tsheg/shad punctuation ignored),
+              tokenised (Tibetan syllables / words / single Chinese characters; spaces and
+              punctuation ignored; no token crosses a line's edge),
               the token sequences are diffed, and every matched token votes for the pair
               (old segment it sits in, new segment it lands in). Pairs carrying a real share of
               either side are overlaps; each old segment maps to the first new segment it
@@ -39,6 +40,10 @@ Where a repeated passage makes the pairing ambiguous, the segment stays a `delet
 
 An overlap below MIN_SHARE of both its old and its new segment (a boundary moved by a syllable
 or two) is `minor`: shown, never used.
+
+A placeholder (a segment of punctuation only, such as the "—" that stood for "not in the book") has
+no text to match. For a translation or commentary the caller can say where it belongs through the
+root line it is aligned to (`via_root`); such a segment then follows its root line, never its text.
 """
 from __future__ import annotations
 
@@ -49,9 +54,9 @@ import re
 MIN_SHARE = 0.2
 # Scripts written without spaces (Chinese, Japanese kana, …) are one token per character:
 # as runs they would make a whole passage one token, and any moved space would unmatch it.
-_CJK = "⺀-⿟々-〇〡-〩぀-ヿ㄀-ㄯㆠ-ㆿ㐀-䶿一-鿿豈-﫿\U00020000-\U0003134f"
+_CJK = "⺀-⿟々-〇〡-〩぀-ヿ㄀-ㄯㆠ-ㆿ㐀-䶿一-鿿豈-﫿\U00020000-\U0003ffff"
 _PUNCT = "　-〄〈-〠︐-︟︰-﹏！-／：-＠［-｀｛-･"
-TOKEN = re.compile(rf"[{_CJK}]|[^\s{_CJK}{_PUNCT}༄-༔༺-༽.,;:!?\"'()\[\]«»“”‘’—–-]+")
+TOKEN = re.compile(rf"[{_CJK}]|[^\s{_CJK}{_PUNCT}༄-༔༺-༽.,;:!?\"'()\[\]«»“”‘’—–·-]+")
 KINDS = ("1:1", "moved", "split", "merge", "regroup", "delete", "new")
 
 
@@ -69,8 +74,16 @@ def segs(segments, content=None) -> list:
     return out
 
 
-def _tokens(text):
-    return [(m.group(0), m.start()) for m in TOKEN.finditer(text)]
+def _tokens(text, seglist):
+    """[(token, position)]. The library joins segments and lines without a space, so tokens are cut
+    at every line's edges: otherwise a segment's last word runs into the next segment's first.
+    A line of punctuation only (the "—" that stands for "not in the book") is one token."""
+    cuts = sorted({0, len(text)} | {p for s in seglist for span in s["lines"] for p in span if p <= len(text)})
+    out = []
+    for a, b in zip(cuts, cuts[1:]):
+        got = [(m.group(0), m.start()) for m in TOKEN.finditer(text, a, b)]
+        out += got or ([(text[a:b].strip(), a)] if text[a:b].strip() else [])
+    return out
 
 
 def _owner(seglist):
@@ -88,7 +101,7 @@ def _owner(seglist):
 
 def _weights(old_content, old, new_content, new):
     """-> {(old index, new index): matched characters}, plus per-segment totals."""
-    ot, nt = _tokens(old_content), _tokens(new_content)
+    ot, nt = _tokens(old_content, old), _tokens(new_content, new)
     of, nf = _owner(old), _owner(new)
     w, o_tot, n_tot = {}, [0] * len(old), [0] * len(new)
     for tok, pos in ot:
@@ -110,9 +123,16 @@ def _weights(old_content, old, new_content, new):
     return w, o_tot, n_tot
 
 
-def judge(old_content, old_segments, new_content, new_segments) -> dict:
+def is_placeholder(content, seg) -> bool:
+    """No word or syllable in it, only punctuation (the "—" that stood for "not in the book")."""
+    return not any(TOKEN.search(content, a, b) for a, b in seg["lines"])
+
+
+def judge(old_content, old_segments, new_content, new_segments, via_root=None) -> dict:
     """-> the map: {"method", "old", "new", "edges", "groups", "target", "counts", "summary"}.
-    `target[i]` is the one new index old segment i maps to, or None (deleted)."""
+    `target[i]` is the one new index old segment i maps to, or None (deleted).
+    `via_root` {old index: new index or None}, for placeholders only: where the root line the old
+    segment is aligned to is rendered now (None: nowhere, so it is deleted)."""
     old, new = old_segments, new_segments
     if old_content == new_content and [s["lines"] for s in old] == [s["lines"] for s in new]:
         same_refs = [s["ref"] for s in old] == [s["ref"] for s in new]
@@ -121,8 +141,12 @@ def judge(old_content, old_segments, new_content, new_segments) -> dict:
         return _finish("identical" if same_refs else "renumber", old, new, edges, groups, list(range(len(old))))
 
     w, o_tot, n_tot = _weights(old_content, old, new_content, new)
-    edges = []
+    via_root = via_root or {}
+    edges = [{"old": i, "new": j, "chars": 0, "minor": False, "via_root": True}
+             for i, j in sorted(via_root.items()) if j is not None]
     for (i, j), c in sorted(w.items()):
+        if i in via_root:
+            continue
         share = max(c / o_tot[i] if o_tot[i] else 0, c / n_tot[j] if n_tot[j] else 0)
         edges.append({"old": i, "new": j, "chars": c, "minor": share < MIN_SHARE})
     # one new segment per old one: the first new segment it overlaps (where its text now starts)
@@ -213,6 +237,9 @@ def _finish(method, old, new, edges, groups, target):
     summary = f"{method}: " + ", ".join(f"{counts[k]} × {k}" for k in KINDS if k in counts)
     if unmapped:
         summary += f"; {unmapped} new segment(s) unmapped (parts of a split or regroup)"
+    n_via = sum(1 for e in edges if e.get("via_root"))
+    if n_via:
+        summary += f"; {n_via} placeholder(s) matched through their root line"
     return {"method": method, "old": old, "new": new, "edges": edges, "groups": groups, "target": target,
             "counts": counts, "unmapped": unmapped, "summary": summary}
 
@@ -283,7 +310,8 @@ def serialise(m) -> dict:
             "groups": [{"kind": g["kind"], "old": [ref("old", i) for i in g["old"]],
                         "new": [ref("new", j) for j in g["new"]]} for g in m["groups"]],
             "overlaps": [{"old": ref("old", e["old"]), "new": ref("new", e["new"]), "chars": e["chars"],
-                          "minor": e["minor"], "mapped": m["target"][e["old"]] == e["new"]} for e in m["edges"]],
+                          "minor": e["minor"], "mapped": m["target"][e["old"]] == e["new"],
+                          **({"via_root": True} if e.get("via_root") else {})} for e in m["edges"]],
             "rows": rows(m)}
 
 
@@ -293,7 +321,8 @@ def deserialise(d) -> dict:
     old, new = [unpack(s) for s in d["old_segments"]], [unpack(s) for s in d["new_segments"]]
     oi = {s["ref"]: i for i, s in enumerate(old)}
     ni = {s["ref"]: j for j, s in enumerate(new)}
-    edges = [{"old": oi[x["old"]], "new": ni[x["new"]], "chars": x["chars"], "minor": x["minor"]}
+    edges = [{"old": oi[x["old"]], "new": ni[x["new"]], "chars": x["chars"], "minor": x["minor"],
+              **({"via_root": True} if x.get("via_root") else {})}
              for x in d["overlaps"]]
     target = [None] * len(old)
     for r in d["rows"]:

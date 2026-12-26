@@ -438,8 +438,54 @@ def _validate_yigchung_tags(body, items):
 # [^fN] are only checked for a definition: they have a position, not a span,
 # so there is no lemma to place. The old bare [^N] is still read as a durchen.
 INLINE_MARK_RE = re.compile(
-    SMALL_TAG_RE.pattern + "|" + durchen.FOOTNOTE_MARK_RE.pattern, re.IGNORECASE
+    SMALL_TAG_RE.pattern + "|" + durchen.FOOTNOTE_MARK_RE.pattern
+    + r'|<span class="ann-[a-z]+"[^>]*>|</span>', re.IGNORECASE
 )
+
+
+# Template delta (UPSTREAM.md): annotations the library has no type for yet are
+# written <span class="ann-TYPE" data-…>…</span>. The parser records them in
+# <stem>.annotations.json. They must nest with <small> and with each other,
+# close on the line they open on, and name a known type.
+ANN_TYPES = {"mantra", "repeat", "xref", "emphasis", "script", "hidden", "page"}
+ANN_TAG_RE = re.compile(r'<span\b([^>]*)>|</span>|<(/?)small>', re.IGNORECASE)
+ANN_CLASS_RE = re.compile(r'^\s+class="ann-([a-z]+)"((?:\s+data-[a-z-]+="[^"]*")*)\s*$')
+
+
+def _validate_annotation_tags(body, items):
+    for n, line in enumerate(body.split("\n"), start=1):
+        if "<span" not in line and "</span>" not in line:
+            continue
+        stack = []
+        for m in ANN_TAG_RE.finditer(line):
+            tok = m.group(0).lower()
+            if tok.startswith("<span"):
+                c = ANN_CLASS_RE.match(m.group(1))
+                if not c:
+                    items.append(("ERROR", f"body line {n}: <span> that is not an annotation "
+                                           f"(<span class=\"ann-TYPE\" data-…>): {_tag_context(line, m)!r}"))
+                    stack.append("span")
+                    continue
+                if c.group(1) not in ANN_TYPES:
+                    items.append(("WARN", f"body line {n}: unknown annotation type ann-{c.group(1)}"))
+                stack.append("span")
+            elif tok == "</span>" or m.group(2) is not None and m.group(2) == "/":
+                want = "span" if tok == "</span>" else "small"
+                if want == "small" and "span" not in stack:
+                    continue  # <small> runs may span lines: _validate_yigchung_tags checks them
+                if not stack or stack[-1] != want:
+                    items.append(("ERROR", f"body line {n}: {tok} does not close the innermost open tag: "
+                                           f"{_tag_context(line, m)!r}"))
+                    if want in stack:
+                        while stack and stack.pop() != want:
+                            pass
+                    continue
+                stack.pop()
+            else:
+                if stack:
+                    stack.append("small")
+        if "span" in stack:
+            items.append(("ERROR", f"body line {n}: annotation span not closed on its line"))
 
 
 def _validate_durchens(body, notes, items):
@@ -614,7 +660,8 @@ def validate_edition(data, body):
         else:
             items.append(("INFO", f"source: {matched_url} = {val!r}"))
 
-    if not data.get("lang_tag") and not data.get("language"):
+    # A transliteration names its script instead (checked in transliteration.py).
+    if data.get("file_type") != "transliteration" and not data.get("lang_tag") and not data.get("language"):
         items.append(("ERROR", "lang_tag or language: at least one required"))
 
     if not data.get("file_type"):
@@ -637,6 +684,7 @@ def validate_edition(data, body):
         items.extend(note_problems)
         _validate_segmentation_refs(body, items)
         _validate_yigchung_tags(body, items)
+        _validate_annotation_tags(body, items)
         _validate_durchens(body, notes, items)
 
     return items

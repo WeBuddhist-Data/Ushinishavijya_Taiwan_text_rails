@@ -58,6 +58,7 @@ Authority comes from the human commentary tradition, never from the LLM's parame
   Text/         # root texts
   Commentaries/ # commentaries on the text
   Translations/ # existing translations (block-aligned with the root)
+  Transliteration/ # human-made transliterations (phonetics, other scripts; block-aligned with the root)
   References/   # dictionaries, secondary literature
   Audio/        # recitation and teaching recordings
 2-RAILS/        # compiled interpretive context (primary work area)
@@ -69,8 +70,9 @@ Authority comes from the human commentary tradition, never from the LLM's parame
   Claims/       # optional: consolidated topic pages (raw/ holds per-commentary inventories)
   Keywords/     # optional: descriptive keyword inventories and the source-term registry
   Termbases/    # optional: descriptive cross-track term tables and build caches
-3-TRANSFORMATIONS/      # AI-generated outputs, organised in three categories
+3-TRANSFORMATIONS/      # AI-generated outputs, organised in four categories
   Translations/ # language-by-language translation tracks
+  Transliteration/ # AI-made transliterations, one track per script and readership
   Adaptations/  # audience-targeted retellings (children's, scholarly, …)
   Plans/        # calendar-driven study/practice arcs
 4-SYSTEM/       # guidelines, skills, templates — read-only except Skills/ and scripts/
@@ -81,6 +83,7 @@ Authority comes from the human commentary tradition, never from the LLM's parame
   scripts/      # standalone scripts not bundled inside a skill
   Pipelines/    # optional: multi-stage programs with their own code and CLI
                 # (installed and run, not invoked as skills)
+AI_translation/ # optional: working files of the `translation-pipeline` skill
 ```
 
 The `2-RAILS/` subfolders marked *optional* exist only in vaults that run the corresponding pipeline. A skill whose input folder does not exist in this vault says so and stops — it never invents a location.
@@ -245,7 +248,7 @@ source_description: "where this text came from"
 
 Add external IDs when available: `bdrc_work_id`, `cbeta_id`, `gretil_url`, `dsbc_url`, `suttacentral_id`, `acip_id`.
 
-For commentaries and translations, also include `root_text:` (path) and `covers_verses:` (range, e.g. `1-1–1-1616`).
+For commentaries and translations, also include `root_text:` (path) and `covers_verses:` (range, e.g. `1-1–1-1616`). A transliteration (`file_type: transliteration`) has `script:` in place of `language:`, and `transliteration_of:` (path of the root text).
 
 Full rules in [`../1-SOURCES/About Sources.md`](../1-SOURCES/About%20Sources.md).
 
@@ -330,15 +333,16 @@ transformation_note: "tradition must be specified for this verse"
 
 ---
 
-## 9. `3-TRANSFORMATIONS/` — three categories, per-track governance
+## 9. `3-TRANSFORMATIONS/` — four categories, per-track governance
 
-Three top-level categories, each a top-level subfolder:
+Four top-level categories, each a top-level subfolder:
 
 - **`Translations/`** — language-by-language translations. Each track has `requirements.md` + `termbase.md` + `audience.md` + the generated translation file(s).
+- **`Transliteration/`** — AI-made transliterations of the root text (phonetics, other scripts). Same track files as a translation; `termbase.md` holds fixed spellings. Human-made ones are sources: `1-SOURCES/Transliteration/`.
 - **`Adaptations/`** — audience-targeted retellings. Each track has `requirements.md`, `audience.md`, and optionally `termbase.md`.
 - **`Plans/`** — calendar-driven study/practice arcs. Each plan is language-stratified: one subfolder per published language, each containing `requirements.md`, `termbase.md`, `schedule.md`, `days/`, `communications/`, and `assets/`. The plan root holds only `About <plan-name>.md`.
 
-**Translation / Adaptation contracts:**
+**Translation / Transliteration / Adaptation contracts:**
 
 - **`requirements.md`** — style contract, written in the target language.
 - **`termbase.md`** — vocabulary contract (one rendering per keyword).
@@ -356,7 +360,7 @@ Day files **inline** their verse text by block ID from the stream's designated s
 
 Do not generate from rails whose `status` is not `complete`.
 
-**Beyond the three categories.** Three things may sit alongside them when this vault's `About Transformations.md` documents them:
+**Beyond the four categories.** Three things may sit alongside them when this vault's `About Transformations.md` documents them:
 
 - A **cross-track shared folder** for outputs consumed by several tracks rather than belonging to one (e.g. a per-day package folder feeding more than one plan). Each needs an entry in `About Transformations.md` saying why it is not inside a track.
 - A **machine-baseline folder** (e.g. `Translations/<engine>/`) holding raw machine-translation output. These are not governed tracks: they have no `requirements.md`, are never marked `complete`, and are never cited by another transformation.
@@ -451,11 +455,13 @@ Skills are reusable, step-by-step procedures stored in `4-SYSTEM/Skills/`. Each 
 | Build the bilingual glossary chain | `bilingual-glossary` |
 | Build an interlinear gloss | `interlinear-gloss` |
 | Extract keywords and build the source-term registry | `keyword-extract` |
+| Extract the keywords of an English draft, per block ID | `keyword-extractor` |
 | Extract term definitions from commentaries | `term-definition` · `term-localization` |
 | Extract a commentary's claims | `commentary-claims` |
 | Map a commentary onto the spine | `spine-map` |
 | Consolidate claims into topic pages | `claims-consolidate` |
 | **Transformations** | |
+| Translate a whole text into a language, from first draft to upload | `translation-pipeline` |
 | Machine-baseline translation | `machine-translate` |
 | Zero-shot translation draft | `zeroshot-translate` |
 | Audience-graded, termbase-locked translation | `graded-translate` |

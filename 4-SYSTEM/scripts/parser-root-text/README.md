@@ -11,6 +11,8 @@ Run `linter-root-text` first.
 3. **build_toc** — builds a nested table of contents from the headings (headings are used only here), writes `toc.json`
 4. **build_alignment** — for `file_type` `translation` or `commentary` only, links segments to the root text through transclusions, writes `alignment.json`
 
+For `file_type: transliteration` (see the linter README): no `text.json` and no `toc.json` (the text and its table of contents are the root's). It writes `transliteration.json` (`script`, `phonetics_for`, `transliteration_of`, and the root's `text_id` / `edition_id` when known) and the edition as usual, with `"type": "transliteration"`, `"script"` and `"phonetics_for"` in the edition `metadata` (the library stores `phonetics_for` as given; `library-upload` leaves out any field an environment does not accept, and says so). `phonetics_for` goes as written, for the frontend: it is not the text's language. Segments keep the block IDs, which are the root text's, so each one matches the root segment with the same `reference`. The transclusions above each block are only there for the editor (to show the Tibetan beside the transliteration): they are dropped from the content and never uploaded, and no `alignment.json` is written.
+
 ## Output
 
 ```
@@ -23,6 +25,7 @@ output/
     <stem>.footnotes.json   # footnotes [^fN] with their positions — only when the text has some
     <stem>.toc.json         # nested TOC with character spans
     <stem>.alignment.json   # translation/commentary → root-text alignments
+    <stem>.transliteration.json  # transliteration only: script and root text, in place of text.json and toc.json
 ```
 
 ## Edition
