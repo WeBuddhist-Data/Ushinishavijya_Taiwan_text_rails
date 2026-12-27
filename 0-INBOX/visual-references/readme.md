@@ -2,7 +2,7 @@
 
 ## [Khyentse Wangpo lineage · Asset bank](khyentse-wangpo/readme.md)
 
-Start with [the portrait](khyentse-wangpo/originals/83628.webp) for the jeweled hook and [the red flower on the hand-held vase](khyentse-wangpo/vase/vase-palm.webp). Use [the group painting](khyentse-wangpo/originals/83938.webp) for the four surrounding Ushnishas. The [bank](khyentse-wangpo/readme.md) has 78 details and 17 transparent layers, including separate protector studies from the HAR collection.
+Start every asset with [the main thangka 83938](khyentse-wangpo/originals/83938.webp). The [bank](khyentse-wangpo/readme.md) has 51 details from this painting and 47 comparisons. See [Padma’s flower cluster](khyentse-wangpo/fittings/padma-fitting.webp) and the [four protectors](khyentse-wangpo/surroundings/spacing.webp). The portrait and HAR studies help clarify matching details.
 
 ## Supplementary paintings from Himalayan Art Resources
 
