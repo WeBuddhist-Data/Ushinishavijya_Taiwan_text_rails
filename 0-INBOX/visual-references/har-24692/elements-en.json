@@ -1,0 +1,306 @@
+{
+  "id": "har-24692",
+  "title": "Flaming halos and stepped stūpa",
+  "origin": "Nepal",
+  "date_range": [
+    1700,
+    1799
+  ],
+  "collection": "Private",
+  "status": "draft",
+  "medium": "Ground mineral pigment on cotton",
+  "catalog_language": "en",
+  "source": {
+    "item": "https://www.himalayanart.org/items/24692",
+    "viewer": "https://www.himalayanart.org/items/24692/images/primary",
+    "selected_view": "https://www.himalayanart.org/items/24692/images/primary#15,-2401,391,-1864",
+    "accessed": "2026-12-27",
+    "credit": "Image courtesy of Private Collections. Via Himalayan Art Resources, item 24692.",
+    "rights": "https://www.himalayanart.org/introduction/#copyright",
+    "notice": "The repository’s CC0 dedication excludes these third-party images and their details.",
+    "submitted_views": [
+      "https://www.himalayanart.org/items/24692/images/primary#15,-2401,391,-1864"
+    ]
+  },
+  "image": {
+    "file": "har-24692.jpg",
+    "width": 2354,
+    "height": 3123,
+    "sha256": "eb4ac6e9ddf7ea84adda618f78e7915dc2598861b49689e6e8729ff22d2b0141",
+    "metadata": "https://har-assets.s3.amazonaws.com/tiles/2/4/6/24692/metadata.json",
+    "zoom": 4,
+    "columns": 10,
+    "rows": 13,
+    "tile_size": 256,
+    "assembly": "Original JPEG coefficients joined at the highest viewer level, with the padded right and bottom edges trimmed."
+  },
+  "coordinates": "[x, y, width, height] in native pixels from the upper left, x rightward and y downward. Width and height are pixel counts.",
+  "practice": {
+    "title": "The Immaculate Jewel",
+    "source": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md"
+  },
+  "visible": "The four standing figures have distinct silhouettes against red flames. The blue figure at lower left raises a slender blade. An inscription extends across the bottom.",
+  "illustration_note": "Compare the blue figure’s stance with Acala. The sword arm is useful here, though the shape of a hook in the other hand is difficult to resolve.",
+  "practice_passage": {
+    "block": "5-23",
+    "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+  },
+  "elements": [
+    {
+      "id": "yellow-protector",
+      "label": "Yellow protector",
+      "file": "details/yellow-protector.jpg",
+      "xywh": [
+        32,
+        1488,
+        352,
+        448
+      ],
+      "width": 352,
+      "height": 448,
+      "har_view": "https://www.himalayanart.org/items/24692/images/primary#32,-1936,384,-1488",
+      "sha256": "bc9b0d5e3442f73b2f2b5e0eecb10c372c5b97fe19901461f8bef49a517c293b",
+      "group": "Four protectors"
+    },
+    {
+      "id": "blue-protector",
+      "label": "Blue protector",
+      "file": "details/blue-protector.jpg",
+      "xywh": [
+        48,
+        1904,
+        352,
+        432
+      ],
+      "width": 352,
+      "height": 432,
+      "har_view": "https://www.himalayanart.org/items/24692/images/primary#48,-2336,400,-1904",
+      "sha256": "56a8770818f3eb9ca218b396bf5ea5394e12182079439ac80648edccea449214",
+      "group": "Four protectors"
+    },
+    {
+      "id": "red-protector",
+      "label": "Red protector",
+      "file": "details/red-protector.jpg",
+      "xywh": [
+        1968,
+        1472,
+        368,
+        432
+      ],
+      "width": 368,
+      "height": 432,
+      "har_view": "https://www.himalayanart.org/items/24692/images/primary#1968,-1904,2336,-1472",
+      "sha256": "35a5e9f8b68b88fa8d4b000ccd133b2c9fec1899d5b8124f9a005a0d4dbc5e7a",
+      "group": "Four protectors"
+    },
+    {
+      "id": "green-protector",
+      "label": "Green figure",
+      "file": "details/green-protector.jpg",
+      "xywh": [
+        1968,
+        1888,
+        368,
+        432
+      ],
+      "width": 368,
+      "height": 432,
+      "har_view": "https://www.himalayanart.org/items/24692/images/primary#1968,-2320,2336,-1888",
+      "sha256": "8efffd4e723cae3ad153239dfcb1cb2c3cc10394c401207c9ef5799061f6c304",
+      "group": "Four protectors"
+    },
+    {
+      "id": "dome",
+      "label": "Figures inside the dome",
+      "file": "details/dome.jpg",
+      "xywh": [
+        864,
+        944,
+        640,
+        480
+      ],
+      "width": 640,
+      "height": 480,
+      "har_view": "https://www.himalayanart.org/items/24692/images/primary#864,-1424,1504,-944",
+      "sha256": "b66c93e61387d836ca7ceeb756ba4c561c081c1b60012b7342208cb906f9d37a",
+      "group": "Stūpa and landscape"
+    },
+    {
+      "id": "spire",
+      "label": "Spire",
+      "file": "details/spire.jpg",
+      "xywh": [
+        832,
+        320,
+        736,
+        736
+      ],
+      "width": 736,
+      "height": 736,
+      "har_view": "https://www.himalayanart.org/items/24692/images/primary#832,-1056,1568,-320",
+      "sha256": "a7f313a5724a39a66022ab59993d46aad9ccc5ec1163f374fd4511c4f63fdb55",
+      "group": "Stūpa and landscape"
+    },
+    {
+      "id": "tiered-base",
+      "label": "Tiered base",
+      "file": "details/tiered-base.jpg",
+      "xywh": [
+        560,
+        1328,
+        1232,
+        768
+      ],
+      "width": 1232,
+      "height": 768,
+      "har_view": "https://www.himalayanart.org/items/24692/images/primary#560,-2096,1792,-1328",
+      "sha256": "05e67c32832eac5e23c7e30c12b0bf62bf00ca508442889c30f29c328c4bc11d",
+      "group": "Stūpa and landscape"
+    },
+    {
+      "id": "lotus-base",
+      "label": "Lotus base",
+      "file": "details/lotus-base.jpg",
+      "xywh": [
+        416,
+        1984,
+        1520,
+        368
+      ],
+      "width": 1520,
+      "height": 368,
+      "har_view": "https://www.himalayanart.org/items/24692/images/primary#416,-2352,1936,-1984",
+      "sha256": "b5962e08a768beb19274fb5875a06e959edd25433edd7fc5b65c174b1714d638",
+      "group": "Stūpa and landscape"
+    },
+    {
+      "id": "hills",
+      "label": "Hills",
+      "file": "details/hills.jpg",
+      "xywh": [
+        768,
+        416,
+        384,
+        592
+      ],
+      "width": 384,
+      "height": 592,
+      "har_view": "https://www.himalayanart.org/items/24692/images/primary#768,-1008,1152,-416",
+      "sha256": "edd5f7a2406a5145c880e389d5568005d08c6658f0d043c7878ad8ad669e6bec",
+      "group": "Stūpa and landscape"
+    },
+    {
+      "id": "paired-figures",
+      "label": "Paired figures",
+      "file": "details/paired-figures.jpg",
+      "xywh": [
+        32,
+        400,
+        512,
+        720
+      ],
+      "width": 512,
+      "height": 720,
+      "har_view": "https://www.himalayanart.org/items/24692/images/primary#32,-1120,544,-400",
+      "sha256": "8ab197194ac4b6b515d95b1b587b5113856e16c0c8aa3f040bd050a7ab577050",
+      "group": "Figures and clouds"
+    },
+    {
+      "id": "white-figure",
+      "label": "White seated figure",
+      "file": "details/white-figure.jpg",
+      "xywh": [
+        1808,
+        384,
+        512,
+        720
+      ],
+      "width": 512,
+      "height": 720,
+      "har_view": "https://www.himalayanart.org/items/24692/images/primary#1808,-1104,2320,-384",
+      "sha256": "8c3b452f8899cbe4466d0dd67104226ce7036625b5e66d165cfe38bc5f88e163",
+      "group": "Figures and clouds"
+    },
+    {
+      "id": "cloud-scroll",
+      "label": "Cloud scroll",
+      "file": "details/cloud-scroll.jpg",
+      "xywh": [
+        480,
+        672,
+        368,
+        480
+      ],
+      "width": 368,
+      "height": 480,
+      "har_view": "https://www.himalayanart.org/items/24692/images/primary#480,-1152,848,-672",
+      "sha256": "0ecd59a202d53f1c8a631c450b16d779c4959cb8e62d0dd7f9e6a1061d69aa9d",
+      "group": "Figures and clouds"
+    },
+    {
+      "id": "canopy",
+      "label": "Canopy",
+      "file": "details/canopy.jpg",
+      "xywh": [
+        768,
+        2272,
+        480,
+        416
+      ],
+      "width": 480,
+      "height": 416,
+      "har_view": "https://www.himalayanart.org/items/24692/images/primary#768,-2688,1248,-2272",
+      "sha256": "3aafccc6176fe0da8c702d71fff46efcbe05c3dc80390bf1cf480b7da38b6107",
+      "group": "Chariot, offerings and inscription"
+    },
+    {
+      "id": "chariot",
+      "label": "Chariot and passengers",
+      "file": "details/chariot.jpg",
+      "xywh": [
+        576,
+        2304,
+        816,
+        752
+      ],
+      "width": 816,
+      "height": 752,
+      "har_view": "https://www.himalayanart.org/items/24692/images/primary#576,-3056,1392,-2304",
+      "sha256": "e638bfad51821fef4cdd2f8695cbda7b0d2bb9a81de06b8893117589cde9c4b9",
+      "group": "Chariot, offerings and inscription"
+    },
+    {
+      "id": "offerings",
+      "label": "Offerings",
+      "file": "details/offerings.jpg",
+      "xywh": [
+        1696,
+        2512,
+        608,
+        544
+      ],
+      "width": 608,
+      "height": 544,
+      "har_view": "https://www.himalayanart.org/items/24692/images/primary#1696,-3056,2304,-2512",
+      "sha256": "b26b6ded20f0967042b08b9edb9f87e5fee09f0d56271b94c2397098bf6d66ac",
+      "group": "Chariot, offerings and inscription"
+    },
+    {
+      "id": "inscription",
+      "label": "Inscription",
+      "file": "details/inscription.jpg",
+      "xywh": [
+        32,
+        2976,
+        2304,
+        144
+      ],
+      "width": 2304,
+      "height": 144,
+      "har_view": "https://www.himalayanart.org/items/24692/images/primary#32,-3120,2336,-2976",
+      "sha256": "2db687c9a29a6f2ddba95608a7547f341d70372298bda6e6c8e7f7eabc0f7eac",
+      "group": "Chariot, offerings and inscription"
+    }
+  ]
+}

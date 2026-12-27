@@ -1,0 +1,274 @@
+{
+  "id": "har-85708",
+  "title": "Stūpa with a textile mount",
+  "origin": "Central Tibet",
+  "date_range": [
+    1800,
+    1899
+  ],
+  "collection": "Los Angeles County Museum of Art",
+  "status": "draft",
+  "medium": "Ground mineral pigment on cotton",
+  "catalog_language": "en",
+  "source": {
+    "item": "https://www.himalayanart.org/items/85708",
+    "viewer": "https://www.himalayanart.org/items/85708/images/primary",
+    "selected_view": "https://www.himalayanart.org/items/85708/images/primary#580,-962,810,-631",
+    "accessed": "2026-12-27",
+    "credit": "Photograph © 2004 Museum Associates/LACMA. Via Himalayan Art Resources, item 85708.",
+    "rights": "https://www.himalayanart.org/introduction/#copyright",
+    "notice": "The repository’s CC0 dedication excludes these third-party images and their details.",
+    "submitted_views": [
+      "https://www.himalayanart.org/items/85708/images/primary#580,-962,810,-631"
+    ]
+  },
+  "image": {
+    "file": "har-85708.jpg",
+    "width": 1407,
+    "height": 2100,
+    "sha256": "0994026d802020621b6048258509b8e1efd93945c7cfa2bc3d1d9427924565e1",
+    "metadata": "https://har-assets.s3.amazonaws.com/tiles/8/5/7/85708/metadata.json",
+    "zoom": 4,
+    "columns": 6,
+    "rows": 9,
+    "tile_size": 256,
+    "assembly": "Original JPEG coefficients joined at the highest viewer level, with the padded right and bottom edges trimmed."
+  },
+  "coordinates": "[x, y, width, height] in native pixels from the upper left, x rightward and y downward. Width and height are pixel counts.",
+  "practice": {
+    "title": "The Immaculate Jewel",
+    "source": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md"
+  },
+  "visible": "The painted field sits inside a wide patterned mount. Four figures edged in curling flames flank the stūpa, with a dark gray-blue figure below the red figure.",
+  "illustration_note": "Compare the gray-blue body and halo with the description of Mahābala. The small scale makes the hand-held objects hard to identify.",
+  "practice_passage": {
+    "block": "5-23",
+    "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+  },
+  "elements": [
+    {
+      "id": "painted-field",
+      "label": "Painted field",
+      "file": "details/painted-field.jpg",
+      "xywh": [
+        272,
+        368,
+        848,
+        1088
+      ],
+      "width": 848,
+      "height": 1088,
+      "har_view": "https://www.himalayanart.org/items/85708/images/primary#272,-1456,1120,-368",
+      "sha256": "44858b654c89299f138e70e563d3fcfe8d6768c8dc29dd268352bd08c66fad4a",
+      "group": "Painted field and protectors"
+    },
+    {
+      "id": "pale-protector",
+      "label": "Pale protector",
+      "file": "details/pale-protector.jpg",
+      "xywh": [
+        400,
+        800,
+        176,
+        192
+      ],
+      "width": 176,
+      "height": 192,
+      "har_view": "https://www.himalayanart.org/items/85708/images/primary#400,-992,576,-800",
+      "sha256": "23bcc1dba142121dba054752ab5b6417f92178581ba0c972ddb36ef91dd196f0",
+      "group": "Painted field and protectors"
+    },
+    {
+      "id": "blue-protector",
+      "label": "Blue protector",
+      "file": "details/blue-protector.jpg",
+      "xywh": [
+        336,
+        960,
+        192,
+        192
+      ],
+      "width": 192,
+      "height": 192,
+      "har_view": "https://www.himalayanart.org/items/85708/images/primary#336,-1152,528,-960",
+      "sha256": "9abf667540f66f8d58ea2ff06dcb825a94e005163c7c3e19ead0bae45b4b4c0f",
+      "group": "Painted field and protectors"
+    },
+    {
+      "id": "red-protector",
+      "label": "Red protector",
+      "file": "details/red-protector.jpg",
+      "xywh": [
+        800,
+        784,
+        176,
+        208
+      ],
+      "width": 176,
+      "height": 208,
+      "har_view": "https://www.himalayanart.org/items/85708/images/primary#800,-992,976,-784",
+      "sha256": "6814c2e5c0265d230398c2575a52bced5cab3a321988103c7958f5353b27595b",
+      "group": "Painted field and protectors"
+    },
+    {
+      "id": "slate-protector",
+      "label": "Gray-blue figure",
+      "file": "details/slate-protector.jpg",
+      "xywh": [
+        864,
+        944,
+        176,
+        208
+      ],
+      "width": 176,
+      "height": 208,
+      "har_view": "https://www.himalayanart.org/items/85708/images/primary#864,-1152,1040,-944",
+      "sha256": "d71896161cdc4eba40db6ba8da720cb674a294495fc42854883850e1e3755b64",
+      "group": "Painted field and protectors"
+    },
+    {
+      "id": "dome",
+      "label": "Figures inside the dome",
+      "file": "details/dome.jpg",
+      "xywh": [
+        592,
+        736,
+        192,
+        192
+      ],
+      "width": 192,
+      "height": 192,
+      "har_view": "https://www.himalayanart.org/items/85708/images/primary#592,-928,784,-736",
+      "sha256": "0da6e2a3d9d721fada0ccdf4a13cd87de7b77d63a065c18e657750d9bdcb0a8e",
+      "group": "Stūpa and architecture"
+    },
+    {
+      "id": "temple",
+      "label": "Temple",
+      "file": "details/temple.jpg",
+      "xywh": [
+        416,
+        512,
+        576,
+        352
+      ],
+      "width": 576,
+      "height": 352,
+      "har_view": "https://www.himalayanart.org/items/85708/images/primary#416,-864,992,-512",
+      "sha256": "989c8526fda2a326e8cd1b4c27a46de4a8257abd3fbab8003accd43a548ac592",
+      "group": "Stūpa and architecture"
+    },
+    {
+      "id": "lotus-base",
+      "label": "Lotus base",
+      "file": "details/lotus-base.jpg",
+      "xywh": [
+        416,
+        1072,
+        560,
+        176
+      ],
+      "width": 560,
+      "height": 176,
+      "har_view": "https://www.himalayanart.org/items/85708/images/primary#416,-1248,976,-1072",
+      "sha256": "4eeca7b177e5e6f4bf312d406f43f27e71d66fbd1341737a6af6c762edecf9ff",
+      "group": "Stūpa and architecture"
+    },
+    {
+      "id": "shrines",
+      "label": "Shrines",
+      "file": "details/shrines.jpg",
+      "xywh": [
+        272,
+        672,
+        208,
+        304
+      ],
+      "width": 208,
+      "height": 304,
+      "har_view": "https://www.himalayanart.org/items/85708/images/primary#272,-976,480,-672",
+      "sha256": "070c03b227e9c5a572ed5c9ef59987d264d97d488d22cafb5629a3545df729a6",
+      "group": "Stūpa and architecture"
+    },
+    {
+      "id": "clouds",
+      "label": "Clouds",
+      "file": "details/clouds.jpg",
+      "xywh": [
+        384,
+        368,
+        608,
+        192
+      ],
+      "width": 608,
+      "height": 192,
+      "har_view": "https://www.himalayanart.org/items/85708/images/primary#384,-560,992,-368",
+      "sha256": "df0c3fdb07cda46e167ea414a4e5a270b8362726a96defc92a9b2323d351c092",
+      "group": "Clouds and procession"
+    },
+    {
+      "id": "procession",
+      "label": "Procession",
+      "file": "details/procession.jpg",
+      "xywh": [
+        288,
+        1184,
+        816,
+        160
+      ],
+      "width": 816,
+      "height": 160,
+      "har_view": "https://www.himalayanart.org/items/85708/images/primary#288,-1344,1104,-1184",
+      "sha256": "af6eda458c980278d851ab84d0d17c139235922140beaf3164a59fa1d80927a9",
+      "group": "Clouds and procession"
+    },
+    {
+      "id": "bird-panel",
+      "label": "Bird panel",
+      "file": "details/bird-panel.jpg",
+      "xywh": [
+        480,
+        1520,
+        448,
+        464
+      ],
+      "width": 448,
+      "height": 464,
+      "har_view": "https://www.himalayanart.org/items/85708/images/primary#480,-1984,928,-1520",
+      "sha256": "5bd4f9e51195c41f2b1142f3364abec348031ff886197883a2430c1c26d6cbf7",
+      "group": "Textile details"
+    },
+    {
+      "id": "dragons",
+      "label": "Dragons",
+      "file": "details/dragons.jpg",
+      "xywh": [
+        64,
+        1536,
+        432,
+        496
+      ],
+      "width": 432,
+      "height": 496,
+      "har_view": "https://www.himalayanart.org/items/85708/images/primary#64,-2032,496,-1536",
+      "sha256": "4b87f024ef20a455f220156ccd4a56595c4855317ba6a67ba20e59d966de0e37",
+      "group": "Textile details"
+    },
+    {
+      "id": "medallion",
+      "label": "Medallion",
+      "file": "details/medallion.jpg",
+      "xywh": [
+        560,
+        48,
+        256,
+        272
+      ],
+      "width": 256,
+      "height": 272,
+      "har_view": "https://www.himalayanart.org/items/85708/images/primary#560,-320,816,-48",
+      "sha256": "0ea26d7b8e09fd0d4b991c86707e2e4982c306ede48ebbe778f3b74f516e14f9",
+      "group": "Textile details"
+    }
+  ]
+}

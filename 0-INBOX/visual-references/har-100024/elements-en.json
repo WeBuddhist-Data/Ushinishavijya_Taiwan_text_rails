@@ -1,0 +1,344 @@
+{
+  "id": "har-100024",
+  "title": "Stūpa and four protectors",
+  "origin": "Nepal",
+  "date_range": [
+    1800,
+    1899
+  ],
+  "collection": "Rubin Museum of Art",
+  "status": "draft",
+  "medium": "Ground mineral pigment on cotton",
+  "catalog_language": "en",
+  "source": {
+    "item": "https://www.himalayanart.org/items/100024",
+    "viewer": "https://www.himalayanart.org/items/100024/images/primary",
+    "selected_view": "https://www.himalayanart.org/items/100024/images/primary#1043,-6081,2219,-4382",
+    "accessed": "2026-12-27",
+    "credit": "Photograph © 2004 Rubin Museum of Art. Via Himalayan Art Resources, item 100024.",
+    "rights": "https://www.himalayanart.org/introduction/#copyright",
+    "notice": "The repository’s CC0 dedication excludes these third-party images and their details.",
+    "submitted_views": [
+      "https://www.himalayanart.org/items/100024/images/primary#4183,-4380,5197,-2914",
+      "https://www.himalayanart.org/items/100024/images/primary#1043,-6081,2219,-4382"
+    ]
+  },
+  "image": {
+    "file": "har-100024.jpg",
+    "width": 6474,
+    "height": 9000,
+    "sha256": "6321cc9ec4cfc9358ef88e2116c7a391aeac01f5768fb1685ed66318f6fc39f7",
+    "metadata": "https://har-assets.s3.amazonaws.com/tiles/1/0/0/100024/metadata.json",
+    "zoom": 6,
+    "columns": 26,
+    "rows": 36,
+    "tile_size": 256,
+    "assembly": "Full-size JPEG for viewing. The companion JPEG XL preserves the original assembled JPEG losslessly."
+  },
+  "coordinates": "[x, y, width, height] in native pixels from the upper left, x rightward and y downward. Width and height are pixel counts.",
+  "practice": {
+    "title": "The Immaculate Jewel",
+    "source": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md"
+  },
+  "visible": "The yellow figure’s hand holds several loops of white cord. The dark blue figure carries a tall blade. The alternating feet and knees are easy to follow against the pale lotus seats.",
+  "illustration_note": "Compare the blade and lasso with the descriptions of Acala and Takkirāja. The painting’s green figure differs from the gray Mahābala described in the practice.",
+  "practice_passage": {
+    "block": "5-23",
+    "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+  },
+  "archive": {
+    "file": "har-100024.jxl",
+    "sha256": "5386374e81a9f4a97414ca785ad7a8e87772a637add6079be1f1433d8e794d48",
+    "reconstructed_jpeg_sha256": "75848716cf59debf93c2f291d1552341bfa7f799bca04729943e33e0e05d89cf"
+  },
+  "elements": [
+    {
+      "id": "yellow-protector",
+      "label": "Yellow protector",
+      "file": "details/yellow-protector.jpg",
+      "xywh": [
+        1248,
+        2928,
+        1408,
+        1376
+      ],
+      "width": 1408,
+      "height": 1376,
+      "har_view": "https://www.himalayanart.org/items/100024/images/primary#1248,-4304,2656,-2928",
+      "sha256": "3c8c95aa09c1a3a2e54833ccacc3566a9540b3fd087c6237b5016ece4f9aab44",
+      "group": "Four protectors"
+    },
+    {
+      "id": "blue-protector",
+      "label": "Blue protector",
+      "file": "details/blue-protector.jpg",
+      "xywh": [
+        944,
+        4576,
+        1456,
+        1328
+      ],
+      "width": 1456,
+      "height": 1328,
+      "har_view": "https://www.himalayanart.org/items/100024/images/primary#944,-5904,2400,-4576",
+      "sha256": "a5a7d4970680d69a20e69e464af721751e680671360ce13ac0b90f9c309d1cd2",
+      "group": "Four protectors"
+    },
+    {
+      "id": "red-protector",
+      "label": "Red protector",
+      "file": "details/red-protector.jpg",
+      "xywh": [
+        3952,
+        3008,
+        1376,
+        1296
+      ],
+      "width": 1376,
+      "height": 1296,
+      "har_view": "https://www.himalayanart.org/items/100024/images/primary#3952,-4304,5328,-3008",
+      "sha256": "5e75158a9a45ae49aeae9a84b63012fffd46e0407c7d16f99041824d5859263e",
+      "group": "Four protectors"
+    },
+    {
+      "id": "green-protector",
+      "label": "Green figure",
+      "file": "details/green-protector.jpg",
+      "xywh": [
+        4064,
+        4608,
+        1376,
+        1376
+      ],
+      "width": 1376,
+      "height": 1376,
+      "har_view": "https://www.himalayanart.org/items/100024/images/primary#4064,-5984,5440,-4608",
+      "sha256": "c340b8d16d2c9b6b4db55b0f07d42b95c48ca53a91ad1975e281a2e842e5510d",
+      "group": "Four protectors"
+    },
+    {
+      "id": "yellow-hand",
+      "label": "Yellow figure’s lasso",
+      "file": "details/yellow-hand.jpg",
+      "xywh": [
+        2032,
+        3504,
+        448,
+        592
+      ],
+      "width": 448,
+      "height": 592,
+      "har_view": "https://www.himalayanart.org/items/100024/images/primary#2032,-4096,2480,-3504",
+      "sha256": "9bce11416ea240060885a91806d460224c76141f1e10f653bcc9206272f22dd5",
+      "group": "Hands, blade and garment"
+    },
+    {
+      "id": "blue-blade",
+      "label": "Blue figure’s blade",
+      "file": "details/blue-blade.jpg",
+      "xywh": [
+        1072,
+        4944,
+        336,
+        640
+      ],
+      "width": 336,
+      "height": 640,
+      "har_view": "https://www.himalayanart.org/items/100024/images/primary#1072,-5584,1408,-4944",
+      "sha256": "ca1d81b8576e93eae9840ec7ace42360c7b8d3c9fafc3d8e6c1ce8374d628db0",
+      "group": "Hands, blade and garment"
+    },
+    {
+      "id": "red-hand",
+      "label": "Red figure’s raised hand",
+      "file": "details/red-hand.jpg",
+      "xywh": [
+        4112,
+        3184,
+        528,
+        496
+      ],
+      "width": 528,
+      "height": 496,
+      "har_view": "https://www.himalayanart.org/items/100024/images/primary#4112,-3680,4640,-3184",
+      "sha256": "574e1e0b82826bddc26d29e12eb0f45ffc38ddf301552161f2662c6e7907fe96",
+      "group": "Hands, blade and garment"
+    },
+    {
+      "id": "green-hand",
+      "label": "Green figure’s raised hand",
+      "file": "details/green-hand.jpg",
+      "xywh": [
+        4320,
+        4880,
+        432,
+        672
+      ],
+      "width": 432,
+      "height": 672,
+      "har_view": "https://www.himalayanart.org/items/100024/images/primary#4320,-5552,4752,-4880",
+      "sha256": "07394632e057405fcdb9f59c82034f94bc050077787c73c09a71f283150012b7",
+      "group": "Hands, blade and garment"
+    },
+    {
+      "id": "tiger-skin",
+      "label": "Tiger skin",
+      "file": "details/tiger-skin.jpg",
+      "xywh": [
+        1456,
+        3680,
+        944,
+        464
+      ],
+      "width": 944,
+      "height": 464,
+      "har_view": "https://www.himalayanart.org/items/100024/images/primary#1456,-4144,2400,-3680",
+      "sha256": "64289547f9529cf7b3440a888589a850a83619b3a10ccc70c604b3a315ac18db",
+      "group": "Hands, blade and garment"
+    },
+    {
+      "id": "spire",
+      "label": "Spire",
+      "file": "details/spire.jpg",
+      "xywh": [
+        2496,
+        1728,
+        1552,
+        1904
+      ],
+      "width": 1552,
+      "height": 1904,
+      "har_view": "https://www.himalayanart.org/items/100024/images/primary#2496,-3632,4048,-1728",
+      "sha256": "365ca7cf902169e42c37cd5dc642c8fb7f994bd90cb740a912dc12d7d0383cb2",
+      "group": "Stūpa and figures above"
+    },
+    {
+      "id": "dome",
+      "label": "Figures inside the dome",
+      "file": "details/dome.jpg",
+      "xywh": [
+        2688,
+        3264,
+        1200,
+        896
+      ],
+      "width": 1200,
+      "height": 896,
+      "har_view": "https://www.himalayanart.org/items/100024/images/primary#2688,-4160,3888,-3264",
+      "sha256": "8ac1a5c146d42d046023de21b08700070af35fb4f0965a347b3afcda478eba25",
+      "group": "Stūpa and figures above"
+    },
+    {
+      "id": "lower-shrine",
+      "label": "Lower shrine",
+      "file": "details/lower-shrine.jpg",
+      "xywh": [
+        2272,
+        4848,
+        2016,
+        864
+      ],
+      "width": 2016,
+      "height": 864,
+      "har_view": "https://www.himalayanart.org/items/100024/images/primary#2272,-5712,4288,-4848",
+      "sha256": "6a90263b8d0e81a2e5ffd208a2b99d048976f491f4134e1e82c842742c1776e6",
+      "group": "Stūpa and figures above"
+    },
+    {
+      "id": "lotus-base",
+      "label": "Lotus base",
+      "file": "details/lotus-base.jpg",
+      "xywh": [
+        1184,
+        6048,
+        4112,
+        688
+      ],
+      "width": 4112,
+      "height": 688,
+      "har_view": "https://www.himalayanart.org/items/100024/images/primary#1184,-6736,5296,-6048",
+      "sha256": "01d0571e5d0c6845fd499cd375ca01a7ab82cd587582822796ac50d988ab184b",
+      "group": "Stūpa and figures above"
+    },
+    {
+      "id": "buddhas",
+      "label": "Buddhas",
+      "file": "details/buddhas.jpg",
+      "xywh": [
+        224,
+        160,
+        6080,
+        1424
+      ],
+      "width": 6080,
+      "height": 1424,
+      "har_view": "https://www.himalayanart.org/items/100024/images/primary#224,-1584,6304,-160",
+      "sha256": "58a71df4e833089c7a994e9f8b27420aead6b4f4f5db2f4bd05ca66896fb882c",
+      "group": "Stūpa and figures above"
+    },
+    {
+      "id": "seated-pair",
+      "label": "Seated pair",
+      "file": "details/seated-pair.jpg",
+      "xywh": [
+        336,
+        1424,
+        2416,
+        1456
+      ],
+      "width": 2416,
+      "height": 1456,
+      "har_view": "https://www.himalayanart.org/items/100024/images/primary#336,-2880,2752,-1424",
+      "sha256": "bbc862b173cab0b07f3ff25467b845f5a58019983c2a7cd7be51f39842da91ad",
+      "group": "Stūpa and figures above"
+    },
+    {
+      "id": "chariot",
+      "label": "Chariot and passengers",
+      "file": "details/chariot.jpg",
+      "xywh": [
+        2416,
+        6512,
+        1536,
+        1136
+      ],
+      "width": 1536,
+      "height": 1136,
+      "har_view": "https://www.himalayanart.org/items/100024/images/primary#2416,-7648,3952,-6512",
+      "sha256": "2c6e3631b63de6eba6dc5d090b5a96dba7e21f1f33b6cc62af22a1a372226e16",
+      "group": "Procession and offerings"
+    },
+    {
+      "id": "altar",
+      "label": "Altar",
+      "file": "details/altar.jpg",
+      "xywh": [
+        304,
+        6448,
+        1264,
+        1200
+      ],
+      "width": 1264,
+      "height": 1200,
+      "har_view": "https://www.himalayanart.org/items/100024/images/primary#304,-7648,1568,-6448",
+      "sha256": "d0440c75e29d4e7427f2796b6bb85a157acd5cacc781c771ece54af82cba48b0",
+      "group": "Procession and offerings"
+    },
+    {
+      "id": "devotees",
+      "label": "Devotees",
+      "file": "details/devotees.jpg",
+      "xywh": [
+        3904,
+        7920,
+        1536,
+        832
+      ],
+      "width": 1536,
+      "height": 832,
+      "har_view": "https://www.himalayanart.org/items/100024/images/primary#3904,-8752,5440,-7920",
+      "sha256": "694801edd72eba6c4f83466b6e0188659a7d2c9ca5b05b647c8cfb11f3f7c288",
+      "group": "Procession and offerings"
+    }
+  ]
+}

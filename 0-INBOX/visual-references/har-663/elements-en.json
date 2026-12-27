@@ -1,0 +1,322 @@
+{
+  "id": "har-663",
+  "title": "Uṣṇīṣavijayā beneath a jeweled spire",
+  "origin": "Western Tibet",
+  "date_range": [
+    1400,
+    1499
+  ],
+  "collection": "Rubin Museum of Art",
+  "status": "draft",
+  "medium": "Ground mineral pigment on cotton",
+  "catalog_language": "en",
+  "source": {
+    "item": "https://www.himalayanart.org/items/663",
+    "viewer": "https://www.himalayanart.org/items/663/images/primary",
+    "selected_view": "https://www.himalayanart.org/items/663/images/primary#3503,-4939,4252,-3869",
+    "accessed": "2026-12-27",
+    "credit": "Photograph © 2004 Rubin Museum of Art. Via Himalayan Art Resources, item 663.",
+    "rights": "https://www.himalayanart.org/introduction/#copyright",
+    "notice": "The repository’s CC0 dedication excludes these third-party images and their details.",
+    "submitted_views": [
+      "https://www.himalayanart.org/items/663/images/primary#3503,-4939,4252,-3869"
+    ]
+  },
+  "image": {
+    "file": "har-663.jpg",
+    "width": 7474,
+    "height": 8211,
+    "sha256": "7799f6e6192576bf773358eb8435236bc99dcbd02ec4ad375afd6926be2f8355",
+    "metadata": "https://har-assets.s3.amazonaws.com/tiles/6/6/3/663/metadata.json",
+    "zoom": 6,
+    "columns": 30,
+    "rows": 33,
+    "tile_size": 256,
+    "assembly": "Original JPEG coefficients joined at the highest viewer level, with the padded right and bottom edges trimmed."
+  },
+  "coordinates": "[x, y, width, height] in native pixels from the upper left, x rightward and y downward. Width and height are pixel counts.",
+  "practice": {
+    "title": "The Immaculate Jewel",
+    "source": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md"
+  },
+  "visible": "The central figure wears a pointed crown and red robes. A gold vase sits in the lap below the hands at the heart. Two standing attendants flank the seat, and four dark figures occupy the register below.",
+  "illustration_note": "Study the vase, drapery and downward-facing hand separately. The practice specifies one face, two arms and a jeweled hook. This painting shows a multi-armed form.",
+  "practice_passage": {
+    "block": "5-21",
+    "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L506-L520"
+  },
+  "elements": [
+    {
+      "id": "faces",
+      "label": "Faces and crown",
+      "file": "details/faces.jpg",
+      "xywh": [
+        3120,
+        2304,
+        1120,
+        1184
+      ],
+      "width": 1120,
+      "height": 1184,
+      "har_view": "https://www.himalayanart.org/items/663/images/primary#3120,-3488,4240,-2304",
+      "sha256": "b59a140aaef1740e1fbee0bf90c46dc1c7021853051c1750085e3c0a29916e3d",
+      "group": "Faces and hands"
+    },
+    {
+      "id": "crown",
+      "label": "Crown",
+      "file": "details/crown.jpg",
+      "xywh": [
+        3184,
+        2336,
+        1008,
+        560
+      ],
+      "width": 1008,
+      "height": 560,
+      "har_view": "https://www.himalayanart.org/items/663/images/primary#3184,-2896,4192,-2336",
+      "sha256": "bf4083118a56f5292222b1ddf158e6a4ce73b9a42bab6e0d0c7cb0a107f7d278",
+      "group": "Faces and hands"
+    },
+    {
+      "id": "vase",
+      "label": "Vase and supporting palm",
+      "file": "details/vase.jpg",
+      "xywh": [
+        3264,
+        4144,
+        1024,
+        688
+      ],
+      "width": 1024,
+      "height": 688,
+      "har_view": "https://www.himalayanart.org/items/663/images/primary#3264,-4832,4288,-4144",
+      "sha256": "52fe8ad38141b180fb16346596d222d44be997e36347ef5277149211fcf02b58",
+      "group": "Faces and hands"
+    },
+    {
+      "id": "heart",
+      "label": "Hands at the heart",
+      "file": "details/heart.jpg",
+      "xywh": [
+        3312,
+        3584,
+        848,
+        736
+      ],
+      "width": 848,
+      "height": 736,
+      "har_view": "https://www.himalayanart.org/items/663/images/primary#3312,-4320,4160,-3584",
+      "sha256": "7a2e2c088d12a0ee9b18a45dfbe780013e1d03c666fd154e482da9117b15004e",
+      "group": "Faces and hands"
+    },
+    {
+      "id": "giving-hand",
+      "label": "Lowered open hand",
+      "file": "details/giving-hand.jpg",
+      "xywh": [
+        2784,
+        4448,
+        560,
+        912
+      ],
+      "width": 560,
+      "height": 912,
+      "har_view": "https://www.himalayanart.org/items/663/images/primary#2784,-5360,3344,-4448",
+      "sha256": "5c376869d7a1797c800616ad89fbcf5cd66db1374cde24b948ef549c250766f1",
+      "group": "Faces and hands"
+    },
+    {
+      "id": "lotus-buddha",
+      "label": "Small seated Buddha",
+      "file": "details/lotus-buddha.jpg",
+      "xywh": [
+        2416,
+        2752,
+        528,
+        656
+      ],
+      "width": 528,
+      "height": 656,
+      "har_view": "https://www.himalayanart.org/items/663/images/primary#2416,-3408,2944,-2752",
+      "sha256": "a1a6c62fdfb4814e9e805eae184124cde4c278c721ce67b39412c73f44bf7af3",
+      "group": "Faces and hands"
+    },
+    {
+      "id": "raised-palm",
+      "label": "Raised palm",
+      "file": "details/raised-palm.jpg",
+      "xywh": [
+        4224,
+        2560,
+        704,
+        848
+      ],
+      "width": 704,
+      "height": 848,
+      "har_view": "https://www.himalayanart.org/items/663/images/primary#4224,-3408,4928,-2560",
+      "sha256": "3dcd3aee4ae17d113f5c65f40de24a6e838e842bb07d20c9ca2c3c4840131393",
+      "group": "Faces and hands"
+    },
+    {
+      "id": "attendant-left",
+      "label": "Standing figure on the left",
+      "file": "details/attendant-left.jpg",
+      "xywh": [
+        1696,
+        3248,
+        1104,
+        2080
+      ],
+      "width": 1104,
+      "height": 2080,
+      "har_view": "https://www.himalayanart.org/items/663/images/primary#1696,-5328,2800,-3248",
+      "sha256": "b9e4067b14b85f0e0b822d9c6e7e4747340a275cfa0ff08b83ffcf9e84248461",
+      "group": "Attendants"
+    },
+    {
+      "id": "attendant-right",
+      "label": "Standing figure on the right",
+      "file": "details/attendant-right.jpg",
+      "xywh": [
+        4672,
+        3088,
+        1024,
+        2224
+      ],
+      "width": 1024,
+      "height": 2224,
+      "har_view": "https://www.himalayanart.org/items/663/images/primary#4672,-5312,5696,-3088",
+      "sha256": "21d29b77bece9faacc9c063b94930946bd12523078a9ee6d78ed99adeb6f77b5",
+      "group": "Attendants"
+    },
+    {
+      "id": "upper-left",
+      "label": "Upper left",
+      "file": "details/upper-left.jpg",
+      "xywh": [
+        1904,
+        2352,
+        752,
+        832
+      ],
+      "width": 752,
+      "height": 832,
+      "har_view": "https://www.himalayanart.org/items/663/images/primary#1904,-3184,2656,-2352",
+      "sha256": "4c0ef0276cb5b888c03dae357f8fbd58439019896670ea39ac3723506eb999dd",
+      "group": "Attendants"
+    },
+    {
+      "id": "upper-right",
+      "label": "Upper right",
+      "file": "details/upper-right.jpg",
+      "xywh": [
+        4656,
+        2320,
+        832,
+        816
+      ],
+      "width": 832,
+      "height": 816,
+      "har_view": "https://www.himalayanart.org/items/663/images/primary#4656,-3136,5488,-2320",
+      "sha256": "9de6c82e70672a0200445a334325089e630a2f1c38d5140f7b776be94113c9fd",
+      "group": "Attendants"
+    },
+    {
+      "id": "drapery",
+      "label": "Folds across the lap",
+      "file": "details/drapery.jpg",
+      "xywh": [
+        2512,
+        4576,
+        2592,
+        1088
+      ],
+      "width": 2592,
+      "height": 1088,
+      "har_view": "https://www.himalayanart.org/items/663/images/primary#2512,-5664,5104,-4576",
+      "sha256": "fe289fbb64aeabd535117aa4e12896dd94cf9e4e941cdedb2a76ae1e3dba46f0",
+      "group": "Robes and architecture"
+    },
+    {
+      "id": "spire",
+      "label": "Spire",
+      "file": "details/spire.jpg",
+      "xywh": [
+        2928,
+        288,
+        1552,
+        2016
+      ],
+      "width": 1552,
+      "height": 2016,
+      "har_view": "https://www.himalayanart.org/items/663/images/primary#2928,-2304,4480,-288",
+      "sha256": "ebbb473184cb1400fb20634e9b555fcd1d5cc14a725733deb628dc5f7c451f2c",
+      "group": "Robes and architecture"
+    },
+    {
+      "id": "guardians",
+      "label": "Guardians",
+      "file": "details/guardians.jpg",
+      "xywh": [
+        1712,
+        6464,
+        3984,
+        960
+      ],
+      "width": 3984,
+      "height": 960,
+      "har_view": "https://www.himalayanart.org/items/663/images/primary#1712,-7424,5696,-6464",
+      "sha256": "50a8aabe2fd7e98bb9689545b75b53b0871b4735f49cad949d430367fa8466ff",
+      "group": "Lower figures and ornament"
+    },
+    {
+      "id": "roundels",
+      "label": "Figures in border roundels",
+      "file": "details/roundels.jpg",
+      "xywh": [
+        144,
+        320,
+        1392,
+        2080
+      ],
+      "width": 1392,
+      "height": 2080,
+      "har_view": "https://www.himalayanart.org/items/663/images/primary#144,-2400,1536,-320",
+      "sha256": "c8349b7bd939ec0462bca4cb644e7fae530c3d22c103133d730fbccfd8e2f48d",
+      "group": "Lower figures and ornament"
+    },
+    {
+      "id": "seat",
+      "label": "Seat",
+      "file": "details/seat.jpg",
+      "xywh": [
+        1472,
+        5616,
+        4448,
+        880
+      ],
+      "width": 4448,
+      "height": 880,
+      "har_view": "https://www.himalayanart.org/items/663/images/primary#1472,-6496,5920,-5616",
+      "sha256": "0d413c343ea3cf6c2f892b2db3bda75b0b561aa3853f68096087b962aa3ace79",
+      "group": "Lower figures and ornament"
+    },
+    {
+      "id": "curtain",
+      "label": "Curtain",
+      "file": "details/curtain.jpg",
+      "xywh": [
+        768,
+        3344,
+        992,
+        3056
+      ],
+      "width": 992,
+      "height": 3056,
+      "har_view": "https://www.himalayanart.org/items/663/images/primary#768,-6400,1760,-3344",
+      "sha256": "a8a2e70fa39de01b0d52726a42759b680f5e1d947d9c14c98b65c0c47be9e7a9",
+      "group": "Lower figures and ornament"
+    }
+  ]
+}

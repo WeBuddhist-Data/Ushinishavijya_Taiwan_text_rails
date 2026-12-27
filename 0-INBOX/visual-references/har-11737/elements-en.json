@@ -1,23 +1,26 @@
 {
   "id": "har-11737",
-  "title": "Ushnishavijaya (Nine Deity Configuration)",
+  "title": "Uṣṇīṣavijayā inside the stūpa",
   "origin": "Nepal",
   "date_range": [
     1500,
     1599
   ],
-  "medium": "Ground mineral pigment on cotton",
   "collection": "Private",
   "status": "draft",
+  "medium": "Ground mineral pigment on cotton",
   "catalog_language": "en",
   "source": {
     "item": "https://www.himalayanart.org/items/11737",
     "viewer": "https://www.himalayanart.org/items/11737/images/primary",
     "selected_view": "https://www.himalayanart.org/items/11737/images/primary#1415,-3689,3074,-1319",
     "accessed": "2026-12-27",
-    "credit": "Image courtesy of Private Collections via Himalayan Art Resources, item 11737.",
+    "credit": "Image courtesy of Private Collections. Via Himalayan Art Resources, item 11737.",
     "rights": "https://www.himalayanart.org/introduction/#copyright",
-    "notice": "The repository’s CC0 dedication excludes these third-party images and their details."
+    "notice": "The repository’s CC0 dedication excludes these third-party images and their details.",
+    "submitted_views": [
+      "https://www.himalayanart.org/items/11737/images/primary#1415,-3689,3074,-1319"
+    ]
   },
   "image": {
     "file": "har-11737.jpg",
@@ -36,11 +39,17 @@
     "title": "The Immaculate Jewel",
     "source": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md"
   },
+  "visible": "A pale, multi-armed figure sits between two standing figures beneath the white arch. Two small figures hover above the halo. Rows of miniature stūpas fill the background.",
+  "illustration_note": "Use the arch and the spacing of the attendants as references. The practice describes one face and two arms with a jeweled hook and a vase. The central figure here has several arms.",
+  "practice_passage": {
+    "block": "5-21",
+    "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L506-L520"
+  },
   "elements": [
     {
       "id": "central-stupa",
       "label": "Uṣṇīṣavijayā inside the stūpa",
-      "group": "Stūpa",
+      "group": "Stūpa and spire",
       "xywh": [
         1415,
         1319,
@@ -58,6 +67,214 @@
         "block": "5-21",
         "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L506-L520"
       }
+    },
+    {
+      "id": "spire",
+      "label": "Spire",
+      "file": "details/spire.jpg",
+      "xywh": [
+        1664,
+        416,
+        848,
+        1664
+      ],
+      "width": 848,
+      "height": 1664,
+      "har_view": "https://www.himalayanart.org/items/11737/images/primary#1664,-2080,2512,-416",
+      "sha256": "bb3a73a917221af26449feabd610ed98ec5e43d671bf5efaccf8b43e8e9b669a",
+      "group": "Stūpa and spire"
+    },
+    {
+      "id": "eyes",
+      "label": "Eyes",
+      "file": "details/eyes.jpg",
+      "xywh": [
+        1744,
+        1696,
+        688,
+        368
+      ],
+      "width": 688,
+      "height": 368,
+      "har_view": "https://www.himalayanart.org/items/11737/images/primary#1744,-2064,2432,-1696",
+      "sha256": "dcfa193ffac1e4603b59e0b896a57105e3569658653870ed3a97cf5e995d7dde",
+      "group": "Stūpa and spire"
+    },
+    {
+      "id": "upper-pair",
+      "label": "Pair above the halo",
+      "file": "details/upper-pair.jpg",
+      "xywh": [
+        1664,
+        2080,
+        864,
+        320
+      ],
+      "width": 864,
+      "height": 320,
+      "har_view": "https://www.himalayanart.org/items/11737/images/primary#1664,-2400,2528,-2080",
+      "sha256": "522a2e00da2dd466f358e48119a9d7621888d81b045f388ec13aae8341f1c051",
+      "group": "Central group"
+    },
+    {
+      "id": "central-figure",
+      "label": "Central figure",
+      "file": "details/central-figure.jpg",
+      "xywh": [
+        1696,
+        2224,
+        864,
+        944
+      ],
+      "width": 864,
+      "height": 944,
+      "har_view": "https://www.himalayanart.org/items/11737/images/primary#1696,-3168,2560,-2224",
+      "sha256": "d670cd63d530aa9c618815a9ba999f162f94dfb0d14af7a41e40648e4dd14b4f",
+      "group": "Central group"
+    },
+    {
+      "id": "attendant-left",
+      "label": "Standing figure on the left",
+      "file": "details/attendant-left.jpg",
+      "xywh": [
+        1328,
+        2400,
+        464,
+        784
+      ],
+      "width": 464,
+      "height": 784,
+      "har_view": "https://www.himalayanart.org/items/11737/images/primary#1328,-3184,1792,-2400",
+      "sha256": "02eb973ec25cc7c49673f2e7fa0b682bf4d1c978ef7b4d8cda0411be4c898eee",
+      "group": "Central group"
+    },
+    {
+      "id": "attendant-right",
+      "label": "Standing figure on the right",
+      "file": "details/attendant-right.jpg",
+      "xywh": [
+        2496,
+        2416,
+        384,
+        768
+      ],
+      "width": 384,
+      "height": 768,
+      "har_view": "https://www.himalayanart.org/items/11737/images/primary#2496,-3184,2880,-2416",
+      "sha256": "ebec85911ca53e5b4fd7520c8aaaee633d036dde991f694d31bda118acff555d",
+      "group": "Central group"
+    },
+    {
+      "id": "lotus-base",
+      "label": "Lotus base",
+      "file": "details/lotus-base.jpg",
+      "xywh": [
+        1088,
+        3104,
+        2080,
+        384
+      ],
+      "width": 2080,
+      "height": 384,
+      "har_view": "https://www.himalayanart.org/items/11737/images/primary#1088,-3488,3168,-3104",
+      "sha256": "88922d6a91f7bddcb2f3d70877f0ff00672447420978775a77afbf35ba95cd67",
+      "group": "Lotus and guardians"
+    },
+    {
+      "id": "upper-guardian",
+      "label": "Guardian in the upper niche",
+      "file": "details/upper-guardian.jpg",
+      "xywh": [
+        1856,
+        3424,
+        496,
+        464
+      ],
+      "width": 496,
+      "height": 464,
+      "har_view": "https://www.himalayanart.org/items/11737/images/primary#1856,-3888,2352,-3424",
+      "sha256": "0e9cbd4da85bb53083ab99413cd04db0cf0fde2d232c1cf5a191845d7fe550e3",
+      "group": "Lotus and guardians"
+    },
+    {
+      "id": "guardian-row",
+      "label": "Row of protectors",
+      "file": "details/guardian-row.jpg",
+      "xywh": [
+        1280,
+        3984,
+        1648,
+        480
+      ],
+      "width": 1648,
+      "height": 480,
+      "har_view": "https://www.himalayanart.org/items/11737/images/primary#1280,-4464,2928,-3984",
+      "sha256": "ba572b53e4f332eb3ba7261590b155355fcc7b932c25507821229b50b930e135",
+      "group": "Lotus and guardians"
+    },
+    {
+      "id": "miniature-stupas",
+      "label": "Miniature stūpas",
+      "file": "details/miniature-stupas.jpg",
+      "xywh": [
+        48,
+        3536,
+        544,
+        1120
+      ],
+      "width": 544,
+      "height": 1120,
+      "har_view": "https://www.himalayanart.org/items/11737/images/primary#48,-4656,592,-3536",
+      "sha256": "3c3c50d1145367760da6b81c1566a8c89832a552e3908b7a72ab20923ee6c9b3",
+      "group": "Surrounding details"
+    },
+    {
+      "id": "top-row",
+      "label": "Top row",
+      "file": "details/top-row.jpg",
+      "xywh": [
+        496,
+        32,
+        3120,
+        448
+      ],
+      "width": 3120,
+      "height": 448,
+      "har_view": "https://www.himalayanart.org/items/11737/images/primary#496,-480,3616,-32",
+      "sha256": "eef0bcd4b43c8cec6f1494050e7f8e2fbfb9ee04665946f4e518dca0a62d13b8",
+      "group": "Surrounding details"
+    },
+    {
+      "id": "devotees",
+      "label": "Devotees",
+      "file": "details/devotees.jpg",
+      "xywh": [
+        1984,
+        4640,
+        2160,
+        480
+      ],
+      "width": 2160,
+      "height": 480,
+      "har_view": "https://www.himalayanart.org/items/11737/images/primary#1984,-5120,4144,-4640",
+      "sha256": "68dc770aa52f3d1fcab2439417ae9b43e2b3f8ae8757ab4ffaa971b0c340de35",
+      "group": "Surrounding details"
+    },
+    {
+      "id": "garland",
+      "label": "Garland",
+      "file": "details/garland.jpg",
+      "xywh": [
+        976,
+        1696,
+        464,
+        1024
+      ],
+      "width": 464,
+      "height": 1024,
+      "har_view": "https://www.himalayanart.org/items/11737/images/primary#976,-2720,1440,-1696",
+      "sha256": "176e57cc330b8ed016da1c11be20a958d00539d01007ef5ff0739012b515dc94",
+      "group": "Surrounding details"
     }
   ]
 }

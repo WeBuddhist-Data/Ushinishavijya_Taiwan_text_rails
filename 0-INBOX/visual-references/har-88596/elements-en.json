@@ -1,0 +1,399 @@
+{
+  "id": "har-88596",
+  "title": "Uṣṇīṣavijayā and the four dark protectors",
+  "origin": "Tibet",
+  "date_range": null,
+  "collection": "Anna Maria Rossi & Fabio Rossi",
+  "status": "draft",
+  "medium": "Ground mineral pigment on cotton",
+  "catalog_language": "en",
+  "source": {
+    "item": "https://www.himalayanart.org/items/88596",
+    "viewer": "https://www.himalayanart.org/items/88596/images/primary",
+    "selected_view": "https://www.himalayanart.org/items/88596/images/primary#1135,-2214,1704,-1400",
+    "accessed": "2026-12-27",
+    "credit": "Photograph © 2003 Anna Maria Rossi & Fabio Rossi. Via Himalayan Art Resources, item 88596.",
+    "rights": "https://www.himalayanart.org/introduction/#copyright",
+    "notice": "The repository’s CC0 dedication excludes these third-party images and their details.",
+    "submitted_views": [
+      "https://www.himalayanart.org/items/88596/images/primary#1135,-2214,1704,-1400"
+    ]
+  },
+  "image": {
+    "file": "har-88596.jpg",
+    "width": 2787,
+    "height": 3715,
+    "sha256": "6fe9a93cc8d885ff609170d0de14eaac615d475900fe48c6165a8798080c96bd",
+    "metadata": "https://har-assets.s3.amazonaws.com/tiles/8/8/5/88596/metadata.json",
+    "zoom": 4,
+    "columns": 11,
+    "rows": 15,
+    "tile_size": 256,
+    "assembly": "Original JPEG coefficients joined at the highest viewer level, with the padded right and bottom edges trimmed."
+  },
+  "coordinates": "[x, y, width, height] in native pixels from the upper left, x rightward and y downward. Width and height are pixel counts.",
+  "practice": {
+    "title": "The Immaculate Jewel",
+    "source": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md"
+  },
+  "visible": "The golden vase rests on an open palm. A small red figure appears above another hand. Four dark figures with raised implements stand farther out on either side.",
+  "illustration_note": "The vase and open palm are useful for the two-armed visualization. The central figure has additional arms here. The hook detail belongs to a protector and cannot establish the shape of the central deity’s jeweled hook.",
+  "practice_passage": {
+    "block": "5-21",
+    "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L506-L520"
+  },
+  "elements": [
+    {
+      "id": "central-figure",
+      "label": "Central figure",
+      "file": "details/central-figure.jpg",
+      "xywh": [
+        976,
+        1360,
+        864,
+        768
+      ],
+      "width": 864,
+      "height": 768,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#976,-2128,1840,-1360",
+      "sha256": "7135e152f4a738c19aa761c610fa73a4354fc17c6aa671347b24ac2f9f1a01a9",
+      "group": "Central figure and hands"
+    },
+    {
+      "id": "faces",
+      "label": "Faces and crown",
+      "file": "details/faces.jpg",
+      "xywh": [
+        1264,
+        1408,
+        288,
+        336
+      ],
+      "width": 288,
+      "height": 336,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#1264,-1744,1552,-1408",
+      "sha256": "7a9f3053755d428593f090ffd3433705f1ac8915a8987b87b5cddb620cee84cb",
+      "group": "Central figure and hands"
+    },
+    {
+      "id": "vase",
+      "label": "Vase and supporting palm",
+      "file": "details/vase.jpg",
+      "xywh": [
+        1328,
+        1728,
+        256,
+        240
+      ],
+      "width": 256,
+      "height": 240,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#1328,-1968,1584,-1728",
+      "sha256": "b33b19e5647eacd0dcb77ce2986c9c52af7f24aee415077a2c0ed00a15d889d1",
+      "group": "Central figure and hands"
+    },
+    {
+      "id": "giving-hand",
+      "label": "Lowered open hand",
+      "file": "details/giving-hand.jpg",
+      "xywh": [
+        1136,
+        1776,
+        256,
+        256
+      ],
+      "width": 256,
+      "height": 256,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#1136,-2032,1392,-1776",
+      "sha256": "9b4926f4de5e1af7c72943f24b082365cf206c5504c7b6f7dbae65c5596f601e",
+      "group": "Central figure and hands"
+    },
+    {
+      "id": "lotus-buddha",
+      "label": "Small seated Buddha",
+      "file": "details/lotus-buddha.jpg",
+      "xywh": [
+        1120,
+        1536,
+        224,
+        240
+      ],
+      "width": 224,
+      "height": 240,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#1120,-1776,1344,-1536",
+      "sha256": "0f4fe662d4afdd0e72cb2f0501450dc53f7d9ac89f12cc59801bcf617617f699",
+      "group": "Central figure and hands"
+    },
+    {
+      "id": "heart",
+      "label": "Hands at the heart",
+      "file": "details/heart.jpg",
+      "xywh": [
+        1296,
+        1600,
+        256,
+        208
+      ],
+      "width": 256,
+      "height": 208,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#1296,-1808,1552,-1600",
+      "sha256": "3ce0a4da4d3b83ff6410e81144bcb8314d6e85d69f2481b04f28e4d114b03072",
+      "group": "Central figure and hands"
+    },
+    {
+      "id": "white-attendant",
+      "label": "White attendant",
+      "file": "details/white-attendant.jpg",
+      "xywh": [
+        496,
+        1584,
+        448,
+        768
+      ],
+      "width": 448,
+      "height": 768,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#496,-2352,944,-1584",
+      "sha256": "0f01f4551c68e57e8c2e4342dd5695706adf9f6856204d8530b020708b102f9e",
+      "group": "Standing attendants"
+    },
+    {
+      "id": "blue-attendant",
+      "label": "Blue attendant",
+      "file": "details/blue-attendant.jpg",
+      "xywh": [
+        1824,
+        1552,
+        480,
+        800
+      ],
+      "width": 480,
+      "height": 800,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#1824,-2352,2304,-1552",
+      "sha256": "b9baf3dc8a7e3b1249e7490b2359a633cf28cadf21945ed6dea7c91c33ddcf16",
+      "group": "Standing attendants"
+    },
+    {
+      "id": "upper-left",
+      "label": "Upper left",
+      "file": "details/upper-left.jpg",
+      "xywh": [
+        32,
+        1200,
+        640,
+        752
+      ],
+      "width": 640,
+      "height": 752,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#32,-1952,672,-1200",
+      "sha256": "b3ba3b5adb888fbf9dce1b04487f1f5348077482bbda8075d6efd86b40cab8b7",
+      "group": "Four protectors"
+    },
+    {
+      "id": "lower-left",
+      "label": "Lower left",
+      "file": "details/lower-left.jpg",
+      "xywh": [
+        32,
+        1968,
+        784,
+        736
+      ],
+      "width": 784,
+      "height": 736,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#32,-2704,816,-1968",
+      "sha256": "76aa6428ac2656f9092bf79676cdb0baa6d6b0132d76d1d6e0c15a1609541082",
+      "group": "Four protectors"
+    },
+    {
+      "id": "upper-right",
+      "label": "Upper right",
+      "file": "details/upper-right.jpg",
+      "xywh": [
+        2144,
+        1104,
+        608,
+        800
+      ],
+      "width": 608,
+      "height": 800,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#2144,-1904,2752,-1104",
+      "sha256": "539d3b4f9c7a68a41fced60bb762b17e48cc640513d7a2e9ef12c273f15f0f46",
+      "group": "Four protectors"
+    },
+    {
+      "id": "lower-right",
+      "label": "Lower right",
+      "file": "details/lower-right.jpg",
+      "xywh": [
+        2112,
+        1984,
+        656,
+        800
+      ],
+      "width": 656,
+      "height": 800,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#2112,-2784,2768,-1984",
+      "sha256": "082fd8c0813212caa688a84e5d6d2332ad1c9855d613bdc7ddd46452f234328d",
+      "group": "Four protectors"
+    },
+    {
+      "id": "hook",
+      "label": "Protector’s curved implement",
+      "file": "details/hook.jpg",
+      "xywh": [
+        48,
+        1216,
+        224,
+        320
+      ],
+      "width": 224,
+      "height": 320,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#48,-1536,272,-1216",
+      "sha256": "bf48b2fca4d38990c273a54b8901d2345af0e9839a39a52350090dd06cc1d358",
+      "group": "Raised implements"
+    },
+    {
+      "id": "red-rod",
+      "label": "Red rod",
+      "file": "details/red-rod.jpg",
+      "xywh": [
+        2144,
+        1120,
+        272,
+        304
+      ],
+      "width": 272,
+      "height": 304,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#2144,-1424,2416,-1120",
+      "sha256": "5fda6eb5db9b8ed8a293ae8354aabeb65958c7701e236dabe3caa26e62c0e9f2",
+      "group": "Raised implements"
+    },
+    {
+      "id": "dark-blade",
+      "label": "Dark blade",
+      "file": "details/dark-blade.jpg",
+      "xywh": [
+        64,
+        2000,
+        320,
+        272
+      ],
+      "width": 320,
+      "height": 272,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#64,-2272,384,-2000",
+      "sha256": "e31fa202c10f8e21aabf1fbfb500d7c99850c66770230170e1069ae49ac612de",
+      "group": "Raised implements"
+    },
+    {
+      "id": "gold-grip",
+      "label": "Gold detail at the fist",
+      "file": "details/gold-grip.jpg",
+      "xywh": [
+        2144,
+        2128,
+        240,
+        224
+      ],
+      "width": 240,
+      "height": 224,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#2144,-2352,2384,-2128",
+      "sha256": "d393659653a3cbea86107590ff37602fa9c32275cf00963ae7dc1424959ea50e",
+      "group": "Raised implements"
+    },
+    {
+      "id": "spire",
+      "label": "Spire",
+      "file": "details/spire.jpg",
+      "xywh": [
+        1200,
+        64,
+        416,
+        1376
+      ],
+      "width": 416,
+      "height": 1376,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#1200,-1440,1616,-64",
+      "sha256": "743bbdfacd4dfe1c2a1f627f73de9c68b2b55cf31115480a8f0735c922cbfb69",
+      "group": "Stūpa and surrounding figures"
+    },
+    {
+      "id": "dome",
+      "label": "Figures inside the dome",
+      "file": "details/dome.jpg",
+      "xywh": [
+        896,
+        1360,
+        1040,
+        784
+      ],
+      "width": 1040,
+      "height": 784,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#896,-2144,1936,-1360",
+      "sha256": "b39a344d735bfb1726d81d585c138d1da2c602ec858f5bd35de2c122a6ee1137",
+      "group": "Stūpa and surrounding figures"
+    },
+    {
+      "id": "vase-bearers",
+      "label": "Vase bearers",
+      "file": "details/vase-bearers.jpg",
+      "xywh": [
+        736,
+        128,
+        1344,
+        544
+      ],
+      "width": 1344,
+      "height": 544,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#736,-672,2080,-128",
+      "sha256": "27df325ae3d9aee6fa763fce3332184f125adb0a2d1ed9218651c99b4d210b23",
+      "group": "Stūpa and surrounding figures"
+    },
+    {
+      "id": "lotus",
+      "label": "Lotus",
+      "file": "details/lotus.jpg",
+      "xywh": [
+        976,
+        1840,
+        880,
+        320
+      ],
+      "width": 880,
+      "height": 320,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#976,-2160,1856,-1840",
+      "sha256": "83035663d5e01beaa303624c55d407edcaf69f40c67a65c82fa9bf924515112b",
+      "group": "Stūpa and surrounding figures"
+    },
+    {
+      "id": "jewel-band",
+      "label": "Jewel band",
+      "file": "details/jewel-band.jpg",
+      "xywh": [
+        624,
+        2576,
+        1616,
+        192
+      ],
+      "width": 1616,
+      "height": 192,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#624,-2768,2240,-2576",
+      "sha256": "0fb7a4808a2adf5da85e4a1cd0398bc63bf7a341a111192d1a23910648644c25",
+      "group": "Stūpa and surrounding figures"
+    },
+    {
+      "id": "lower-figures",
+      "label": "Lower figures",
+      "file": "details/lower-figures.jpg",
+      "xywh": [
+        48,
+        2688,
+        2704,
+        896
+      ],
+      "width": 2704,
+      "height": 896,
+      "har_view": "https://www.himalayanart.org/items/88596/images/primary#48,-3584,2752,-2688",
+      "sha256": "e46dcd28183f99a2d40b3e51a94a1ea8556ea09a24f913f7fbfde979544fd608",
+      "group": "Stūpa and surrounding figures"
+    }
+  ]
+}
