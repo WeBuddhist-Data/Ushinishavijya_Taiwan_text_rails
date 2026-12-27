@@ -1,0 +1,610 @@
+{
+  "id": "har-89008",
+  "title": "Stupa (Buddhist Reliquary)",
+  "origin": "Nepal",
+  "date_range": [
+    1800,
+    1899
+  ],
+  "medium": "Ground mineral pigment on cotton",
+  "size_cm": [
+    89,
+    58.5
+  ],
+  "collection": "Private",
+  "status": "draft",
+  "catalog_language": "en",
+  "source": {
+    "item": "https://www.himalayanart.org/items/89008",
+    "viewer": "https://www.himalayanart.org/items/89008/images/primary",
+    "selected_view": "https://www.himalayanart.org/items/89008/images/primary#218,-2100,651,-1475",
+    "accessed": "2026-12-27",
+    "credit": "Image courtesy of Private Collections via Himalayan Art Resources, item 89008.",
+    "rights": "https://www.himalayanart.org/introduction/#copyright",
+    "notice": "The photograph and its details retain their source rights. The repository’s CC0 dedication does not cover them. See HAR’s terms before reuse."
+  },
+  "image": {
+    "file": "har-89008.jpg",
+    "width": 2650,
+    "height": 3495,
+    "sha256": "25b589385c82986091a3126c904d6f6be44f02d8f6ab8a1d5cc59ae9a21c9597",
+    "metadata": "https://har-assets.s3.amazonaws.com/tiles/8/9/0/89008/metadata.json",
+    "zoom": 4,
+    "columns": 11,
+    "rows": 14,
+    "tile_size": 256,
+    "assembly": "Original JPEG coefficients joined at the highest viewer level, with the padded right and bottom edges trimmed."
+  },
+  "coordinates": "[x, y, width, height] in native pixels from the upper left, x rightward and y downward. Width and height are pixel counts.",
+  "reading": "Locations follow the viewer. Hands belong to the figure. Names and directions in practice comparisons come from The Immaculate Jewel. HAR does not identify the individual protectors in the item record.",
+  "practice": {
+    "title": "The Immaculate Jewel",
+    "source": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md"
+  },
+  "elements": [
+    {
+      "id": "yellow-protector",
+      "label": "Yellow figure · upper left",
+      "group": "Four wrathful figures",
+      "xywh": [
+        218,
+        1475,
+        433,
+        625
+      ],
+      "file": "details/yellow-protector.png",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#218,-2100,651,-1475",
+      "visible": "The raised right arm crosses the red flames. The lower left hand holds a white loop with two trailing ends.",
+      "illustration_note": "Strongest comparison for Takkirāja in the south. Use the stance and lasso. The jewel’s outline is hard to distinguish from the flames.",
+      "practice_passage": {
+        "block": "5-23",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+      }
+    },
+    {
+      "id": "blue-protector",
+      "label": "Blue figure · lower left",
+      "group": "Four wrathful figures",
+      "xywh": [
+        246,
+        2025,
+        399,
+        505
+      ],
+      "file": "details/blue-protector.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#246,-2530,645,-2025",
+      "visible": "A long, bright blade rises along the left edge. The fist stays low beside the hip. Pale loops leave the opposite hand.",
+      "illustration_note": "Compare with Acala in the east. The text describes a raised sword and a striking hook. This pose and the loops differ.",
+      "practice_passage": {
+        "block": "5-23",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+      }
+    },
+    {
+      "id": "red-protector",
+      "label": "Red figure · upper right",
+      "group": "Four wrathful figures",
+      "xywh": [
+        1935,
+        1525,
+        406,
+        487
+      ],
+      "file": "details/red-protector.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#1935,-2012,2341,-1525",
+      "visible": "A short shaft crosses the flames above the raised fist. Several pale strands fall from the other hand.",
+      "illustration_note": "Compare with Nīladaṇḍa in the west. Use the arm angle. The skull on the club and the links of a chain are unclear.",
+      "practice_passage": {
+        "block": "5-23",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+      }
+    },
+    {
+      "id": "green-protector",
+      "label": "Green figure · lower right",
+      "group": "Four wrathful figures",
+      "xywh": [
+        1940,
+        2042,
+        400,
+        520
+      ],
+      "file": "details/green-protector.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#1940,-2562,2340,-2042",
+      "visible": "Green skin, a raised implement with a forked end and pale loops beside the lowered wrist.",
+      "illustration_note": "Use the weight shift and arm spacing for Mahābala in the north. The text specifies gray, a trident and a bell. No clear bell appears here.",
+      "practice_passage": {
+        "block": "5-23",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+      }
+    },
+    {
+      "id": "raised-hand",
+      "label": "Raised right hand",
+      "group": "Takkirāja details",
+      "xywh": [
+        288,
+        1580,
+        144,
+        139
+      ],
+      "file": "details/raised-hand.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#288,-1719,432,-1580",
+      "visible": "The fingers curl around a small form. Fine gold contours blend into a curl of fire above the fingers.",
+      "illustration_note": "Follow the elbow-to-wrist angle. Check the jewel against a clearer reference before drawing its facets.",
+      "practice_passage": {
+        "block": "5-23",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+      }
+    },
+    {
+      "id": "lasso",
+      "label": "Left hand and lasso",
+      "group": "Takkirāja details",
+      "xywh": [
+        486,
+        1733,
+        148,
+        167
+      ],
+      "file": "details/lasso.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#486,-1900,634,-1733",
+      "visible": "A white loop arches over the fist. Two separate strands trail past the striped scarf and end in small tips.",
+      "illustration_note": "Trace the crossing at the grip. Keep both ends distinct from the darker scarf.",
+      "practice_passage": {
+        "block": "5-23",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+      }
+    },
+    {
+      "id": "crown-face",
+      "label": "Crown, third eye and fangs",
+      "group": "Takkirāja details",
+      "xywh": [
+        382,
+        1585,
+        155,
+        161
+      ],
+      "file": "details/crown-face.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#382,-1746,537,-1585",
+      "visible": "White round ornaments alternate with pointed gold settings. A vertical eye sits between the brows and crown.",
+      "illustration_note": "Keep the crown, eyes and open mouth on the same tilted axis.",
+      "practice_passage": {
+        "block": "5-23",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+      }
+    },
+    {
+      "id": "tiger-skin",
+      "label": "Tiger skin and feet",
+      "group": "Takkirāja details",
+      "xywh": [
+        311,
+        1787,
+        291,
+        186
+      ],
+      "file": "details/tiger-skin.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#311,-1973,602,-1787",
+      "visible": "A striped pelt wraps the hips. Narrow tails hang between the widely planted feet.",
+      "illustration_note": "Use the hanging strips to show how the garment moves over bent knees.",
+      "practice_passage": {
+        "block": "5-23",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+      }
+    },
+    {
+      "id": "flame-aureole",
+      "label": "Flames and smoke",
+      "group": "Takkirāja details",
+      "xywh": [
+        274,
+        1500,
+        369,
+        340
+      ],
+      "file": "details/flame-aureole.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#274,-1840,643,-1500",
+      "visible": "Orange curls narrow to points against lobes of dark smoke. Gaps around the head break the ring of fire.",
+      "illustration_note": "Preserve the openings around the face and raised hand so the gold outline remains legible.",
+      "practice_passage": {
+        "block": "5-23",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+      }
+    },
+    {
+      "id": "disc-and-lotus",
+      "label": "Disc and lotus seat",
+      "group": "Takkirāja details",
+      "xywh": [
+        294,
+        1861,
+        323,
+        116
+      ],
+      "file": "details/disc-and-lotus.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#294,-1977,617,-1861",
+      "visible": "A thin dark rim separates the flat oval under the feet from the pale petals beneath it.",
+      "illustration_note": "Use the two levels to place the feet. The text specifies a sun disc for the protectors.",
+      "practice_passage": {
+        "block": "5-23",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+      }
+    },
+    {
+      "id": "blue-blade",
+      "label": "Blue figure’s blade",
+      "group": "Other hands and implements",
+      "xywh": [
+        251,
+        2164,
+        115,
+        255
+      ],
+      "file": "details/blue-blade.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#251,-2419,366,-2164",
+      "visible": "The pale outline widens near the tip and narrows to a small gold guard at the fist.",
+      "illustration_note": "Useful for the profile of the sword. Its curved tip alone does not establish a separate hook.",
+      "practice_passage": {
+        "block": "5-23",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+      }
+    },
+    {
+      "id": "red-staff",
+      "label": "Red figure’s raised implement",
+      "group": "Other hands and implements",
+      "xywh": [
+        1976,
+        1584,
+        159,
+        186
+      ],
+      "file": "details/red-staff.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#1976,-1770,2135,-1584",
+      "visible": "A fine diagonal shaft has a curling white ornament and a small pale tip.",
+      "illustration_note": "Study how the shaft clears the face. The tip is too small to establish the skull detail.",
+      "practice_passage": {
+        "block": "5-23",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+      }
+    },
+    {
+      "id": "red-cords",
+      "label": "Red figure’s lowered hand",
+      "group": "Other hands and implements",
+      "xywh": [
+        2165,
+        1763,
+        166,
+        156
+      ],
+      "file": "details/red-cords.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#2165,-1919,2331,-1763",
+      "visible": "Two loops rise above the wrist. Thin strands fan sideways and down over the thigh.",
+      "illustration_note": "Use the grip and spacing only. The text calls for a chain, and the individual links cannot be resolved here.",
+      "practice_passage": {
+        "block": "5-23",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+      }
+    },
+    {
+      "id": "green-staff",
+      "label": "Green figure’s raised implement",
+      "group": "Other hands and implements",
+      "xywh": [
+        1976,
+        2110,
+        175,
+        180
+      ],
+      "file": "details/green-staff.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#1976,-2290,2151,-2110",
+      "visible": "A narrow gold shaft rises toward the hair. Pale curled branches surround its upper end.",
+      "illustration_note": "Useful for the angle and length of the trident. Confirm the shape of the prongs separately.",
+      "practice_passage": {
+        "block": "5-23",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+      }
+    },
+    {
+      "id": "green-cords",
+      "label": "Green figure’s lowered hand",
+      "group": "Other hands and implements",
+      "xywh": [
+        2215,
+        2290,
+        117,
+        189
+      ],
+      "file": "details/green-cords.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#2215,-2479,2332,-2290",
+      "visible": "A white loop rises beside the wrist and fine lines descend toward the foot.",
+      "illustration_note": "The hand placement is legible. A bell shape is unclear, so use another source for that attribute.",
+      "practice_passage": {
+        "block": "5-23",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+      }
+    },
+    {
+      "id": "spire",
+      "label": "Canopy, spire and eyes",
+      "group": "Stūpa and lotus",
+      "xywh": [
+        1036,
+        775,
+        514,
+        754
+      ],
+      "file": "details/spire.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#1036,-1529,1550,-775",
+      "visible": "Streamers descend from the crest. A gold canopy caps a tapering stack of red and gold bands above a square panel bearing eyes.",
+      "illustration_note": "Follow the vertical alignment from the eyes to the finial. The practice specifies a golden stūpa.",
+      "practice_passage": {
+        "block": "5-20",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L495-L502"
+      }
+    },
+    {
+      "id": "dome",
+      "label": "Dome and central group",
+      "group": "Stūpa and lotus",
+      "xywh": [
+        1079,
+        1454,
+        428,
+        340
+      ],
+      "file": "details/dome.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#1079,-1794,1507,-1454",
+      "visible": "A white dome frames a pale multi-armed figure on a red halo between two smaller figures.",
+      "illustration_note": "Use the relative scale and central placement. The practice calls for a one-faced, two-armed Uṣṇīṣavijayā with a jeweled hook and a long-life vase.",
+      "practice_passage": {
+        "block": "5-21",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L506-L520"
+      }
+    },
+    {
+      "id": "eaves",
+      "label": "Stepped roofs",
+      "group": "Stūpa and lotus",
+      "xywh": [
+        840,
+        1766,
+        908,
+        328
+      ],
+      "file": "details/eaves.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#840,-2094,1748,-1766",
+      "visible": "Two red and black roofs widen toward the base. Their gold corners lift above rows of dark blue petals.",
+      "illustration_note": "Use the changing span and narrow gold edges to separate the tiers.",
+      "practice_passage": {
+        "block": "5-20",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L495-L502"
+      }
+    },
+    {
+      "id": "lotus-base",
+      "label": "Lotus over water",
+      "group": "Stūpa and lotus",
+      "xywh": [
+        664,
+        2433,
+        1246,
+        285
+      ],
+      "file": "details/lotus-base.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#664,-2718,1910,-2433",
+      "visible": "A broad pink lotus rests above alternating red and dark blue petals. Two leaves curl outward from a central stem.",
+      "illustration_note": "Study the petal overlap and stem. The practice places the stūpa on a vase, which this detail does not establish.",
+      "practice_passage": {
+        "block": "5-20",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L495-L502"
+      }
+    },
+    {
+      "id": "flower-garland",
+      "label": "Floral garland",
+      "group": "Stūpa and lotus",
+      "xywh": [
+        1305,
+        1121,
+        235,
+        422
+      ],
+      "file": "details/flower-garland.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#1305,-1543,1540,-1121",
+      "visible": "White flowers with red centers run along a diagonal at the edge of the gold spire.",
+      "illustration_note": "Use the changing flower size and dark gaps to keep the garland distinct from the architecture.",
+      "practice_passage": {
+        "block": "5-20",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L495-L502"
+      }
+    },
+    {
+      "id": "shrine-row",
+      "label": "Five seated figures",
+      "group": "Stūpa and lotus",
+      "xywh": [
+        928,
+        2067,
+        728,
+        225
+      ],
+      "file": "details/shrine-row.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#928,-2292,1656,-2067",
+      "visible": "Five red halos fit within a gilded arcade. The white central figure sits under a higher arch.",
+      "illustration_note": "Useful for relative size and spacing. The row cannot establish the four directions or the family hooks.",
+      "practice_passage": {
+        "block": "5-22",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L524-L533"
+      }
+    },
+    {
+      "id": "seated-red",
+      "label": "Seated red figure",
+      "group": "Seated figures and landscape",
+      "xywh": [
+        585,
+        750,
+        311,
+        317
+      ],
+      "file": "details/seated-red.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#585,-1067,896,-750",
+      "visible": "A red figure sits cross-legged inside nested halos. Two hands meet at the lap around a gold vessel.",
+      "illustration_note": "Study the folded legs and drape of the scarves. Check the hand positions for each Uṣṇīṣa against the text.",
+      "practice_passage": {
+        "block": "5-22",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L524-L533"
+      }
+    },
+    {
+      "id": "lap-vessel",
+      "label": "Gold vessel in the lap",
+      "group": "Seated figures and landscape",
+      "xywh": [
+        641,
+        879,
+        181,
+        131
+      ],
+      "file": "details/lap-vessel.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#641,-1010,822,-879",
+      "visible": "A small gold form with a narrow neck and pale finial appears against the red robe.",
+      "illustration_note": "Use the vessel’s scale against the hands. The practice reserves the right hand for the hook.",
+      "practice_passage": {
+        "block": "5-21",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L506-L520"
+      }
+    },
+    {
+      "id": "cloud-assembly",
+      "label": "Seated assembly on clouds",
+      "group": "Seated figures and landscape",
+      "xywh": [
+        563,
+        324,
+        876,
+        534
+      ],
+      "file": "details/cloud-assembly.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#563,-858,1439,-324",
+      "visible": "Gold, blue and white figures sit within round halos on separate pink, cream and blue clouds.",
+      "illustration_note": "Use the repeated halos and cloud colors to distinguish members of the surrounding assembly.",
+      "practice_passage": {
+        "block": "5-24",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L552-L559"
+      }
+    },
+    {
+      "id": "miniature-shrine",
+      "label": "Small roofed shrine",
+      "group": "Seated figures and landscape",
+      "xywh": [
+        718,
+        1359,
+        331,
+        393
+      ],
+      "file": "details/miniature-shrine.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#718,-1752,1049,-1359",
+      "visible": "A red seated figure sits beneath a tiered canopy, framed by foliage, clouds and an animal mount.",
+      "illustration_note": "Study how to separate a small figure from the landscape without losing the silhouette.",
+      "practice_passage": {
+        "block": "5-24",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L552-L559"
+      }
+    },
+    {
+      "id": "hills-water",
+      "label": "Hills, clouds and water",
+      "group": "Seated figures and landscape",
+      "xywh": [
+        1377,
+        1257,
+        244,
+        290
+      ],
+      "file": "details/hills-water.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#1377,-1547,1621,-1257",
+      "visible": "Layered green peaks meet blue water with thin pale crests. A floral strand crosses the foreground.",
+      "illustration_note": "Use the overlapping contours for depth around the stūpa. The painted water alone does not identify amṛta.",
+      "practice_passage": {
+        "block": "5-19",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L487-L491"
+      }
+    },
+    {
+      "id": "tray",
+      "label": "Offering tray",
+      "group": "Offerings and procession",
+      "xywh": [
+        1150,
+        2321,
+        282,
+        156
+      ],
+      "file": "details/tray.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#1150,-2477,1432,-2321",
+      "visible": "Two pale forms flank a round centerpiece on a low red pedestal. A white beaded strand hangs across the front.",
+      "illustration_note": "Use the central axis and bead spacing to draw a balanced offering arrangement.",
+      "practice_passage": {
+        "block": "5-12",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L446-L450"
+      }
+    },
+    {
+      "id": "musician",
+      "label": "Musician with a stringed instrument",
+      "group": "Offerings and procession",
+      "xywh": [
+        983,
+        2290,
+        173,
+        186
+      ],
+      "file": "details/musician.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#983,-2476,1156,-2290",
+      "visible": "A seated gold figure holds a long-necked instrument diagonally across the body.",
+      "illustration_note": "Study how the two hands meet the strings and neck when illustrating a musical offering.",
+      "practice_passage": {
+        "block": "5-13",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L454-L456"
+      }
+    },
+    {
+      "id": "procession",
+      "label": "Chariot procession",
+      "group": "Offerings and procession",
+      "xywh": [
+        928,
+        2791,
+        671,
+        360
+      ],
+      "file": "details/procession.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#928,-3151,1599,-2791",
+      "visible": "A white animal draws a canopied carriage with a red wheel. Figures walk in close groups beside the passengers.",
+      "illustration_note": "Use the wheel, figures and canopy to set scale in a procession scene. This belongs to the painting’s narrative.",
+      "practice_passage": null
+    },
+    {
+      "id": "devotees",
+      "label": "Kneeling devotees",
+      "group": "Offerings and procession",
+      "xywh": [
+        321,
+        3168,
+        528,
+        219
+      ],
+      "file": "details/devotees.webp",
+      "har_view": "https://www.himalayanart.org/items/89008/images/primary#321,-3387,849,-3168",
+      "visible": "Kneeling figures hold small flowers at chest height. Alternating red and pale clothes separate the figures.",
+      "illustration_note": "Use the flowers, bent elbows and varied head angles for a human offering scene.",
+      "practice_passage": null
+    }
+  ]
+}
