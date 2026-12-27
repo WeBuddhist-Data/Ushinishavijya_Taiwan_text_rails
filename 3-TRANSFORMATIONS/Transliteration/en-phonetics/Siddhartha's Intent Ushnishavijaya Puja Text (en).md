@@ -439,7 +439,7 @@ MAHĀVAJRE | MAHĀTEJAVAJRE | ^5-4-4
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-5]]
 
 MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE |
-MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ^5-4-5
+MAHĀBODHI MAṆḌOPA SAṂKRAMAṆA SARVA KARMA ^5-4-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^5-4-6]]
 
@@ -711,7 +711,7 @@ MAHĀVAJRE | MAHĀTEJAVAJRE | ^6-5-2
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-3]]
 
 MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE |
-MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ^6-5-3
+MAHĀBODHI MAṆḌOPA SAṂKRAMAṆA SARVA KARMA ^6-5-3
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^6-5-4]]
 
@@ -1397,7 +1397,7 @@ MAHĀVAJRE | MAHĀTEJAVAJRE | ^9-2-4
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-2-5]]
 
 MAHĀVIDYĀVAJRE | MAHĀBODHICITTAVAJRE |
-MAHĀBODHI MANDROPA SAṂKRAMAṆA SARVA KARMA ^9-2-5
+MAHĀBODHI MAṆḌOPA SAṂKRAMAṆA SARVA KARMA ^9-2-5
 
 ![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^9-2-6]]
 
