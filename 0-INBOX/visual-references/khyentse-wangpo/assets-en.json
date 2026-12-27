@@ -352,7 +352,7 @@
         255,
         766
       ],
-      "note": "Use the full shaft length and its diagonal through the lowered right hand.",
+      "note": "Follow the shaft from the jeweled head through the lowered right hand to the small ornament below the fingers.",
       "file": "hook/hook-full.webp",
       "sha256": "e0ff51d44507b7539f826ee0213a99d7451a90c379a616dae4d916de6b26f50e",
       "layer": {
@@ -381,7 +381,7 @@
         157,
         167
       ],
-      "note": "The broad red tip curls back toward the shaft. Keep the separate jewel setting beside it.",
+      "note": "Center · The Mother’s red jewels sit above and beside the gold setting. Preserve the separate curved blade.",
       "file": "hook/hook-head.webp",
       "sha256": "2bd9a5959133eb3d579e5e4d88304b527c880a4328084e56e04a1f3ee3670a88",
       "layer": {
@@ -393,6 +393,11 @@
         "coordinateSpace": "original",
         "fillRule": "evenodd per path, union across paths",
         "use": "Placement study. Check contour against the full source."
+      },
+      "hook": {
+        "direction": "center",
+        "family": "Ratna",
+        "emblem": "Jewels"
       }
     },
     {
@@ -408,7 +413,7 @@
         87,
         91
       ],
-      "note": "Look at the red stones and round gold settings before drawing the finial.",
+      "note": "One red jewel points up and the other points outward. This is where each directional family places its own emblem.",
       "file": "hook/hook-jewels.webp",
       "sha256": "f1ad944d82f87e7b44f5a549b35be7ea8d38b02463e6aafb20f868ac470e8872"
     },
@@ -442,7 +447,7 @@
         134,
         232
       ],
-      "note": "The hand is low beside the right knee. The shaft crosses the fingers and continues beneath them.",
+      "note": "The shaft continues below the fingers to a small gold ornament. Keep this lower end visible.",
       "file": "hook/hook-grip.webp",
       "sha256": "0b929cb1d73c6b85837aac50a1b452d22646f664a3e8099e42409d19c9c976b4",
       "layer": {
@@ -725,7 +730,7 @@
         254,
         283
       ],
-      "note": "The right hand rises close to the chest. The narrow implement stands nearly upright. The opposite hand holds the vase near the lap.",
+      "note": "The right hand rises close to the chest. The narrow implement stands nearly upright. The opposite hand holds the vase near the lap. Vajra points · Vajra family.",
       "file": "peaceful/vajra.webp",
       "sha256": "dc71c4c4f31cc01b80146d2aa297bc85c7dbb6b735a766b1f89181477253d6fb",
       "layer": {
@@ -737,11 +742,16 @@
         "coordinateSpace": "crop",
         "fillRule": "evenodd per path, union across paths",
         "use": "Placement study. Check contour against the full source."
+      },
+      "hook": {
+        "direction": "east",
+        "family": "Vajra",
+        "emblem": "Vajra points"
       }
     },
     {
       "id": "vajra-hook",
-      "name": "Blue Vajra · hook hand",
+      "name": "East · Vajra points",
       "group": "peaceful",
       "source": "83938",
       "block": "5-22",
@@ -752,9 +762,15 @@
         81,
         141
       ],
-      "note": "The right hand rises close to the chest. The narrow implement stands nearly upright. The precise fitting is indistinct.",
+      "note": "The right hand rises close to the chest. The narrow implement stands nearly upright. Vajra points · Vajra family.",
       "file": "peaceful/vajra-hook.webp",
-      "sha256": "9dd1cafc32253dce7f5317a0d7835beb6d28ffd5158a14110557ad34081113c4"
+      "sha256": "9dd1cafc32253dce7f5317a0d7835beb6d28ffd5158a14110557ad34081113c4",
+      "hook": {
+        "direction": "east",
+        "family": "Vajra",
+        "emblem": "Vajra points"
+      },
+      "guide": "Use the grip from this painting and the emblem from the practitioner’s guidance."
     },
     {
       "id": "vajra-vase",
@@ -786,7 +802,7 @@
         234,
         295
       ],
-      "note": "The right hand is close to the upper torso. The slender shaft extends into the halo. The opposite hand holds the vase near the lap.",
+      "note": "The right hand is close to the upper torso. The slender shaft extends into the halo. The opposite hand holds the vase near the lap. Dharma wheels · Buddha (Sugata) family.",
       "file": "peaceful/sugata.webp",
       "sha256": "0195ca93dacbd63f99aef01f9c69738ffbee76771191c18bd9f2185afeaaa114",
       "layer": {
@@ -798,11 +814,16 @@
         "coordinateSpace": "crop",
         "fillRule": "evenodd per path, union across paths",
         "use": "Placement study. Check contour against the full source."
+      },
+      "hook": {
+        "direction": "south",
+        "family": "Buddha (Sugata)",
+        "emblem": "Dharma wheels"
       }
     },
     {
       "id": "sugata-hook",
-      "name": "White Sugata · hook hand",
+      "name": "South · Dharma wheels",
       "group": "peaceful",
       "source": "83938",
       "block": "5-22",
@@ -813,9 +834,15 @@
         62,
         150
       ],
-      "note": "The right hand is close to the upper torso. The slender shaft extends into the halo. The precise fitting is indistinct.",
+      "note": "The right hand is close to the upper torso. The slender shaft extends into the halo. Dharma wheels · Buddha (Sugata) family.",
       "file": "peaceful/sugata-hook.webp",
-      "sha256": "f19ed026acfa6164f88bdd4618a46bd0fbfb801a259757d793c9b6603cc4d602"
+      "sha256": "f19ed026acfa6164f88bdd4618a46bd0fbfb801a259757d793c9b6603cc4d602",
+      "hook": {
+        "direction": "south",
+        "family": "Buddha (Sugata)",
+        "emblem": "Dharma wheels"
+      },
+      "guide": "Use the grip from this painting and the emblem from the practitioner’s guidance."
     },
     {
       "id": "sugata-vase",
@@ -847,7 +874,7 @@
         241,
         290
       ],
-      "note": "The right arm reaches low and outward. A small floral form appears above the hand. The opposite hand holds the vase near the lap.",
+      "note": "The right arm reaches low and outward. A small floral form appears above the hand. The opposite hand holds the vase near the lap. Lotus flowers · Lotus (Padma) family.",
       "file": "peaceful/padma.webp",
       "sha256": "41a7f8552c7d14f4cac25388fe94b44066f728d1c61af0104d341a98e779e0f2",
       "layer": {
@@ -859,11 +886,16 @@
         "coordinateSpace": "crop",
         "fillRule": "evenodd per path, union across paths",
         "use": "Placement study. Check contour against the full source."
+      },
+      "hook": {
+        "direction": "west",
+        "family": "Lotus (Padma)",
+        "emblem": "Lotus flowers"
       }
     },
     {
       "id": "padma-hook",
-      "name": "Red Padma · hook hand",
+      "name": "West · Lotus flowers",
       "group": "peaceful",
       "source": "83938",
       "block": "5-22",
@@ -874,9 +906,15 @@
         98,
         97
       ],
-      "note": "The right arm reaches low and outward. A small floral form appears above the hand. The precise fitting is indistinct.",
+      "note": "The right arm reaches low and outward. A small floral form appears above the hand. Lotus flowers · Lotus (Padma) family.",
       "file": "peaceful/padma-hook.webp",
-      "sha256": "c4c76cad3a86a17ef86137f4945212be2e55f4cd74492bb963a43e99c8c0d334"
+      "sha256": "c4c76cad3a86a17ef86137f4945212be2e55f4cd74492bb963a43e99c8c0d334",
+      "hook": {
+        "direction": "west",
+        "family": "Lotus (Padma)",
+        "emblem": "Lotus flowers"
+      },
+      "guide": "Use the grip from this painting and the emblem from the practitioner’s guidance."
     },
     {
       "id": "padma-vase",
@@ -908,7 +946,7 @@
         244,
         295
       ],
-      "note": "The bent right arm lifts the hand well outside the shoulder. Check the dark curve above it. The opposite hand holds the vase near the lap.",
+      "note": "The bent right arm lifts the hand well outside the shoulder. Check the dark curve above it. The opposite hand holds the vase near the lap. A double vajra (crossed vajra) · Karma family.",
       "file": "peaceful/karma.webp",
       "sha256": "25737a8b4cc0d10f38d4ceb68af9165e58e0566e3df57d7cc7f74ac76347c7b6",
       "layer": {
@@ -920,11 +958,16 @@
         "coordinateSpace": "crop",
         "fillRule": "evenodd per path, union across paths",
         "use": "Placement study. Check contour against the full source."
+      },
+      "hook": {
+        "direction": "north",
+        "family": "Karma",
+        "emblem": "A double vajra (crossed vajra)"
       }
     },
     {
       "id": "karma-hook",
-      "name": "Green Karma · hook hand",
+      "name": "North · A double vajra (crossed vajra)",
       "group": "peaceful",
       "source": "83938",
       "block": "5-22",
@@ -935,9 +978,15 @@
         95,
         119
       ],
-      "note": "The bent right arm lifts the hand well outside the shoulder. Check the dark curve above it. The precise fitting is indistinct.",
+      "note": "The bent right arm lifts the hand well outside the shoulder. Check the dark curve above it. A double vajra (crossed vajra) · Karma family.",
       "file": "peaceful/karma-hook.webp",
-      "sha256": "7da86e829275087d700e8be974d7ef2546c1c276537ae447cc0d5b0bf8dbee7a"
+      "sha256": "7da86e829275087d700e8be974d7ef2546c1c276537ae447cc0d5b0bf8dbee7a",
+      "hook": {
+        "direction": "north",
+        "family": "Karma",
+        "emblem": "A double vajra (crossed vajra)"
+      },
+      "guide": "Use the grip from this painting and the emblem from the practitioner’s guidance."
     },
     {
       "id": "karma-vase",
@@ -1603,7 +1652,36 @@
   "text": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/main/1-SOURCES/Translations/bo-immaculate-jewel.md#L531-L579",
   "flower": "For S03 and F05, place a red flower at the mouth of the Mother’s small golden longevity vase, above the gold collar. Keep the palm visible beneath it. This detail follows the portrait. The verse leaves the flower unspecified. The great vase is a separate object.",
   "layersNote": "The 17 transparent PNGs are placement studies with hand-traced boundaries. Their painted pixels come from the sources. Check fine details against the crops, especially streamers, strands of hair, flame tips and the spaces between fingers.",
-  "peaceful": "Directions follow the practice. Right and left belong to each deity. Give each a hook bearing her own family sign in the right hand and a vase of amrita in the left. Preserve the four different gestures. Some hook fittings are too small to resolve.",
+  "peaceful": "Each Ushnisha holds a hook in the right hand and a vase of amrita in the left. Keep the curved blade and the shaft. On the Mother’s hook two red jewels sit beside the blade, one above the gold setting and one pointing outward. In each direction replace these jewels with the family emblem. Show the small ornament below the fingers. Its exact form on each directional hook remains open. Verse 5-22 specifies each figure’s own sign (རང་རྟགས་). The practitioner supplied the four emblems and marked the upper setting and lower end in the portrait. Painting 83938 guides the gestures.",
   "protectors": "These are studies from seven other paintings. Use the group painting only for spacing. Verse 5-23 gives the actions and leaves the right and left hands open. The four study names describe their use here. They are not catalog identifications of the painted figures.",
-  "coordinates": "xywh gives left, top, width and height in pixels of the source, measured from its upper-left corner. Layer canvases match their crops. Paths in original coordinates need translation by minus left and minus top. Each path is independently clipped before compositing."
+  "coordinates": "xywh gives left, top, width and height in pixels of the source, measured from its upper-left corner. Layer canvases match their crops. Paths in original coordinates need translation by minus left and minus top. Each path is independently clipped before compositing.",
+  "hooks": {
+    "placement": "Keep the curved blade and the shaft. On the Mother’s hook two red jewels sit beside the blade, one above the gold setting and one pointing outward. In each direction replace these jewels with the family emblem. Show the small ornament below the fingers. Its exact form on each directional hook remains open.",
+    "evidence": "Verse 5-22 specifies each figure’s own sign (རང་རྟགས་). The practitioner supplied the four emblems and marked the upper setting and lower end in the portrait. Painting 83938 guides the gestures.",
+    "center": {
+      "id": "hook-head",
+      "family": "Ratna",
+      "emblem": "Jewels"
+    },
+    "east": {
+      "id": "vajra-hook",
+      "family": "Vajra",
+      "emblem": "Vajra points"
+    },
+    "south": {
+      "id": "sugata-hook",
+      "family": "Buddha (Sugata)",
+      "emblem": "Dharma wheels"
+    },
+    "west": {
+      "id": "padma-hook",
+      "family": "Lotus (Padma)",
+      "emblem": "Lotus flowers"
+    },
+    "north": {
+      "id": "karma-hook",
+      "family": "Karma",
+      "emblem": "A double vajra (crossed vajra)"
+    }
+  }
 }

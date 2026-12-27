@@ -19,18 +19,18 @@ The practitioner identified both paintings as Khyentse Wangpo lineage references
 
 For S03 and F05, place a red flower at the mouth of the Mother’s small golden longevity vase, above the gold collar. Keep the palm visible beneath it. This detail follows the portrait. The verse leaves the flower unspecified. The great vase is a separate object.
 
-Lower the Mother’s right hand beside her right knee in supreme giving. Follow the long diagonal shaft through the fingers to the curved red hook with its separate jewel setting. Keep the lavender streamers in the final drawing. Her left palm turns upward in meditative equanimity. For the front visualization keep the multicolored lotus and moon specified in the practice. The pale portrait lotus supplies a study of the petals.
+Lower the Mother’s right hand beside her right knee in supreme giving. Follow the long diagonal shaft through the fingers to the curved red hook with its separate jewel setting. Keep the lavender streamers and the [small lower ornament](hook/hook-grip.webp) below the fingers. Her left palm turns upward in meditative equanimity. For the front visualization keep the multicolored lotus and moon specified in the practice. The pale portrait lotus supplies a study of the petals.
 
 ### Four surrounding Ushnishas · 5-22
 
-Directions follow the practice. Right and left belong to each deity. Give each a hook bearing her own family sign in the right hand and a vase of amrita in the left. Preserve the four different gestures. Some hook fittings are too small to resolve.
+Each Ushnisha holds a hook in the right hand and a vase of amrita in the left. Keep the curved blade and the shaft. On the Mother’s hook two red jewels sit beside the blade, one above the gold setting and one pointing outward. In each direction replace these jewels with the family emblem. Show the small ornament below the fingers. Its exact form on each directional hook remains open. Verse 5-22 specifies each figure’s own sign (རང་རྟགས་). The practitioner supplied the four emblems and marked the upper setting and lower end in the portrait. Painting 83938 guides the gestures.
 
-| Direction | Group painting as seen by the viewer | Hook | Vase |
-|---|---|---|---|
-| [Blue Vajra · East](peaceful/vajra.webp) | Lower left | [The right hand rises close to the chest. The narrow implement stands nearly upright.](peaceful/vajra-hook.webp) | [Left hand](peaceful/vajra-vase.webp) |
-| [White Sugata · South](peaceful/sugata.webp) | Upper left | [The right hand is close to the upper torso. The slender shaft extends into the halo.](peaceful/sugata-hook.webp) | [Left hand](peaceful/sugata-vase.webp) |
-| [Red Padma · West](peaceful/padma.webp) | Upper right | [The right arm reaches low and outward. A small floral form appears above the hand.](peaceful/padma-hook.webp) | [Left hand](peaceful/padma-vase.webp) |
-| [Green Karma · North](peaceful/karma.webp) | Lower right | [The bent right arm lifts the hand well outside the shoulder. Check the dark curve above it.](peaceful/karma-hook.webp) | [Left hand](peaceful/karma-vase.webp) |
+| Direction | Group painting as seen by the viewer | Emblem beside the blade | Hook hand | Vase |
+|---|---|---|---|---|
+| [Blue Vajra · East](peaceful/vajra.webp) | Lower left | **Vajra points** · Vajra | [The right hand rises close to the chest. The narrow implement stands nearly upright.](peaceful/vajra-hook.webp) | [Left hand](peaceful/vajra-vase.webp) |
+| [White Sugata · South](peaceful/sugata.webp) | Upper left | **Dharma wheels** · Buddha (Sugata) | [The right hand is close to the upper torso. The slender shaft extends into the halo.](peaceful/sugata-hook.webp) | [Left hand](peaceful/sugata-vase.webp) |
+| [Red Padma · West](peaceful/padma.webp) | Upper right | **Lotus flowers** · Lotus (Padma) | [The right arm reaches low and outward. A small floral form appears above the hand.](peaceful/padma-hook.webp) | [Left hand](peaceful/padma-vase.webp) |
+| [Green Karma · North](peaceful/karma.webp) | Lower right | **A double vajra (crossed vajra)** · Karma | [The bent right arm lifts the hand well outside the shoulder. Check the dark curve above it.](peaceful/karma-hook.webp) | [Left hand](peaceful/karma-vase.webp) |
 
 ### Four wrathful protectors · 5-23
 
@@ -84,28 +84,28 @@ The original paintings and photographs retain their respective rights. Credits i
 
 | Source crop | Layer | Source | Drawing note |
 |---|---|---|---|
-| [Jeweled hook and grip](hook/hook-full.webp) | [PNG](layers/hook-full.png) | [83628](originals/83628.webp) | Use the full shaft length and its diagonal through the lowered right hand. |
-| [Curved head and jewel cluster](hook/hook-head.webp) | [PNG](layers/hook-head.png) | [83628](originals/83628.webp) | The broad red tip curls back toward the shaft. Keep the separate jewel setting beside it. |
-| [Red jewels and gold mounts](hook/hook-jewels.webp) | — | [83628](originals/83628.webp) | Look at the red stones and round gold settings before drawing the finial. |
+| [Jeweled hook and grip](hook/hook-full.webp) | [PNG](layers/hook-full.png) | [83628](originals/83628.webp) | Follow the shaft from the jeweled head through the lowered right hand to the small ornament below the fingers. |
+| [Curved head and jewel cluster](hook/hook-head.webp) | [PNG](layers/hook-head.png) | [83628](originals/83628.webp) | Center · The Mother’s red jewels sit above and beside the gold setting. Preserve the separate curved blade. |
+| [Red jewels and gold mounts](hook/hook-jewels.webp) | — | [83628](originals/83628.webp) | One red jewel points up and the other points outward. This is where each directional family places its own emblem. |
 | [Lavender streamers](hook/hook-streamers.webp) | — | [83628](originals/83628.webp) | Pale ribbons turn around the upper shaft. Preserve the space between each turn. |
-| [Right hand and shaft](hook/hook-grip.webp) | [PNG](layers/hook-grip.png) | [83628](originals/83628.webp) | The hand is low beside the right knee. The shaft crosses the fingers and continues beneath them. |
+| [Right hand and shaft](hook/hook-grip.webp) | [PNG](layers/hook-grip.png) | [83628](originals/83628.webp) | The shaft continues below the fingers to a small gold ornament. Keep this lower end visible. |
 | [Lowered right arm](hook/right-arm.webp) | — | [83628](originals/83628.webp) | The elbow is slightly bent and the wrist falls toward the knee. |
 
 ### Four Ushnishas
 
 | Source crop | Layer | Source | Drawing note |
 |---|---|---|---|
-| [Blue Vajra · East](peaceful/vajra.webp) | [PNG](layers/vajra.png) | [83938](originals/83938.webp) | The right hand rises close to the chest. The narrow implement stands nearly upright. The opposite hand holds the vase near the lap. |
-| [Blue Vajra · hook hand](peaceful/vajra-hook.webp) | — | [83938](originals/83938.webp) | The right hand rises close to the chest. The narrow implement stands nearly upright. The precise fitting is indistinct. |
+| [Blue Vajra · East](peaceful/vajra.webp) | [PNG](layers/vajra.png) | [83938](originals/83938.webp) | The right hand rises close to the chest. The narrow implement stands nearly upright. The opposite hand holds the vase near the lap. Vajra points · Vajra family. |
+| [East · Vajra points](peaceful/vajra-hook.webp) | — | [83938](originals/83938.webp) | The right hand rises close to the chest. The narrow implement stands nearly upright. Vajra points · Vajra family. |
 | [Blue Vajra · vase hand](peaceful/vajra-vase.webp) | — | [83938](originals/83938.webp) | Look for the small upright vase held low in the figure’s own left hand. |
-| [White Sugata · South](peaceful/sugata.webp) | [PNG](layers/sugata.png) | [83938](originals/83938.webp) | The right hand is close to the upper torso. The slender shaft extends into the halo. The opposite hand holds the vase near the lap. |
-| [White Sugata · hook hand](peaceful/sugata-hook.webp) | — | [83938](originals/83938.webp) | The right hand is close to the upper torso. The slender shaft extends into the halo. The precise fitting is indistinct. |
+| [White Sugata · South](peaceful/sugata.webp) | [PNG](layers/sugata.png) | [83938](originals/83938.webp) | The right hand is close to the upper torso. The slender shaft extends into the halo. The opposite hand holds the vase near the lap. Dharma wheels · Buddha (Sugata) family. |
+| [South · Dharma wheels](peaceful/sugata-hook.webp) | — | [83938](originals/83938.webp) | The right hand is close to the upper torso. The slender shaft extends into the halo. Dharma wheels · Buddha (Sugata) family. |
 | [White Sugata · vase hand](peaceful/sugata-vase.webp) | — | [83938](originals/83938.webp) | Look for the small upright vase held low in the figure’s own left hand. |
-| [Red Padma · West](peaceful/padma.webp) | [PNG](layers/padma.png) | [83938](originals/83938.webp) | The right arm reaches low and outward. A small floral form appears above the hand. The opposite hand holds the vase near the lap. |
-| [Red Padma · hook hand](peaceful/padma-hook.webp) | — | [83938](originals/83938.webp) | The right arm reaches low and outward. A small floral form appears above the hand. The precise fitting is indistinct. |
+| [Red Padma · West](peaceful/padma.webp) | [PNG](layers/padma.png) | [83938](originals/83938.webp) | The right arm reaches low and outward. A small floral form appears above the hand. The opposite hand holds the vase near the lap. Lotus flowers · Lotus (Padma) family. |
+| [West · Lotus flowers](peaceful/padma-hook.webp) | — | [83938](originals/83938.webp) | The right arm reaches low and outward. A small floral form appears above the hand. Lotus flowers · Lotus (Padma) family. |
 | [Red Padma · vase hand](peaceful/padma-vase.webp) | — | [83938](originals/83938.webp) | Look for the small upright vase held low in the figure’s own left hand. |
-| [Green Karma · North](peaceful/karma.webp) | [PNG](layers/karma.png) | [83938](originals/83938.webp) | The bent right arm lifts the hand well outside the shoulder. Check the dark curve above it. The opposite hand holds the vase near the lap. |
-| [Green Karma · hook hand](peaceful/karma-hook.webp) | — | [83938](originals/83938.webp) | The bent right arm lifts the hand well outside the shoulder. Check the dark curve above it. The precise fitting is indistinct. |
+| [Green Karma · North](peaceful/karma.webp) | [PNG](layers/karma.png) | [83938](originals/83938.webp) | The bent right arm lifts the hand well outside the shoulder. Check the dark curve above it. The opposite hand holds the vase near the lap. A double vajra (crossed vajra) · Karma family. |
+| [North · A double vajra (crossed vajra)](peaceful/karma-hook.webp) | — | [83938](originals/83938.webp) | The bent right arm lifts the hand well outside the shoulder. Check the dark curve above it. A double vajra (crossed vajra) · Karma family. |
 | [Green Karma · vase hand](peaceful/karma-vase.webp) | — | [83938](originals/83938.webp) | Look for the small upright vase held low in the figure’s own left hand. |
 
 ### Supplementary protector studies
