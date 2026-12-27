@@ -1,0 +1,63 @@
+{
+  "id": "har-11737",
+  "title": "Ushnishavijaya (Nine Deity Configuration)",
+  "origin": "Nepal",
+  "date_range": [
+    1500,
+    1599
+  ],
+  "medium": "Ground mineral pigment on cotton",
+  "collection": "Private",
+  "status": "draft",
+  "catalog_language": "en",
+  "source": {
+    "item": "https://www.himalayanart.org/items/11737",
+    "viewer": "https://www.himalayanart.org/items/11737/images/primary",
+    "selected_view": "https://www.himalayanart.org/items/11737/images/primary#1415,-3689,3074,-1319",
+    "accessed": "2026-12-27",
+    "credit": "Image courtesy of Private Collections via Himalayan Art Resources, item 11737.",
+    "rights": "https://www.himalayanart.org/introduction/#copyright",
+    "notice": "The repository’s CC0 dedication excludes these third-party images and their details."
+  },
+  "image": {
+    "file": "har-11737.jpg",
+    "width": 4181,
+    "height": 5158,
+    "sha256": "135dedd4411b682141dbf998e626c2ddea613fd8f02675e086acb7240fcdd8eb",
+    "metadata": "https://har-assets.s3.amazonaws.com/tiles/1/1/7/11737/metadata.json",
+    "zoom": 5,
+    "columns": 17,
+    "rows": 21,
+    "tile_size": 256,
+    "assembly": "Original JPEG coefficients joined at the highest viewer level, with the padded right and bottom edges trimmed."
+  },
+  "coordinates": "[x, y, width, height] in native pixels from the upper left, x rightward and y downward. Width and height are pixel counts.",
+  "practice": {
+    "title": "The Immaculate Jewel",
+    "source": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md"
+  },
+  "elements": [
+    {
+      "id": "central-stupa",
+      "label": "Uṣṇīṣavijayā inside the stūpa",
+      "group": "Stūpa",
+      "xywh": [
+        1415,
+        1319,
+        1659,
+        2370
+      ],
+      "file": "details/central-stupa.webp",
+      "width": 1659,
+      "height": 2370,
+      "sha256": "451eb98fb3ac600fdf00fcaac687aa078ba70dfac99a4ee67ebaa5272c784029",
+      "har_view": "https://www.himalayanart.org/items/11737/images/primary#1415,-3689,3074,-1319",
+      "visible": "A pale, multi-armed figure sits between two standing figures beneath a white arch. Two smaller figures hover above the central halo. The eyes on the stūpa appear just above the arch.",
+      "illustration_note": "Use the arch and the spacing of the attendants as references. The practice describes a single face and two arms, with a jeweled hook in the right hand and a long-life vase in the left. The painting shows a different arrangement of arms.",
+      "practice_passage": {
+        "block": "5-21",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L506-L520"
+      }
+    }
+  ]
+}

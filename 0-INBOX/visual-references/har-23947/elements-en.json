@@ -1,0 +1,67 @@
+{
+  "id": "har-23947",
+  "title": "Ushnishavijaya (Nine Deity Configuration)",
+  "origin": "Nepal",
+  "date_range": null,
+  "medium": "Ground mineral pigment on cotton",
+  "collection": "Private",
+  "status": "draft",
+  "catalog_language": "en",
+  "source": {
+    "item": "https://www.himalayanart.org/items/23947",
+    "viewer": "https://www.himalayanart.org/items/23947/images/primary",
+    "selected_view": "https://www.himalayanart.org/items/23947/images/primary#1787,-2656,2213,-2047",
+    "accessed": "2026-12-27",
+    "credit": "Image courtesy of Private Collections via Himalayan Art Resources, item 23947.",
+    "rights": "https://www.himalayanart.org/introduction/#copyright",
+    "notice": "The repository’s CC0 dedication excludes these third-party images and their details."
+  },
+  "image": {
+    "file": "har-23947.jpg",
+    "width": 2634,
+    "height": 3807,
+    "sha256": "e890a2edbd117f4cc3db40f883f55b0ed69dc9e1dcd67344e036c5c784c472ba",
+    "metadata": "https://har-assets.s3.amazonaws.com/tiles/2/3/9/23947/metadata.json",
+    "zoom": 4,
+    "columns": 11,
+    "rows": 15,
+    "tile_size": 256,
+    "assembly": "Original JPEG coefficients joined at the highest viewer level, with the padded right and bottom edges trimmed."
+  },
+  "coordinates": "[x, y, width, height] in native pixels from the upper left, x rightward and y downward. Width and height are pixel counts.",
+  "practice": {
+    "title": "The Immaculate Jewel",
+    "source": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md"
+  },
+  "elements": [
+    {
+      "id": "green-protector",
+      "label": "Green protector beside the stūpa",
+      "group": "Four wrathful figures",
+      "xywh": [
+        1787,
+        2047,
+        426,
+        609
+      ],
+      "file": "details/green-protector.png",
+      "width": 426,
+      "height": 609,
+      "sha256": "b51372ee0487a954e463e1c241825d8f61c73bbff3dfdcaae51bd6f26a7b115a",
+      "har_view": "https://www.himalayanart.org/items/23947/images/primary#1787,-2656,2213,-2047",
+      "visible": "The green figure at the lower right raises a gold shaft in the right hand. White loops and two thin trailing strands appear at the left hand. The figure stands with legs spread against red flames.",
+      "illustration_note": "The practice describes the northern protector Mahābala as gray, with a trident and a bell. This painting is useful for studying the stance and raised arm. The tip of the shaft is indistinct, and no bell is clearly visible. HAR labels the four protectors as a group.",
+      "practice_passage": {
+        "block": "5-23",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+      }
+    }
+  ],
+  "annotated_image": {
+    "file": "har-23947-annotated-en.jpg",
+    "width": 844,
+    "height": 1200,
+    "sha256": "1fe0cf0e7f197bef4a24bebf09acb9f298d25ed2b6e1e72a5390c21d8f5432da",
+    "viewer": "https://www.himalayanart.org/items/23947/images/23947z"
+  }
+}
