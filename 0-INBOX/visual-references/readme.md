@@ -1,8 +1,14 @@
 # Uṣṇīṣavijayā · Visual references
 
+## [Khyentse Wangpo lineage · Asset bank](khyentse-wangpo/readme.md)
+
+Start with [the portrait](khyentse-wangpo/originals/83628.webp) for the jeweled hook and [the red flower on the hand-held vase](khyentse-wangpo/vase/vase-palm.webp). Use [the group painting](khyentse-wangpo/originals/83938.webp) for the four surrounding Ushnishas. The [bank](khyentse-wangpo/readme.md) has 78 details and 17 transparent layers, including separate protector studies from the HAR collection.
+
+## Supplementary paintings from Himalayan Art Resources
+
 **Nine paintings and 161 details** from [Himalayan Art Resources](https://www.himalayanart.org/). Select a painting to see its catalog, practice comparison and source record. Each catalog distinguishes what is visible from what the practice describes.
 
-For the [vase and supporting hand](har-663/details/vase.jpg), start with HAR 663. For the [four protectors side by side](har-65825/details/guardian-row.jpg), see HAR 65825. The [annotated painting](har-23947/har-23947-annotated-en.jpg) shows where the protectors stand around the stūpa.
+For a comparison of the [vase and supporting hand](har-663/details/vase.jpg), start with HAR 663. For the [four protectors side by side](har-65825/details/guardian-row.jpg), see HAR 65825. The [annotated painting](har-23947/har-23947-annotated-en.jpg) shows where the protectors stand around the stūpa.
 
 | Painting | Reference | Useful details |
 |:---|:---|:---|
