@@ -1,8 +1,10 @@
 # Ushnisha Vijaya · Khyentse Wangpo lineage
 
-**Working reference bank** · 51 details from the main thangka · 47 comparison details · 17 transparent PNG layers
+**Working reference bank** · 51 details from the main thangka · 47 supporting details · 17 transparent PNG layers
 
 **[Final hooks](final-hooks/readme.md)** · [Editable sheet](final-hooks/five-hooks.svg) · [Transparent PNG](final-hooks/five-hooks.png) · [Individual files](final-hooks/five-hooks-individual.zip) · [Painted sheet](final-hooks/five-hooks-painted.png)
+
+**[Shared hand-held vase](vase/shared-vase.png)** · [Single-deity reference](vase/vase-palm.webp) · [Full portrait](originals/83628.webp)
 
 Open [index-en.html](index-en.html) in a browser after downloading this folder. Select a detail to zoom, save the file or locate it on the painting. The [asset manifest](assets-en.json) includes source coordinates, notes, credits, checksums and the clipping paths.
 
@@ -10,11 +12,17 @@ Open [index-en.html](index-en.html) in a browser after downloading this folder. 
 
 ## Main thangka · [83938](originals/83938.webp)
 
-Start every asset with the full thangka 83938. Follow its forms, proportions, colors, postures and relative scale. Use 83628 and HAR only to clarify matching details. If a feature is obscured, use the practice text and the practitioner’s instructions and keep any remaining uncertainty visible. The practitioner identified the two lineage paintings. Their numbers are supplied file identifiers.
+Use 83938 for the full assembly, colors, postures, hand positions and relative scale. Use the single-deity portrait 83628 for the shared hand-held vase. For the remaining details consult other paintings only where they agree with 83938. The practitioner identified the two lineage paintings. Their numbers are supplied file identifiers.
 
 ### The Mother · 5-21
 
 Use the [central figure](assembly/assembly-center.webp), [crown and halo](assembly/main-halo.webp), [silks](assembly/main-silks.webp), [folded legs](assembly/main-lap.webp) and [seat](assembly/assembly-seat.webp). Compare [both hands](assembly/assembly-hands.webp) before isolating an implement. Follow the small vessel balanced upright on the Mother’s left palm in 83938. Keep the red flower at its mouth as confirmed by the practitioner and visible in 83628. The great ritual vase is a separate object.
+
+### One vase for all five figures
+
+[<img src="vase/shared-vase.png" width="175" alt="Gold longevity vase with red flower">](vase/shared-vase.png)
+
+Use one vase for the Mother and all four surrounding Ushnishas. Follow 83628 for the rounded gold body, curled gold lip, red flower and lotus-petal base. Keep the vase free of family emblems. Use 83938 for placement on each left palm. The great ritual vase is a separate object. The transparent drawing reconstructs the small area of the base hidden by the fingers.
 
 ### Five hooks · 5-21 and 5-22
 
@@ -41,7 +49,7 @@ Follow the four figures in the lower register of 83938. From the viewer’s left
 | [Red Niladandin](guardians/niladandin-main.webp) | [Skull-adorned mace](guardians/niladandin-raised.webp) | [Bind with a chain](guardians/niladandin-active.webp) |
 | [Smoke-gray Mahabala](guardians/mahabala-main.webp) | [Trident](guardians/mahabala-raised.webp) | [Ring a bell](guardians/mahabala-active.webp) |
 
-The labels give the instructions in [the Tibetan text](https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/main/1-SOURCES/Translations/bo-immaculate-jewel.md#L531-L579). Some outlines remain indistinct. The [portrait](originals/83628.webp) and HAR studies below are secondary.
+The labels give the instructions in [the Tibetan text](https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/main/1-SOURCES/Translations/bo-immaculate-jewel.md#L531-L579). Some outlines remain indistinct. The portrait 83628 guides the vase. The HAR studies are supplementary.
 
 ## Working with the layers
 
@@ -120,12 +128,12 @@ The original paintings and photographs retain their respective rights. Credits i
 | [Wrist and pearl bands](portrait/bracelet.webp) | — | [83628](originals/83628.webp) | [83938](assembly/assembly-hands.webp) | Comparison only. Scale of the bracelets against the right wrist. |
 | [Red cloth motif](portrait/crimson.webp) | — | [83628](originals/83628.webp) | [83938](assembly/main-lap.webp) | Comparison only. Sample the small gold floral repeat against the deep red. |
 | [Blue sash motif](portrait/sash.webp) | — | [83628](originals/83628.webp) | [83938](assembly/main-lap.webp) | Comparison only. Pearl strands and multicolored rosettes at the waist. |
-| [Flower, vase and supporting palm](vase/vase-palm.webp) | [PNG](layers/vase-palm.png) | [83628](originals/83628.webp) | [83938](assembly/assembly-vase.webp) | Comparison only. Keep the whole relationship. A red flower rises above the gold collar. The rounded vessel rests on the upturned left palm. |
-| [Red flower at the mouth](vase/red-flower.webp) | [PNG](layers/red-flower.png) | [83628](originals/83628.webp) | [83938](assembly/assembly-vase.webp) | Comparison only. Keep the red petals, warm orange center and small gold setting beneath them. Follow the portrait for the flower. |
-| [Flower-topped longevity vase](vase/vase.webp) | [PNG](layers/vase.png) | [83628](originals/83628.webp) | [83938](assembly/assembly-vase.webp) | Comparison only. Preserve the short neck, round gold body and row of petals at the base. The hand covers part of the lower edge. |
-| [Left palm and wrist](vase/support.webp) | — | [83628](originals/83628.webp) | [83938](assembly/assembly-vase.webp) | Comparison only. The wrist bends inward at the lap. The hand supports the vessel from below. |
-| [Flower and gold collar](vase/vase-neck.webp) | — | [83628](originals/83628.webp) | [83938](assembly/assembly-vase.webp) | Comparison only. Check the interval between the bloom and the vessel. The gold curves trail toward the figure’s left. |
-| [Left arm in context](vase/left-arm.webp) | — | [83628](originals/83628.webp) | [83938](assembly/assembly-vase.webp) | Comparison only. Follow the arm from the sleeve to the palm before placing the vase. |
+| [Flower, vase and supporting palm](vase/vase-palm.webp) | [PNG](layers/vase-palm.png) | [83628](originals/83628.webp) | [83938](assembly/assembly-vase.webp) | Vase reference · Keep the whole relationship. A red flower rises above the gold collar. The rounded vessel rests on the upturned left palm. |
+| [Red flower at the mouth](vase/red-flower.webp) | [PNG](layers/red-flower.png) | [83628](originals/83628.webp) | [83938](assembly/assembly-vase.webp) | Vase reference · Keep the red petals, warm orange center and small gold setting beneath them. Follow the portrait for the flower. |
+| [Flower-topped longevity vase](vase/vase.webp) | [PNG](layers/vase.png) | [83628](originals/83628.webp) | [83938](assembly/assembly-vase.webp) | Vase reference · Preserve the short neck, round gold body and row of petals at the base. The hand covers part of the lower edge. |
+| [Left palm and wrist](vase/support.webp) | — | [83628](originals/83628.webp) | [83938](assembly/assembly-vase.webp) | Vase reference · The wrist bends inward at the lap. The hand supports the vessel from below. |
+| [Flower and gold collar](vase/vase-neck.webp) | — | [83628](originals/83628.webp) | [83938](assembly/assembly-vase.webp) | Vase reference · Check the interval between the bloom and the vessel. The gold curves trail toward the figure’s left. |
+| [Left arm in context](vase/left-arm.webp) | — | [83628](originals/83628.webp) | [83938](assembly/assembly-vase.webp) | Vase reference · Follow the arm from the sleeve to the palm before placing the vase. |
 | [Jeweled hook and grip](hook/hook-full.webp) | [PNG](layers/hook-full.png) | [83628](originals/83628.webp) | [83938](assembly/assembly-hook.webp) | Comparison only. Compare the continuous gold mount, upper setting and lower finial. Follow 83938 for scale and orientation. |
 | [Curved head and jewel cluster](hook/hook-head.webp) | [PNG](layers/hook-head.png) | [83628](originals/83628.webp) | [83938](assembly/assembly-hook.webp) | Comparison only. The gold mount connects the blade to the staff and runs over the blade. Compare the jeweled fitting with 83938. |
 | [Red jewels and gold mounts](hook/hook-jewels.webp) | — | [83628](originals/83628.webp) | [83938](assembly/assembly-hook.webp) | Comparison only. One red jewel points up and the other points outward. This is where each directional family places its own emblem. |

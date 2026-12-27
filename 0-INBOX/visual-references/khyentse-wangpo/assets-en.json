@@ -108,7 +108,8 @@
       "note": "Keep the small vase low on the upturned palm. The practitioner confirms a red flower at its mouth.",
       "file": "assembly/assembly-vase.webp",
       "sha256": "2bd94c1b4f9d7fc4d32a3b457f73871ef1eaeda0b3af3202a74fb0136d4d2bd9",
-      "mainReference": "assembly-vase"
+      "mainReference": "assembly-vase",
+      "sharedArtwork": "vase/shared-vase.png"
     },
     {
       "id": "assembly-seat",
@@ -237,7 +238,8 @@
       "note": "Look for the small upright vase held low in the figure’s own left hand.",
       "file": "peaceful/vajra-vase.webp",
       "sha256": "f99b8764bef64aedb09f4c9c14dff9238a0c5ee2b829c8b39ba59fe79f5c3725",
-      "mainReference": "vajra-vase"
+      "mainReference": "vajra-vase",
+      "sharedArtwork": "vase/shared-vase.png"
     },
     {
       "id": "sugata",
@@ -312,7 +314,8 @@
       "note": "Look for the small upright vase held low in the figure’s own left hand.",
       "file": "peaceful/sugata-vase.webp",
       "sha256": "787610e3ad5c17970c39fa47ce7ef744fcf2273ab4bb468c82e8ab7af8ea02ca",
-      "mainReference": "sugata-vase"
+      "mainReference": "sugata-vase",
+      "sharedArtwork": "vase/shared-vase.png"
     },
     {
       "id": "padma",
@@ -387,7 +390,8 @@
       "note": "Look for the small upright vase held low in the figure’s own left hand.",
       "file": "peaceful/padma-vase.webp",
       "sha256": "f39b8a89c5137571381238371836c1eb1654a44d3e7cde73dd82bcef26d099f5",
-      "mainReference": "padma-vase"
+      "mainReference": "padma-vase",
+      "sharedArtwork": "vase/shared-vase.png"
     },
     {
       "id": "karma",
@@ -462,7 +466,8 @@
       "note": "Look for the small upright vase held low in the figure’s own left hand.",
       "file": "peaceful/karma-vase.webp",
       "sha256": "cef20ff4a37f025a8f91c754ccaa6f0c6b73b3b92c4b2d95d8ea38d537dcd50f",
-      "mainReference": "karma-vase"
+      "mainReference": "karma-vase",
+      "sharedArtwork": "vase/shared-vase.png"
     },
     {
       "id": "upper-center",
@@ -1250,14 +1255,14 @@
       "group": "vase",
       "source": "83628",
       "block": "5-21",
-      "role": "comparison",
+      "role": "vase reference",
       "xywh": [
         472,
         708,
         219,
         231
       ],
-      "note": "Comparison only. Keep the whole relationship. A red flower rises above the gold collar. The rounded vessel rests on the upturned left palm.",
+      "note": "Vase reference · Keep the whole relationship. A red flower rises above the gold collar. The rounded vessel rests on the upturned left palm.",
       "file": "vase/vase-palm.webp",
       "sha256": "ce7758bb10d8c1176d9c7846fcdd774f0c4d122e13338dbcaef999741bf7f6c1",
       "layer": {
@@ -1271,7 +1276,8 @@
         "fillRule": "evenodd per path, union across paths",
         "use": "Placement study only. Check the main thangka first. Placement study. Check contour against the full source."
       },
-      "mainReference": "assembly-vase"
+      "mainReference": "assembly-vase",
+      "sharedArtwork": "vase/shared-vase.png"
     },
     {
       "id": "red-flower",
@@ -1279,14 +1285,14 @@
       "group": "vase",
       "source": "83628",
       "block": "5-21",
-      "role": "comparison",
+      "role": "vase reference",
       "xywh": [
         507,
         713,
         105,
         84
       ],
-      "note": "Comparison only. Keep the red petals, warm orange center and small gold setting beneath them. Follow the portrait for the flower.",
+      "note": "Vase reference · Keep the red petals, warm orange center and small gold setting beneath them. Follow the portrait for the flower.",
       "file": "vase/red-flower.webp",
       "sha256": "fc6d7b88c9d2e997d55a3509ab99f520d27c2e6fb8207725261e66a62fbb49d8",
       "layer": {
@@ -1299,7 +1305,8 @@
         "fillRule": "evenodd per path, union across paths",
         "use": "Placement study only. Check the main thangka first. Placement study. Check contour against the full source."
       },
-      "mainReference": "assembly-vase"
+      "mainReference": "assembly-vase",
+      "sharedArtwork": "vase/shared-vase.png"
     },
     {
       "id": "vase",
@@ -1307,14 +1314,14 @@
       "group": "vase",
       "source": "83628",
       "block": "5-21",
-      "role": "comparison",
+      "role": "vase reference",
       "xywh": [
         492,
         714,
         139,
         184
       ],
-      "note": "Comparison only. Preserve the short neck, round gold body and row of petals at the base. The hand covers part of the lower edge.",
+      "note": "Vase reference · Preserve the short neck, round gold body and row of petals at the base. The hand covers part of the lower edge.",
       "file": "vase/vase.webp",
       "sha256": "3ea9c68ee2d9201f4cd3a5a835d3f0f99924bffa373bf3b6c48ffe105afe6cef",
       "layer": {
@@ -1327,7 +1334,8 @@
         "fillRule": "evenodd per path, union across paths",
         "use": "Placement study only. Check the main thangka first. Placement study. Check contour against the full source."
       },
-      "mainReference": "assembly-vase"
+      "mainReference": "assembly-vase",
+      "sharedArtwork": "vase/shared-vase.png"
     },
     {
       "id": "support",
@@ -1335,17 +1343,18 @@
       "group": "vase",
       "source": "83628",
       "block": "5-21",
-      "role": "comparison",
+      "role": "vase reference",
       "xywh": [
         482,
         826,
         201,
         104
       ],
-      "note": "Comparison only. The wrist bends inward at the lap. The hand supports the vessel from below.",
+      "note": "Vase reference · The wrist bends inward at the lap. The hand supports the vessel from below.",
       "file": "vase/support.webp",
       "sha256": "fd19bbd46314856f922213adc23b9b7b3c4f484a26d250f026296e0966788381",
-      "mainReference": "assembly-vase"
+      "mainReference": "assembly-vase",
+      "sharedArtwork": "vase/shared-vase.png"
     },
     {
       "id": "vase-neck",
@@ -1353,17 +1362,18 @@
       "group": "vase",
       "source": "83628",
       "block": "5-21",
-      "role": "comparison",
+      "role": "vase reference",
       "xywh": [
         500,
         720,
         162,
         113
       ],
-      "note": "Comparison only. Check the interval between the bloom and the vessel. The gold curves trail toward the figure’s left.",
+      "note": "Vase reference · Check the interval between the bloom and the vessel. The gold curves trail toward the figure’s left.",
       "file": "vase/vase-neck.webp",
       "sha256": "b936fd4df18610da3fb8b66f16a8bfa4953909a0a452b35326734bd6e5b3f7f9",
-      "mainReference": "assembly-vase"
+      "mainReference": "assembly-vase",
+      "sharedArtwork": "vase/shared-vase.png"
     },
     {
       "id": "left-arm",
@@ -1371,17 +1381,18 @@
       "group": "vase",
       "source": "83628",
       "block": "5-21",
-      "role": "comparison",
+      "role": "vase reference",
       "xywh": [
         476,
         571,
         298,
         368
       ],
-      "note": "Comparison only. Follow the arm from the sleeve to the palm before placing the vase.",
+      "note": "Vase reference · Follow the arm from the sleeve to the palm before placing the vase.",
       "file": "vase/left-arm.webp",
       "sha256": "4fb1b8d429c77cc0e08bb934886be38c9b3891f2d771ab1e632701643b4c5c11",
-      "mainReference": "assembly-vase"
+      "mainReference": "assembly-vase",
+      "sharedArtwork": "vase/shared-vase.png"
     },
     {
       "id": "hook-full",
@@ -2115,7 +2126,7 @@
     }
   ],
   "text": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/main/1-SOURCES/Translations/bo-immaculate-jewel.md#L531-L579",
-  "flower": "Follow the small vessel balanced upright on the Mother’s left palm in 83938. Keep the red flower at its mouth as confirmed by the practitioner and visible in 83628. The great ritual vase is a separate object.",
+  "flower": "Use one vase for the Mother and all four surrounding Ushnishas. Follow 83628 for the rounded gold body, curled gold lip, red flower and lotus-petal base. Keep the vase free of family emblems. Use 83938 for placement on each left palm. The great ritual vase is a separate object.",
   "layersNote": "The 17 transparent cutouts are placement studies. Four come from 83938. The portrait and HAR cutouts are secondary. Check every contour, color and implement against the main thangka before drawing.",
   "peaceful": "Right and left belong to the figure. The right hand holds the family hook and the left a vase of amrita. Follow the curved hook and compact fittings in 83938. A gold mount joins the shaft to the blade and follows its crest. Repeat the family emblem at the lower tip of the staff. Keep the flowers on Padma’s hook small and close to the mount. One bloom projects sideways. Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. The practitioner specified six petals for each open Padma flower and asked for the double vajra to share the axis of its staff.",
   "protectors": "Follow the four figures in the lower register of 83938. From the viewer’s left they are yellow, blue, smoke-gray and red. Use §5-23 for their implements. Refer to the HAR studies only for a matching grip or contour. The names on those studies describe their intended use.",
@@ -2223,5 +2234,20 @@
     }
   },
   "primarySource": "83938",
-  "direction": "Start every asset with the full thangka 83938. Follow its forms, proportions, colors, postures and relative scale. Use 83628 and HAR only to clarify matching details. If a feature is obscured, use the practice text and the practitioner’s instructions and keep any remaining uncertainty visible."
+  "direction": "Use 83938 for the full assembly, colors, postures, hand positions and relative scale. Use the single-deity portrait 83628 for the shared hand-held vase. For the remaining details consult other paintings only where they agree with 83938.",
+  "sharedVase": {
+    "file": "vase/shared-vase.png",
+    "sha256": "422415fccd27de0ba6250351b2b7892e3f921b1cb7f3c648dcb34d721d4b6131",
+    "source": "83628",
+    "detail": "vase-palm",
+    "type": "illustration",
+    "families": [
+      "Ratna",
+      "Vajra",
+      "Buddha",
+      "Padma",
+      "Karma"
+    ],
+    "usage": "Use one vase for the Mother and all four surrounding Ushnishas. Follow 83628 for the rounded gold body, curled gold lip, red flower and lotus-petal base. Keep the vase free of family emblems. Use 83938 for placement on each left palm. The great ritual vase is a separate object."
+  }
 }
