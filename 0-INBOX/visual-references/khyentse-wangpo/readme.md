@@ -2,6 +2,8 @@
 
 **Working reference bank** · 51 details from the main thangka · 47 comparison details · 17 transparent PNG layers
 
+**[Final hooks](final-hooks/readme.md)** · [Editable sheet](final-hooks/five-hooks.svg) · [Transparent PNG](final-hooks/five-hooks.png) · [Individual files](final-hooks/five-hooks-individual.zip) · [Painted sheet](final-hooks/five-hooks-painted.png)
+
 Open [index-en.html](index-en.html) in a browser after downloading this folder. Select a detail to zoom, save the file or locate it on the painting. The [asset manifest](assets-en.json) includes source coordinates, notes, credits, checksums and the clipping paths.
 
 [![The five hooks and four protectors from 83938](preview-en.jpg)](preview-en.jpg)
@@ -16,7 +18,7 @@ Use the [central figure](assembly/assembly-center.webp), [crown and halo](assemb
 
 ### Five hooks · 5-21 and 5-22
 
-Right and left belong to the figure. The right hand holds the family hook and the left a vase of amrita. Follow the curved hook and compact fittings in 83938. A gold mount joins the shaft to the blade and follows its crest. Repeat the family emblem at the lower tip of the staff. Keep the flowers on Padma’s hook small and close to the mount. One bloom projects sideways. Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. Fine petal counts and the exact outlines of some lower tips are indistinct.
+Right and left belong to the figure. The right hand holds the family hook and the left a vase of amrita. Follow the curved hook and compact fittings in 83938. A gold mount joins the shaft to the blade and follows its crest. Repeat the family emblem at the lower tip of the staff. Keep the flowers on Padma’s hook small and close to the mount. One bloom projects sideways. Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. The practitioner specified six petals for each open Padma flower and asked for the double vajra to share the axis of its staff.
 
 | Family | Emblem at both ends | Fitting in 83938 | Right hand | Left hand |
 |---|---|---|---|---|
@@ -87,7 +89,7 @@ The original paintings and photographs retain their respective rights. Credits i
 | [Center · Jewel setting](fittings/central-fitting.webp) | — | [83938](originals/83938.webp) | [83938](fittings/central-fitting.webp) | Observe the compact jeweled fitting on the slender shaft above the ribbons. |
 | [East · Vajra points](fittings/vajra-fitting.webp) | — | [83938](originals/83938.webp) | [83938](fittings/vajra-fitting.webp) | Keep the vajra points close to the narrow shaft against the green halo. |
 | [South · Dharma wheels](fittings/sugata-fitting.webp) | — | [83938](originals/83938.webp) | [83938](fittings/sugata-fitting.webp) | The wheel fittings are small against the halo. The number of spokes is unresolved. |
-| [West · Lotus flowers](fittings/padma-fitting.webp) | — | [83938](originals/83938.webp) | [83938](fittings/padma-fitting.webp) | The practitioner’s close-up matches this cluster. One small bloom projects sideways against the orange field. Follow its scale and attachment. The petal count is unclear. |
+| [West · Lotus flowers](fittings/padma-fitting.webp) | — | [83938](originals/83938.webp) | [83938](fittings/padma-fitting.webp) | The practitioner’s close-up matches this cluster. One small bloom projects sideways against the orange field. Follow its scale and attachment. The practitioner confirms six petals on each face-on flower. |
 | [North · Double vajra](fittings/karma-fitting.webp) | — | [83938](originals/83938.webp) | [83938](fittings/karma-fitting.webp) | Keep the crossed vajra compact beside the curve of the raised hook. Fine prongs are hard to resolve. |
 | [Blue Achala](guardians/achala-main.webp) | — | [83938](originals/83938.webp) | [83938](guardians/achala-main.webp) | Lower register, inner left as seen by the viewer. Sword raised diagonally above the head. Hook in the other hand, striking outward. |
 | [Blue Achala · raised hand](guardians/achala-raised.webp) | — | [83938](originals/83938.webp) | [83938](guardians/achala-raised.webp) | Textual cue · Sword raised diagonally above the head. Trace the gesture here. Treat fine details as unresolved. |

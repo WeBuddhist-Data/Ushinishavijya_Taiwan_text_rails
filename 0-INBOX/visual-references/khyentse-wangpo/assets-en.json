@@ -218,7 +218,7 @@
         "family": "Vajra",
         "emblem": "Vajra points"
       },
-      "guide": "Use the same family emblem at the foot of the staff. Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. Fine petal counts and the exact outlines of some lower tips are indistinct.",
+      "guide": "Use the same family emblem at the foot of the staff. Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. The practitioner specified six petals for each open Padma flower and asked for the double vajra to share the axis of its staff.",
       "mainReference": "vajra-hook"
     },
     {
@@ -293,7 +293,7 @@
         "family": "Buddha (Sugata)",
         "emblem": "Dharma wheels"
       },
-      "guide": "Use the same family emblem at the foot of the staff. Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. Fine petal counts and the exact outlines of some lower tips are indistinct.",
+      "guide": "Use the same family emblem at the foot of the staff. Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. The practitioner specified six petals for each open Padma flower and asked for the double vajra to share the axis of its staff.",
       "mainReference": "sugata-hook"
     },
     {
@@ -368,7 +368,7 @@
         "family": "Lotus (Padma)",
         "emblem": "Lotus flowers"
       },
-      "guide": "Use the same family emblem at the foot of the staff. Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. Fine petal counts and the exact outlines of some lower tips are indistinct.",
+      "guide": "Use the same family emblem at the foot of the staff. Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. The practitioner specified six petals for each open Padma flower and asked for the double vajra to share the axis of its staff.",
       "mainReference": "padma-hook"
     },
     {
@@ -443,7 +443,7 @@
         "family": "Karma",
         "emblem": "A double vajra (crossed vajra)"
       },
-      "guide": "Use the same family emblem at the foot of the staff. Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. Fine petal counts and the exact outlines of some lower tips are indistinct.",
+      "guide": "Use the same family emblem at the foot of the staff. Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. The practitioner specified six petals for each open Padma flower and asked for the double vajra to share the axis of its staff.",
       "mainReference": "karma-hook"
     },
     {
@@ -744,7 +744,7 @@
         54,
         48
       ],
-      "note": "The practitioner’s close-up matches this cluster. One small bloom projects sideways against the orange field. Follow its scale and attachment. The petal count is unclear.",
+      "note": "The practitioner’s close-up matches this cluster. One small bloom projects sideways against the orange field. Follow its scale and attachment. The practitioner confirms six petals on each face-on flower.",
       "file": "fittings/padma-fitting.webp",
       "hook": {
         "direction": "west",
@@ -2117,41 +2117,109 @@
   "text": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/main/1-SOURCES/Translations/bo-immaculate-jewel.md#L531-L579",
   "flower": "Follow the small vessel balanced upright on the Mother’s left palm in 83938. Keep the red flower at its mouth as confirmed by the practitioner and visible in 83628. The great ritual vase is a separate object.",
   "layersNote": "The 17 transparent cutouts are placement studies. Four come from 83938. The portrait and HAR cutouts are secondary. Check every contour, color and implement against the main thangka before drawing.",
-  "peaceful": "Right and left belong to the figure. The right hand holds the family hook and the left a vase of amrita. Follow the curved hook and compact fittings in 83938. A gold mount joins the shaft to the blade and follows its crest. Repeat the family emblem at the lower tip of the staff. Keep the flowers on Padma’s hook small and close to the mount. One bloom projects sideways. Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. Fine petal counts and the exact outlines of some lower tips are indistinct.",
+  "peaceful": "Right and left belong to the figure. The right hand holds the family hook and the left a vase of amrita. Follow the curved hook and compact fittings in 83938. A gold mount joins the shaft to the blade and follows its crest. Repeat the family emblem at the lower tip of the staff. Keep the flowers on Padma’s hook small and close to the mount. One bloom projects sideways. Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. The practitioner specified six petals for each open Padma flower and asked for the double vajra to share the axis of its staff.",
   "protectors": "Follow the four figures in the lower register of 83938. From the viewer’s left they are yellow, blue, smoke-gray and red. Use §5-23 for their implements. Refer to the HAR studies only for a matching grip or contour. The names on those studies describe their intended use.",
   "coordinates": "xywh gives left, top, width and height in pixels of the source, measured from its upper-left corner. Layer canvases match their crops. Paths in original coordinates need translation by minus left and minus top. Each path is independently clipped before compositing.",
   "hooks": {
     "placement": "Follow the curved hook and compact fittings in 83938. A gold mount joins the shaft to the blade and follows its crest. Repeat the family emblem at the lower tip of the staff. Keep the flowers on Padma’s hook small and close to the mount. One bloom projects sideways.",
-    "evidence": "Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. Fine petal counts and the exact outlines of some lower tips are indistinct.",
+    "evidence": "Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. The practitioner specified six petals for each open Padma flower and asked for the double vajra to share the axis of its staff.",
     "center": {
       "id": "assembly-hook",
       "family": "Ratna",
       "emblem": "Jewels",
-      "detail": "central-fitting"
+      "detail": "central-fitting",
+      "artwork": {
+        "svg": {
+          "file": "final-hooks/ratna.svg",
+          "sha256": "02e68ce55e5978972337d142c90ce4d4f24596f76d3a2f6ace69db8319244a51"
+        },
+        "png": {
+          "file": "final-hooks/ratna.png",
+          "sha256": "b92185500bbd1c6bfbe7a9eba520769f7fe8c097177a5650fa90a0d25f2a5fdb"
+        }
+      }
     },
     "east": {
       "id": "vajra-hook",
       "family": "Vajra",
       "emblem": "Vajra points",
-      "detail": "vajra-fitting"
+      "detail": "vajra-fitting",
+      "artwork": {
+        "svg": {
+          "file": "final-hooks/vajra.svg",
+          "sha256": "a18f530365bb658e4ef7940781dd62d8b4ea8d077f6b752b5a341b7ad8fd6dcb"
+        },
+        "png": {
+          "file": "final-hooks/vajra.png",
+          "sha256": "adccc1964aca038ad95ac311b5013294fd5c8f64c640a86dd1f91f21b4cdf35d"
+        }
+      }
     },
     "south": {
       "id": "sugata-hook",
       "family": "Buddha (Sugata)",
       "emblem": "Dharma wheels",
-      "detail": "sugata-fitting"
+      "detail": "sugata-fitting",
+      "artwork": {
+        "svg": {
+          "file": "final-hooks/buddha.svg",
+          "sha256": "fce3357d734b59136256b60875b025a5894cfe66b3c74b435ab54c6ad4ec2d8b"
+        },
+        "png": {
+          "file": "final-hooks/buddha.png",
+          "sha256": "84016801a5cb1998b5b2a5ccde255cd5cab16bc3ad84308ff8e9637faeddc9c9"
+        }
+      }
     },
     "west": {
       "id": "padma-hook",
       "family": "Lotus (Padma)",
       "emblem": "Lotus flowers",
-      "detail": "padma-fitting"
+      "detail": "padma-fitting",
+      "artwork": {
+        "svg": {
+          "file": "final-hooks/padma.svg",
+          "sha256": "8cff49d1aa5430dbf7fe3240ada1227440cddeb7d31d8add8103a12278dc8087"
+        },
+        "png": {
+          "file": "final-hooks/padma.png",
+          "sha256": "f9bc381f290c0ccb01d0102a7150a960e2e4ac52c0d92beb10040bd9c72c13c0"
+        }
+      }
     },
     "north": {
       "id": "karma-hook",
       "family": "Karma",
       "emblem": "A double vajra (crossed vajra)",
-      "detail": "karma-fitting"
+      "detail": "karma-fitting",
+      "artwork": {
+        "svg": {
+          "file": "final-hooks/karma.svg",
+          "sha256": "af6fcfe0a4e8c0f07ddbab8bf42b1c4a2fb5c198b1d62163e85a25ca0fa52696"
+        },
+        "png": {
+          "file": "final-hooks/karma.png",
+          "sha256": "a51ea0046c1edb97c478fdaadb5733cf1edaeeaadfff8feae2e43f08aa13af6c"
+        }
+      }
+    },
+    "artwork": {
+      "master": {
+        "file": "final-hooks/five-hooks.svg",
+        "sha256": "5a0b95c19fa1f5ee923477c721f1f9fa202fe68beeb16383504a0ca6297ef261"
+      },
+      "transparent": {
+        "file": "final-hooks/five-hooks.png",
+        "sha256": "441755116459de792d7c0271b4bb19a80746d67e1a2698b7ecce74382e9f1054"
+      },
+      "painted": {
+        "file": "final-hooks/five-hooks-painted.png",
+        "sha256": "cc1228522adbd6639fb3e0d0a3ea820fd6651ca3e30c81d6115795359501418b"
+      },
+      "archive": {
+        "file": "final-hooks/five-hooks-individual.zip",
+        "sha256": "d76aa2dfd22ad18446997c42b26c47625bb1292fb9b662712a1fb74a86f2fd98"
+      }
     }
   },
   "primarySource": "83938",
