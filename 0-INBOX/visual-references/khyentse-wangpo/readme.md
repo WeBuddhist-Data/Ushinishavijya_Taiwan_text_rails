@@ -1,5 +1,7 @@
 # Ushnisha Vijaya · Khyentse Wangpo lineage
 
+**[Continue the illustration work](handoff-en.md)** · [Four directional Ushnishas](directional/four-directional-ushnishas.zip) · [Visualization story](visualization-story-en.md) · [Protector comparison](protectors/four-protectors-en.jpg)
+
 **Working reference bank** · 51 details from the main thangka · 47 supporting details · 17 transparent PNG layers
 
 **[Final hooks](final-hooks/readme.md)** · [Editable sheet](final-hooks/five-hooks.svg) · [Transparent PNG](final-hooks/five-hooks.png) · [Individual files](final-hooks/five-hooks-individual.zip) · [Painted sheet](final-hooks/five-hooks-painted.png)

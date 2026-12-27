@@ -2249,5 +2249,74 @@
       "Karma"
     ],
     "usage": "Use one vase for the Mother and all four surrounding Ushnishas. Follow 83628 for the rounded gold body, curled gold lip, red flower and lotus-petal base. Keep the vase free of family emblems. Use 83938 for placement on each left palm. The great ritual vase is a separate object."
-  }
+  },
+  "directionalArtwork": {
+    "scene": "F06",
+    "block": "5-22",
+    "status": "draft",
+    "type": "illustration",
+    "mainReference": "83938",
+    "sharedVase": "vase/shared-vase.png",
+    "orientationNote": "Inward means toward the face. Blade positions are interpreted from the painting.",
+    "figures": [
+      {
+        "file": "directional/east-vajra.png",
+        "sha256": "bd94cc187dc64d433150ac255d3cce60b1df09f9060983c670b177413e4da944",
+        "direction": "east",
+        "referenceId": "vajra",
+        "hookId": "vajra-hook",
+        "blade": "inward",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "file": "directional/south-sugata.png",
+        "sha256": "793dbde59cef803305288f4a22de5313b17a27226587d38383ba82d41b58e792",
+        "direction": "south",
+        "referenceId": "sugata",
+        "hookId": "sugata-hook",
+        "blade": "inward",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "file": "directional/west-padma.png",
+        "sha256": "387cd1c29d4b78a87eddced6e17742d5f7b0233f87fe1a863b341efe83802ee9",
+        "direction": "west",
+        "referenceId": "padma",
+        "hookId": "padma-hook",
+        "blade": "outward",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "file": "directional/north-karma.png",
+        "sha256": "6a0d6b31382f58bf68abaaaffd96a738ed26ec0ab0e5df47f318291d7875da4c",
+        "direction": "north",
+        "referenceId": "karma",
+        "hookId": "karma-hook",
+        "blade": "outward",
+        "width": 1122,
+        "height": 1402
+      }
+    ],
+    "archive": {
+      "file": "directional/four-directional-ushnishas.zip",
+      "sha256": "af194e67280eacfb43c68ededafd170952c3cf1e15a02e0553b84a6f178e64f8"
+    }
+  },
+  "protectorStudy": {
+    "scene": "F07",
+    "block": "5-23",
+    "sheet": {
+      "file": "protectors/four-protectors-en.jpg",
+      "sha256": "6192e43843db1cbae680a9ae64df81ffce482c73a14e19968a8782516828df98"
+    },
+    "offline": {
+      "file": "protectors/protector-references-en.zip",
+      "sha256": "080b7a62ec5329469000fba740dba98d44cf5b61ccb03ce5e1691714b4fdf9e7"
+    }
+  },
+  "handoff": "handoff-en.md",
+  "story": "visualization-story-en.md"
 }

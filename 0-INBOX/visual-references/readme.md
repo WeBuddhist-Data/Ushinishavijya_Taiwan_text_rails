@@ -2,6 +2,8 @@
 
 ## [Khyentse Wangpo lineage · Asset bank](khyentse-wangpo/readme.md)
 
+**[Continue the illustration work](khyentse-wangpo/handoff-en.md)** · [Four directional Ushnishas](khyentse-wangpo/directional/four-directional-ushnishas.zip) · [Visualization story](khyentse-wangpo/visualization-story-en.md) · [Protector comparison](khyentse-wangpo/protectors/four-protectors-en.jpg)
+
 Start every asset with [the main thangka 83938](khyentse-wangpo/originals/83938.webp). The [bank](khyentse-wangpo/readme.md) has 51 details from this painting and 47 comparisons. See [Padma’s flower cluster](khyentse-wangpo/fittings/padma-fitting.webp) and the [four protectors](khyentse-wangpo/surroundings/spacing.webp). The portrait and HAR studies help clarify matching details.
 
 ## Supplementary paintings from Himalayan Art Resources
