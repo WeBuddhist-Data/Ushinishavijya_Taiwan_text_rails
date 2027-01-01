@@ -15,6 +15,11 @@ sources:
   - 1-SOURCES/Translations/bo-immaculate-jewel-subtitle.md
   - 1-SOURCES/Translations/bo-unceasing-melody-of-deathlessness.md
 description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compiled 2026-12-18 in the order of the running order (rundown v4 and the recitation team's note). Each block is copied verbatim from the source files; every block appears once (repeats and the dharani loop are handled in the control panel). Headings follow the sections of the uploaded texts (無垢摩尼 and 無死恆常妙音); a section with several running-order steps has them as ### subsections. Block IDs are identical in the zh, en and bo files; the earlier running-order IDs (^step-block, used in About ushnishavijaya-puja-subtitles.md) map to these as listed in block-id-map.md in the plan folder. Steps with no subtitles are left out. ^6-1-9 holds the ten-syllable root mantra and the activity mantra together on one screen (source ^5-9 + ^5-10). Section 10 (韋陀菩薩祈願文, the Wei Tuo supplication) has no Tibetan text and is left out."
+translation_of: DVo3SZ63GTTILEsYzQRWe
+text_id: sWnxbAMslLbJaZmbMTWs5
+edition_id: cLezY5MqJt96Kqg63NXwO
+toc_id: sfA5ID6W027zTKWVkrEFr
+aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 ---
 
 # སིད་དྷཱར་ཐའི་དགོངས་པ། གཙུག་ཏོར་རྣམ་པར་རྒྱལ་མའི་མཆོད་ཆོག ^0

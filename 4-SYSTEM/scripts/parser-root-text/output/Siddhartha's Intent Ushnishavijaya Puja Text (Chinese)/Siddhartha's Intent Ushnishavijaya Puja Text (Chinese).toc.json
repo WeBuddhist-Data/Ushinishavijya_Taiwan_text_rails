@@ -1,0 +1,406 @@
+{
+  "sections": [
+    {
+      "title": {
+        "zh": "悉達多本願會 佛頂尊勝佛母法會法本"
+      },
+      "span": {
+        "start": 0,
+        "end": 9881
+      },
+      "subsections": [
+        {
+          "title": {
+            "zh": "受戒"
+          },
+          "span": {
+            "start": 0,
+            "end": 791
+          },
+          "subsections": [
+            {
+              "title": {
+                "zh": "皈依發心"
+              },
+              "span": {
+                "start": 0,
+                "end": 32
+              }
+            },
+            {
+              "title": {
+                "zh": "七支祈請文"
+              },
+              "span": {
+                "start": 32,
+                "end": 368
+              }
+            },
+            {
+              "title": {
+                "zh": "受戒"
+              },
+              "span": {
+                "start": 368,
+                "end": 791
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "隨念三寶經"
+          },
+          "span": {
+            "start": 791,
+            "end": 1239
+          },
+          "subsections": [
+            {
+              "title": {
+                "zh": "隨念三寶經"
+              },
+              "span": {
+                "start": 791,
+                "end": 1239
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "祈請文"
+          },
+          "span": {
+            "start": 1239,
+            "end": 1304
+          },
+          "subsections": [
+            {
+              "title": {
+                "zh": "蓮師七句祈請文"
+              },
+              "span": {
+                "start": 1239,
+                "end": 1304
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "無死恆常妙音"
+          },
+          "span": {
+            "start": 1304,
+            "end": 1666
+          },
+          "subsections": [
+            {
+              "title": {
+                "zh": "傳承祈請文"
+              },
+              "span": {
+                "start": 1304,
+                "end": 1666
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "前行"
+          },
+          "span": {
+            "start": 1666,
+            "end": 2097
+          },
+          "subsections": [
+            {
+              "title": {
+                "zh": "無垢摩尼 · 皈依"
+              },
+              "span": {
+                "start": 1666,
+                "end": 1696
+              }
+            },
+            {
+              "title": {
+                "zh": "無垢摩尼 · 發心"
+              },
+              "span": {
+                "start": 1696,
+                "end": 1726
+              }
+            },
+            {
+              "title": {
+                "zh": "七支供養集資"
+              },
+              "span": {
+                "start": 1726,
+                "end": 1817
+              }
+            },
+            {
+              "title": {
+                "zh": "加持供物"
+              },
+              "span": {
+                "start": 1817,
+                "end": 2097
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "正行"
+          },
+          "span": {
+            "start": 2097,
+            "end": 4890
+          },
+          "subsections": [
+            {
+              "title": {
+                "zh": "自觀本尊、持誦事業咒、供養讚頌"
+              },
+              "span": {
+                "start": 2097,
+                "end": 2618
+              }
+            },
+            {
+              "title": {
+                "zh": "主要觀想"
+              },
+              "span": {
+                "start": 2618,
+                "end": 3095
+              }
+            },
+            {
+              "title": {
+                "zh": "迎請"
+              },
+              "span": {
+                "start": 3095,
+                "end": 3266
+              }
+            },
+            {
+              "title": {
+                "zh": "頂禮"
+              },
+              "span": {
+                "start": 3266,
+                "end": 3348
+              }
+            },
+            {
+              "title": {
+                "zh": "供養：供養雲海陀羅尼、十供"
+              },
+              "span": {
+                "start": 3348,
+                "end": 4655
+              }
+            },
+            {
+              "title": {
+                "zh": "讚頌"
+              },
+              "span": {
+                "start": 4655,
+                "end": 4854
+              }
+            },
+            {
+              "title": {
+                "zh": "祈請本尊執行事業"
+              },
+              "span": {
+                "start": 4854,
+                "end": 4890
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "專注修持"
+          },
+          "span": {
+            "start": 4890,
+            "end": 5023
+          },
+          "subsections": [
+            {
+              "title": {
+                "zh": "專注修持"
+              },
+              "span": {
+                "start": 4890,
+                "end": 5023
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "持誦陀羅尼"
+          },
+          "span": {
+            "start": 5023,
+            "end": 6313
+          },
+          "subsections": [
+            {
+              "title": {
+                "zh": "佛頂尊勝佛母咒"
+              },
+              "span": {
+                "start": 5023,
+                "end": 5872
+              }
+            },
+            {
+              "title": {
+                "zh": "供養"
+              },
+              "span": {
+                "start": 5872,
+                "end": 6088
+              }
+            },
+            {
+              "title": {
+                "zh": "讚頌並祈請本尊執行事業"
+              },
+              "span": {
+                "start": 6088,
+                "end": 6313
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "結行"
+          },
+          "span": {
+            "start": 6313,
+            "end": 8201
+          },
+          "subsections": [
+            {
+              "title": {
+                "zh": "結行：加持陀羅尼食子"
+              },
+              "span": {
+                "start": 6313,
+                "end": 6619
+              }
+            },
+            {
+              "title": {
+                "zh": "加持供物、供養雲海陀羅尼、十供"
+              },
+              "span": {
+                "start": 6619,
+                "end": 7976
+              }
+            },
+            {
+              "title": {
+                "zh": "讚頌、祈請本尊執行事業"
+              },
+              "span": {
+                "start": 7976,
+                "end": 8201
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "韋陀菩薩祈願文"
+          },
+          "span": {
+            "start": 8201,
+            "end": 8776
+          },
+          "subsections": [
+            {
+              "title": {
+                "zh": "勝利之召喚"
+              },
+              "span": {
+                "start": 8201,
+                "end": 8776
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "zh": "懺悔、保護輪及迴向功德"
+          },
+          "span": {
+            "start": 8776,
+            "end": 9881
+          },
+          "subsections": [
+            {
+              "title": {
+                "zh": "懺悔、百字明、祈請安住、保護輪、迴向、發願"
+              },
+              "span": {
+                "start": 8776,
+                "end": 9086
+              }
+            },
+            {
+              "title": {
+                "zh": "緣起咒"
+              },
+              "span": {
+                "start": 9086,
+                "end": 9140
+              }
+            },
+            {
+              "title": {
+                "zh": "吉祥頌"
+              },
+              "span": {
+                "start": 9140,
+                "end": 9359
+              }
+            },
+            {
+              "title": {
+                "zh": "長壽祈請文：成就無死金剛之活力"
+              },
+              "span": {
+                "start": 9359,
+                "end": 9719
+              }
+            },
+            {
+              "title": {
+                "zh": "宗薩欽哲仁波切長壽祈請文"
+              },
+              "span": {
+                "start": 9719,
+                "end": 9881
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
