@@ -1,8 +1,9 @@
 {
- "about": "Which picture to show at which verse of the Ushnishavijaya puja text. Show a row from start_verse to end_verse (inclusive). Rows are in display order; when several rows have the same verses, show them one after another in that order. Verse ids are the block ids of the puja text without the leading ^. Full address of a picture = base_url + image. seconds = about how long to show the row at the usual chanting pace (measured on the 25 and 26 December 2026 pujas; the time of each verse is shared equally between the rows that cover it); use it to step through rows that share a verse, and always move on when the verse changes. Pictures are gray sketches for now; final pictures will replace them later (kind changes to final and image gets a new path).",
+ "about": "Which picture to show at which verse of the Ushnishavijaya puja text. Show a row from start_verse to end_verse (inclusive). Rows are in display order; when several rows have the same verses, show them one after another in that order. Verse ids are the block ids of the puja text without the leading ^. Full address of a picture = base_url + image. seconds = about how long to show the row at the usual chanting pace (measured on the 25 and 26 December 2026 pujas; the time of each verse is shared equally between the rows that cover it); use it to step through rows that share a verse, and move on when the verse changes, except that no picture is shown for less than min_seconds: if a verse ends sooner, finish its pictures at min_seconds each and catch up during the next verse. Pictures are gray sketches for now; final pictures will replace them later (kind changes to final and image gets a new path).",
  "base_url": "https://raw.githubusercontent.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/main/3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/visualization-images/",
- "version": "3e772c70a75e",
- "generated": "2027-01-01T17:56:04Z",
+ "min_seconds": 3,
+ "version": "ea873565b9c1",
+ "generated": "2027-01-01T17:59:47Z",
  "rows": [
   {
    "image_id": "01",
@@ -121,7 +122,7 @@
    "start_verse": "6-1-6",
    "end_verse": "6-1-6",
    "title": "A double vajra at the heart",
-   "seconds": 2.7,
+   "seconds": 3.0,
    "order": 12
   },
   {
@@ -131,7 +132,7 @@
    "start_verse": "6-1-6",
    "end_verse": "6-1-6",
    "title": "BHRŪṂ at the centre, where the two vajras cross",
-   "seconds": 2.7,
+   "seconds": 3.0,
    "order": 13
   },
   {
@@ -141,7 +142,7 @@
    "start_verse": "6-1-6",
    "end_verse": "6-1-6",
    "title": "The mantra garland around it",
-   "seconds": 2.7,
+   "seconds": 3.0,
    "order": 14
   },
   {
@@ -151,7 +152,7 @@
    "start_verse": "6-1-6",
    "end_verse": "6-1-6",
    "title": "Close on the heart: light starts from the mantra garland",
-   "seconds": 2.7,
+   "seconds": 3.0,
    "order": 15
   },
   {
@@ -161,7 +162,7 @@
    "start_verse": "6-1-6",
    "end_verse": "6-1-6",
    "title": "Zoom out to the whole stupa in the sky: the light goes out in all ten directions",
-   "seconds": 2.7,
+   "seconds": 3.0,
    "order": 16
   },
   {
@@ -171,7 +172,7 @@
    "start_verse": "6-1-6",
    "end_verse": "6-1-6",
    "title": "Still wide: the light returns from everywhere, gathering life and abundance",
-   "seconds": 2.7,
+   "seconds": 3.0,
    "order": 17
   },
   {
