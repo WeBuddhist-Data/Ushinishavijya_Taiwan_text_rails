@@ -4,6 +4,16 @@
  "min_seconds": 3,
  "version": "f5ba696d26a6",
  "generated": "2027-01-01T18:29:38Z",
+ "accumulated": [
+  {
+   "start_reference": "6-1-8",
+   "end_reference": "6-1-8"
+  },
+  {
+   "start_reference": "8-1-1",
+   "end_reference": "8-1-27"
+  }
+ ],
  "rows": [
   {
    "image_id": "01",
