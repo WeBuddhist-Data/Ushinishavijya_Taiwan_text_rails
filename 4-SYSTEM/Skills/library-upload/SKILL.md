@@ -100,7 +100,7 @@ cannot go in one run: name the notes of one.
 
 | | Format A: `file_type: edition` (phonetics) | Format B: `file_type: transliteration` |
 |---|---|---|
-| Commands | `status`, `push`, `replace`, `delete --only edition`, `verify` | `status`, `push`, `update`, `verify` |
+| Commands | `status`, `push`, `replace`, `delete --only edition`, `verify` | `status`, `push`, `update`, `delete --only edition`, `verify` |
 | `push --only` | `edition,yigchungs` | `edition,yigchungs,durchens,footnotes`; also `--no-segmentation` |
 | Changed content | `replace` | `update --only content` when every boundary is kept |
 | Root changed (`stale`) | `replace` | `update --only confirm` |
@@ -132,7 +132,7 @@ again at the end. They get **new edition ids**: anything outside the library tha
 studio, an app) must be moved with the edition id map. Changes that keep every segment of the root need none
 of this: they still go in place (`update --only content`).
 
-It is a developer's call (`--dev`), for format A notes only. Tell the person, before the first step, that the
+It is a developer's call (`--dev`), for notes of both formats (one format per run). Tell the person, before the first step, that the
 phonetics are missing from the library until the last one, and that a deleted edition id never comes back.
 Every step is a dry run first, then `--yes` (prod: `--confirm prod`) after their yes:
 
@@ -161,6 +161,10 @@ note does not have (it could not be created again); or recordings or alignments 
 - `segment-id-maps/<note>.json`, the segment id map, as `replace --map` writes it
   (`"new_segment_id": "deleted"` when a segment is gone).
 
+Format B: between steps 1 and 2 `status` says `waiting-for-root`, and `push` refuses, because an edition created
+again too early would block the root again. The transliteration notes need not have the root's new segments:
+those simply have no transliteration until the notes are extended.
+
 The saved editions stay in `4-SYSTEM/ledgers/<env>/recreated-editions/<old edition id>.json`. Between steps 1
 and 5 that file is the **only** record of the old segment ids: never delete it.
 
@@ -176,8 +180,8 @@ and 5 that file is the **only** record of the old segment ids: never delete it.
 | `verify` | everything not ok, and frontmatter/ledger agreement | sizes, cues, deletions | no |
 
 `transliteration` (format B; format A is described above) takes `status`, `push` (`--only edition,yigchungs,durchens,footnotes`),
-`update` (`--only content,yigchungs,durchens,footnotes,confirm`) and `verify`; `replace` and
-`delete` are refused (no re-segmentation for transliterations yet; editions are never deleted).
+`update` (`--only content,yigchungs,durchens,footnotes,confirm`), `delete --only edition` (only to re-segment the
+root, see Transliterations) and `verify`; `replace` is refused (no re-segmentation in place yet).
 
 **Text and edition without segments (`--no-segmentation`).**
 `push --only text,edition --no-segmentation` (transliteration: `--only edition`) creates the text

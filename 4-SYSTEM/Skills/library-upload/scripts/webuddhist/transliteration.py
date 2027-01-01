@@ -33,7 +33,14 @@ States (a note can have several):
   script-differs / phonetics_for-differs / root-differs   set only at creation                         -> ask a developer
   yigchungs|durchens|footnotes-missing / -differs / -extra                    -> push / update --only <kind>
   gone                an edition id is recorded but the environment does not have it
+  waiting-for-root    deleted so that the root can be re-segmented, which has not happened yet -> text replace, then push
+  maps-missing        created again, but the old -> new id maps are not written yet            -> push
   blocked             the linter or parser refused the note (reason quoted)
+
+Delete and create again (developer only; SKILL.md, "Re-segmenting a root that has transliterations"):
+the library refuses to re-segment a root while it has transliteration editions, so `delete --only edition`
+saves and deletes them, the root is re-segmented, and `push` creates them again with NEW edition ids and
+writes the id maps. The steps are translit.py's, shared by both note formats.
 """
 from __future__ import annotations
 
@@ -46,6 +53,7 @@ from pathlib import Path
 from . import frontmatter as FM
 from . import payloads
 from . import text as T
+from . import translit as P
 from .api import ApiError, items
 from .ledger import Ledger
 from .plan import NotePlan, Step
@@ -64,18 +72,24 @@ FIX = {
     "root-differs": "set only at creation: ask a developer",
     "gone": "check by hand (verify)", "blocked": "fix the note",
     "types-differ": "harmless as it is",
+    "waiting-for-root": "re-segment the root (text replace), then push: it is missing until then",
+    "maps-missing": "push (created again, but the old -> new id maps are not written yet)",
 }
 for _a in ANNOTATIONS:
     FIX[f"{_a}-missing"] = f"push --only {_a}"
     FIX[f"{_a}-differs"] = f"update --only {_a}"
     FIX[f"{_a}-extra"] = f"update --only {_a} (ask first)"
-NO_WRITE = ("blocked", "gone", "root-not-on-env", "refs-not-in-root", "duplicate", "script-differs", "root-differs")
+NO_WRITE = ("blocked", "gone", "root-not-on-env", "waiting-for-root", "refs-not-in-root", "duplicate", "script-differs", "root-differs")
 
 
 @dataclass
 class Ctx(T.Ctx):
     roots: object = None                         # the texts ledger: where the roots' ids are
     edition_fields: set | None = None            # EditionInput fields this environment's API accepts
+
+    @property
+    def root_ledger(self):                       # the name translit.py knows it by
+        return self.roots
 
 
 def edition_fields(client):
@@ -146,12 +160,19 @@ def _root_ids(ctx, it):
     return tid, eid
 
 
+def _recreating(it, ctx) -> dict:
+    """The ledger's record of an edition deleted to be created again ({} when there is none)."""
+    rec = (ctx.ledger.get(it.key) or {}).get("recreating") or {}
+    return rec if rec.get("deleted") else {}
+
+
 def _fetch(it, ctx):
     c = ctx.client
     e = ctx.ledger.get(it.key) or {}
     eid = e.get("edition_id")
     it.id_source = "ledger" if eid else None
-    if not eid and ctx.env.name == FRONTMATTER_ENV:
+    rec = _recreating(it, ctx)
+    if not eid and ctx.env.name == FRONTMATTER_ENV and not rec:   # (after a delete it still holds the deleted id)
         eid = FM.ids(it.path).get("edition_id")
         it.id_source = "frontmatter" if eid else None
     if eid:
@@ -187,6 +208,7 @@ def _fetch(it, ctx):
             if (ed.get("phonetics_for") or "") != pf:
                 continue
             if c.get(f"/v2/editions/{ed['id']}/content") == content:
+                it.twin_id = ed["id"]
                 it.flags["duplicate"] = (f"the root edition {it.root_ids[1]} already has transliteration "
                                          f"{ed['id']} ({_script(it)}, phonetics_for {pf!r}) with exactly this content")
                 break
@@ -194,7 +216,7 @@ def _fetch(it, ctx):
 
 def _classify(it, ctx):
     f = it.flags
-    if "blocked" in f:
+    if "blocked" in f or "waiting-for-root" in f:
         return
     if not it.root_ids:
         f["root-not-on-env"] = f"{it.root_key} has no text and edition on {ctx.env.name}"
@@ -237,12 +259,32 @@ def _classify(it, ctx):
         T._compare_annotations(it)
     if src.get("stale"):
         f["stale"] = "the root's content changed after this transliteration was made"
+    rec = _recreating(it, ctx)
+    if rec:
+        f["maps-missing"] = (f"created again as {it.edition_id}; the maps from {rec['old_edition_id']} are not "
+                             "written yet")
     if not f:
         f["ok"] = ""
 
 
 def collect(paths):
     return T.collect("transliteration", paths)
+
+
+def _check_waiting(states, ctx):
+    """A deleted edition may only be created again after its root is re-segmented: back earlier, it would block
+    the root again. One root at a time: its note is linted and parsed for this, always into the same folder."""
+    roots = {}
+    for it in states:
+        rec = _recreating(it, ctx)
+        if not rec or it.edition_id or not it.root_ids:
+            continue
+        if it.root_path not in roots:
+            roots[it.root_path] = P._root_needs_reseg(it.root_path, ctx)
+        why = roots[it.root_path] or (None if it.root_live_refs else "it has no segments")
+        if why:
+            it.flags["waiting-for-root"] = (f"edition {rec['old_edition_id']} is deleted, and the root is not "
+                                            f"re-segmented yet ({why})")
 
 
 def assess_all(paths, ctx, progress=True, keep_edits=False):
@@ -262,6 +304,7 @@ def assess_all(paths, ctx, progress=True, keep_edits=False):
         list(ex.map(fetch, built))
     if tty:
         print("\r" + " " * 70 + "\r", end="", file=sys.stderr)
+    _check_waiting(built, ctx)
     for it in built:
         _classify(it, ctx)
     return built
@@ -284,13 +327,33 @@ def edition_body(it, ctx):
     return body, dropped
 
 
+def _record_edition(it, ctx, eid):
+    """The id to the ledger and the frontmatter; an id this tool deleted itself may be replaced by its successor."""
+    rec = _recreating(it, ctx)
+    return T._record(it, ctx, supersedes={"edition_id": {rec["old_edition_id"]}} if rec else None, edition_id=eid,
+                     root_text_id=it.root_ids[0], transliteration_of_edition_id=it.root_ids[1], script=_script(it),
+                     note=it.key)
+
+
+def _take_up(it, ctx):
+    """A POST that timed out after the library had stored the edition: record that one, never send twice."""
+    want = T._shape(it.p["edition"]["segmentation"]["segments"])
+    if T._shape(T._segments(ctx.client, it.twin_id)) != want:
+        raise ApiError(f"edition {it.twin_id} has this content but other segments: check by hand")
+    it.ids["edition_id"] = it.twin_id
+    return f"edition {it.twin_id} taken up" + _record_edition(it, ctx, it.twin_id)
+
+
+def _write_id_maps(it, ctx):
+    it.body, it.segments = it.p["edition"], it.p["edition"]["segmentation"]["segments"]
+    return P._write_id_maps(it, ctx)
+
+
 def _post_edition(it, ctx):
     body, _ = edition_body(it, ctx)
     out = ctx.client.post(f"/v2/texts/{it.root_ids[0]}/editions", body, timeout=300)
     it.ids["edition_id"] = out["id"]
-    msg = T._record(it, ctx, edition_id=out["id"], root_text_id=it.root_ids[0],
-                    transliteration_of_edition_id=it.root_ids[1], script=body["metadata"].get("script"),
-                    note=it.key)
+    msg = _record_edition(it, ctx, out["id"])
     back = ctx.client.get(f"/v2/editions/{out['id']}")
     if back.get("type") != "transliteration" or (back.get("transliteration_of") or {}).get("edition_id") != it.root_ids[1]:
         raise ApiError(f"edition {out['id']} was stored, but it does not read back as a transliteration of "
@@ -335,7 +398,13 @@ def plan_push(states, ctx, only):
         f = it.flags
         p = NotePlan(title=it.title, link=it.link)
         p.problem = _blocked(it)
-        if p.problem and ("new" in f or "duplicate" in f):
+        again = _recreating(it, ctx)
+        if again and "duplicate" in f and not (set(NO_WRITE) - {"duplicate"}) & set(f):
+            p.problem = None
+            if "edition" in only:
+                p.steps.append(Step(f"record edition {it.twin_id}  (already on {ctx.env.name}, identical; nothing "
+                                    "is sent)", lambda it=it: _take_up(it, ctx)))
+        if p.problem and ("new" in f or "duplicate" in f or again):
             plans.append(p)
             continue
         if p.problem:
@@ -351,6 +420,9 @@ def plan_push(states, ctx, only):
         for a in ANNOTATIONS:
             if a in only and it.p.get(a) and a not in ctx.unsupported and (new or f"{a}-missing" in f):
                 p.steps.append(Step(f"POST {a}  ({len(it.p[a])})", lambda it=it, a=a: T._post_annotations(it, ctx, a)))
+        if again and "edition" in only and not ctx.no_segmentation:
+            p.steps.append(Step("write the id maps  (old -> new segment ids, old -> new edition id; nothing is sent)",
+                                lambda it=it: _write_id_maps(it, ctx)))
         if p.steps:
             plans.append(p)
     return plans
@@ -390,8 +462,14 @@ def plan_replace(states, ctx):
 
 
 def plan_delete(states, ctx, only):
-    raise SystemExit("transliteration delete: not supported (editions are never deleted; annotations are "
-                     "synced with `update --only <kind>`)")
+    """`delete --only edition`: the first half of delete-and-create-again (developer only), with translit.py's
+    checks and steps. All of a root's transliterations must be named, and the root must need it."""
+    for it in states:
+        if it.p.get("edition"):
+            it.body, it.segments = it.p["edition"], it.p["edition"]["segmentation"]["segments"]
+            it.script = _script(it)
+            it.reader = it.p["edition"].get("metadata", {}).get("phonetics_for")
+    return P.plan_delete(states, ctx, only)
 
 
 def verify(states, ctx) -> list:

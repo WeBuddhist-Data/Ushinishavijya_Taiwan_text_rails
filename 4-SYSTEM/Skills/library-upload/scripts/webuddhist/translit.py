@@ -308,10 +308,19 @@ def _save_edition(it, ctx, old):
     """Before the DELETE: everything the edition holds, read from the library. After it, this file is the
     only record of the old segment ids."""
     c = ctx.client
+    def notes(kind):                            # [] where this environment's API has no such annotation
+        try:
+            return items(c.get(f"/v2/editions/{old}/{kind}"))
+        except ApiError as exc:
+            if exc.status not in (404, 405):
+                raise
+            return []
+
     doc = {"note": it.key, "env": ctx.env.name, "text_id": it.root_ids[0], "root_edition_id": it.root_ids[1],
            "old_edition_id": old, "date": time.strftime("%Y-%m-%d %H:%M"), "status": "saved",
            "edition": c.get(f"/v2/editions/{old}"), "content": c.get(f"/v2/editions/{old}/content"),
-           "segments": T._segments(c, old), "yigchungs": items(c.get(f"/v2/editions/{old}/yigchungs"))}
+           "segments": T._segments(c, old), "yigchungs": items(c.get(f"/v2/editions/{old}/yigchungs")),
+           "durchens": notes("durchens"), "footnotes": notes("footnotes")}
     if not doc["segments"] or not all(s.get("id") for s in doc["segments"]):
         raise ApiError("the edition has no segments with ids to save: nothing deleted")
     path = _saved_path(ctx, old)
@@ -412,7 +421,7 @@ def _delete_problem(it, ctx, named, roots):
         roots[it.root_path] = _root_needs_reseg(it.root_path, ctx)
     if not roots[it.root_path]:
         return old, ("the root does not need a re-segmentation there, so nothing has to be deleted: "
-                     "use `transliteration replace`"), False
+                     "use `transliteration replace` (file_type edition) or `update` (file_type transliteration)"), False
     recs = items(ctx.client.get(f"/v2/editions/{old}/recordings"))
     if recs:
         return old, f"{len(recs)} recording(s) follow this edition: they would have to go first. Not covered", False

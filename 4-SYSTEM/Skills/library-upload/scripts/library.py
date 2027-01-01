@@ -12,7 +12,7 @@ Run from the vault root. Kinds (default folders; override in 4-SYSTEM/library-up
   transliteration  1-SOURCES/Transliteration  phonetics etc.: an edition of the root's text, segment by
                segment by block id (only where the API has transliterations). Two note formats:
                file_type transliteration (webuddhist/transliteration.py): status, push, update
-               (content, yigchungs, durchens, footnotes, confirm), verify;
+               (content, yigchungs, durchens, footnotes, confirm), delete --only edition, verify;
                file_type edition + lang_tag bo-phonetics[-zh] (webuddhist/translit.py): status,
                push (edition, yigchungs), replace, verify
 
@@ -29,7 +29,7 @@ Commands:
            unless --dev. Sending needs --map or --no-map: ask the person whether the old -> new
            segment id map is needed (each old segment maps to at most one new one).
            transliteration (file_type edition notes): the same, then confirmed as matching the root (--dev).
-  delete   transliteration (file_type edition notes) --only edition, with --dev: save the edition, then delete
+  delete   transliteration --only edition, with --dev: save the edition, then delete
            it, so that its root can be re-segmented; `push` creates it again and writes the id maps.
            audio: the file changed -> new recording on the same audio, old one deleted, cues again.
   delete   text kinds: --only alignment|toc|yigchungs|durchens|footnotes|tags (texts never;
@@ -82,7 +82,7 @@ ONLY = {
     ("transliteration", "update"): (("content", "yigchungs", "durchens", "footnotes", "confirm"),
                                     ("content", "yigchungs", "durchens", "footnotes", "confirm")),
 }
-ONLY[("transliteration", "delete")] = (("edition",), ())     # file_type edition only (check_transliteration)
+ONLY[("transliteration", "delete")] = (("edition",), ())     # only so that the root can be re-segmented
 for _k in TEXT_KINDS:
     _push = ("text", "edition", *ANN) + (("alignment",) if _k != "text" else ())
     ONLY[(_k, "push")] = (_push + ("forget",), _push)   # forget: only with --confirm-forget-gone
@@ -145,10 +145,9 @@ def check_transliteration(a):
         asked = {x.strip() for v in a.only or [] for x in v.split(",") if x.strip()}
         if asked & {"durchens", "footnotes"}:
             raise SystemExit("transliteration notes with file_type edition: --only edition, yigchungs")
-    elif a.command in ("replace", "delete"):
-        raise SystemExit(f"transliteration {a.command}: not supported for file_type transliteration (no "
-                         "re-segmentation yet; editions are never deleted; annotations are synced with "
-                         "`update --only <kind>`)")
+    elif a.command == "replace":
+        raise SystemExit("transliteration replace: not supported for file_type transliteration (no "
+                         "re-segmentation yet; annotations are synced with `update --only <kind>`)")
     return fmt
 
 
@@ -295,7 +294,7 @@ def main(argv=None):
             from webuddhist import transliteration as TL
             ctx = TL.Ctx(env=env, client=client, ledger=Ledger(env.name, "transliterations"),
                          roots=Ledger(env.name, "texts"), edition_fields=TL.edition_fields(client),
-                         no_segmentation=a.no_segmentation)
+                         no_segmentation=a.no_segmentation, dev=a.dev)
             states = TL.assess_all(a.paths, ctx, keep_edits=sending)
             mod, fix = TL, TL.FIX
     else:
