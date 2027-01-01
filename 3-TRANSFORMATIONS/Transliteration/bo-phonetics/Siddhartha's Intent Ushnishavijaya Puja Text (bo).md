@@ -10,7 +10,7 @@ generated_by: "4-SYSTEM/scripts/chinese-transliteration (pypinyin), checked agai
 generation_date: "2026-12-26"
 status: draft
 description: "AI-made transliteration: the sound of the Chinese, not a translation. Mantras are copied from Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan). Not yet checked by a native reader."
-edition_id: DIoOFjcVlIUnQWiBu3kuA
+edition_id: 8vlIgFg8wSkoIjD7zl18T
 ---
 
 # ཞི་ཏ་ཏུའོ་པུན་ཡོན་ཧུའེ་ཧྥོ་ཏིང་ཙུན་ཧྲེང་ཧྥོ་མུའུ་ཧྥ་ཧུའེ་ཧྥ་པུན ^0

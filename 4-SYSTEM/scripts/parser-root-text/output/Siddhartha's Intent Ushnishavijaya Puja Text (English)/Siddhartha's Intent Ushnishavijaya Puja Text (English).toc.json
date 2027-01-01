@@ -6,7 +6,7 @@
       },
       "span": {
         "start": 0,
-        "end": 42872
+        "end": 43797
       },
       "subsections": [
         {
@@ -457,6 +457,15 @@
           "span": {
             "start": 42034,
             "end": 42872
+          }
+        },
+        {
+          "title": {
+            "en": "Great Compassion Dhāraṇī"
+          },
+          "span": {
+            "start": 42872,
+            "end": 43797
           }
         }
       ]

@@ -20,7 +20,7 @@ sources:
 description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compiled 2026-12-18 in the order of the running order (rundown v4 and the recitation team's note). Each block is copied verbatim from the source files; every block appears once (repeats and the dharani loop are handled in the control panel). Headings follow the sections of the uploaded texts (無垢摩尼 and 無死恆常妙音); a section with several running-order steps has them as ### subsections. Block IDs are identical in the zh, en and bo files; the earlier running-order IDs (^step-block, used in About ushnishavijaya-puja-subtitles.md) map to these as listed in block-id-map.md in the plan folder. Steps with no subtitles are left out. The Chinese of the Ushnishavijaya Dharani (^8-1 – ^8-27) follows the Traditional Chinese print UV_Dharani繁體版.pdf (0-INBOX/raw-data/), split to the same 27 screens and the same line breaks as en and bo; syllables printed small there are marked <small>…</small>. ^6-1-8 holds the ten-syllable root mantra and ^6-1-9 the activity mantra (source ^5-9 + ^5-10)."
 text_id: DVo3SZ63GTTILEsYzQRWe
 edition_id: cwCmIbS4nMQVmxIP9LjgL
-toc_id: Z2AEJUlf0IxftuQKxFWq0
+toc_id: iX8Y4leKwSmtVL78hERkK
 ---
 
 # 悉達多本願會 佛頂尊勝佛母法會法本 ^0
@@ -1560,3 +1560,80 @@ toc_id: Z2AEJUlf0IxftuQKxFWq0
 無欺二諦溫潤而滋長 
 成熟成為燦爛之果實
 嚴飾三界最勝之吉祥 ^13-1-5
+
+## 大悲咒 ^14-0
+
+南無喝囉怛那哆囉夜耶
+南無阿唎耶
+婆盧羯帝爍鉢囉耶 ^14-1-1
+
+菩提薩埵婆耶
+摩訶薩埵婆耶
+摩訶迦盧尼迦耶 ^14-1-2
+
+唵 薩皤囉罰曳 數怛那怛寫
+南無悉吉栗埵伊蒙阿唎耶 ^14-1-3
+
+婆盧吉帝室佛囉楞馱婆
+南無那囉謹墀
+醯利摩訶皤哆沙咩 ^14-1-4
+
+薩婆阿他豆輸朋 阿逝孕
+薩婆薩哆那摩婆薩多
+那摩婆伽 摩罰特豆 ^14-1-5
+
+怛姪他 唵阿婆盧醯
+盧迦帝 迦羅帝 夷醯唎
+摩訶菩提薩埵 ^14-1-6
+
+薩婆薩婆 摩囉摩囉
+摩醯摩醯唎馱孕
+俱盧俱盧羯蒙 ^14-1-7
+
+度盧度盧罰闍耶帝
+摩訶罰闍耶帝
+陀囉陀囉 地唎尼 ^14-1-8
+
+室佛囉耶 遮囉遮囉
+摩麼罰摩囉 穆帝隸
+伊醯伊醯 室那室那 ^14-1-9
+
+阿囉參佛囉舍利
+罰沙罰參 佛囉舍耶
+呼嚧呼嚧摩囉 ^14-1-10
+
+呼嚧呼嚧醯利
+娑囉娑囉 悉唎悉唎
+蘇嚧蘇嚧 ^14-1-11
+
+菩提夜菩提夜
+菩馱夜菩馱夜
+彌帝唎夜 那囉謹墀 ^14-1-12
+
+地利瑟尼那 婆夜摩那
+娑婆訶 悉陀夜 娑婆訶 ^14-1-13
+
+摩訶悉陀夜 娑婆訶
+悉陀喻藝 室皤囉耶
+娑婆訶 ^14-1-14
+
+那囉謹墀 娑婆訶
+摩囉那囉 娑婆訶 ^14-1-15
+
+悉囉僧阿穆佉耶 娑婆訶
+娑婆摩訶阿悉陀夜
+娑婆訶 ^14-1-16
+
+者吉囉阿悉陀夜 娑婆訶
+波陀摩羯悉陀夜 娑婆訶 ^14-1-17
+
+那囉謹墀皤伽囉耶
+娑婆訶
+摩婆利勝羯囉夜 娑婆訶 ^14-1-18
+
+南無喝囉怛那哆囉夜耶
+南無阿唎耶
+婆嚧吉帝 爍皤囉夜 娑婆訶 ^14-1-19
+
+唵悉殿都 漫多囉
+跋陀耶 娑婆訶 ^14-1-20

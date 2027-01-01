@@ -6,7 +6,7 @@
       },
       "span": {
         "start": 0,
-        "end": 9442
+        "end": 9887
       },
       "subsections": [
         {
@@ -457,6 +457,15 @@
           "span": {
             "start": 9292,
             "end": 9442
+          }
+        },
+        {
+          "title": {
+            "zh": "大悲咒"
+          },
+          "span": {
+            "start": 9442,
+            "end": 9887
           }
         }
       ]

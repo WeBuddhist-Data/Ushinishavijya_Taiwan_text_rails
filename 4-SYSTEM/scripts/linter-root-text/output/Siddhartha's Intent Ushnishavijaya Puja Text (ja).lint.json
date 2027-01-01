@@ -1,11 +1,11 @@
 {
   "status": "ok",
   "source": "1-SOURCES/Transliteration/Siddhartha's Intent Ushnishavijaya Puja Text (ja).md",
-  "validated_at": "2026-12-31T09:23:17.454884+00:00",
+  "validated_at": "2027-01-01T17:35:06.926146+00:00",
   "file_type": "transliteration",
   "notes": [
     "script: Kana (Katakana)",
-    "phonetics_for: ja",
+    "phonetics_for: ja (for the frontend, sent as written)",
     "transliteration_of: Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md (root-text)",
     "block ids: all 370 found in the root text",
     "source: source = 'https://webuddhist.com'"

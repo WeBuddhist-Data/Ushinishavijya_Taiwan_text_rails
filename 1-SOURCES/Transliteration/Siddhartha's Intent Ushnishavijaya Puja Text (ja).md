@@ -8,7 +8,7 @@ transliteration_of: "1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text
 status: draft
 date: "2026-12-31"
 description: "Katakana reading of the Chinese text for Japanese readers, for the field where pinyin is shown: Mandarin pronunciation for Chinese verses, Sanskrit pronunciation for mantras and dharanis. Split on 2026-12-31 from 1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (Japanese).md, where these blocks had the IDs ^x-y-z-kana; the IDs are now the root text's. The headings had no katakana reading, so they are the Japanese translation's, for navigation only."
-edition_id: 23uwUEygPK9PaVST2TWWg
+edition_id: ribzfHks0krGwj7xDUeNq
 ---
 
 # 悉達多本願会 仏頂尊勝母 法会テキスト ^0

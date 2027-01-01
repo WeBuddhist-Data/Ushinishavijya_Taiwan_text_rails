@@ -18,7 +18,7 @@ description: "Subtitle text for the Ushnishavijaya Thousand-Offering Puja, compi
 translation_of: DVo3SZ63GTTILEsYzQRWe
 text_id: tZHQ6fkDXuK5hxTXBzWRK
 edition_id: XshoadEHD0g5SxIoEpZc2
-toc_id: cMbEoLvEC2ZqnlBWrzzBq
+toc_id: LJiZfRPhUWuMQuVJwSPPO
 aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 ---
 
@@ -2148,3 +2148,120 @@ May the virtuous seed of this supplication, Warmed
 and moistened by the undeceiving two truths,
 Ripen into a splendid fruit that beautifies
 the three worlds with utmost auspiciousness. ^13-1-5
+
+## Great Compassion Dhāraṇī ^14-0
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-1]]
+
+namo ratna trayāya
+nama āryā
+avalokiteśvarāya ^14-1-1
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-2]]
+
+bodhisattvāya
+mahāsattvāya
+mahākāruṇikāya ^14-1-2
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-3]]
+
+oṃ sarva rabhaye sudhanadasya
+namaskṛtvā imaṃ āryā ^14-1-3
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-4]]
+
+avalokiteśvara raṃdhava
+namo narakindi
+hrīḥ mahāvadhasame ^14-1-4
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-5]]
+
+sarva athadu śubhuṃ ajeyaṃ
+sarva sattva namo vasattva
+namo vāka mavitāto ^14-1-5
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-6]]
+
+tadyathā oṃ avaloki
+lokate karate e hrīḥ
+mahābodhisattva ^14-1-6
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-7]]
+
+sarva sarva mala mala
+mahima hṛdayaṃ
+kuru kuru karmaṃ ^14-1-7
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-8]]
+
+dhuru dhuru vijayate
+mahāvijayate
+dhara dhara dhiriṇī ^14-1-8
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-9]]
+
+śvarāya cala cala
+mama vimala muktele
+ehe ehe śina śina ^14-1-9
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-10]]
+
+āraṣaṃ pracali
+viṣa viṣāṃ prasaya
+huru huru mara ^14-1-10
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-11]]
+
+huru huru hrīḥ
+sara sara siri siri
+suru suru ^14-1-11
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-12]]
+
+bodhiya bodhiya
+bodhaya bodhaya
+maitriya narakindi ^14-1-12
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-13]]
+
+dhṛṣṇina bhayamana
+svāhā siddhāya svāhā ^14-1-13
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-14]]
+
+mahāsiddhāya svāhā
+siddhayoge śvarāya
+svāhā ^14-1-14
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-15]]
+
+narakindi svāhā
+māraṇara svāhā ^14-1-15
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-16]]
+
+śira siṃha mukhāya svāhā
+sarva mahā asiddhāya
+svāhā ^14-1-16
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-17]]
+
+cakra asiddhāya svāhā
+padma kastāya svāhā ^14-1-17
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-18]]
+
+narakindi vagalāya
+svāhā
+mavari śaṅkharāya svāhā ^14-1-18
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-19]]
+
+namo ratna trayāya
+nama āryā
+avalokite śvarāya svāhā ^14-1-19
+
+![[1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^14-1-20]]
+
+oṃ sidhyantu mantra
+padāya svāhā ^14-1-20
