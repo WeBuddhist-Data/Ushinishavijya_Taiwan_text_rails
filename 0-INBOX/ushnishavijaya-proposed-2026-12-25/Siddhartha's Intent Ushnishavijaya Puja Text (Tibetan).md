@@ -266,7 +266,7 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 
 སེམས་ཅན་ཐམས་ཅད་ལ་གཟིགས་པའི་ས་ལ་བཞུགས་པ་སྟེ།
 འདི་དག་ནི་སངས་རྒྱས་བཅོམ་ལྡན་འདས་ཀྱི་
-སྐུ་ཆེ་བའི་ཡོན་ཏན་ཡང་དག་པ་རྣམས་སོ། ^2-1-10
+སྐུ་ཆེ་བའི་ཡོན་ཏན་ཡང་དག་པ་རྣམས་སོ། །^2-1-10
 
 ![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-11]]
 
