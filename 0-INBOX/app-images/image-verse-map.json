@@ -1,0 +1,3302 @@
+{
+ "name": "Ushnishavijaya puja: essential visualization pictures by verse",
+ "generated": "2027-01-01T16:26:48Z",
+ "content_version": "c29defd7cfa2",
+ "base_url": "https://raw.githubusercontent.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/main/0-INBOX/app-images/",
+ "source_page": "https://claude.ai/artifact/9Ab7C3oT8HuuPjTTAqUTQT",
+ "about": {
+  "segment_id": "Block id of the puja text, written here without the leading ^ (6-1-1 is ^6-1-1 in the text files). The same id marks the same verse in the Tibetan, Chinese and English files.",
+  "section": "Number of the live text section (1 to 39), from the table of contents.",
+  "image_id": "Stable. Picture number, then step: 05-3 is picture 5, step 3 on the comparison page. Ids and file names do not change when a picture is repainted.",
+  "file": "Path relative to this JSON. 1080 x 1080 JPEG. Prefix with base_url.",
+  "base_url": "Full address of a file = base_url + path. Temporary hosting on GitHub; it will change when the backend team moves the files to its own storage.",
+  "media": "still = show file. animated = show animated_file.path, an animated WebP (720 x 720, loops forever, loads like any image, no player needed); file is the still to fall back on. video_file is the same loop as a silent MP4 (1080 x 1080), optional. More pictures will become animated; the id stays the same.",
+  "version": "Changes whenever the content of a file changes (first 12 characters of its SHA-256). file, animated_file and video_file each have one. Pictures will be replaced under the same names until at least 2027-01-02, so cache by version, for example path?v=version, and refetch this JSON regularly. content_version at the top changes when anything in the file changes.",
+  "status": {
+   "approved": "Reviewed and accepted.",
+   "draft": "New picture, still under review; will be replaced under the same file name.",
+   "placeholder": "Older picture standing in until the new one is made; framing will change.",
+   "missing": "No picture yet; file is null. Keep showing the previous picture."
+  },
+  "showings": "Where an image is shown. repeat = true means the same picture comes back at a later place in the text.",
+  "several_images_per_segment": "image_ids are in display order. When a verse has several, step through them during that verse (equal time each is a fair default).",
+  "segments_without_image": "Inside the covered range, verses with no entry keep the last picture on screen. Outside the covered range there is no picture yet.",
+  "dharani": "During the dharani (8-1-1 to 8-1-27) the four pictures listed cycle as a group; they are not tied to single lines."
+ },
+ "counts": {
+  "images": 76,
+  "animated": 7,
+  "segments": 103,
+  "by_status": {
+   "approved": 2,
+   "draft": 33,
+   "placeholder": 35,
+   "missing": 6
+  }
+ },
+ "images": [
+  {
+   "id": "01",
+   "order": 1,
+   "picture": 1,
+   "step": "1",
+   "act": 3,
+   "picture_title": "Emptiness",
+   "title": "Emptiness",
+   "status": "approved",
+   "media": "still",
+   "file": "images/01.jpg",
+   "version": "e6faf4c4ecf6",
+   "updated": "2027-01-01T16:23:51Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-1"
+     ],
+     "repeat": false
+    },
+    {
+     "segment_ids": [
+      "6-2-1",
+      "6-2-2"
+     ],
+     "repeat": true,
+     "note": "Emptiness again, before the front visualization"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "02",
+   "order": 2,
+   "picture": 2,
+   "step": "2",
+   "act": 3,
+   "picture_title": "The golden BHRŪṂ",
+   "title": "The golden BHRŪṂ",
+   "status": "approved",
+   "media": "still",
+   "file": "images/02.jpg",
+   "version": "5de755ed8d2b",
+   "updated": "2027-01-01T16:23:51Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-1"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "03",
+   "order": 3,
+   "picture": 3,
+   "step": "3",
+   "act": 3,
+   "picture_title": "The stupa, whole",
+   "title": "The stupa, whole",
+   "status": "draft",
+   "media": "still",
+   "file": "images/03.jpg",
+   "version": "e18c85080b69",
+   "updated": "2027-01-01T16:23:51Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-2"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": "Approved with the gold rays, but the stupa shape is being corrected to match the venue stupa, so this file will change."
+  },
+  {
+   "id": "04-1",
+   "order": 4,
+   "picture": 4,
+   "step": "4.1",
+   "act": 3,
+   "picture_title": "The dome, with lotus and moon seat",
+   "title": "The empty dome",
+   "status": "draft",
+   "media": "still",
+   "file": "images/04-1.jpg",
+   "version": "1d81628399a0",
+   "updated": "2027-01-01T16:23:51Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-3"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "04-2",
+   "order": 5,
+   "picture": 4,
+   "step": "4.2",
+   "act": 3,
+   "picture_title": "The dome, with lotus and moon seat",
+   "title": "A lotus in the dome",
+   "status": "draft",
+   "media": "still",
+   "file": "images/04-2.jpg",
+   "version": "d611f4e78432",
+   "updated": "2027-01-01T16:23:52Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-3"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": "Seat is a stand-in lotus."
+  },
+  {
+   "id": "04-3",
+   "order": 6,
+   "picture": 4,
+   "step": "4.3",
+   "act": 3,
+   "picture_title": "The dome, with lotus and moon seat",
+   "title": "A moon disc on the lotus",
+   "status": "draft",
+   "media": "still",
+   "file": "images/04-3.jpg",
+   "version": "c52f0ee73eae",
+   "updated": "2027-01-01T16:23:52Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-3"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": "Seat is a stand-in lotus."
+  },
+  {
+   "id": "05-1",
+   "order": 7,
+   "picture": 5,
+   "step": "5.1",
+   "act": 3,
+   "picture_title": "Myself in the dome",
+   "title": "BHRŪṂ upon the seat",
+   "status": "draft",
+   "media": "still",
+   "file": "images/05-1.jpg",
+   "version": "96bf3406b195",
+   "updated": "2027-01-01T16:23:52Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-3"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "05-2",
+   "order": 8,
+   "picture": 5,
+   "step": "5.2",
+   "act": 3,
+   "picture_title": "Myself in the dome",
+   "title": "Instantly I arise as the deity",
+   "status": "draft",
+   "media": "still",
+   "file": "images/05-2.jpg",
+   "version": "c688512dbaa9",
+   "updated": "2027-01-01T16:23:53Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-3"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "05-3",
+   "order": 9,
+   "picture": 5,
+   "step": "5.3",
+   "act": 3,
+   "picture_title": "Myself in the dome",
+   "title": "One face, two arms, a peaceful smile",
+   "status": "draft",
+   "media": "still",
+   "file": "images/05-3.jpg",
+   "version": "7842241e9cf7",
+   "updated": "2027-01-01T16:23:53Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-4"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "05-4",
+   "order": 10,
+   "picture": 5,
+   "step": "5.4",
+   "act": 3,
+   "picture_title": "Myself in the dome",
+   "title": "Right hand with the jeweled hook",
+   "status": "draft",
+   "media": "still",
+   "file": "images/05-4.jpg",
+   "version": "ea0ab342c2e2",
+   "updated": "2027-01-01T16:23:53Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-4"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "05-5",
+   "order": 11,
+   "picture": 5,
+   "step": "5.5",
+   "act": 3,
+   "picture_title": "Myself in the dome",
+   "title": "Left hand with the long-life vase",
+   "status": "draft",
+   "media": "still",
+   "file": "images/05-5.jpg",
+   "version": "74906276d868",
+   "updated": "2027-01-01T16:23:53Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-5"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "06-1",
+   "order": 12,
+   "picture": 6,
+   "step": "6.1",
+   "act": 3,
+   "picture_title": "The heart",
+   "title": "A double vajra at the heart",
+   "status": "draft",
+   "media": "still",
+   "file": "images/06-1.jpg",
+   "version": "e9c336a6367f",
+   "updated": "2027-01-01T16:23:54Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-6"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "06-2",
+   "order": 13,
+   "picture": 6,
+   "step": "6.2",
+   "act": 3,
+   "picture_title": "The heart",
+   "title": "BHRŪṂ at the centre, where the two vajras cross",
+   "status": "draft",
+   "media": "still",
+   "file": "images/06-2.jpg",
+   "version": "28ee1dec7382",
+   "updated": "2027-01-01T16:23:54Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-6"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "06-3",
+   "order": 14,
+   "picture": 6,
+   "step": "6.3",
+   "act": 3,
+   "picture_title": "The heart",
+   "title": "The mantra garland around it",
+   "status": "draft",
+   "media": "animated",
+   "file": "images/06-3.jpg",
+   "version": "0b3cbde87d8f",
+   "updated": "2027-01-01T16:23:54Z",
+   "animated_file": {
+    "path": "images/06-3_loop.webp",
+    "version": "9e4645302cb5",
+    "bytes": 372798,
+    "updated": "2027-01-01T16:23:55Z"
+   },
+   "video_file": {
+    "path": "images/06-3_loop.mp4",
+    "version": "3ecc00ee2cf9",
+    "bytes": 1277141,
+    "updated": "2027-01-01T16:23:55Z"
+   },
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-6"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "07-1",
+   "order": 15,
+   "picture": 7,
+   "step": "7.1",
+   "act": 3,
+   "picture_title": "Light out and back",
+   "title": "Close on the heart: light starts from the mantra garland",
+   "status": "draft",
+   "media": "animated",
+   "file": "images/07-1.jpg",
+   "version": "3d78841bdac7",
+   "updated": "2027-01-01T16:23:55Z",
+   "animated_file": {
+    "path": "images/07-1_loop.webp",
+    "version": "d9a9d924a35c",
+    "bytes": 824998,
+    "updated": "2027-01-01T16:23:57Z"
+   },
+   "video_file": {
+    "path": "images/07-1_loop.mp4",
+    "version": "36d9c8e6f7af",
+    "bytes": 1378176,
+    "updated": "2027-01-01T16:23:55Z"
+   },
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-6"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "07-2",
+   "order": 16,
+   "picture": 7,
+   "step": "7.2",
+   "act": 3,
+   "picture_title": "Light out and back",
+   "title": "Zoom out to the whole stupa in the sky: the light goes out in all ten directions",
+   "status": "draft",
+   "media": "animated",
+   "file": "images/07-2.jpg",
+   "version": "f8bb882a0987",
+   "updated": "2027-01-01T16:23:58Z",
+   "animated_file": {
+    "path": "images/07-2_loop.webp",
+    "version": "874c5f271220",
+    "bytes": 665220,
+    "updated": "2027-01-01T16:24:00Z"
+   },
+   "video_file": {
+    "path": "images/07-2_loop.mp4",
+    "version": "6dd597c9e8e0",
+    "bytes": 1271164,
+    "updated": "2027-01-01T16:23:58Z"
+   },
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-6"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "07-3",
+   "order": 17,
+   "picture": 7,
+   "step": "7.3",
+   "act": 3,
+   "picture_title": "Light out and back",
+   "title": "Still wide: the light returns from everywhere, gathering life and abundance",
+   "status": "draft",
+   "media": "animated",
+   "file": "images/07-3.jpg",
+   "version": "68bc045b631d",
+   "updated": "2027-01-01T16:24:00Z",
+   "animated_file": {
+    "path": "images/07-3_loop.webp",
+    "version": "4f261d8cc4b4",
+    "bytes": 1099708,
+    "updated": "2027-01-01T16:24:03Z"
+   },
+   "video_file": {
+    "path": "images/07-3_loop.mp4",
+    "version": "5fe2c989cd90",
+    "bytes": 1744791,
+    "updated": "2027-01-01T16:24:00Z"
+   },
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-6"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "07-4",
+   "order": 18,
+   "picture": 7,
+   "step": "7.4",
+   "act": 3,
+   "picture_title": "Light out and back",
+   "title": "Zoom back in on the heart: the light dissolves into the mantra garland",
+   "status": "draft",
+   "media": "animated",
+   "file": "images/07-4.jpg",
+   "version": "48f568bf9072",
+   "updated": "2027-01-01T16:24:03Z",
+   "animated_file": {
+    "path": "images/07-4_loop.webp",
+    "version": "c7e83ff38d70",
+    "bytes": 885058,
+    "updated": "2027-01-01T16:24:05Z"
+   },
+   "video_file": {
+    "path": "images/07-4_loop.mp4",
+    "version": "78ed5f9b8f43",
+    "bytes": 1141344,
+    "updated": "2027-01-01T16:24:03Z"
+   },
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-7"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "08-1",
+   "order": 19,
+   "picture": 8,
+   "step": "8.1",
+   "act": 3,
+   "picture_title": "Nectar fills the body",
+   "title": "Close on the heart: nectar flows from the mantra syllables",
+   "status": "draft",
+   "media": "animated",
+   "file": "images/08-1.jpg",
+   "version": "686f6435db8d",
+   "updated": "2027-01-01T16:24:05Z",
+   "animated_file": {
+    "path": "images/08-1_loop.webp",
+    "version": "9ae9622c05ed",
+    "bytes": 364532,
+    "updated": "2027-01-01T16:24:06Z"
+   },
+   "video_file": {
+    "path": "images/08-1_loop.mp4",
+    "version": "2d5ee742480b",
+    "bytes": 713712,
+    "updated": "2027-01-01T16:24:06Z"
+   },
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-7"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "08-2",
+   "order": 20,
+   "picture": 8,
+   "step": "8.2",
+   "act": 3,
+   "picture_title": "Nectar fills the body",
+   "title": "The nectar fills my whole body",
+   "status": "draft",
+   "media": "animated",
+   "file": "images/08-2.jpg",
+   "version": "47d81b15a31c",
+   "updated": "2027-01-01T16:24:07Z",
+   "animated_file": {
+    "path": "images/08-2_loop.webp",
+    "version": "6ad99b0f448a",
+    "bytes": 152470,
+    "updated": "2027-01-01T16:24:07Z"
+   },
+   "video_file": {
+    "path": "images/08-2_loop.mp4",
+    "version": "c96bb46ed046",
+    "bytes": 453139,
+    "updated": "2027-01-01T16:24:07Z"
+   },
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-1-7"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "09-1",
+   "order": 21,
+   "picture": 9,
+   "step": "9.1",
+   "act": 4,
+   "picture_title": "The jewel ground",
+   "title": "The smooth opal ground, with open sky above it",
+   "status": "draft",
+   "media": "still",
+   "file": "images/09-1.jpg",
+   "version": "0d9999991aa0",
+   "updated": "2027-01-01T16:26:34Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-3"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "09-2",
+   "order": 22,
+   "picture": 9,
+   "step": "9.2",
+   "act": 4,
+   "picture_title": "The jewel ground",
+   "title": "Wish-fulfilling trees and pools of amṛta, low in the bottom corners",
+   "status": "draft",
+   "media": "still",
+   "file": "images/09-2.jpg",
+   "version": "bb9e3c2df984",
+   "updated": "2027-01-01T16:26:34Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-3"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "09-3",
+   "order": 23,
+   "picture": 9,
+   "step": "9.3",
+   "act": 4,
+   "picture_title": "The jewel ground",
+   "title": "Clouds of offerings, gathered close around the base at the centre",
+   "status": "draft",
+   "media": "still",
+   "file": "images/09-3.jpg",
+   "version": "ffd533d6482c",
+   "updated": "2027-01-01T16:26:34Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-3"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "10-1",
+   "order": 24,
+   "picture": 10,
+   "step": "10.1",
+   "act": 4,
+   "picture_title": "The great vase",
+   "title": "A lotus and moon-disc seat at the centre",
+   "status": "draft",
+   "media": "still",
+   "file": "images/10-1.jpg",
+   "version": "ffc82bac3588",
+   "updated": "2027-01-01T16:26:34Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-4"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "10-2",
+   "order": 25,
+   "picture": 10,
+   "step": "10.2",
+   "act": 4,
+   "picture_title": "The great vase",
+   "title": "BHRŪṂ upon the seat",
+   "status": "draft",
+   "media": "still",
+   "file": "images/10-2.jpg",
+   "version": "7e0cb41f92e6",
+   "updated": "2027-01-01T16:26:35Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-4"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "10-3",
+   "order": 26,
+   "picture": 10,
+   "step": "10.3",
+   "act": 4,
+   "picture_title": "The great vase",
+   "title": "It becomes the vase, filled with amṛta",
+   "status": "draft",
+   "media": "still",
+   "file": "images/10-3.jpg",
+   "version": "a8fe751bf179",
+   "updated": "2027-01-01T16:26:35Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-4"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "11-1",
+   "order": 27,
+   "picture": 11,
+   "step": "11.1",
+   "act": 4,
+   "picture_title": "The stupa on the vase",
+   "title": "The great vase",
+   "status": "draft",
+   "media": "still",
+   "file": "images/11-1.jpg",
+   "version": "d03c488aef97",
+   "updated": "2027-01-01T16:26:35Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-5"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "11-2",
+   "order": 28,
+   "picture": 11,
+   "step": "11.2",
+   "act": 4,
+   "picture_title": "The stupa on the vase",
+   "title": "Upon it, the great stupa",
+   "status": "draft",
+   "media": "still",
+   "file": "images/11-2.jpg",
+   "version": "a825c5058cac",
+   "updated": "2027-01-01T16:26:35Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-5"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "12-1",
+   "order": 29,
+   "picture": 12,
+   "step": "12.1",
+   "act": 4,
+   "picture_title": "Ratna Uṣṇīṣa in the dome",
+   "title": "The empty dome of the stupa",
+   "status": "draft",
+   "media": "still",
+   "file": "images/12-1.jpg",
+   "version": "09c19e822f5a",
+   "updated": "2027-01-01T16:26:35Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-6"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "12-2",
+   "order": 30,
+   "picture": 12,
+   "step": "12.2",
+   "act": 4,
+   "picture_title": "Ratna Uṣṇīṣa in the dome",
+   "title": "A multicoloured lotus and moon seat",
+   "status": "draft",
+   "media": "still",
+   "file": "images/12-2.jpg",
+   "version": "8cdaea0164e1",
+   "updated": "2027-01-01T16:26:35Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-6"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "12-3",
+   "order": 31,
+   "picture": 12,
+   "step": "12.3",
+   "act": 4,
+   "picture_title": "Ratna Uṣṇīṣa in the dome",
+   "title": "The golden BHRŪṂ upon the seat",
+   "status": "draft",
+   "media": "still",
+   "file": "images/12-3.jpg",
+   "version": "ad6f66f67556",
+   "updated": "2027-01-01T16:26:35Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-6"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "12-4",
+   "order": 32,
+   "picture": 12,
+   "step": "12.4",
+   "act": 4,
+   "picture_title": "Ratna Uṣṇīṣa in the dome",
+   "title": "She arises, radiant like the sun",
+   "status": "draft",
+   "media": "still",
+   "file": "images/12-4.jpg",
+   "version": "9bff5f544c1c",
+   "updated": "2027-01-01T16:26:35Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-7"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "12-5",
+   "order": 33,
+   "picture": 12,
+   "step": "12.5",
+   "act": 4,
+   "picture_title": "Ratna Uṣṇīṣa in the dome",
+   "title": "Right hand with the jeweled hook",
+   "status": "draft",
+   "media": "still",
+   "file": "images/12-5.jpg",
+   "version": "13000408c1c4",
+   "updated": "2027-01-01T16:26:35Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-8"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "12-6",
+   "order": 34,
+   "picture": 12,
+   "step": "12.6",
+   "act": 4,
+   "picture_title": "Ratna Uṣṇīṣa in the dome",
+   "title": "Left hand with the long-life vase",
+   "status": "draft",
+   "media": "still",
+   "file": "images/12-6.jpg",
+   "version": "1ce4851384d9",
+   "updated": "2027-01-01T16:26:36Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-9"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "12-7",
+   "order": 35,
+   "picture": 12,
+   "step": "12.7",
+   "act": 4,
+   "picture_title": "Ratna Uṣṇīṣa in the dome",
+   "title": "Pull back: the whole stupa with her in the dome, above the vase",
+   "status": "draft",
+   "media": "still",
+   "file": "images/12-7.jpg",
+   "version": "063e0a02aee5",
+   "updated": "2027-01-01T16:26:36Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-9"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "13-1",
+   "order": 36,
+   "picture": 13,
+   "step": "13.1",
+   "act": 4,
+   "picture_title": "The four Uṣṇīṣas",
+   "title": "East: blue Vajra Uṣṇīṣa, full screen",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/13-1.jpg",
+   "version": "9afa8d8fd5a0",
+   "updated": "2027-01-01T16:21:57Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-10"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "13-2",
+   "order": 37,
+   "picture": 13,
+   "step": "13.2",
+   "act": 4,
+   "picture_title": "The four Uṣṇīṣas",
+   "title": "East: now in her place in the mandala",
+   "status": "missing",
+   "media": "still",
+   "file": null,
+   "version": null,
+   "updated": null,
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-10"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "13-3",
+   "order": 38,
+   "picture": 13,
+   "step": "13.3",
+   "act": 4,
+   "picture_title": "The four Uṣṇīṣas",
+   "title": "South: white Sugata Uṣṇīṣa, full screen",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/13-3.jpg",
+   "version": "23960c377789",
+   "updated": "2027-01-01T16:21:57Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-10"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "13-4",
+   "order": 39,
+   "picture": 13,
+   "step": "13.4",
+   "act": 4,
+   "picture_title": "The four Uṣṇīṣas",
+   "title": "South: now in her place in the mandala",
+   "status": "missing",
+   "media": "still",
+   "file": null,
+   "version": null,
+   "updated": null,
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-10"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "13-5",
+   "order": 40,
+   "picture": 13,
+   "step": "13.5",
+   "act": 4,
+   "picture_title": "The four Uṣṇīṣas",
+   "title": "West: red Padma Uṣṇīṣa, full screen",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/13-5.jpg",
+   "version": "2fd1841f1b0e",
+   "updated": "2027-01-01T16:21:57Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-10"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "13-6",
+   "order": 41,
+   "picture": 13,
+   "step": "13.6",
+   "act": 4,
+   "picture_title": "The four Uṣṇīṣas",
+   "title": "West: now in her place in the mandala",
+   "status": "missing",
+   "media": "still",
+   "file": null,
+   "version": null,
+   "updated": null,
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-10"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "13-7",
+   "order": 42,
+   "picture": 13,
+   "step": "13.7",
+   "act": 4,
+   "picture_title": "The four Uṣṇīṣas",
+   "title": "North: green Karma Uṣṇīṣa, full screen",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/13-7.jpg",
+   "version": "47d56e0e3937",
+   "updated": "2027-01-01T16:21:57Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-11"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "13-8",
+   "order": 43,
+   "picture": 13,
+   "step": "13.8",
+   "act": 4,
+   "picture_title": "The four Uṣṇīṣas",
+   "title": "North: now in her place in the mandala",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/13-8.jpg",
+   "version": "2ebfca7b14bb",
+   "updated": "2027-01-01T16:21:57Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-11",
+      "6-2-12"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "14-1",
+   "order": 44,
+   "picture": 14,
+   "step": "14.1",
+   "act": 4,
+   "picture_title": "The four protectors",
+   "title": "East: blue Acala, sword and hook, full screen",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/14-1.jpg",
+   "version": "b63755f800eb",
+   "updated": "2027-01-01T16:21:58Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-13"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "14-2",
+   "order": 45,
+   "picture": 14,
+   "step": "14.2",
+   "act": 4,
+   "picture_title": "The four protectors",
+   "title": "East: now in his place in the mandala",
+   "status": "missing",
+   "media": "still",
+   "file": null,
+   "version": null,
+   "updated": null,
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-13"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "14-3",
+   "order": 46,
+   "picture": 14,
+   "step": "14.3",
+   "act": 4,
+   "picture_title": "The four protectors",
+   "title": "South: yellow Ṭakkirāja, jewel and lasso, full screen",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/14-3.jpg",
+   "version": "3b6edff6d27f",
+   "updated": "2027-01-01T16:21:58Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-13"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "14-4",
+   "order": 47,
+   "picture": 14,
+   "step": "14.4",
+   "act": 4,
+   "picture_title": "The four protectors",
+   "title": "South: now in his place in the mandala",
+   "status": "missing",
+   "media": "still",
+   "file": null,
+   "version": null,
+   "updated": null,
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-14"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "14-5",
+   "order": 48,
+   "picture": 14,
+   "step": "14.5",
+   "act": 4,
+   "picture_title": "The four protectors",
+   "title": "West: red Nīladaṇḍa, skull club and chain, full screen",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/14-5.jpg",
+   "version": "32cff237a967",
+   "updated": "2027-01-01T16:21:58Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-14"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "14-6",
+   "order": 49,
+   "picture": 14,
+   "step": "14.6",
+   "act": 4,
+   "picture_title": "The four protectors",
+   "title": "West: now in his place in the mandala",
+   "status": "missing",
+   "media": "still",
+   "file": null,
+   "version": null,
+   "updated": null,
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-14"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "14-7",
+   "order": 50,
+   "picture": 14,
+   "step": "14.7",
+   "act": 4,
+   "picture_title": "The four protectors",
+   "title": "North: smoke-coloured Mahābala, trident and bell, full screen",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/14-7.jpg",
+   "version": "86c45b04ef41",
+   "updated": "2027-01-01T16:21:58Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-14"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "14-8",
+   "order": 51,
+   "picture": 14,
+   "step": "14.8",
+   "act": 4,
+   "picture_title": "The four protectors",
+   "title": "North: now in his place in the mandala",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/14-8.jpg",
+   "version": "5c7f77532ed0",
+   "updated": "2027-01-01T16:21:58Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-15"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "15",
+   "order": 52,
+   "picture": 15,
+   "step": "15",
+   "act": 4,
+   "picture_title": "The complete mandala",
+   "title": "The complete mandala",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/15.jpg",
+   "version": "229124dbdbd6",
+   "updated": "2027-01-01T16:21:58Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-2-16",
+      "6-2-17"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "16",
+   "order": 53,
+   "picture": 16,
+   "step": "16",
+   "act": 7,
+   "picture_title": "Light from my heart to the nine hearts",
+   "title": "Light from my heart to the nine hearts",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/16.jpg",
+   "version": "17fa5a796501",
+   "updated": "2027-01-01T16:21:58Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 20,
+   "section_title": "Meditative Absorption",
+   "showings": [
+    {
+     "segment_ids": [
+      "7-1-1",
+      "7-1-2"
+     ],
+     "repeat": false
+    },
+    {
+     "segment_ids": [
+      "8-1-1",
+      "8-1-2",
+      "8-1-3",
+      "8-1-4",
+      "8-1-5",
+      "8-1-6",
+      "8-1-7",
+      "8-1-8",
+      "8-1-9",
+      "8-1-10",
+      "8-1-11",
+      "8-1-12",
+      "8-1-13",
+      "8-1-14",
+      "8-1-15",
+      "8-1-16",
+      "8-1-17",
+      "8-1-18",
+      "8-1-19",
+      "8-1-20",
+      "8-1-21",
+      "8-1-22",
+      "8-1-23",
+      "8-1-24",
+      "8-1-25",
+      "8-1-26",
+      "8-1-27"
+     ],
+     "repeat": true,
+     "note": "Dharani recitation: pictures 16 to 19 cycle in this order for as long as the recitation lasts"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "17",
+   "order": 54,
+   "picture": 17,
+   "step": "17",
+   "act": 7,
+   "picture_title": "Light to the ten directions",
+   "title": "Light to the ten directions",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/17.jpg",
+   "version": "d869e5f0a4e7",
+   "updated": "2027-01-01T16:21:58Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 20,
+   "section_title": "Meditative Absorption",
+   "showings": [
+    {
+     "segment_ids": [
+      "7-1-3"
+     ],
+     "repeat": false
+    },
+    {
+     "segment_ids": [
+      "8-1-1",
+      "8-1-2",
+      "8-1-3",
+      "8-1-4",
+      "8-1-5",
+      "8-1-6",
+      "8-1-7",
+      "8-1-8",
+      "8-1-9",
+      "8-1-10",
+      "8-1-11",
+      "8-1-12",
+      "8-1-13",
+      "8-1-14",
+      "8-1-15",
+      "8-1-16",
+      "8-1-17",
+      "8-1-18",
+      "8-1-19",
+      "8-1-20",
+      "8-1-21",
+      "8-1-22",
+      "8-1-23",
+      "8-1-24",
+      "8-1-25",
+      "8-1-26",
+      "8-1-27"
+     ],
+     "repeat": true,
+     "note": "Dharani recitation: pictures 16 to 19 cycle in this order for as long as the recitation lasts"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "18",
+   "order": 55,
+   "picture": 18,
+   "step": "18",
+   "act": 7,
+   "picture_title": "Light returns into me",
+   "title": "Light returns into me",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/18.jpg",
+   "version": "44b99fbc109b",
+   "updated": "2027-01-01T16:21:58Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 20,
+   "section_title": "Meditative Absorption",
+   "showings": [
+    {
+     "segment_ids": [
+      "7-1-4"
+     ],
+     "repeat": false
+    },
+    {
+     "segment_ids": [
+      "8-1-1",
+      "8-1-2",
+      "8-1-3",
+      "8-1-4",
+      "8-1-5",
+      "8-1-6",
+      "8-1-7",
+      "8-1-8",
+      "8-1-9",
+      "8-1-10",
+      "8-1-11",
+      "8-1-12",
+      "8-1-13",
+      "8-1-14",
+      "8-1-15",
+      "8-1-16",
+      "8-1-17",
+      "8-1-18",
+      "8-1-19",
+      "8-1-20",
+      "8-1-21",
+      "8-1-22",
+      "8-1-23",
+      "8-1-24",
+      "8-1-25",
+      "8-1-26",
+      "8-1-27"
+     ],
+     "repeat": true,
+     "note": "Dharani recitation: pictures 16 to 19 cycle in this order for as long as the recitation lasts"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "19",
+   "order": 56,
+   "picture": 19,
+   "step": "19",
+   "act": 7,
+   "picture_title": "Nectar fills the great vase",
+   "title": "Nectar fills the great vase",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/19.jpg",
+   "version": "cbeb2a495226",
+   "updated": "2027-01-01T16:21:59Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 20,
+   "section_title": "Meditative Absorption",
+   "showings": [
+    {
+     "segment_ids": [
+      "7-1-5"
+     ],
+     "repeat": false
+    },
+    {
+     "segment_ids": [
+      "8-1-1",
+      "8-1-2",
+      "8-1-3",
+      "8-1-4",
+      "8-1-5",
+      "8-1-6",
+      "8-1-7",
+      "8-1-8",
+      "8-1-9",
+      "8-1-10",
+      "8-1-11",
+      "8-1-12",
+      "8-1-13",
+      "8-1-14",
+      "8-1-15",
+      "8-1-16",
+      "8-1-17",
+      "8-1-18",
+      "8-1-19",
+      "8-1-20",
+      "8-1-21",
+      "8-1-22",
+      "8-1-23",
+      "8-1-24",
+      "8-1-25",
+      "8-1-26",
+      "8-1-27"
+     ],
+     "repeat": true,
+     "note": "Dharani recitation: pictures 16 to 19 cycle in this order for as long as the recitation lasts"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-1",
+   "order": 57,
+   "picture": 20,
+   "step": "20.1",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Drinking water: a great rain of nectar pouring down",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-1.jpg",
+   "version": "6a6c79243804",
+   "updated": "2027-01-01T16:21:59Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-5",
+      "6-5-6"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-2",
+   "order": 58,
+   "picture": 20,
+   "step": "20.2",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Drinking water: in its place before the mandala",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-2.jpg",
+   "version": "50bfda3f6f7b",
+   "updated": "2027-01-01T16:21:59Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-7",
+      "6-5-8"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-3",
+   "order": 59,
+   "picture": 20,
+   "step": "20.3",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Washing water: pooled like a purifying ocean",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-3.jpg",
+   "version": "488ac8883898",
+   "updated": "2027-01-01T16:21:59Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-9",
+      "6-5-10"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-4",
+   "order": 60,
+   "picture": 20,
+   "step": "20.4",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Washing water: in its place before the mandala",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-4.jpg",
+   "version": "8d0782604dd5",
+   "updated": "2027-01-01T16:21:59Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-11",
+      "6-5-12"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-5",
+   "order": 61,
+   "picture": 20,
+   "step": "20.5",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Flowers: beautiful gardens of exquisite flowers",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-5.jpg",
+   "version": "41073d25860c",
+   "updated": "2027-01-01T16:21:59Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-13",
+      "6-5-14"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-6",
+   "order": 62,
+   "picture": 20,
+   "step": "20.6",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Flowers: in its place before the mandala",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-6.jpg",
+   "version": "b41525f03297",
+   "updated": "2027-01-01T16:21:59Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-15",
+      "6-5-16"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-7",
+   "order": 63,
+   "picture": 20,
+   "step": "20.7",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Incense: sweet fragrance filling all ten directions",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-7.jpg",
+   "version": "fe1f75e9c417",
+   "updated": "2027-01-01T16:21:59Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-17",
+      "6-5-18"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-8",
+   "order": 64,
+   "picture": 20,
+   "step": "20.8",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Incense: in its place before the mandala",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-8.jpg",
+   "version": "8f3671b5dffa",
+   "updated": "2027-01-01T16:21:59Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-19",
+      "6-5-20"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-9",
+   "order": 65,
+   "picture": 20,
+   "step": "20.9",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Lamps: light shining and blazing",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-9.jpg",
+   "version": "c1aae5c66088",
+   "updated": "2027-01-01T16:22:00Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-21",
+      "6-5-22"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-10",
+   "order": 66,
+   "picture": 20,
+   "step": "20.10",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Lamps: in its place before the mandala",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-10.jpg",
+   "version": "eabf7b5f1308",
+   "updated": "2027-01-01T16:22:00Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-23",
+      "6-5-24"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-11",
+   "order": 67,
+   "picture": 20,
+   "step": "20.11",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Scent: cool, fragrant nectar sprinkling down",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-11.jpg",
+   "version": "559a144b8ab3",
+   "updated": "2027-01-01T16:22:00Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-25",
+      "6-5-26"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-12",
+   "order": 68,
+   "picture": 20,
+   "step": "20.12",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Scent: in its place before the mandala",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-12.jpg",
+   "version": "f06d6de8bfbb",
+   "updated": "2027-01-01T16:22:00Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-27",
+      "6-5-28"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-13",
+   "order": 69,
+   "picture": 20,
+   "step": "20.13",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Food: delicious nourishment in great abundance",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-13.jpg",
+   "version": "5deafd163e99",
+   "updated": "2027-01-01T16:22:00Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-29",
+      "6-5-30"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-14",
+   "order": 70,
+   "picture": 20,
+   "step": "20.14",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Food: in its place before the mandala",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-14.jpg",
+   "version": "64a26d9535c0",
+   "updated": "2027-01-01T16:22:00Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-31",
+      "6-5-32"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-15",
+   "order": 71,
+   "picture": 20,
+   "step": "20.15",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Music: flutes, drums and stringed instruments sounding",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-15.jpg",
+   "version": "0bad4292a21e",
+   "updated": "2027-01-01T16:22:00Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-33",
+      "6-5-34"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-16",
+   "order": 72,
+   "picture": 20,
+   "step": "20.16",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Music: in its place before the mandala",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-16.jpg",
+   "version": "c3258b869b84",
+   "updated": "2027-01-01T16:22:01Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-35",
+      "6-5-36"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-17",
+   "order": 73,
+   "picture": 20,
+   "step": "20.17",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Parasols: fine jewel parasols and canopies spread above",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-17.jpg",
+   "version": "65d3546540cb",
+   "updated": "2027-01-01T16:22:01Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-37",
+      "6-5-38"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-18",
+   "order": 74,
+   "picture": 20,
+   "step": "20.18",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Parasols: in its place before the mandala",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-18.jpg",
+   "version": "4ea5ca1fb1b4",
+   "updated": "2027-01-01T16:22:01Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-39",
+      "6-5-40"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-19",
+   "order": 75,
+   "picture": 20,
+   "step": "20.19",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Banner: the banner of goodness and auspiciousness raised",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-19.jpg",
+   "version": "87d988943ebd",
+   "updated": "2027-01-01T16:22:01Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-41",
+      "6-5-42"
+     ],
+     "repeat": false
+    }
+   ],
+   "note": ""
+  },
+  {
+   "id": "20-20",
+   "order": 76,
+   "picture": 20,
+   "step": "20.20",
+   "act": 8,
+   "picture_title": "The ten offerings before the mandala",
+   "title": "Banner: in its place before the mandala",
+   "status": "placeholder",
+   "media": "still",
+   "file": "images/20-20.jpg",
+   "version": "003e11151ea7",
+   "updated": "2027-01-01T16:22:01Z",
+   "animated_file": null,
+   "video_file": null,
+   "section": 17,
+   "section_title": "Make Offerings",
+   "showings": [
+    {
+     "segment_ids": [
+      "6-5-43",
+      "6-5-44"
+     ],
+     "repeat": false
+    },
+    {
+     "segment_ids": [
+      "8-2-1",
+      "8-2-2",
+      "8-2-3",
+      "8-2-4",
+      "8-2-5",
+      "8-2-6",
+      "8-2-7"
+     ],
+     "repeat": true,
+     "note": "All ten offerings, for the short offering verse after the dharani"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "segments": [
+  {
+   "segment_id": "6-1-1",
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "image_ids": [
+    "01",
+    "02"
+   ]
+  },
+  {
+   "segment_id": "6-1-2",
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "image_ids": [
+    "03"
+   ]
+  },
+  {
+   "segment_id": "6-1-3",
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "image_ids": [
+    "04-1",
+    "04-2",
+    "04-3",
+    "05-1",
+    "05-2"
+   ]
+  },
+  {
+   "segment_id": "6-1-4",
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "image_ids": [
+    "05-3",
+    "05-4"
+   ]
+  },
+  {
+   "segment_id": "6-1-5",
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "image_ids": [
+    "05-5"
+   ]
+  },
+  {
+   "segment_id": "6-1-6",
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "image_ids": [
+    "06-1",
+    "06-2",
+    "06-3",
+    "07-1",
+    "07-2",
+    "07-3"
+   ]
+  },
+  {
+   "segment_id": "6-1-7",
+   "section": 13,
+   "section_title": "Self-Visualization",
+   "image_ids": [
+    "07-4",
+    "08-1",
+    "08-2"
+   ]
+  },
+  {
+   "segment_id": "6-2-1",
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "image_ids": [
+    "01"
+   ]
+  },
+  {
+   "segment_id": "6-2-2",
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "image_ids": [
+    "01"
+   ]
+  },
+  {
+   "segment_id": "6-2-3",
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "image_ids": [
+    "09-1",
+    "09-2",
+    "09-3"
+   ]
+  },
+  {
+   "segment_id": "6-2-4",
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "image_ids": [
+    "10-1",
+    "10-2",
+    "10-3"
+   ]
+  },
+  {
+   "segment_id": "6-2-5",
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "image_ids": [
+    "11-1",
+    "11-2"
+   ]
+  },
+  {
+   "segment_id": "6-2-6",
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "image_ids": [
+    "12-1",
+    "12-2",
+    "12-3"
+   ]
+  },
+  {
+   "segment_id": "6-2-7",
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "image_ids": [
+    "12-4"
+   ]
+  },
+  {
+   "segment_id": "6-2-8",
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "image_ids": [
+    "12-5"
+   ]
+  },
+  {
+   "segment_id": "6-2-9",
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "image_ids": [
+    "12-6",
+    "12-7"
+   ]
+  },
+  {
+   "segment_id": "6-2-10",
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "image_ids": [
+    "13-1",
+    "13-2",
+    "13-3",
+    "13-4",
+    "13-5",
+    "13-6"
+   ]
+  },
+  {
+   "segment_id": "6-2-11",
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "image_ids": [
+    "13-7",
+    "13-8"
+   ]
+  },
+  {
+   "segment_id": "6-2-12",
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "image_ids": [
+    "13-8"
+   ]
+  },
+  {
+   "segment_id": "6-2-13",
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "image_ids": [
+    "14-1",
+    "14-2",
+    "14-3"
+   ]
+  },
+  {
+   "segment_id": "6-2-14",
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "image_ids": [
+    "14-4",
+    "14-5",
+    "14-6",
+    "14-7"
+   ]
+  },
+  {
+   "segment_id": "6-2-15",
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "image_ids": [
+    "14-8"
+   ]
+  },
+  {
+   "segment_id": "6-2-16",
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "image_ids": [
+    "15"
+   ]
+  },
+  {
+   "segment_id": "6-2-17",
+   "section": 14,
+   "section_title": "The Main Visualization",
+   "image_ids": [
+    "15"
+   ]
+  },
+  {
+   "segment_id": "6-5-5",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-1"
+   ]
+  },
+  {
+   "segment_id": "6-5-6",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-1"
+   ]
+  },
+  {
+   "segment_id": "6-5-7",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-2"
+   ]
+  },
+  {
+   "segment_id": "6-5-8",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-2"
+   ]
+  },
+  {
+   "segment_id": "6-5-9",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-3"
+   ]
+  },
+  {
+   "segment_id": "6-5-10",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-3"
+   ]
+  },
+  {
+   "segment_id": "6-5-11",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-4"
+   ]
+  },
+  {
+   "segment_id": "6-5-12",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-4"
+   ]
+  },
+  {
+   "segment_id": "6-5-13",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-5"
+   ]
+  },
+  {
+   "segment_id": "6-5-14",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-5"
+   ]
+  },
+  {
+   "segment_id": "6-5-15",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-6"
+   ]
+  },
+  {
+   "segment_id": "6-5-16",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-6"
+   ]
+  },
+  {
+   "segment_id": "6-5-17",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-7"
+   ]
+  },
+  {
+   "segment_id": "6-5-18",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-7"
+   ]
+  },
+  {
+   "segment_id": "6-5-19",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-8"
+   ]
+  },
+  {
+   "segment_id": "6-5-20",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-8"
+   ]
+  },
+  {
+   "segment_id": "6-5-21",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-9"
+   ]
+  },
+  {
+   "segment_id": "6-5-22",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-9"
+   ]
+  },
+  {
+   "segment_id": "6-5-23",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-10"
+   ]
+  },
+  {
+   "segment_id": "6-5-24",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-10"
+   ]
+  },
+  {
+   "segment_id": "6-5-25",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-11"
+   ]
+  },
+  {
+   "segment_id": "6-5-26",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-11"
+   ]
+  },
+  {
+   "segment_id": "6-5-27",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-12"
+   ]
+  },
+  {
+   "segment_id": "6-5-28",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-12"
+   ]
+  },
+  {
+   "segment_id": "6-5-29",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-13"
+   ]
+  },
+  {
+   "segment_id": "6-5-30",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-13"
+   ]
+  },
+  {
+   "segment_id": "6-5-31",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-14"
+   ]
+  },
+  {
+   "segment_id": "6-5-32",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-14"
+   ]
+  },
+  {
+   "segment_id": "6-5-33",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-15"
+   ]
+  },
+  {
+   "segment_id": "6-5-34",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-15"
+   ]
+  },
+  {
+   "segment_id": "6-5-35",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-16"
+   ]
+  },
+  {
+   "segment_id": "6-5-36",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-16"
+   ]
+  },
+  {
+   "segment_id": "6-5-37",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-17"
+   ]
+  },
+  {
+   "segment_id": "6-5-38",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-17"
+   ]
+  },
+  {
+   "segment_id": "6-5-39",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-18"
+   ]
+  },
+  {
+   "segment_id": "6-5-40",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-18"
+   ]
+  },
+  {
+   "segment_id": "6-5-41",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-19"
+   ]
+  },
+  {
+   "segment_id": "6-5-42",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-19"
+   ]
+  },
+  {
+   "segment_id": "6-5-43",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-20"
+   ]
+  },
+  {
+   "segment_id": "6-5-44",
+   "section": 17,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-20"
+   ]
+  },
+  {
+   "segment_id": "7-1-1",
+   "section": 20,
+   "section_title": "Meditative Absorption",
+   "image_ids": [
+    "16"
+   ]
+  },
+  {
+   "segment_id": "7-1-2",
+   "section": 20,
+   "section_title": "Meditative Absorption",
+   "image_ids": [
+    "16"
+   ]
+  },
+  {
+   "segment_id": "7-1-3",
+   "section": 20,
+   "section_title": "Meditative Absorption",
+   "image_ids": [
+    "17"
+   ]
+  },
+  {
+   "segment_id": "7-1-4",
+   "section": 20,
+   "section_title": "Meditative Absorption",
+   "image_ids": [
+    "18"
+   ]
+  },
+  {
+   "segment_id": "7-1-5",
+   "section": 20,
+   "section_title": "Meditative Absorption",
+   "image_ids": [
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-1",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-2",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-3",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-4",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-5",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-6",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-7",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-8",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-9",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-10",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-11",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-12",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-13",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-14",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-15",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-16",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-17",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-18",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-19",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-20",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-21",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-22",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-23",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-24",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-25",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-26",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-1-27",
+   "section": 21,
+   "section_title": "Ushnishavijaya Dharani",
+   "image_ids": [
+    "16",
+    "17",
+    "18",
+    "19"
+   ]
+  },
+  {
+   "segment_id": "8-2-1",
+   "section": 22,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-20"
+   ]
+  },
+  {
+   "segment_id": "8-2-2",
+   "section": 22,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-20"
+   ]
+  },
+  {
+   "segment_id": "8-2-3",
+   "section": 22,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-20"
+   ]
+  },
+  {
+   "segment_id": "8-2-4",
+   "section": 22,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-20"
+   ]
+  },
+  {
+   "segment_id": "8-2-5",
+   "section": 22,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-20"
+   ]
+  },
+  {
+   "segment_id": "8-2-6",
+   "section": 22,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-20"
+   ]
+  },
+  {
+   "segment_id": "8-2-7",
+   "section": 22,
+   "section_title": "Make Offerings",
+   "image_ids": [
+    "20-20"
+   ]
+  }
+ ],
+ "segments_without_image_in_range": [
+  "6-1-8",
+  "6-1-9",
+  "6-1-10",
+  "6-1-11",
+  "6-1-12",
+  "6-1-13",
+  "6-3-1",
+  "6-3-2",
+  "6-3-3",
+  "6-3-4",
+  "6-4-1",
+  "6-4-2",
+  "6-5-1",
+  "6-5-2",
+  "6-5-3",
+  "6-5-4",
+  "6-6-1",
+  "6-6-2",
+  "6-6-3",
+  "6-6-4",
+  "6-6-5",
+  "6-6-6",
+  "6-6-7",
+  "6-7-1"
+ ]
+}
