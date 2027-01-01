@@ -1,0 +1,35 @@
+{
+  "status": "ok",
+  "source": "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (Japanese).md",
+  "validated_at": "2026-12-31T09:23:10.369663+00:00",
+  "notes": [
+    "bdrc_work_id: not set (optional)",
+    "wiki: not set (optional)",
+    "commentary_of: not set (optional)",
+    "root_text: \"1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md\"",
+    "tag_ids: not set (optional)",
+    "source: source = 'https://webuddhist.com'",
+    "toc: 49 headers found"
+  ],
+  "warnings": [
+    "contributions: author/translator missing — ignored for now",
+    "1 space U+3000 in the source (body line 295) — the parser normalises it; clean the source with clean-whitespace/clean_whitespace.py",
+    "alt_titles: missing — ignored for now"
+  ],
+  "text_input": {
+    "bdrc": null,
+    "wiki": null,
+    "date": "2026-12-31",
+    "title": {
+      "ja": "悉達多本願会 仏頂尊勝母 法会テキスト"
+    },
+    "alt_titles": null,
+    "language": "ja",
+    "commentary_of": null,
+    "translation_of": "DVo3SZ63GTTILEsYzQRWe",
+    "category_id": "LCorCb2K98p3TICt3UCDm",
+    "license": "cc0",
+    "contributions": null,
+    "tag_ids": null
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "title": {
+    "pinyin": "Siddhartha's Intent Ushnishavijaya Puja Text (English)",
+    "tibetan": "སིད་དྷཱར་ཐའི་དགོངས་པ། གཙུག་ཏོར་རྣམ་པར་རྒྱལ་མའི་མཆོད་ཆོག (བོད་ཡིག)"
+  },
+  "mantra_source": {
+    "pinyin": "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (English).md",
+    "tibetan": "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).md"
+  },
+  "mantra_segments": ["1-4-1", "5-4-3..6", "6-1-8", "6-1-9", "6-1-11", "6-2-1", "6-2-2", "6-3-2", "6-3-4", "6-4-2", "6-5-1..4", "6-5-8..44/4", "8-1-1..27", "8-2-6", "8-2-7", "9-1-1", "9-1-3", "9-1-4", "9-2-3..6", "9-3-4..40/4", "11-1-1", "11-1-2", "12-1-2..5", "12-2-2", "12-3-2", "12-5-1", "12-5-2", "12-8-4", "12-8-7", "12-8-10"],
+  "mantra_lines": {
+    "3-1-2:4": {"pinyin": "GURU PADMA SIDDHI HŪṂ", "tibetan": "གུ་རུ་པདྨ་སིདྡྷི་ཧཱུྃ།"},
+    "6-1-1:1": {"pinyin": "A", "tibetan": "ཨ།"},
+    "6-1-1:6": {"pinyin": "(BHRŪṂ)", "tibetan": "(བྷྲཱུྃ)"},
+    "12-8-13:2": {"pinyin": "OṂ TĀRE TUTTĀRE TURE SARVA ARTHA", "tibetan": "ཨོཾ་ཏཱ་རེ་ཏུཏྟཱ་རེ་ཏུ་རེ་སརྦ་ཨརྠ་སིདྡྷི་སིདྡྷིཀུ་རུ་སྭཱ་ཧཱ།"},
+    "12-8-13:3": {"pinyin": "SIDDHI SIDDHI KURU SVĀHĀ", "tibetan": ""},
+    "13-1-1:1": {"pinyin": "OṂ SVASTI", "tibetan": "ཨོཾ་སྭསྟི།"}
+  }
+}

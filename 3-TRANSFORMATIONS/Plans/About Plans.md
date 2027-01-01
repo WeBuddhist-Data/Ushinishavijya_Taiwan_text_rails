@@ -369,7 +369,7 @@ sections, the day's verses, and every rail layer, with `<!-- … -->` anchors
 before each heading and display-only headings whose machine id lives in the
 anchor.
 
-Day packages sit in a **top-level folder beside the three categories**
+Day packages sit in a **top-level folder beside the four categories**
 (`3-TRANSFORMATIONS/Day-Packages/`), not inside a plan, because more than one
 track reads them — which is exactly the "cross-track shared output" case that
 `About Transformations.md` §1 requires to be documented here.

@@ -11,14 +11,17 @@
             "id": "a99fc0a341b15e43",
             "type": "leaf",
             "state": {
-              "type": "split-diff-view",
+              "type": "markdown",
               "state": {
-                "aFile": ".obsidian/workspace.json",
-                "bFile": ".obsidian/workspace.json",
-                "aRef": ""
+                "file": "0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "diff",
-              "title": "Diff: workspace.json  (Working Tree)"
+              "icon": "lucide-file",
+              "title": "Siddhartha's Intent Ushnishavijaya Puja Text (Chinese)"
             }
           }
         ]
@@ -182,7 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 508.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -198,42 +201,53 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "a99fc0a341b15e43",
+  "active": "15014ceefa497d3c",
   "lastOpenFiles": [
-    "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (English).md",
-    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan)/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).edition.json",
-    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan)/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).text.json",
-    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan)/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).toc.json",
-    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan)/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).alignment.json",
-    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan)",
-    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (English)/Siddhartha's Intent Ushnishavijaya Puja Text (English).text.json",
-    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (English)/Siddhartha's Intent Ushnishavijaya Puja Text (English).alignment.json",
-    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (English)/Siddhartha's Intent Ushnishavijaya Puja Text (English).edition.json",
-    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (English)/Siddhartha's Intent Ushnishavijaya Puja Text (English).toc.json",
-    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (English)",
-    "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).md",
-    "1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md",
-    "1-SOURCES/Text/Siddhartha's Intent Ushinishavijya Puja Text (Chinese).md",
-    "1-SOURCES/Translations/Siddhartha's Intent Ushinishavijya Puja Text (English).md",
-    "1-SOURCES/Translations/Siddhartha's Intent Ushinishavijya Puja Text (Tibetan).md",
-    "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/zh/Siddhartha's Intent Ushinishavijya Puja Text (Chinese).md",
-    "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/block-id-map.md",
-    "3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/About ushnishavijaya-puja-subtitles.md",
-    "1-SOURCES/Translations/bo-unceasing-melody-of-deathlessness.md",
-    "1-SOURCES/Translations/bo-immaculate-jewel-subtitle.md",
-    "1-SOURCES/Text/zh-unceasing-melody-of-deathlessness.md",
-    "1-SOURCES/Text/zh-immaculate-jewel-subtitle.md",
-    "1-SOURCES/Translations/en-immaculate-jewel-subtitle.md",
-    "1-SOURCES/Translations/en-immaculate-jewel.md",
-    "1-SOURCES/Text/zh-immaculate-jewel.md",
-    "1-SOURCES/Translations/bo-immaculate-jewel.md",
-    "1-SOURCES/Text/zh-words-of-the-lord-mahasiddha.md",
-    "1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness.md",
-    "0-INBOX/library-delete-request-subtitle-copies.md",
-    "1-SOURCES/Translations/en-words-of-the-lord-mahasiddha-subtitle.md",
-    "1-SOURCES/Translations/en-melodious-speech-that-gathers-auspiciousness-subtitle.md",
-    "1-SOURCES/Text/zh-words-of-the-lord-mahasiddha-subtitle.md",
-    "1-SOURCES/Text/zh-melodious-speech-that-gathers-auspiciousness-subtitle.md",
-    "4-SYSTEM/Skills/template-sync/SKILL.md"
+    "0-INBOX/visual-references/khyentse-wangpo/originals/83938.webp",
+    "0-INBOX/visual-references/khyentse-wangpo/originals/83628.webp",
+    "0-INBOX/visual-references/khyentse-wangpo/originals",
+    "0-INBOX/visual-references/khyentse-wangpo/layers/vase.png",
+    "0-INBOX/visual-references/khyentse-wangpo/layers/vase-palm.png",
+    "0-INBOX/visual-references/khyentse-wangpo/layers/vajra.png",
+    "0-INBOX/visual-references/khyentse-wangpo/layers/sugata.png",
+    "0-INBOX/visual-references/khyentse-wangpo/layers/scarf.png",
+    "0-INBOX/visual-references/khyentse-wangpo/layers/mother.png",
+    "0-INBOX/visual-references/khyentse-wangpo/layers/red-flower.png",
+    "0-INBOX/visual-references/khyentse-wangpo/layers/padma.png",
+    "0-INBOX/visual-references/khyentse-wangpo/layers/niladandin.png",
+    "0-INBOX/visual-references/khyentse-wangpo/layers",
+    "0-INBOX/visual-references/khyentse-wangpo/hook",
+    "0-INBOX/visual-references/khyentse-wangpo/fittings",
+    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (ja)/Siddhartha's Intent Ushnishavijaya Puja Text (ja).transliteration.json",
+    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (ja)/Siddhartha's Intent Ushnishavijaya Puja Text (ja).edition.json",
+    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (ja)",
+    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (en)/Siddhartha's Intent Ushnishavijaya Puja Text (en).edition.json",
+    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (en)/Siddhartha's Intent Ushnishavijaya Puja Text (en).transliteration.json",
+    "4-SYSTEM/scripts/parser-root-text/output/Siddhartha's Intent Ushnishavijaya Puja Text (en)",
+    "4-SYSTEM/Skills/translation-pipeline/guides/word-sense-grouper.md",
+    "4-SYSTEM/Skills/translation-pipeline/guides/zeroshot-translator.md",
+    "4-SYSTEM/Skills/translation-pipeline/guides/termbase-builder.md",
+    "4-SYSTEM/Skills/translation-pipeline/guides/split-file-by-markers.md",
+    "4-SYSTEM/Skills/translation-pipeline/guides/rails-verse-translator.md",
+    "4-SYSTEM/Skills/translation-pipeline/guides/notes-out-of-text.md",
+    "4-SYSTEM/Skills/translation-pipeline/guides/keyword-equivalence-mapper.md",
+    "4-SYSTEM/Skills/translation-pipeline/audience_profile/scholars.md",
+    "4-SYSTEM/Skills/translation-pipeline/audience_profile/children.md",
+    "4-SYSTEM/Skills/translation-pipeline/audience_profile/plain.md",
+    "4-SYSTEM/Skills/translation-pipeline/SKILL.md",
+    "4-SYSTEM/Skills/keyword-extractor/SKILL.md",
+    "3-TRANSFORMATIONS/Transliteration/en-phonetics/readings-to-check.md",
+    "3-TRANSFORMATIONS/Transliteration/en-phonetics/Siddhartha's Intent Ushnishavijaya Puja Text (en).md",
+    "3-TRANSFORMATIONS/Transliteration/bo-phonetics/Siddhartha's Intent Ushnishavijaya Puja Text (bo).md",
+    "3-TRANSFORMATIONS/Transliteration/About Transliteration.md",
+    "1-SOURCES/Transliteration/Siddhartha's Intent Ushnishavijaya Puja Text (ja).md",
+    "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (Japanese).md",
+    "0-INBOX/visual-references/readme.md",
+    "0-INBOX/visual-references/khyentse-wangpo/visualization-story-en.md",
+    "0-INBOX/visual-references/khyentse-wangpo/readme.md",
+    "0-INBOX/visual-references/har-89008/catalog-en.md",
+    "0-INBOX/visual-references/har-23947/catalog-en.md",
+    "0-INBOX/visual-references/har-88596/catalog-en.md",
+    "0-INBOX/visual-references/har-85708/catalog-en.md"
   ]
 }

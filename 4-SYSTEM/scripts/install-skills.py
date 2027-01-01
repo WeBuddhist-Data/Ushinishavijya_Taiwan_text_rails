@@ -31,6 +31,7 @@ RESOLVE = [
     ("$SOURCE_TEXTS",    "1-SOURCES/Text"),
     ("$COMMENTARIES",    "1-SOURCES/Commentaries"),
     ("$TRANSLATIONS",    "1-SOURCES/Translations"),
+    ("$TRANSLITERATIONS", "1-SOURCES/Transliteration"),
     ("$REFERENCES",      "1-SOURCES/References"),
     ("$TRANSFORMATIONS", "3-TRANSFORMATIONS"),
     ("$LOCAL_WIKI",      "2-RAILS/Local-Wiki"),

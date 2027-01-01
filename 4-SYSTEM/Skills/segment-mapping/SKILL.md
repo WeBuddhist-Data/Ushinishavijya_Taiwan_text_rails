@@ -51,17 +51,33 @@ reference); the other four are **unmapped**. Several old segments may map to the
 | `resegment` | boundaries and/or content differ | **by content** (below) |
 
 For `resegment`, character spans mean nothing across the two versions, so both contents are
-read: each is tokenised (Tibetan syllables / words; spaces, tsheg, shad and other punctuation
+read: each is tokenised (Tibetan syllables / words / single Chinese characters, never across a
+line's edge; spaces, tsheg, shad and other punctuation
 ignored), the two token sequences are diffed, and every matched token votes for the pair
 (old segment it sits in, new segment it lands in). A pair carrying at least 20 % of its old or
 its new segment is an overlap; a smaller one (a boundary moved by a syllable or two) is
 *minor*, shown and never used. Each old segment maps to the first new segment it overlaps.
+
+The diff matches in reading order, so of two passages that swapped places it can follow only one.
+A second pass then pairs what is left: a `delete` with a `new` of the same text (spaces and
+punctuation ignored) is `moved`. It never touches a segment the diff matched, and never pairs
+reworded text. When the text stands in several places the closest one wins; if the closest copy
+already belongs to another old segment (a passage repeated in two sections), the segment stays a
+`delete` rather than being guessed.
+
+**Placeholders ("—").** A live segment of punctuation only has no text to match, so by content it would
+always look deleted, even when the note now has the real text there. In a translation or commentary it
+follows the root line it is aligned to: old segment -> its root line on the environment -> that line in the
+root note -> the segment of the note that renders it. If the note renders that line nowhere, the
+placeholder really is deleted. The summary says how many were matched this way ("5 placeholder(s) matched
+through their root line"); their rows show 0 chars.
 
 What happened is reported per group of overlapping segments:
 
 | kind | what happened | how it maps |
 |---|---|---|
 | `1:1` | one old -> one new (text may be edited inside it) | old -> new |
+| `moved` | the same text now stands at another place (e.g. two sections swapped) | old -> new |
 | `split` | one old -> several new | old -> the first part; the other parts `unmapped` |
 | `merge` | several old -> one new | each old -> that new |
 | `regroup` | several old <-> several new (boundaries moved) | each old -> the first new segment it overlaps; new ones nobody chose `unmapped` |
@@ -80,7 +96,7 @@ python 4-SYSTEM/Skills/segment-mapping/scripts/segment_map.py <notes or folders>
   are not 1:1, plus a few examples for `renumber`).
 - `--report` writes `4-SYSTEM/reports/<env>/segment-maps/preview/<note>.md` + `.csv`.
 - Show the person the method and every row that is not 1:1 before anything is re-segmented.
-  Name the `delete` rows (their alignment pairs will be lost) and the `unmapped` ones.
+  Name the `delete` rows (their alignment pairs will be lost), the `moved` ones and the `unmapped` ones.
 
 ## Doing it for real
 
@@ -114,6 +130,10 @@ Its steps, each read back before the next:
 Afterwards check the texts aligned to it: the re-sent alignment is the *live* one moved
 through the map; if a translation note's own pairs differ, `push --only alignment` makes it
 the note's.
+
+**A root that has transliterations** cannot be re-segmented while those editions exist: they are deleted
+first and created again afterwards, which also gives an **edition id map** (library-upload, "Re-segmenting a
+root that has transliterations"). The finished maps go to the studio with the `segment-id-remap` skill.
 
 ## Translations and commentaries: take the root's references
 

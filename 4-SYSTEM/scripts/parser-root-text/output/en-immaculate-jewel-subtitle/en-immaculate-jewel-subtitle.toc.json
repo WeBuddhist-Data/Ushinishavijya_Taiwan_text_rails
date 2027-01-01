@@ -6,7 +6,7 @@
       },
       "span": {
         "start": 0,
-        "end": 41678
+        "end": 41675
       },
       "subsections": [
         {
@@ -42,7 +42,7 @@
           },
           "span": {
             "start": 6421,
-            "end": 8295
+            "end": 8294
           }
         },
         {
@@ -50,8 +50,8 @@
             "en": "5. THE MAIN PRACTICE"
           },
           "span": {
-            "start": 8295,
-            "end": 20753
+            "start": 8294,
+            "end": 20751
           }
         },
         {
@@ -59,8 +59,8 @@
             "en": "6. Meditative Absorption"
           },
           "span": {
-            "start": 20753,
-            "end": 21739
+            "start": 20751,
+            "end": 21737
           }
         },
         {
@@ -68,8 +68,8 @@
             "en": "7. Recitation of the Dharani"
           },
           "span": {
-            "start": 21739,
-            "end": 25569
+            "start": 21737,
+            "end": 25567
           }
         },
         {
@@ -77,8 +77,8 @@
             "en": "8. THE CONCLUSION"
           },
           "span": {
-            "start": 25569,
-            "end": 33858
+            "start": 25567,
+            "end": 33855
           }
         },
         {
@@ -86,8 +86,8 @@
             "en": "9. A Supplication to Wei-Tuo"
           },
           "span": {
-            "start": 33858,
-            "end": 36162
+            "start": 33855,
+            "end": 36159
           }
         },
         {
@@ -95,8 +95,8 @@
             "en": "10. Confession, Wheel of Protection and Dedication"
           },
           "span": {
-            "start": 36162,
-            "end": 41678
+            "start": 36159,
+            "end": 41675
           }
         }
       ]

@@ -13,12 +13,13 @@ _WYLIE_RE = __import__('re').compile(r"'[a-zA-Z]")
 
 
 def _relative_source(path):
-    """Return path relative to cwd (project root), using forward slashes."""
-    resolved = path.resolve()
+    """Return path relative to the vault root, using forward slashes. A file outside the vault gives its
+    name only: the output is committed, so it must never hold a path of someone's computer."""
+    resolved = Path(path).resolve()
     try:
-        return resolved.relative_to(Path.cwd().resolve()).as_posix()
+        return resolved.relative_to(Path(__file__).resolve().parents[3]).as_posix()
     except ValueError:
-        return Path(path).as_posix()
+        return resolved.name
 
 def _title_lang_key(data):
     """Key for title/alt_titles: the text's own language code, as-is.
@@ -289,3 +290,30 @@ def write_edition_output(path, doc_info, items):
         }
     out_path.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     return out_path, person_warnings, resolved_author
+
+
+def write_transliteration_output(path, items, info):
+    """file_type: transliteration -> output/<stem>.lint.json with a `transliteration`
+    block (script, transliteration_of, phonetics_for, root ids) and no text_input:
+    a transliteration is an edition of the root text, not a text of its own."""
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    stem = path.stem
+    timestamp = datetime.now(timezone.utc).isoformat()
+    errors = [m for l, m in items if l == "ERROR"]
+    infos = [m for l, m in items if l == "INFO"]
+    warns = [m for l, m in items if l == "WARN"]
+    result = {
+        "status": "error" if errors else "ok",
+        "source": _relative_source(path),
+        "validated_at": timestamp,
+        "file_type": "transliteration",
+    }
+    if errors:
+        result["error_count"] = len(errors)
+        result["errors"] = errors
+    result["notes"] = infos
+    result["warnings"] = warns
+    result["transliteration"] = info
+    out_path = OUTPUT_DIR / (f"{stem}.lint.errors.json" if errors else f"{stem}.lint.json")
+    out_path.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+    return out_path

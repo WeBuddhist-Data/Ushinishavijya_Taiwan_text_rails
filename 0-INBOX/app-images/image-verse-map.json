@@ -1,0 +1,746 @@
+{
+ "about": "Which picture to show at which verse of the Ushnishavijaya puja text. Show a row from start_verse to end_verse (inclusive). Rows are in display order; when several rows have the same verses, show them one after another in that order. Verse ids are the block ids of the puja text without the leading ^. Full address of a picture = base_url + image. Pictures are gray sketches for now; final pictures will replace them later (kind changes to final and image gets a new path).",
+ "base_url": "https://raw.githubusercontent.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/main/0-INBOX/app-images/",
+ "version": "d6dcbc3d799a",
+ "generated": "2027-01-01T16:33:22Z",
+ "rows": [
+  {
+   "image_id": "01",
+   "image": "sketches/01.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-1",
+   "end_verse": "6-1-1",
+   "title": "Emptiness",
+   "order": 1
+  },
+  {
+   "image_id": "02",
+   "image": "sketches/02.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-1",
+   "end_verse": "6-1-1",
+   "title": "The golden BHRŪṂ",
+   "order": 2
+  },
+  {
+   "image_id": "03",
+   "image": "sketches/03.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-2",
+   "end_verse": "6-1-2",
+   "title": "The stupa, whole",
+   "order": 3
+  },
+  {
+   "image_id": "04-1",
+   "image": "sketches/04-1.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-3",
+   "end_verse": "6-1-3",
+   "title": "The empty dome",
+   "order": 4
+  },
+  {
+   "image_id": "04-2",
+   "image": "sketches/04-2.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-3",
+   "end_verse": "6-1-3",
+   "title": "A lotus in the dome",
+   "order": 5
+  },
+  {
+   "image_id": "04-3",
+   "image": "sketches/04-3.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-3",
+   "end_verse": "6-1-3",
+   "title": "A moon disc on the lotus",
+   "order": 6
+  },
+  {
+   "image_id": "05-1",
+   "image": "sketches/05-1.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-3",
+   "end_verse": "6-1-3",
+   "title": "BHRŪṂ upon the seat",
+   "order": 7
+  },
+  {
+   "image_id": "05-2",
+   "image": "sketches/05-2.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-3",
+   "end_verse": "6-1-3",
+   "title": "Instantly I arise as the deity",
+   "order": 8
+  },
+  {
+   "image_id": "05-3",
+   "image": "sketches/05-3.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-4",
+   "end_verse": "6-1-4",
+   "title": "One face, two arms, a peaceful smile",
+   "order": 9
+  },
+  {
+   "image_id": "05-4",
+   "image": "sketches/05-4.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-4",
+   "end_verse": "6-1-4",
+   "title": "Right hand with the jeweled hook",
+   "order": 10
+  },
+  {
+   "image_id": "05-5",
+   "image": "sketches/05-5.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-5",
+   "end_verse": "6-1-5",
+   "title": "Left hand with the long-life vase",
+   "order": 11
+  },
+  {
+   "image_id": "06-1",
+   "image": "sketches/06-1.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-6",
+   "end_verse": "6-1-6",
+   "title": "A double vajra at the heart",
+   "order": 12
+  },
+  {
+   "image_id": "06-2",
+   "image": "sketches/06-2.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-6",
+   "end_verse": "6-1-6",
+   "title": "BHRŪṂ at the centre, where the two vajras cross",
+   "order": 13
+  },
+  {
+   "image_id": "06-3",
+   "image": "sketches/06-3.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-6",
+   "end_verse": "6-1-6",
+   "title": "The mantra garland around it",
+   "order": 14
+  },
+  {
+   "image_id": "07-1",
+   "image": "sketches/07-1.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-6",
+   "end_verse": "6-1-6",
+   "title": "Close on the heart: light starts from the mantra garland",
+   "order": 15
+  },
+  {
+   "image_id": "07-2",
+   "image": "sketches/07-2.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-6",
+   "end_verse": "6-1-6",
+   "title": "Zoom out to the whole stupa in the sky: the light goes out in all ten directions",
+   "order": 16
+  },
+  {
+   "image_id": "07-3",
+   "image": "sketches/07-3.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-6",
+   "end_verse": "6-1-6",
+   "title": "Still wide: the light returns from everywhere, gathering life and abundance",
+   "order": 17
+  },
+  {
+   "image_id": "07-4",
+   "image": "sketches/07-4.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-7",
+   "end_verse": "6-1-7",
+   "title": "Zoom back in on the heart: the light dissolves into the mantra garland",
+   "order": 18
+  },
+  {
+   "image_id": "08-1",
+   "image": "sketches/08-1.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-7",
+   "end_verse": "6-1-7",
+   "title": "Close on the heart: nectar flows from the mantra syllables",
+   "order": 19
+  },
+  {
+   "image_id": "08-2",
+   "image": "sketches/08-2.webp",
+   "kind": "sketch",
+   "start_verse": "6-1-7",
+   "end_verse": "6-1-7",
+   "title": "The nectar fills my whole body",
+   "order": 20
+  },
+  {
+   "image_id": "01",
+   "image": "sketches/01.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-1",
+   "end_verse": "6-2-2",
+   "title": "Emptiness",
+   "order": 21
+  },
+  {
+   "image_id": "09-1",
+   "image": "sketches/09-1.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-3",
+   "end_verse": "6-2-3",
+   "title": "The smooth opal ground, with open sky above it",
+   "order": 22
+  },
+  {
+   "image_id": "09-2",
+   "image": "sketches/09-2.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-3",
+   "end_verse": "6-2-3",
+   "title": "Wish-fulfilling trees and pools of amṛta, low in the bottom corners",
+   "order": 23
+  },
+  {
+   "image_id": "09-3",
+   "image": "sketches/09-3.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-3",
+   "end_verse": "6-2-3",
+   "title": "Clouds of offerings, gathered close around the base at the centre",
+   "order": 24
+  },
+  {
+   "image_id": "10-1",
+   "image": "sketches/10-1.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-4",
+   "end_verse": "6-2-4",
+   "title": "A lotus and moon-disc seat at the centre",
+   "order": 25
+  },
+  {
+   "image_id": "10-2",
+   "image": "sketches/10-2.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-4",
+   "end_verse": "6-2-4",
+   "title": "BHRŪṂ upon the seat",
+   "order": 26
+  },
+  {
+   "image_id": "10-3",
+   "image": "sketches/10-3.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-4",
+   "end_verse": "6-2-4",
+   "title": "It becomes the vase, filled with amṛta",
+   "order": 27
+  },
+  {
+   "image_id": "11-1",
+   "image": "sketches/11-1.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-5",
+   "end_verse": "6-2-5",
+   "title": "The great vase",
+   "order": 28
+  },
+  {
+   "image_id": "11-2",
+   "image": "sketches/11-2.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-5",
+   "end_verse": "6-2-5",
+   "title": "Upon it, the great stupa",
+   "order": 29
+  },
+  {
+   "image_id": "12-1",
+   "image": "sketches/12-1.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-6",
+   "end_verse": "6-2-6",
+   "title": "The empty dome of the stupa",
+   "order": 30
+  },
+  {
+   "image_id": "12-2",
+   "image": "sketches/12-2.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-6",
+   "end_verse": "6-2-6",
+   "title": "A multicoloured lotus and moon seat",
+   "order": 31
+  },
+  {
+   "image_id": "12-3",
+   "image": "sketches/12-3.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-6",
+   "end_verse": "6-2-6",
+   "title": "The golden BHRŪṂ upon the seat",
+   "order": 32
+  },
+  {
+   "image_id": "12-4",
+   "image": "sketches/12-4.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-7",
+   "end_verse": "6-2-7",
+   "title": "She arises, radiant like the sun",
+   "order": 33
+  },
+  {
+   "image_id": "12-5",
+   "image": "sketches/12-5.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-8",
+   "end_verse": "6-2-8",
+   "title": "Right hand with the jeweled hook",
+   "order": 34
+  },
+  {
+   "image_id": "12-6",
+   "image": "sketches/12-6.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-9",
+   "end_verse": "6-2-9",
+   "title": "Left hand with the long-life vase",
+   "order": 35
+  },
+  {
+   "image_id": "12-7",
+   "image": "sketches/12-7.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-9",
+   "end_verse": "6-2-9",
+   "title": "Pull back: the whole stupa with her in the dome, above the vase",
+   "order": 36
+  },
+  {
+   "image_id": "13-1",
+   "image": "sketches/13-1.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-10",
+   "end_verse": "6-2-10",
+   "title": "East: blue Vajra Uṣṇīṣa, full screen",
+   "order": 37
+  },
+  {
+   "image_id": "13-2",
+   "image": "sketches/13-2.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-10",
+   "end_verse": "6-2-10",
+   "title": "East: now in her place in the mandala",
+   "order": 38
+  },
+  {
+   "image_id": "13-3",
+   "image": "sketches/13-3.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-10",
+   "end_verse": "6-2-10",
+   "title": "South: white Sugata Uṣṇīṣa, full screen",
+   "order": 39
+  },
+  {
+   "image_id": "13-4",
+   "image": "sketches/13-4.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-10",
+   "end_verse": "6-2-10",
+   "title": "South: now in her place in the mandala",
+   "order": 40
+  },
+  {
+   "image_id": "13-5",
+   "image": "sketches/13-5.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-10",
+   "end_verse": "6-2-10",
+   "title": "West: red Padma Uṣṇīṣa, full screen",
+   "order": 41
+  },
+  {
+   "image_id": "13-6",
+   "image": "sketches/13-6.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-10",
+   "end_verse": "6-2-10",
+   "title": "West: now in her place in the mandala",
+   "order": 42
+  },
+  {
+   "image_id": "13-7",
+   "image": "sketches/13-7.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-11",
+   "end_verse": "6-2-12",
+   "title": "North: green Karma Uṣṇīṣa, full screen",
+   "order": 43
+  },
+  {
+   "image_id": "13-8",
+   "image": "sketches/13-8.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-11",
+   "end_verse": "6-2-12",
+   "title": "North: now in her place in the mandala",
+   "order": 44
+  },
+  {
+   "image_id": "14-1",
+   "image": "sketches/14-1.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-13",
+   "end_verse": "6-2-13",
+   "title": "East: blue Acala, sword and hook, full screen",
+   "order": 45
+  },
+  {
+   "image_id": "14-2",
+   "image": "sketches/14-2.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-13",
+   "end_verse": "6-2-13",
+   "title": "East: now in his place in the mandala",
+   "order": 46
+  },
+  {
+   "image_id": "14-3",
+   "image": "sketches/14-3.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-13",
+   "end_verse": "6-2-14",
+   "title": "South: yellow Ṭakkirāja, jewel and lasso, full screen",
+   "order": 47
+  },
+  {
+   "image_id": "14-4",
+   "image": "sketches/14-4.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-13",
+   "end_verse": "6-2-14",
+   "title": "South: now in his place in the mandala",
+   "order": 48
+  },
+  {
+   "image_id": "14-5",
+   "image": "sketches/14-5.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-14",
+   "end_verse": "6-2-14",
+   "title": "West: red Nīladaṇḍa, skull club and chain, full screen",
+   "order": 49
+  },
+  {
+   "image_id": "14-6",
+   "image": "sketches/14-6.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-14",
+   "end_verse": "6-2-14",
+   "title": "West: now in his place in the mandala",
+   "order": 50
+  },
+  {
+   "image_id": "14-7",
+   "image": "sketches/14-7.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-14",
+   "end_verse": "6-2-15",
+   "title": "North: smoke-coloured Mahābala, trident and bell, full screen",
+   "order": 51
+  },
+  {
+   "image_id": "14-8",
+   "image": "sketches/14-8.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-14",
+   "end_verse": "6-2-15",
+   "title": "North: now in his place in the mandala",
+   "order": 52
+  },
+  {
+   "image_id": "15",
+   "image": "sketches/15.webp",
+   "kind": "sketch",
+   "start_verse": "6-2-16",
+   "end_verse": "6-2-17",
+   "title": "The complete mandala",
+   "order": 53
+  },
+  {
+   "image_id": "20-1",
+   "image": "sketches/20-1.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-5",
+   "end_verse": "6-5-6",
+   "title": "Drinking water: a great rain of nectar pouring down",
+   "order": 54
+  },
+  {
+   "image_id": "20-2",
+   "image": "sketches/20-2.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-7",
+   "end_verse": "6-5-8",
+   "title": "Drinking water: in its place before the mandala",
+   "order": 55
+  },
+  {
+   "image_id": "20-3",
+   "image": "sketches/20-3.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-9",
+   "end_verse": "6-5-10",
+   "title": "Washing water: pooled like a purifying ocean",
+   "order": 56
+  },
+  {
+   "image_id": "20-4",
+   "image": "sketches/20-4.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-11",
+   "end_verse": "6-5-12",
+   "title": "Washing water: in its place before the mandala",
+   "order": 57
+  },
+  {
+   "image_id": "20-5",
+   "image": "sketches/20-5.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-13",
+   "end_verse": "6-5-14",
+   "title": "Flowers: beautiful gardens of exquisite flowers",
+   "order": 58
+  },
+  {
+   "image_id": "20-6",
+   "image": "sketches/20-6.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-15",
+   "end_verse": "6-5-16",
+   "title": "Flowers: in its place before the mandala",
+   "order": 59
+  },
+  {
+   "image_id": "20-7",
+   "image": "sketches/20-7.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-17",
+   "end_verse": "6-5-18",
+   "title": "Incense: sweet fragrance filling all ten directions",
+   "order": 60
+  },
+  {
+   "image_id": "20-8",
+   "image": "sketches/20-8.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-19",
+   "end_verse": "6-5-20",
+   "title": "Incense: in its place before the mandala",
+   "order": 61
+  },
+  {
+   "image_id": "20-9",
+   "image": "sketches/20-9.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-21",
+   "end_verse": "6-5-22",
+   "title": "Lamps: light shining and blazing",
+   "order": 62
+  },
+  {
+   "image_id": "20-10",
+   "image": "sketches/20-10.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-23",
+   "end_verse": "6-5-24",
+   "title": "Lamps: in its place before the mandala",
+   "order": 63
+  },
+  {
+   "image_id": "20-11",
+   "image": "sketches/20-11.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-25",
+   "end_verse": "6-5-26",
+   "title": "Scent: cool, fragrant nectar sprinkling down",
+   "order": 64
+  },
+  {
+   "image_id": "20-12",
+   "image": "sketches/20-12.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-27",
+   "end_verse": "6-5-28",
+   "title": "Scent: in its place before the mandala",
+   "order": 65
+  },
+  {
+   "image_id": "20-13",
+   "image": "sketches/20-13.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-29",
+   "end_verse": "6-5-30",
+   "title": "Food: delicious nourishment in great abundance",
+   "order": 66
+  },
+  {
+   "image_id": "20-14",
+   "image": "sketches/20-14.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-31",
+   "end_verse": "6-5-32",
+   "title": "Food: in its place before the mandala",
+   "order": 67
+  },
+  {
+   "image_id": "20-15",
+   "image": "sketches/20-15.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-33",
+   "end_verse": "6-5-34",
+   "title": "Music: flutes, drums and stringed instruments sounding",
+   "order": 68
+  },
+  {
+   "image_id": "20-16",
+   "image": "sketches/20-16.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-35",
+   "end_verse": "6-5-36",
+   "title": "Music: in its place before the mandala",
+   "order": 69
+  },
+  {
+   "image_id": "20-17",
+   "image": "sketches/20-17.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-37",
+   "end_verse": "6-5-38",
+   "title": "Parasols: fine jewel parasols and canopies spread above",
+   "order": 70
+  },
+  {
+   "image_id": "20-18",
+   "image": "sketches/20-18.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-39",
+   "end_verse": "6-5-40",
+   "title": "Parasols: in its place before the mandala",
+   "order": 71
+  },
+  {
+   "image_id": "20-19",
+   "image": "sketches/20-19.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-41",
+   "end_verse": "6-5-42",
+   "title": "Banner: the banner of goodness and auspiciousness raised",
+   "order": 72
+  },
+  {
+   "image_id": "20-20",
+   "image": "sketches/20-20.webp",
+   "kind": "sketch",
+   "start_verse": "6-5-43",
+   "end_verse": "6-5-44",
+   "title": "Banner: in its place before the mandala",
+   "order": 73
+  },
+  {
+   "image_id": "16",
+   "image": "sketches/16.webp",
+   "kind": "sketch",
+   "start_verse": "7-1-1",
+   "end_verse": "7-1-2",
+   "title": "Light from my heart to the nine hearts",
+   "order": 74
+  },
+  {
+   "image_id": "17",
+   "image": "sketches/17.webp",
+   "kind": "sketch",
+   "start_verse": "7-1-3",
+   "end_verse": "7-1-3",
+   "title": "Light to the ten directions",
+   "order": 75
+  },
+  {
+   "image_id": "18",
+   "image": "sketches/18.webp",
+   "kind": "sketch",
+   "start_verse": "7-1-4",
+   "end_verse": "7-1-4",
+   "title": "Light returns into me",
+   "order": 76
+  },
+  {
+   "image_id": "19",
+   "image": "sketches/19.webp",
+   "kind": "sketch",
+   "start_verse": "7-1-5",
+   "end_verse": "7-1-5",
+   "title": "Nectar fills the great vase",
+   "order": 77
+  },
+  {
+   "image_id": "16",
+   "image": "sketches/16.webp",
+   "kind": "sketch",
+   "start_verse": "8-1-1",
+   "end_verse": "8-1-27",
+   "title": "Light from my heart to the nine hearts",
+   "order": 78
+  },
+  {
+   "image_id": "17",
+   "image": "sketches/17.webp",
+   "kind": "sketch",
+   "start_verse": "8-1-1",
+   "end_verse": "8-1-27",
+   "title": "Light to the ten directions",
+   "order": 79
+  },
+  {
+   "image_id": "18",
+   "image": "sketches/18.webp",
+   "kind": "sketch",
+   "start_verse": "8-1-1",
+   "end_verse": "8-1-27",
+   "title": "Light returns into me",
+   "order": 80
+  },
+  {
+   "image_id": "19",
+   "image": "sketches/19.webp",
+   "kind": "sketch",
+   "start_verse": "8-1-1",
+   "end_verse": "8-1-27",
+   "title": "Nectar fills the great vase",
+   "order": 81
+  },
+  {
+   "image_id": "20-20",
+   "image": "sketches/20-20.webp",
+   "kind": "sketch",
+   "start_verse": "8-2-1",
+   "end_verse": "8-2-7",
+   "title": "Banner: in its place before the mandala",
+   "order": 82
+  }
+ ]
+}

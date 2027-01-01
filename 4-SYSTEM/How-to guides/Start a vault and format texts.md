@@ -118,6 +118,7 @@ Put the received file in `0-INBOX/raw-data/` first, and never edit it there: it 
 | `1-SOURCES/Text/` | root texts |
 | `1-SOURCES/Commentaries/` | commentaries |
 | `1-SOURCES/Translations/` | existing human translations |
+| `1-SOURCES/Transliteration/` | human-made transliterations (phonetics, the root in another script) |
 | `1-SOURCES/References/` | dictionaries, secondary literature |
 
 Name files the way [`About Sources.md`](../../1-SOURCES/About%20Sources.md) says: lowercase, hyphenated, no diacritics, with a language tag (`-bo`, `-sk`, `-pi`, `-en`, …), unless the vault annex declares native-script or catalog-code names.

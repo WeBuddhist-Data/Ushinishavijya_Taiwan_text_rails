@@ -16,6 +16,8 @@ the root. States (a note can have several):
                        (the server's own span arithmetic, replayed)          -> update --only content
   resegment-needed     boundaries or segment types differ (split/merge/retype) -> replace (gated)
   refs-renumbered      content and spans identical, only references differ  -> replace (gated)
+  segmentation-missing the edition was pushed with --no-segmentation: text, edition and content are
+                       there, no segments yet (nothing else is compared until they are)
   toc|yigchungs|durchens|footnotes-missing   none on the environment         -> push --only <kind>
   toc|yigchungs|durchens|footnotes-differs   not the note's                  -> update --only <kind>
   toc|yigchungs|durchens|footnotes-extra     on the environment, none in the note -> delete --only <kind>
@@ -27,6 +29,9 @@ the root. States (a note can have several):
   alignment-blocked    no alignment can be built on this environment (reason given)
   root-not-on-env      the root text is not on this environment             -> push the root first
   link-differs         translation_of / commentary_of points elsewhere; settable only at creation
+  edition-missing      the text exists but has no edition: an upload stopped after creating it
+  unfinished-unclear   an empty text with this title exists, but it cannot be tied to the note for certain
+  title-taken          no ids recorded, and a text with editions already has this title in this language
   edition-mismatch     the recorded edition is not one of the text's editions
   gone                 an id is recorded but the environment does not have it
   blocked              the vault's linter or parser refused the note (reason quoted)
@@ -60,6 +65,7 @@ import json
 import re
 import sys
 import time
+import urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -68,7 +74,7 @@ from . import frontmatter as FM
 from . import payloads, segmap, spans
 from .api import ApiError, items
 from .plan import NotePlan, Step
-from .vault import FOLDERS, FRONTMATTER_ENV, LEDGERS, REPORTS, VAULT, rel
+from .vault import folders, FRONTMATTER_ENV, LEDGERS, REPORTS, VAULT, rel
 
 LINKED_KINDS = ("translation", "commentary")
 ANNOTATIONS = ("toc", "yigchungs", "durchens", "footnotes")
@@ -84,10 +90,14 @@ FIX = {
     "alignment-blocked": "fix the note's transclusions / block ids, or re-segment the root first",
     "root-not-on-env": "push the root text to this environment first",
     "link-differs": "cannot be patched (set only at creation): ask a developer",
+    "edition-missing": "push (adds the missing edition to that text; no second text is made)",
+    "unfinished-unclear": "check by hand: never push, it could make a second copy",
     "edition-mismatch": "check by hand (verify)", "blocked": "fix the note",
     "gone": "check by hand (verify); if the text was deleted on the server on purpose: push shows the dead ids, "
             "and after the person approves, push --confirm-forget-gone clears them and creates the text again",
     "ids-stale": "update --only ids",
+    "segmentation-missing": "pushed without segments (--no-segmentation); the segments, table of contents, "
+                            "annotations and alignment are a later step",
     "tags-extra": "delete --only tags (ask first: a tag may have been attached outside the vault on purpose)",
     "title-taken": "check by hand: another text holds this title in this language (verify)",
 }
@@ -95,7 +105,7 @@ for _a in ANNOTATIONS:
     FIX[f"{_a}-missing"] = f"push --only {_a}"
     FIX[f"{_a}-differs"] = f"update --only {_a}"
     FIX[f"{_a}-extra"] = f"delete --only {_a} (ask first)"
-NO_WRITE = ("blocked", "gone", "edition-mismatch", "link-differs", "title-taken")
+NO_WRITE = ("blocked", "gone", "edition-mismatch", "link-differs", "title-taken", "unfinished-unclear")
 
 
 # ------------------------------------------------------------------ items
@@ -110,7 +120,7 @@ class Item:
     flags: dict = field(default_factory=dict)
     notes: list = field(default_factory=list)
     ids: dict = field(default_factory=dict)  # text_id, edition_id, toc_id on this env
-    id_source: str | None = None             # "ledger" | "frontmatter"
+    id_source: str | None = None             # "ledger" | "frontmatter" | "search"
     root_path: Path | None = None
     root_key: str | None = None
     root_ids: tuple | None = None            # (text_id, edition_id) of the root on this env
@@ -125,8 +135,6 @@ class Item:
     live_ann: dict = field(default_factory=dict)
     ops: list | None = None
     stale_fm: dict = field(default_factory=dict)  # frontmatter key -> (id there, id on the server now)
-    same_title: list = field(default_factory=list)  # texts on the env with this note's title and language (no ids recorded)
-    resume_id: str | None = None             # an existing text with no edition that push takes over
     dead_ids: dict = field(default_factory=dict)  # recorded ids whose text the server no longer has (404)
 
     @property
@@ -168,7 +176,7 @@ class Item:
 
 
 def collect(kind, paths):
-    roots = [Path(p).resolve() for p in paths] if paths else [FOLDERS[kind]]
+    roots = [Path(p).resolve() for p in paths] if paths else folders(kind)
     out = []
     for r in roots:
         if not r.exists():
@@ -245,6 +253,7 @@ class Ctx:
     seg_map: bool | None = None  # replace: the person said the old -> new segment id map is needed (True) or not
     unsupported: set = field(default_factory=set)   # annotation kinds this environment's API lacks
     confirm_forget: bool = False  # push: the person approved clearing the ids of a text deleted on the server
+    no_segmentation: bool = False  # push: create the text and edition (metadata + content) without segments
 
 
 def _segments(client, eid):
@@ -293,24 +302,52 @@ def _ids_on_env(ctx, key, path):
     return {}, None
 
 
-def _same_title_texts(c, text: dict) -> list:
-    """Texts on the environment with exactly this title in this language (full records)."""
-    lang = text.get("language")
-    title = (text.get("title") or {}).get(lang)
-    if not title:
-        return []
-    from urllib.parse import quote
-    try:
-        found = items(c.get(f"/v2/texts?title={quote(title)}"))
-    except ApiError as exc:
-        if exc.status in (404, 405, 422):
-            return []
-        raise
-    out = []
-    for x in found:
-        if x.get("language") == lang and (x.get("title") or {}).get(lang) == title:
-            out.append(c.get_or_none(f"/v2/texts/{x['id']}") or x)
-    return out
+def _find_unfinished(it: Item, ctx: Ctx):
+    """Look for a text this note created without hearing back (POST /v2/texts can time out after the
+    server has made the text). Only a text with exactly the note's title, language, root and details
+    and with no edition is taken up; anything less certain is flagged and never written to. A text that has
+    editions and this title is `title-taken`: nothing is created beside it."""
+    want = it.p.get("text") or {}
+    lang = want.get("language")
+    title = (want.get("title") or {}).get(lang)
+    if not title or (it.link_field and not it.root_ids):
+        return
+    c, off, ids = ctx.client, 0, []
+    while True:
+        q = urllib.parse.urlencode({"title": title, "language": lang, "limit": 100, "offset": off})
+        page = c.get(f"/v2/texts?{q}")
+        got = items(page)
+        ids += [x["id"] for x in got if x.get("language") == lang and (x.get("title") or {}).get(lang) == title]
+        if not (isinstance(page, dict) and page.get("has_more")) or not got:
+            break
+        off += len(got)
+    empty, taken = [], []
+    for tid in dict.fromkeys(ids):
+        live = c.get_or_none(f"/v2/texts/{tid}")
+        if live is not None:
+            (taken if live.get("editions") else empty).append(live)
+    if taken:
+        it.flags["title-taken"] = "; ".join(f"text {t['id']} on {ctx.env.name} holds this title and has editions "
+                                            f"{t['editions']}" for t in taken) + ": not created twice"
+        return
+    if not empty:
+        return
+    listed = ", ".join(t["id"] for t in empty)
+    if len(empty) > 1:
+        it.flags["unfinished-unclear"] = f"{len(empty)} empty texts have this title ({listed})"
+        return
+    live = empty[0]
+    it.live_text = live
+    diff = list(_details_diff(it))
+    diff += [k for k in ("contributions", "date") if live.get(k) and not want.get(k)]
+    for k in ("translation_of", "commentary_of"):
+        if live.get(k) != (it.root_ids[0] if k == it.link_field else None):
+            diff.append(k)
+    if diff:
+        it.live_text = None
+        it.flags["unfinished-unclear"] = f"an empty text has this title ({listed}) but differs in {', '.join(diff)}"
+        return
+    it.ids, it.id_source = {"text_id": live["id"]}, "search"
 
 
 def _fetch(it: Item, ctx: Ctx):
@@ -318,16 +355,15 @@ def _fetch(it: Item, ctx: Ctx):
     it.ids, it.id_source = _ids_on_env(ctx, it.key, it.path)
     if it.text_id:
         it.live_text = c.get_or_none(f"/v2/texts/{it.text_id}")
-    elif it.p.get("text"):
-        # No ids recorded: a push stopped right after POST /v2/texts leaves a text with no
-        # edition that the records do not know. Look for it, so push can resume (not duplicate).
-        it.same_title = _same_title_texts(c, it.p["text"])
     if it.kind in LINKED_KINDS and it.root_path:
         rids, _ = _ids_on_env(ctx, it.root_key, it.root_path)
         if rids.get("text_id") and c.get_or_none(f"/v2/texts/{rids['text_id']}") is not None:
             it.root_ids = (rids["text_id"], rids.get("edition_id"))
             if it.root_ids[1]:
                 it.root_live_refs = [str(s.get("reference")) for s in _segments(c, it.root_ids[1])]
+    if "blocked" not in it.flags and it.live_text is None and (
+            not it.text_id or (it.id_source == "frontmatter" and ctx.env.name != FRONTMATTER_ENV)):
+        _find_unfinished(it, ctx)
     if it.live_text and it.edition_id in (it.live_text.get("editions") or []):
         eid = it.edition_id
         it.live_content = c.get(f"/v2/editions/{eid}/content")
@@ -436,6 +472,9 @@ def _compare_edition(it: Item):
     new = it.p["edition"]
     b_refs, b_spans, b_types = _shape(new["segmentation"]["segments"])
     l_refs, l_spans, l_types = _shape(it.live_segs or [])
+    if not it.live_segs and b_refs:
+        same = "same content" if new["content"] == it.live_content else "the content differs from the note"
+        return "segmentation-missing", f"no segments on the environment yet ({same}; the note has {len(b_refs)})"
     renum = b_refs != l_refs
     if b_spans_equal_types_differ(b_spans, l_spans, b_types, l_types):
         n = sum(1 for x, y in zip(b_types, l_types) if x != y)
@@ -622,7 +661,7 @@ def _make_pairs(it: Item, ctx: Ctx):
 
 def _classify(it: Item, ctx: Ctx):
     f = it.flags
-    if "blocked" in f or "gone" in f:
+    if "blocked" in f or "gone" in f or "unfinished-unclear" in f or "title-taken" in f:
         return
     if it.kind in LINKED_KINDS:
         if not it.root_ids:
@@ -630,14 +669,7 @@ def _classify(it: Item, ctx: Ctx):
             return
         _make_pairs(it, ctx)
     if not it.text_id:
-        problem = _resume_problem(it, ctx)
-        if problem:
-            f["title-taken"] = problem
-        elif it.resume_id:
-            f["new"] = (f"text {it.resume_id} is on {ctx.env.name} with this title and the note's details but no "
-                        f"edition (a push that stopped after creating it): push takes it over and sends the rest")
-        else:
-            f["new"] = f"not on {ctx.env.name}"
+        f["new"] = f"not on {ctx.env.name}"
         return
     if it.live_text is None:
         if it.id_source == "frontmatter" and ctx.env.name != FRONTMATTER_ENV:
@@ -650,14 +682,13 @@ def _classify(it: Item, ctx: Ctx):
     if it.link_field and it.live_text.get(it.link_field) != it.root_ids[0]:
         f["link-differs"] = f"{it.link_field} is {it.live_text.get(it.link_field)}, the root is {it.root_ids[0]}"
     if not it.edition_id and not it.live_text.get("editions"):
-        # Recorded text, no edition anywhere: an earlier push stopped after creating the text.
-        diff = _details_diff(it)
+        diff = _details_diff(it) if it.id_source != "search" else {}      # a text found by search was compared already
         if diff:
             f["edition-mismatch"] = (f"text {it.text_id} has no edition, and its details differ from the note: "
                                      + ", ".join(diff))
-        else:
-            f["new"] = (f"text {it.text_id} is on {ctx.env.name} with no edition (a push that stopped after "
-                        f"creating it): push sends the edition and the rest")
+            return
+        how = "found by its title" if it.id_source == "search" else f"recorded in the {it.id_source}"
+        f["edition-missing"] = f"text {it.text_id} ({how}) has no edition on {ctx.env.name}: its upload stopped partway"
         return
     if it.edition_id not in (it.live_text.get("editions") or []):
         f["edition-mismatch"] = f"edition {it.edition_id} is not among {it.live_text.get('editions')}"
@@ -669,6 +700,8 @@ def _classify(it: Item, ctx: Ctx):
     if extra:
         f["tags-extra"] = "on the environment, not in the note's tag_ids: " + ", ".join(extra)
     state, detail = _compare_edition(it)
+    if state == "segmentation-missing" and (ctx.ledger.get(it.key) or {}).get("resegmenting"):
+        state, detail = "resegment-needed", "a replace stopped after deleting the segments: replace again, it resumes"
     if state != "ok":
         f[state] = detail
     if state in ("ok", "refs-renumbered") and it.live_content == it.p["edition"]["content"]:
@@ -690,40 +723,6 @@ def _classify(it: Item, ctx: Ctx):
                                                     for k, (a, b) in it.stale_fm.items())
     if not f:
         f["ok"] = ""
-
-
-def _resume_problem(it: Item, ctx: Ctx):
-    """With no ids recorded: None if nothing holds the title, or if exactly one text does and it is
-    this note's own unfinished push (no edition, same details and link) -> it.resume_id; else why not."""
-    if not it.same_title:
-        return None
-    ids = [x.get("id") for x in it.same_title]
-    if len(it.same_title) > 1:
-        return f"{len(ids)} texts on {ctx.env.name} hold this title: {', '.join(ids)}"
-    x = it.same_title[0]
-    if x.get("editions"):
-        return f"text {x['id']} on {ctx.env.name} holds this title and has editions {x['editions']}: not created twice"
-    if it.link_field and x.get(it.link_field) != (it.root_ids or (None,))[0]:
-        return f"text {x['id']} holds this title, but its {it.link_field} is {x.get(it.link_field)}"
-    saved = it.live_text
-    it.live_text = x
-    try:
-        diff = _details_diff(it)
-    finally:
-        it.live_text = saved
-    if diff:
-        return f"text {x['id']} holds this title, has no edition, but differs from the note: {', '.join(diff)}"
-    it.resume_id = x["id"]
-    return None
-
-
-def _resume_text(it, ctx):
-    """Take over the text an earlier push created and did not finish: re-check it, then record its id."""
-    x = ctx.client.get(f"/v2/texts/{it.resume_id}")
-    if x.get("editions"):
-        raise ApiError(f"text {it.resume_id} has editions now {x['editions']}: not taken over")
-    it.ids["text_id"] = it.resume_id
-    return f"text {it.resume_id} taken over" + _record(it, ctx, text_id=it.resume_id, note=it.key)
 
 
 def _forget_dead(it, ctx):
@@ -775,10 +774,7 @@ def _stale_frontmatter(it: Item, ctx: Ctx) -> dict:
 def _vault_dependents(root_key) -> list:
     out = []
     for kind in LINKED_KINDS:
-        folder = FOLDERS[kind]
-        if not folder.is_dir():
-            continue
-        for p in folder.rglob("*.md"):
+        for p in (p for folder in folders(kind) if folder.is_dir() for p in folder.rglob("*.md")):
             head = p.read_text(encoding="utf-8", errors="replace")[:3000]
             m = re.search(r"^root_text:\s*(.+)$", head, re.M)
             if m:
@@ -865,13 +861,31 @@ def _post_text(it, ctx):
     if it.link_field == "translation_of":
         # The API (2026-11-30) refuses category_id on a translation: it inherits the root's.
         body.pop("category_id", None)
-    out = ctx.client.post("/v2/texts", body)
+    out = ctx.client.post("/v2/texts", body, timeout=300)
     it.ids["text_id"] = out["id"]
     return f"text {out['id']}" + _record(it, ctx, text_id=out["id"], note=it.key)
 
 
+def _resume_text(it, ctx):
+    """Record a text found by _find_unfinished, after checking once more that it is still empty."""
+    live = ctx.client.get(f"/v2/texts/{it.text_id}")
+    if live.get("editions"):
+        raise ApiError(f"text {it.text_id} has an edition now: nothing sent")
+    return f"text {it.text_id} taken up" + _record(it, ctx, text_id=it.text_id, note=it.key)
+
+
 def _post_edition(it, ctx):
     ed = it.p["edition"]
+    if ctx.no_segmentation:
+        body = {k: v for k, v in ed.items() if k != "segmentation"}
+        out = ctx.client.post(f"/v2/texts/{it.text_id}/editions", body, timeout=300)
+        it.ids["edition_id"] = out["id"]
+        msg = _record(it, ctx, edition_id=out["id"], segmentation_pending=time.strftime("%Y-%m-%d"))
+        if ctx.client.get(f"/v2/editions/{out['id']}/content") != ed["content"]:
+            raise ApiError(f"edition {out['id']} was stored, but its content reads back different")
+        if _segments(ctx.client, out["id"]):
+            raise ApiError(f"edition {out['id']} was stored without segments, but segments read back")
+        return f"edition {out['id']}, content read back, no segments (as asked)" + msg
     out = ctx.client.post(f"/v2/texts/{it.text_id}/editions", ed, timeout=300)
     it.ids["edition_id"] = out["id"]
     msg = _record(it, ctx, edition_id=out["id"])
@@ -996,11 +1010,41 @@ def _reseg_post(it, ctx):
 
 # ------------------------------------------------------------------ segment map (re-segmentation)
 
-def segment_map(it: Item) -> dict:
+def _via_root(it: Item, ctx, old, new) -> dict:
+    """{old index: new index or None} for the live placeholders ("—") of a translation / commentary:
+    old segment -> the root line it is aligned to there -> that line in the root note -> the note's
+    segment that renders it. Works before and after the root itself is re-segmented (the root's own map
+    is judged on the way). A placeholder with no live alignment is left out: judged by its text."""
+    dashes = [i for i, s in enumerate(old) if segmap.is_placeholder(it.live_content or "", s)]
+    if not dashes or not it.live_pairs or not it.root_ids or not it.root_ids[1] or not _root_refs(it.root_path):
+        return {}
+    note = payloads.build(it.root_path, "text")["edition"]
+    root = segmap.judge(ctx.client.get(f"/v2/editions/{it.root_ids[1]}/content"),
+                        segmap.segs(_segments(ctx.client, it.root_ids[1])),
+                        note["content"], segmap.segs(note["segmentation"]["segments"]))
+    moved = segmap.ref_map(root)
+    at = {s["ref"]: j for j, s in enumerate(new)}
+    pairs = [(str(x["source_segment_reference"]), str(x["target_segment_reference"]))
+             for x in (it.p.get("alignment") or [])] or [(r, r) for r in at]
+    renders = {}
+    for s, t in pairs:
+        if s in at:
+            renders[t] = min(at[s], renders.get(t, at[s]))
+    out = {}
+    for i in dashes:
+        lines = [t for s, t in it.live_pairs if s == old[i]["ref"]]
+        if lines:
+            hits = [renders[r] for t in lines for r in moved.get(t, []) if r in renders]
+            out[i] = min(hits) if hits else None
+    return out
+
+
+def segment_map(it: Item, ctx=None) -> dict:
     """The judged map from the live segmentation to the note's (see segmap.py)."""
     new = it.p["edition"]
-    return segmap.judge(it.live_content or "", segmap.segs(it.live_segs),
-                        new["content"], segmap.segs(new["segmentation"]["segments"]))
+    old, news = segmap.segs(it.live_segs), segmap.segs(new["segmentation"]["segments"])
+    via = _via_root(it, ctx, old, news) if ctx is not None and it.kind in LINKED_KINDS else {}
+    return segmap.judge(it.live_content or "", old, new["content"], news, via)
 
 
 def _map_path(ctx, it):
@@ -1058,7 +1102,7 @@ def _map_snapshot(it, ctx):
     if old and old.get("status") != "done":
         return (f"kept the unfinished snapshot of {old.get('date')} ({old.get('summary')}, status {old.get('status')}): "
                 f"resuming")
-    m = segment_map(it)
+    m = segment_map(it, ctx)
     doc = {"note": it.key, "env": ctx.env.name, "text_id": it.text_id, "edition_id": it.edition_id,
            "date": time.strftime("%Y-%m-%d %H:%M"), "status": "snapshot",
            **segmap.serialise(m),
@@ -1275,30 +1319,38 @@ def plan_push(states, ctx, only):
                          f"these ids (ledger history keeps them, frontmatter loses them) and creates the text again")
             plans.append(p)
             continue
-        if "title-taken" in f:
-            p.problem = f"title-taken: {f['title-taken']}"
+        if "title-taken" in f or "unfinished-unclear" in f:
+            p.problem = _blocked(it)
             plans.append(p)
             continue
         new = "new" in f or forget
+        resume = "edition-missing" in f      # the text is there; everything after it is not
         want = {
             "text": new and "text" in only,
-            "edition": new and "edition" in only,
+            "edition": (new or resume) and "edition" in only,
             "alignment": it.kind in LINKED_KINDS and "alignment" in only
-                         and (new or "alignment-missing" in f or "alignment-differs" in f
+                         and (new or resume or "alignment-missing" in f or "alignment-differs" in f
                               or "alignment-reversed" in f),
         }
         for a in ANNOTATIONS:
             want[a] = (a in only and bool(it.p.get(a)) and a not in ctx.unsupported
-                       and (new or f"{a}-missing" in f))
+                       and (new or resume or f"{a}-missing" in f))
         forget_only = forget and "forget" in only and not any(want.values())
         if not any(want.values()) and not forget_only:
             continue
         p.problem = (None if forget else _blocked(it)) or (f"root-not-on-env: {f['root-not-on-env']}" if "root-not-on-env" in f else None)
-        if not p.problem and new and not forget_only and not want["text"] and not (it.resume_id or it.text_id):
-            # A text alone is fine now: push resumes a text with no edition (it.resume_id / recorded id).
+        if not p.problem and new and not forget_only and not want["text"]:
+            # A text alone is fine: a later push finds it recorded with no edition and sends the rest.
             p.problem = "a new text needs `text` in --only (the edition and the rest go to that text)"
+        if not p.problem and (new or resume) and not want["edition"] and any(v for k, v in want.items() if k != "text"):
+            p.problem = "the text has no edition yet: `edition` must be in --only"
         if not p.problem and new:
             p.problem = _creation_problem(it, ctx)
+        if (not p.problem and ctx.no_segmentation and want["edition"]
+                and (it.p.get("edition", {}).get("metadata", {}).get("type") == "critical")):
+            # Seen on testing 2026-12-12: 422 "Critical editions must have segmentation_annotation".
+            # Refuse before any POST, so no text is left behind without its edition.
+            p.problem = "no-segmentation-refused: the library requires segments on a critical edition"
         if not p.problem and want["alignment"] and it.pairs is None:
             p.problem = f"alignment-blocked: {f.get('alignment-blocked', 'no alignment pairs')}"
         if not p.problem and want["alignment"] and not new and ("refs-renumbered" in f or "resegment-needed" in f):
@@ -1309,18 +1361,17 @@ def plan_push(states, ctx, only):
                 dead = ", ".join(f"{k} {v}" for k, v in it.dead_ids.items())
                 p.steps.append(Step(f"FORGET {dead}  (deleted on {ctx.env.name}; approved)",
                                     lambda it=it: _forget_dead(it, ctx)))
-            if want["text"] and it.resume_id:
-                p.steps.append(Step(f"TAKE OVER text {it.resume_id}  ({title[:40]}: on the server with no edition)",
-                                    lambda it=it: _resume_text(it, ctx)))
-            elif want["text"] and it.text_id and not forget:
-                pass                                # recorded text with no edition: only the rest is sent
-            elif want["text"]:
+            if want["text"]:
                 link = f", {it.link_field} {it.root_ids[0]}" if it.link_field else ""
                 p.steps.append(Step(f"POST /v2/texts  ({title[:40]}{link})", lambda it=it: _post_text(it, ctx)))
+            if resume and it.id_source == "search":
+                p.steps.append(Step(f"resume text {it.text_id}  (already on {ctx.env.name}, empty; no new text is made)",
+                                    lambda it=it: _resume_text(it, ctx)))
             if want["edition"]:
                 ed = it.p["edition"]
-                p.steps.append(Step(f"POST /v2/texts/<text>/editions  ({len(ed['content'])} chars, "
-                                    f"{len(ed['segmentation']['segments'])} segments)",
+                segs = ("no segmentation (--no-segmentation)" if ctx.no_segmentation
+                        else f"{len(ed['segmentation']['segments'])} segments")
+                p.steps.append(Step(f"POST /v2/texts/<text>/editions  ({len(ed['content'])} chars, {segs})",
                                     lambda it=it: _post_edition(it, ctx)))
             if want["toc"]:
                 p.steps.append(Step(f"POST /v2/editions/<edition>/table-of-contents  ({len(it.p['toc'])} top section(s))",
@@ -1383,7 +1434,8 @@ def plan_replace(states, ctx):
         resegment = "resegment-needed" in f or "refs-renumbered" in f or "types-differ" in f
         # --full-replace (developer only): every named note on the
         # environment gets the whole sequence, even when its boundaries are unchanged.
-        if not resegment and not (ctx.full_replace and "new" not in f and "gone" not in f):
+        if not resegment and not (ctx.full_replace and "new" not in f and "gone" not in f
+                                  and "edition-missing" not in f):
             continue
         p = NotePlan(title=it.title, link=it.link)
         p.problem = _blocked(it)
@@ -1391,7 +1443,13 @@ def plan_replace(states, ctx):
             p.problem = "patch the content in place first (update --only content), then re-segment if still wanted"
         if not p.problem:
             linked = links(it, ctx)
-            if linked and not ctx.dev:
+            translit = (it.live_text or {}).get("transliterations") if it.live_segs else None
+            if translit:
+                p.problem = (f"the library refuses (409) to re-segment a root text that has transliteration editions "
+                             f"({', '.join(translit)}), whatever is in them. Delete those first, all of them, with "
+                             f"`transliteration delete --only edition` (developer only; SKILL.md, \"Re-segmenting a "
+                             f"root that has transliterations\"), then run this again.")
+            elif linked and not ctx.dev:
                 p.problem = ("linked, so only a developer may re-segment it (--dev). Re-segmenting gives every "
                              "segment a new id and drops: " + "; ".join(linked) + ". The alignments are re-sent "
                              "through the segment map; anything else that stores segment ids or references "
@@ -1401,7 +1459,7 @@ def plan_replace(states, ctx):
                        or "full replace requested by a developer (--full-replace)")
                 warn = ("  [--dev: breaks " + "; ".join(linked) + "]") if linked else ""
                 eid = it.edition_id
-                m = segment_map(it) if it.live_segs else None
+                m = segment_map(it, ctx) if it.live_segs else None
                 summary = m["summary"] if m else "no live segmentation (resuming: the saved map is used)"
                 p.steps.append(Step(f"segment map + snapshot  ({summary}; old ids and alignments saved before "
                                     f"anything is deleted)", lambda it=it: _map_snapshot(it, ctx)))

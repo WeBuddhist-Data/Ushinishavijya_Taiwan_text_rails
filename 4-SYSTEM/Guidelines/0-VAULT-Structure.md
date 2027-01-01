@@ -34,6 +34,7 @@ Each vault is named for the text it serves — typically `[text-slug]-rails` (e.
 │   ├── Text/             # root text(s) and editions
 │   ├── Commentaries/     # authored commentaries
 │   ├── Translations/     # translations into other languages
+│   ├── Transliteration/  # human-made transliterations: phonetics, the root in another script
 │   ├── References/       # secondary literature, dictionaries with entries on this text
 │   └── Audio/            # recitation and teaching recordings
 ├── 2-RAILS/              # compiled interpretive context (the rails)
@@ -41,8 +42,9 @@ Each vault is named for the text it serves — typically `[text-slug]-rails` (e.
 │   ├── Sections/         # per-chapter summaries and structural outlines
 │   ├── Local-Wiki/       # one page per attested sense ID
 │   └── Bilingual-Glossaries/       # bilingual term mappings, per language pair
-├── 3-TRANSFORMATIONS/    # outputs generated from the rails, in three categories
+├── 3-TRANSFORMATIONS/    # outputs generated from the rails, in four categories
 │   ├── Translations/     # language-by-language translation tracks
+│   ├── Transliteration/  # AI-made transliterations
 │   ├── Adaptations/      # audience-targeted retellings
 │   └── Plans/            # calendar-driven study/practice arcs
 └── 4-SYSTEM/             # guidelines, skills, templates, agent instructions
@@ -99,6 +101,7 @@ Subfolders:
 - `Text/` — the root text in its primary language, plus alternative-script editions (e.g. IAST or Wylie versions of a Devanāgarī or Unicode-Tibetan root). One file per edition.
 - `Commentaries/` — authored commentaries on the text. One file per commentary, regardless of length. Block IDs follow the commentary author's own structural system (chapter-verse, folio-line, section-paragraph, etc.) as declared in frontmatter.
 - `Translations/` — translations of the root text into other languages. One file per translation. Block IDs correspond to the source verse, not the translator's numbering.
+- `Transliteration/` — human-made transliterations of the root text: phonetics, or the root in another script. One file per transliteration, block-aligned with the root. AI-made ones go in `3-TRANSFORMATIONS/Transliteration/`.
 - `References/` — secondary literature with substantive content on this text: monographs, articles, dictionaries with entries specific to the text.
 - `Audio/` — recitation and teaching recordings, aligned to source-text block IDs where possible.
 
@@ -119,7 +122,7 @@ Frontmatter, package layout, the disambiguation stack, citation rules, and diver
 
 ### `3-TRANSFORMATIONS/`
 
-Generated outputs — translations, adaptations, lesson plans, study guides, daily reading content. The folder is organised into **three categories**, each a top-level subfolder; each second-level folder is one **track** governed by `requirements.md` (style contract) + `termbase.md` (vocabulary contract):
+Generated outputs — translations, transliterations, adaptations, lesson plans, study guides, daily reading content. The folder is organised into **four categories**, each a top-level subfolder; each second-level folder is one **track** governed by `requirements.md` (style contract) + `termbase.md` (vocabulary contract):
 
 ```
 3-TRANSFORMATIONS/
@@ -130,6 +133,12 @@ Generated outputs — translations, adaptations, lesson plans, study guides, dai
 │       ├── audience.md       # the audience profile
 │       ├── <output>.md       # the generated translation files
 │       └── qa-report.md      # MQM-taxonomy critique driving the next revision
+├── Transliteration/          # AI-made transliterations
+│   └── [track-id]/
+│       ├── requirements.md   # readers, script, spelling scheme
+│       ├── termbase.md       # fixed spellings
+│       ├── audience.md
+│       └── <output>.md
 ├── Adaptations/              # audience-targeted retellings
 │   └── [track-id]/
 │       ├── requirements.md

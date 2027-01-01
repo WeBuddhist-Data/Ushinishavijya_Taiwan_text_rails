@@ -1,0 +1,301 @@
+{
+  "id": "har-23947",
+  "title": "Stūpa and four protectors",
+  "origin": "Nepal",
+  "date_range": null,
+  "collection": "Private",
+  "status": "draft",
+  "medium": "Ground mineral pigment on cotton",
+  "catalog_language": "en",
+  "source": {
+    "item": "https://www.himalayanart.org/items/23947",
+    "viewer": "https://www.himalayanart.org/items/23947/images/primary",
+    "selected_view": "https://www.himalayanart.org/items/23947/images/primary#1787,-2656,2213,-2047",
+    "accessed": "2026-12-27",
+    "credit": "Image courtesy of Private Collections. Via Himalayan Art Resources, item 23947.",
+    "rights": "https://www.himalayanart.org/introduction/#copyright",
+    "notice": "The repository’s CC0 dedication excludes these third-party images and their details.",
+    "submitted_views": [
+      "https://www.himalayanart.org/items/23947/images/primary#1761,-1964,2041,-1564",
+      "https://www.himalayanart.org/items/23947/images/primary#1787,-2656,2213,-2047"
+    ]
+  },
+  "image": {
+    "file": "har-23947.jpg",
+    "width": 2634,
+    "height": 3807,
+    "sha256": "e890a2edbd117f4cc3db40f883f55b0ed69dc9e1dcd67344e036c5c784c472ba",
+    "metadata": "https://har-assets.s3.amazonaws.com/tiles/2/3/9/23947/metadata.json",
+    "zoom": 4,
+    "columns": 11,
+    "rows": 15,
+    "tile_size": 256,
+    "assembly": "Original JPEG coefficients joined at the highest viewer level, with the padded right and bottom edges trimmed."
+  },
+  "coordinates": "[x, y, width, height] in native pixels from the upper left, x rightward and y downward. Width and height are pixel counts.",
+  "practice": {
+    "title": "The Immaculate Jewel",
+    "source": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md"
+  },
+  "visible": "The green figure raises a slender shaft with a gold tip. White loops extend from the lowered hand. The painting’s own labels group the four protectors together.",
+  "illustration_note": "The northern protector Mahābala is gray in the practice and holds a trident and a bell. Study the arm angle here. The tip is indistinct and a bell is hard to see.",
+  "practice_passage": {
+    "block": "5-23",
+    "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+  },
+  "annotated_image": {
+    "file": "har-23947-annotated-en.jpg",
+    "width": 844,
+    "height": 1200,
+    "sha256": "1fe0cf0e7f197bef4a24bebf09acb9f298d25ed2b6e1e72a5390c21d8f5432da",
+    "viewer": "https://www.himalayanart.org/items/23947/images/23947z"
+  },
+  "elements": [
+    {
+      "id": "yellow-protector",
+      "label": "Yellow protector",
+      "file": "details/yellow-protector.jpg",
+      "xywh": [
+        400,
+        1456,
+        560,
+        592
+      ],
+      "width": 560,
+      "height": 592,
+      "har_view": "https://www.himalayanart.org/items/23947/images/primary#400,-2048,960,-1456",
+      "sha256": "792f18e9d0b1c968ab934de8c5abcb5a9a92a549b333dd94561d1326753b01ba",
+      "group": "Four protectors"
+    },
+    {
+      "id": "blue-protector",
+      "label": "Blue protector",
+      "file": "details/blue-protector.jpg",
+      "xywh": [
+        368,
+        2016,
+        528,
+        624
+      ],
+      "width": 528,
+      "height": 624,
+      "har_view": "https://www.himalayanart.org/items/23947/images/primary#368,-2640,896,-2016",
+      "sha256": "f0c87cd900940eab3c81666efeac9dee9e17c368e3ede47d63c8f7607e2262d4",
+      "group": "Four protectors"
+    },
+    {
+      "id": "red-protector",
+      "label": "Red protector",
+      "file": "details/red-protector.jpg",
+      "xywh": [
+        1680,
+        1440,
+        512,
+        592
+      ],
+      "width": 512,
+      "height": 592,
+      "har_view": "https://www.himalayanart.org/items/23947/images/primary#1680,-2032,2192,-1440",
+      "sha256": "5bde143b5ed2b32b5e24ea321113f7d19e6c3bbf438c374f340da06450408e69",
+      "group": "Four protectors"
+    },
+    {
+      "id": "green-protector",
+      "label": "Green protector beside the stūpa",
+      "group": "Four protectors",
+      "xywh": [
+        1787,
+        2047,
+        426,
+        609
+      ],
+      "file": "details/green-protector.png",
+      "width": 426,
+      "height": 609,
+      "sha256": "b51372ee0487a954e463e1c241825d8f61c73bbff3dfdcaae51bd6f26a7b115a",
+      "har_view": "https://www.himalayanart.org/items/23947/images/primary#1787,-2656,2213,-2047",
+      "visible": "The green figure at the lower right raises a gold shaft in the right hand. White loops and two thin trailing strands appear at the left hand. The figure stands with legs spread against red flames.",
+      "illustration_note": "The practice describes the northern protector Mahābala as gray, with a trident and a bell. This painting is useful for studying the stance and raised arm. The tip of the shaft is indistinct, and no bell is clearly visible. HAR labels the four protectors as a group.",
+      "practice_passage": {
+        "block": "5-23",
+        "url": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/ba7508a73a05902efa4d8f446c1fe6c1f770af90/1-SOURCES/Translations/en-immaculate-jewel.md#L537-L548"
+      }
+    },
+    {
+      "id": "raised-object",
+      "label": "Yellow figure’s raised hand",
+      "file": "details/raised-object.jpg",
+      "xywh": [
+        448,
+        1536,
+        224,
+        240
+      ],
+      "width": 224,
+      "height": 240,
+      "har_view": "https://www.himalayanart.org/items/23947/images/primary#448,-1776,672,-1536",
+      "sha256": "3e6b969c5efd8574872952718271b5324eabafec6c583f1d0ea019a02fd80943",
+      "group": "Raised implements"
+    },
+    {
+      "id": "staff-tip",
+      "label": "Tip of the red figure’s staff",
+      "file": "details/staff-tip.jpg",
+      "xywh": [
+        1744,
+        1504,
+        192,
+        272
+      ],
+      "width": 192,
+      "height": 272,
+      "har_view": "https://www.himalayanart.org/items/23947/images/primary#1744,-1776,1936,-1504",
+      "sha256": "d816f61ec3df37358f9105d78f11ec1a4559f4d29dcddb1a8d0c09c9d7d29922",
+      "group": "Raised implements"
+    },
+    {
+      "id": "dome",
+      "label": "Figures inside the dome",
+      "file": "details/dome.jpg",
+      "xywh": [
+        976,
+        1488,
+        704,
+        528
+      ],
+      "width": 704,
+      "height": 528,
+      "har_view": "https://www.himalayanart.org/items/23947/images/primary#976,-2016,1680,-1488",
+      "sha256": "b8e36e581b1c0e8c1810e66f1b8145d25a899edd6cfcb0ca5dc1dcf00841b609",
+      "group": "Stūpa and surrounding figures"
+    },
+    {
+      "id": "spire",
+      "label": "Spire",
+      "file": "details/spire.jpg",
+      "xywh": [
+        1008,
+        784,
+        624,
+        832
+      ],
+      "width": 624,
+      "height": 832,
+      "har_view": "https://www.himalayanart.org/items/23947/images/primary#1008,-1616,1632,-784",
+      "sha256": "e63fe0c624c72650a6202a78d49d0e023203d5cfeb2ce2f193023ebfe13dfcd8",
+      "group": "Stūpa and surrounding figures"
+    },
+    {
+      "id": "attendants",
+      "label": "Attendants",
+      "file": "details/attendants.jpg",
+      "xywh": [
+        576,
+        752,
+        672,
+        752
+      ],
+      "width": 672,
+      "height": 752,
+      "har_view": "https://www.himalayanart.org/items/23947/images/primary#576,-1504,1248,-752",
+      "sha256": "567431e264e1e36e3e0130b6be013150f1477bf84847e7f5ab6c785da53361cc",
+      "group": "Stūpa and surrounding figures"
+    },
+    {
+      "id": "shrine-row",
+      "label": "Shrine row",
+      "file": "details/shrine-row.jpg",
+      "xywh": [
+        864,
+        2256,
+        912,
+        272
+      ],
+      "width": 912,
+      "height": 272,
+      "har_view": "https://www.himalayanart.org/items/23947/images/primary#864,-2528,1776,-2256",
+      "sha256": "aa763f3444902bbbcd1c6d2ccdfb5609be44729c1c498729ea25bc85c5b0cd79",
+      "group": "Stūpa and surrounding figures"
+    },
+    {
+      "id": "lotus-base",
+      "label": "Lotus base",
+      "file": "details/lotus-base.jpg",
+      "xywh": [
+        464,
+        2528,
+        1680,
+        432
+      ],
+      "width": 1680,
+      "height": 432,
+      "har_view": "https://www.himalayanart.org/items/23947/images/primary#464,-2960,2144,-2528",
+      "sha256": "7f1f5e0a568a1adc328c5979fa640ee7988f7582b47b4611db1348f508f6f237",
+      "group": "Stūpa and surrounding figures"
+    },
+    {
+      "id": "cloud-assembly",
+      "label": "Cloud assembly",
+      "file": "details/cloud-assembly.jpg",
+      "xywh": [
+        416,
+        304,
+        1808,
+        512
+      ],
+      "width": 1808,
+      "height": 512,
+      "har_view": "https://www.himalayanart.org/items/23947/images/primary#416,-816,2224,-304",
+      "sha256": "2071b30f4de2f81a5fb8fdea3afa0ba14014daf5b5449cc6f568d69bc063c600",
+      "group": "Stūpa and surrounding figures"
+    },
+    {
+      "id": "animal-mount",
+      "label": "Figure on an animal mount",
+      "file": "details/animal-mount.jpg",
+      "xywh": [
+        2128,
+        800,
+        400,
+        464
+      ],
+      "width": 400,
+      "height": 464,
+      "har_view": "https://www.himalayanart.org/items/23947/images/primary#2128,-1264,2528,-800",
+      "sha256": "f55aa80f0a37740078c9463c7d4550301389bc4fc16f5daa57cc0aae8966854e",
+      "group": "Mount and procession"
+    },
+    {
+      "id": "procession",
+      "label": "Procession",
+      "file": "details/procession.jpg",
+      "xywh": [
+        976,
+        2960,
+        768,
+        416
+      ],
+      "width": 768,
+      "height": 416,
+      "har_view": "https://www.himalayanart.org/items/23947/images/primary#976,-3376,1744,-2960",
+      "sha256": "876f30133039ff74242d4e6619adb437645eb32b4931a6c39c2a54cdd7fbbf3e",
+      "group": "Mount and procession"
+    },
+    {
+      "id": "lower-protector",
+      "label": "Lower protector",
+      "file": "details/lower-protector.jpg",
+      "xywh": [
+        1120,
+        3328,
+        352,
+        400
+      ],
+      "width": 352,
+      "height": 400,
+      "har_view": "https://www.himalayanart.org/items/23947/images/primary#1120,-3728,1472,-3328",
+      "sha256": "dce96bdb3dc9fa2220fc21137018686a2d4ea0a1c5d3c37301ca21dc0ed3efb1",
+      "group": "Mount and procession"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+# Visualization pictures by verse
+
+`image-verse-map.json` says which picture to show beside which verse of the Ushnishavijaya puja text.
+
+- `rows`: one row per showing. Show `image` from `start_verse` to `end_verse`, inclusive.
+- Rows are in display order (`order`). When several rows have the same verses, show them one after another in that order while those verses are on screen. Where no row covers a verse, keep the last picture.
+- Verse ids are the block ids of the puja text without the leading `^` (`6-1-1` is `^6-1-1`), the same in Tibetan, Chinese and English.
+- Full address of a picture = `base_url` + `image`. Pictures are square WebP, 720 x 720.
+- For now every picture is a gray sketch (`kind: sketch`). Final pictures will be added later: the row keeps its `image_id`, `kind` becomes `final` and `image` gets the new path. Some final pictures will be animated WebP (for example the mantra turning around the seed syllable); they load like any image.
+- `version` changes whenever the list changes. GitHub may serve an old copy of a file for about 5 minutes after an update.
+- The same picture can appear in more than one row (for example four pictures repeat as a group during the dharani, verses `8-1-1` to `8-1-27`).
+
+Machine-made draft, not yet reviewed. Not a source and not to be cited from elsewhere in the vault. The `images/` folder holds earlier draft pictures that the JSON no longer points to.

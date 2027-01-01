@@ -1,0 +1,2322 @@
+{
+  "originals": {
+    "83628": {
+      "file": "originals/83628.webp",
+      "width": 1124,
+      "height": 1536,
+      "sha256": "fb4fb9c9505fa122bc64a5e8cbd5789e11a1c71fe6d15b07fa72480f0f419f28",
+      "name": "Portrait comparison",
+      "credit": "Khyentse Wangpo lineage reference identified and provided by the practitioner.",
+      "role": "comparison"
+    },
+    "83938": {
+      "file": "originals/83938.webp",
+      "width": 1176,
+      "height": 1536,
+      "sha256": "479b16e5bf84abfae6e3a00514d74d5ed87c0c9fce4274e98f6c0d2be2a2913a",
+      "name": "Main thangka",
+      "credit": "Khyentse Wangpo lineage reference identified and provided by the practitioner.",
+      "role": "primary"
+    }
+  },
+  "items": [
+    {
+      "id": "assembly-center",
+      "name": "Mother in the group painting",
+      "group": "assembly",
+      "source": "83938",
+      "block": "5-21",
+      "role": "primary",
+      "xywh": [
+        239,
+        287,
+        693,
+        858
+      ],
+      "note": "Main model for the Mother. Follow this figure for S03 and F05, including the face, hands, implements, dress, halo and seat.",
+      "file": "assembly/assembly-center.webp",
+      "sha256": "7961da224aad63131b5691e8316e7d329c013fc514281ee6128637784d105077",
+      "mainReference": "assembly-center"
+    },
+    {
+      "id": "assembly-face",
+      "name": "Face and pointed crown",
+      "group": "assembly",
+      "source": "83938",
+      "block": "5-21",
+      "role": "primary",
+      "xywh": [
+        490,
+        449,
+        206,
+        234
+      ],
+      "note": "Use the fine pointed crown and quiet expression shown here.",
+      "file": "assembly/assembly-face.webp",
+      "sha256": "a778d5d8d36b661dbd36604cec506144837a7df593988bb9f1672daab40c2d97",
+      "mainReference": "assembly-face"
+    },
+    {
+      "id": "assembly-hands",
+      "name": "Both hands across the lap",
+      "group": "assembly",
+      "source": "83938",
+      "block": "5-21",
+      "role": "primary",
+      "xywh": [
+        277,
+        733,
+        461,
+        211
+      ],
+      "note": "The hook hand reaches down. The other palm cradles a small vessel near the waist.",
+      "file": "assembly/assembly-hands.webp",
+      "sha256": "73d1b6a9a500f1e847ef7a087fa720e3c627bcb4fccd3e49c384c9c38849f83d",
+      "mainReference": "assembly-hands"
+    },
+    {
+      "id": "assembly-hook",
+      "name": "Hook, ribbons and fingers",
+      "group": "assembly",
+      "source": "83938",
+      "block": "5-21",
+      "role": "primary",
+      "xywh": [
+        269,
+        752,
+        186,
+        186
+      ],
+      "note": "Center · Jeweled hook. The right hand extends low beside the knee. Follow the shaft up to its compact gold mount and down through the fingers.",
+      "file": "assembly/assembly-hook.webp",
+      "sha256": "a4b980dbe72ab79a9b352251e29412e7617833917583b1133d8b905c9afa7909",
+      "mainReference": "assembly-hook"
+    },
+    {
+      "id": "assembly-vase",
+      "name": "Vessel in the group painting",
+      "group": "assembly",
+      "source": "83938",
+      "block": "5-21",
+      "role": "primary",
+      "xywh": [
+        549,
+        739,
+        156,
+        165
+      ],
+      "note": "Keep the small vase low on the upturned palm. The practitioner confirms a red flower at its mouth.",
+      "file": "assembly/assembly-vase.webp",
+      "sha256": "2bd94c1b4f9d7fc4d32a3b457f73871ef1eaeda0b3af3202a74fb0136d4d2bd9",
+      "mainReference": "assembly-vase",
+      "sharedArtwork": "vase/shared-vase.png"
+    },
+    {
+      "id": "assembly-seat",
+      "name": "Layered lotus throne",
+      "group": "assembly",
+      "source": "83938",
+      "block": "5-21",
+      "role": "primary",
+      "xywh": [
+        251,
+        966,
+        640,
+        182
+      ],
+      "note": "Alternating dark outlines and warm inner petals beneath the figure.",
+      "file": "assembly/assembly-seat.webp",
+      "sha256": "bbfb49f2680431337f08812b4563fe79eff40b1abf7219f97636c9bc6f906ef2",
+      "mainReference": "assembly-seat"
+    },
+    {
+      "id": "arch",
+      "name": "Arch and crowning bloom",
+      "group": "assembly",
+      "source": "83938",
+      "block": "5-21",
+      "role": "primary",
+      "xywh": [
+        381,
+        220,
+        422,
+        315
+      ],
+      "note": "Gold scrollwork frames the halo. Foliage leads to a light flower above it.",
+      "file": "assembly/arch.webp",
+      "sha256": "d2a035a6591e258d7ade478fcc42d77a13868dc8214df6efcd2b493feb6a1364",
+      "mainReference": "arch"
+    },
+    {
+      "id": "foliage",
+      "name": "Flowers and curling leaves",
+      "group": "assembly",
+      "source": "83938",
+      "block": "5-21",
+      "role": "primary",
+      "xywh": [
+        215,
+        407,
+        223,
+        429
+      ],
+      "note": "Side ornaments around the central arch.",
+      "file": "assembly/foliage.webp",
+      "sha256": "6c5f1c8c16849025cf07ad1171cf4a5ddd7de038dacaf410543b6929118bc5a1",
+      "mainReference": "foliage"
+    },
+    {
+      "id": "vajra",
+      "name": "Blue Vajra · East",
+      "group": "peaceful",
+      "source": "83938",
+      "block": "5-22",
+      "role": "primary",
+      "xywh": [
+        39,
+        759,
+        254,
+        283
+      ],
+      "note": "The right hand rises close to the chest. The narrow implement stands nearly upright. The opposite hand holds the vase near the lap. Vajra points · Vajra family.",
+      "file": "peaceful/vajra.webp",
+      "sha256": "dc71c4c4f31cc01b80146d2aa297bc85c7dbb6b735a766b1f89181477253d6fb",
+      "layer": {
+        "file": "layers/vajra.png",
+        "sha256": "f775ec1f64d1dfabcc3d611ccbaf51794c9687f8f4eb0944e5f462befd8bca5a",
+        "paths": [
+          "M76 42 C95 -7 156 -1 177 43 Q236 89 220 158 Q254 178 231 194 Q249 216 231 230 Q259 251 214 257 Q198 271 181 263 Q164 282 152 264 Q134 282 117 266 Q97 280 85 264 Q64 280 55 259 Q15 258 33 226 Q9 213 27 197 Q0 181 33 164 Q16 86 76 42Z"
+        ],
+        "coordinateSpace": "crop",
+        "fillRule": "evenodd per path, union across paths",
+        "use": "Placement study. Check contour against the full source."
+      },
+      "hook": {
+        "direction": "east",
+        "family": "Vajra",
+        "emblem": "Vajra points"
+      },
+      "mainReference": "vajra"
+    },
+    {
+      "id": "vajra-hook",
+      "name": "East · Vajra points",
+      "group": "peaceful",
+      "source": "83938",
+      "block": "5-22",
+      "role": "primary",
+      "xywh": [
+        93,
+        777,
+        81,
+        141
+      ],
+      "note": "The right hand rises close to the chest. The narrow implement stands nearly upright. Vajra points · Vajra family.",
+      "file": "peaceful/vajra-hook.webp",
+      "sha256": "9dd1cafc32253dce7f5317a0d7835beb6d28ffd5158a14110557ad34081113c4",
+      "hook": {
+        "direction": "east",
+        "family": "Vajra",
+        "emblem": "Vajra points"
+      },
+      "guide": "Use the same family emblem at the foot of the staff. Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. The practitioner specified six petals for each open Padma flower and asked for the double vajra to share the axis of its staff.",
+      "mainReference": "vajra-hook"
+    },
+    {
+      "id": "vajra-vase",
+      "name": "Blue Vajra · vase hand",
+      "group": "peaceful",
+      "source": "83938",
+      "block": "5-22",
+      "role": "primary",
+      "xywh": [
+        144,
+        908,
+        62,
+        73
+      ],
+      "note": "Look for the small upright vase held low in the figure’s own left hand.",
+      "file": "peaceful/vajra-vase.webp",
+      "sha256": "f99b8764bef64aedb09f4c9c14dff9238a0c5ee2b829c8b39ba59fe79f5c3725",
+      "mainReference": "vajra-vase",
+      "sharedArtwork": "vase/shared-vase.png"
+    },
+    {
+      "id": "sugata",
+      "name": "White Sugata · South",
+      "group": "peaceful",
+      "source": "83938",
+      "block": "5-22",
+      "role": "primary",
+      "xywh": [
+        40,
+        242,
+        234,
+        295
+      ],
+      "note": "The right hand is close to the upper torso. The slender shaft extends into the halo. The opposite hand holds the vase near the lap. Dharma wheels · Buddha (Sugata) family.",
+      "file": "peaceful/sugata.webp",
+      "sha256": "0195ca93dacbd63f99aef01f9c69738ffbee76771191c18bd9f2185afeaaa114",
+      "layer": {
+        "file": "layers/sugata.png",
+        "sha256": "f165a4dc09673f9076ade2585c60f0c37e403a52a293a20686987b77d59c3ea6",
+        "paths": [
+          "M60 51 C69 -9 145 -5 162 50 Q220 84 206 166 L221 181 208 197 Q241 206 216 235 Q230 268 193 267 Q179 289 155 270 Q140 288 127 272 Q111 292 95 270 Q73 288 62 272 Q35 289 35 269 Q5 260 23 238 Q-2 224 21 201 Q1 192 20 175 Q0 94 60 51Z"
+        ],
+        "coordinateSpace": "crop",
+        "fillRule": "evenodd per path, union across paths",
+        "use": "Placement study. Check contour against the full source."
+      },
+      "hook": {
+        "direction": "south",
+        "family": "Buddha (Sugata)",
+        "emblem": "Dharma wheels"
+      },
+      "mainReference": "sugata"
+    },
+    {
+      "id": "sugata-hook",
+      "name": "South · Dharma wheels",
+      "group": "peaceful",
+      "source": "83938",
+      "block": "5-22",
+      "role": "primary",
+      "xywh": [
+        92,
+        263,
+        62,
+        150
+      ],
+      "note": "The right hand is close to the upper torso. The slender shaft extends into the halo. Dharma wheels · Buddha (Sugata) family.",
+      "file": "peaceful/sugata-hook.webp",
+      "sha256": "f19ed026acfa6164f88bdd4618a46bd0fbfb801a259757d793c9b6603cc4d602",
+      "hook": {
+        "direction": "south",
+        "family": "Buddha (Sugata)",
+        "emblem": "Dharma wheels"
+      },
+      "guide": "Use the same family emblem at the foot of the staff. Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. The practitioner specified six petals for each open Padma flower and asked for the double vajra to share the axis of its staff.",
+      "mainReference": "sugata-hook"
+    },
+    {
+      "id": "sugata-vase",
+      "name": "White Sugata · vase hand",
+      "group": "peaceful",
+      "source": "83938",
+      "block": "5-22",
+      "role": "primary",
+      "xywh": [
+        130,
+        391,
+        65,
+        66
+      ],
+      "note": "Look for the small upright vase held low in the figure’s own left hand.",
+      "file": "peaceful/sugata-vase.webp",
+      "sha256": "787610e3ad5c17970c39fa47ce7ef744fcf2273ab4bb468c82e8ab7af8ea02ca",
+      "mainReference": "sugata-vase",
+      "sharedArtwork": "vase/shared-vase.png"
+    },
+    {
+      "id": "padma",
+      "name": "Red Padma · West",
+      "group": "peaceful",
+      "source": "83938",
+      "block": "5-22",
+      "role": "primary",
+      "xywh": [
+        906,
+        250,
+        241,
+        290
+      ],
+      "note": "The right arm reaches low and outward. A small floral form appears above the hand. The opposite hand holds the vase near the lap. Lotus flowers · Lotus (Padma) family.",
+      "file": "peaceful/padma.webp",
+      "sha256": "41a7f8552c7d14f4cac25388fe94b44066f728d1c61af0104d341a98e779e0f2",
+      "layer": {
+        "file": "layers/padma.png",
+        "sha256": "dcf9758b6b9441a9f86a31afab5dacde9206ee4d718bea11227f1652e4f355a5",
+        "paths": [
+          "M69 52 C77 0 150 -7 170 53 Q233 90 216 169 Q247 194 221 202 Q240 224 218 238 Q233 272 197 268 Q177 287 163 273 Q146 289 131 274 Q117 288 100 274 Q79 288 68 272 Q48 286 38 267 Q6 273 23 238 Q-1 228 16 210 Q-1 194 25 179 Q13 97 69 52Z"
+        ],
+        "coordinateSpace": "crop",
+        "fillRule": "evenodd per path, union across paths",
+        "use": "Placement study. Check contour against the full source."
+      },
+      "hook": {
+        "direction": "west",
+        "family": "Lotus (Padma)",
+        "emblem": "Lotus flowers"
+      },
+      "mainReference": "padma"
+    },
+    {
+      "id": "padma-hook",
+      "name": "West · Lotus flowers",
+      "group": "peaceful",
+      "source": "83938",
+      "block": "5-22",
+      "role": "primary",
+      "xywh": [
+        912,
+        378,
+        98,
+        97
+      ],
+      "note": "West · The right hand extends low and outward. Two small floral forms meet close to the fitting. One projects to the side.",
+      "file": "peaceful/padma-hook.webp",
+      "sha256": "c4c76cad3a86a17ef86137f4945212be2e55f4cd74492bb963a43e99c8c0d334",
+      "hook": {
+        "direction": "west",
+        "family": "Lotus (Padma)",
+        "emblem": "Lotus flowers"
+      },
+      "guide": "Use the same family emblem at the foot of the staff. Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. The practitioner specified six petals for each open Padma flower and asked for the double vajra to share the axis of its staff.",
+      "mainReference": "padma-hook"
+    },
+    {
+      "id": "padma-vase",
+      "name": "Red Padma · vase hand",
+      "group": "peaceful",
+      "source": "83938",
+      "block": "5-22",
+      "role": "primary",
+      "xywh": [
+        1020,
+        397,
+        67,
+        65
+      ],
+      "note": "Look for the small upright vase held low in the figure’s own left hand.",
+      "file": "peaceful/padma-vase.webp",
+      "sha256": "f39b8a89c5137571381238371836c1eb1654a44d3e7cde73dd82bcef26d099f5",
+      "mainReference": "padma-vase",
+      "sharedArtwork": "vase/shared-vase.png"
+    },
+    {
+      "id": "karma",
+      "name": "Green Karma · North",
+      "group": "peaceful",
+      "source": "83938",
+      "block": "5-22",
+      "role": "primary",
+      "xywh": [
+        892,
+        764,
+        244,
+        295
+      ],
+      "note": "The bent right arm lifts the hand well outside the shoulder. Check the dark curve above it. The opposite hand holds the vase near the lap. A double vajra (crossed vajra) · Karma family.",
+      "file": "peaceful/karma.webp",
+      "sha256": "25737a8b4cc0d10f38d4ceb68af9165e58e0566e3df57d7cc7f74ac76347c7b6",
+      "layer": {
+        "file": "layers/karma.png",
+        "sha256": "1dbb60ee202beb67164741c521a9ad02998a13a3b39a82690677715a4e22b2b4",
+        "paths": [
+          "M76 51 C92 -1 152 -6 173 50 Q230 86 217 166 Q247 184 218 203 Q235 210 217 237 Q249 264 213 272 Q198 292 177 273 Q157 294 141 277 Q122 294 108 278 Q88 297 68 276 Q44 292 34 267 Q3 273 20 231 Q0 221 18 199 Q6 179 32 172 Q9 88 76 51Z"
+        ],
+        "coordinateSpace": "crop",
+        "fillRule": "evenodd per path, union across paths",
+        "use": "Placement study. Check contour against the full source."
+      },
+      "hook": {
+        "direction": "north",
+        "family": "Karma",
+        "emblem": "A double vajra (crossed vajra)"
+      },
+      "mainReference": "karma"
+    },
+    {
+      "id": "karma-hook",
+      "name": "North · A double vajra (crossed vajra)",
+      "group": "peaceful",
+      "source": "83938",
+      "block": "5-22",
+      "role": "primary",
+      "xywh": [
+        915,
+        820,
+        95,
+        119
+      ],
+      "note": "The bent right arm lifts the hand well outside the shoulder. Check the dark curve above it. A double vajra (crossed vajra) · Karma family.",
+      "file": "peaceful/karma-hook.webp",
+      "sha256": "7da86e829275087d700e8be974d7ef2546c1c276537ae447cc0d5b0bf8dbee7a",
+      "hook": {
+        "direction": "north",
+        "family": "Karma",
+        "emblem": "A double vajra (crossed vajra)"
+      },
+      "guide": "Use the same family emblem at the foot of the staff. Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. The practitioner specified six petals for each open Padma flower and asked for the double vajra to share the axis of its staff.",
+      "mainReference": "karma-hook"
+    },
+    {
+      "id": "karma-vase",
+      "name": "Green Karma · vase hand",
+      "group": "peaceful",
+      "source": "83938",
+      "block": "5-22",
+      "role": "primary",
+      "xywh": [
+        997,
+        913,
+        72,
+        69
+      ],
+      "note": "Look for the small upright vase held low in the figure’s own left hand.",
+      "file": "peaceful/karma-vase.webp",
+      "sha256": "cef20ff4a37f025a8f91c754ccaa6f0c6b73b3b92c4b2d95d8ea38d537dcd50f",
+      "mainReference": "karma-vase",
+      "sharedArtwork": "vase/shared-vase.png"
+    },
+    {
+      "id": "upper-center",
+      "name": "Upper central teacher",
+      "group": "surroundings",
+      "source": "83938",
+      "block": null,
+      "role": "primary",
+      "xywh": [
+        380,
+        14,
+        423,
+        260
+      ],
+      "note": "Preserve the hat, seat and cloud layers as a separate reference.",
+      "file": "surroundings/upper-center.webp",
+      "sha256": "ccd65a4f0e607246aa1f759ef0c7bb0785d457eb949f3812282376982fd26cf9",
+      "mainReference": "upper-center"
+    },
+    {
+      "id": "upper-left",
+      "name": "Upper red figure",
+      "group": "surroundings",
+      "source": "83938",
+      "block": null,
+      "role": "primary",
+      "xywh": [
+        98,
+        21,
+        279,
+        266
+      ],
+      "note": "The hands meet low at the lap on the upper left.",
+      "file": "surroundings/upper-left.webp",
+      "sha256": "23426827159853fa8739761cbecb542bf8af9367e27c09663795080af891ad44",
+      "mainReference": "upper-left"
+    },
+    {
+      "id": "upper-right",
+      "name": "Upper light figure",
+      "group": "surroundings",
+      "source": "83938",
+      "block": null,
+      "role": "primary",
+      "xywh": [
+        794,
+        19,
+        304,
+        272
+      ],
+      "note": "Study the raised hand and flowers on the upper right.",
+      "file": "surroundings/upper-right.webp",
+      "sha256": "cd7f7a3a84f13690cd621a2cc02fb52ffbaf47820a7c49fa43c8777a8ca34417",
+      "mainReference": "upper-right"
+    },
+    {
+      "id": "upper-row",
+      "name": "Upper assembly",
+      "group": "surroundings",
+      "source": "83938",
+      "block": null,
+      "role": "primary",
+      "xywh": [
+        24,
+        15,
+        1127,
+        286
+      ],
+      "note": "Use for spacing only. No individual identification is assumed.",
+      "file": "surroundings/upper-row.webp",
+      "sha256": "14af778ad4855c7d6bf1b36799bb14063625bef14b1a0155298e2f6f3a451017",
+      "mainReference": "upper-row"
+    },
+    {
+      "id": "sun",
+      "name": "Sun and sky",
+      "group": "surroundings",
+      "source": "83938",
+      "block": null,
+      "role": "primary",
+      "xywh": [
+        45,
+        27,
+        114,
+        90
+      ],
+      "note": "Small disc in the upper-left sky.",
+      "file": "surroundings/sun.webp",
+      "sha256": "dc9f029174798d5a3b7cbc7a03776f33f6c746dc6ed73d426bc24ff2b3b28a37",
+      "mainReference": "sun"
+    },
+    {
+      "id": "moon",
+      "name": "Crescent and sky",
+      "group": "surroundings",
+      "source": "83938",
+      "block": null,
+      "role": "primary",
+      "xywh": [
+        1036,
+        24,
+        105,
+        83
+      ],
+      "note": "Crescent in the upper-right sky.",
+      "file": "surroundings/moon.webp",
+      "sha256": "c5f9d51df0a03640bca3d7b119d1e2c56eb9e094996a17089899802740952916",
+      "mainReference": "moon"
+    },
+    {
+      "id": "offerings",
+      "name": "Central offerings",
+      "group": "surroundings",
+      "source": "83938",
+      "block": null,
+      "role": "primary",
+      "xywh": [
+        480,
+        1123,
+        221,
+        288
+      ],
+      "note": "Study the cluster below the central lotus, distinct from the vase in the hand.",
+      "file": "surroundings/offerings.webp",
+      "sha256": "80945829a429c8c2111c96d4383c67ad703ddb300adcfbd79e5d5cb75215f088",
+      "mainReference": "offerings"
+    },
+    {
+      "id": "pool",
+      "name": "Pool and flower",
+      "group": "surroundings",
+      "source": "83938",
+      "block": null,
+      "role": "primary",
+      "xywh": [
+        427,
+        1416,
+        337,
+        109
+      ],
+      "note": "Water and flower at the foot of the composition.",
+      "file": "surroundings/pool.webp",
+      "sha256": "981e6249b32c191d51c78a2c1474e533f49a8513431222323bf91166ad007ed4",
+      "mainReference": "pool"
+    },
+    {
+      "id": "lower-left",
+      "name": "Lower offering arrangement",
+      "group": "surroundings",
+      "source": "83938",
+      "block": null,
+      "role": "primary",
+      "xywh": [
+        15,
+        1349,
+        246,
+        172
+      ],
+      "note": "Offerings at the lower left.",
+      "file": "surroundings/lower-left.webp",
+      "sha256": "c32609965db9bfac27c2733d4a7c8f48dc2996e3761aaed411528b1b207067be",
+      "mainReference": "lower-left"
+    },
+    {
+      "id": "lower-right",
+      "name": "Lower-right figures",
+      "group": "surroundings",
+      "source": "83938",
+      "block": null,
+      "role": "primary",
+      "xywh": [
+        931,
+        1340,
+        231,
+        179
+      ],
+      "note": "Small figures gathered beside the lower offerings.",
+      "file": "surroundings/lower-right.webp",
+      "sha256": "b694a27af81ada4133e420583f32920e28510a4af9a17a2b423a90cec330e209",
+      "mainReference": "lower-right"
+    },
+    {
+      "id": "spacing",
+      "name": "Four protectors · main thangka",
+      "group": "surroundings",
+      "source": "83938",
+      "block": null,
+      "role": "primary",
+      "xywh": [
+        17,
+        1025,
+        1145,
+        412
+      ],
+      "note": "All four main protector references. From left to right, yellow Humkara, blue Achala, smoke-gray Mahabala and red Niladandin.",
+      "file": "surroundings/spacing.webp",
+      "sha256": "5a44829e976d2f647c32a423292d6d4da2c4e0c6788d06bc2bfac61e3d448a5e",
+      "mainReference": "spacing"
+    },
+    {
+      "id": "central-fitting",
+      "name": "Center · Jewel setting",
+      "group": "fittings",
+      "source": "83938",
+      "block": "5-21",
+      "role": "primary",
+      "xywh": [
+        308,
+        748,
+        79,
+        82
+      ],
+      "note": "Observe the compact jeweled fitting on the slender shaft above the ribbons.",
+      "file": "fittings/central-fitting.webp",
+      "hook": {
+        "direction": "center",
+        "family": "Ratna",
+        "emblem": "Jewels"
+      },
+      "mainReference": "central-fitting",
+      "sha256": "50dee540d5d42f93ed827c7b18322cb7d6b10fcdfe7fb78caa0a52263e227ce0"
+    },
+    {
+      "id": "vajra-fitting",
+      "name": "East · Vajra points",
+      "group": "fittings",
+      "source": "83938",
+      "block": "5-22",
+      "role": "primary",
+      "xywh": [
+        111,
+        781,
+        64,
+        53
+      ],
+      "note": "Keep the vajra points close to the narrow shaft against the green halo.",
+      "file": "fittings/vajra-fitting.webp",
+      "hook": {
+        "direction": "east",
+        "family": "Vajra",
+        "emblem": "Vajra points"
+      },
+      "mainReference": "vajra-fitting",
+      "sha256": "aa121374f284d8f3346faa6737839184fcc54e65638d483a98d2dedb1d11ca99"
+    },
+    {
+      "id": "sugata-fitting",
+      "name": "South · Dharma wheels",
+      "group": "fittings",
+      "source": "83938",
+      "block": "5-22",
+      "role": "primary",
+      "xywh": [
+        96,
+        268,
+        65,
+        52
+      ],
+      "note": "The wheel fittings are small against the halo. The number of spokes is unresolved.",
+      "file": "fittings/sugata-fitting.webp",
+      "hook": {
+        "direction": "south",
+        "family": "Buddha (Sugata)",
+        "emblem": "Dharma wheels"
+      },
+      "mainReference": "sugata-fitting",
+      "sha256": "6c1cbcb2d6d0d603f3ac1524f10e8c5a7dbb97b7523dc3c94ccecdde363ce6e3"
+    },
+    {
+      "id": "padma-fitting",
+      "name": "West · Lotus flowers",
+      "group": "fittings",
+      "source": "83938",
+      "block": "5-22",
+      "role": "primary",
+      "xywh": [
+        912,
+        388,
+        54,
+        48
+      ],
+      "note": "The practitioner’s close-up matches this cluster. One small bloom projects sideways against the orange field. Follow its scale and attachment. The practitioner confirms six petals on each face-on flower.",
+      "file": "fittings/padma-fitting.webp",
+      "hook": {
+        "direction": "west",
+        "family": "Lotus (Padma)",
+        "emblem": "Lotus flowers"
+      },
+      "mainReference": "padma-fitting",
+      "sha256": "153a039e428a331934e15f634a6721cac55a8342bc3a6e334844690ca8fab191"
+    },
+    {
+      "id": "karma-fitting",
+      "name": "North · Double vajra",
+      "group": "fittings",
+      "source": "83938",
+      "block": "5-22",
+      "role": "primary",
+      "xywh": [
+        933,
+        827,
+        48,
+        49
+      ],
+      "note": "Keep the crossed vajra compact beside the curve of the raised hook. Fine prongs are hard to resolve.",
+      "file": "fittings/karma-fitting.webp",
+      "hook": {
+        "direction": "north",
+        "family": "Karma",
+        "emblem": "A double vajra (crossed vajra)"
+      },
+      "mainReference": "karma-fitting",
+      "sha256": "ba607a494047f90583b10696ede9225df8422140b188243f2e795a4fab75c783"
+    },
+    {
+      "id": "achala-main",
+      "name": "Blue Achala",
+      "group": "guardians",
+      "source": "83938",
+      "block": "5-23",
+      "role": "primary",
+      "xywh": [
+        248,
+        1126,
+        252,
+        314
+      ],
+      "note": "Lower register, inner left as seen by the viewer. Sword raised diagonally above the head. Hook in the other hand, striking outward.",
+      "file": "guardians/achala-main.webp",
+      "mainReference": "achala-main",
+      "sha256": "56d9aca22431d7e86c9c75c2ecd3fd80215144df925f11dbae5dde15ebc6c7b4"
+    },
+    {
+      "id": "achala-raised",
+      "name": "Blue Achala · raised hand",
+      "group": "guardians",
+      "source": "83938",
+      "block": "5-23",
+      "role": "primary",
+      "xywh": [
+        254,
+        1131,
+        119,
+        125
+      ],
+      "note": "Textual cue · Sword raised diagonally above the head. Trace the gesture here. Treat fine details as unresolved.",
+      "file": "guardians/achala-raised.webp",
+      "mainReference": "achala-raised",
+      "sha256": "47609c5ce9ab115117f786a3b91bd98a1c1db4d5c2483d378f66d14d52e10d24"
+    },
+    {
+      "id": "achala-active",
+      "name": "Blue Achala · second implement area",
+      "group": "guardians",
+      "source": "83938",
+      "block": "5-23",
+      "role": "primary",
+      "xywh": [
+        411,
+        1214,
+        78,
+        106
+      ],
+      "note": "Textual cue · Hook in the other hand, striking outward. Check the arm against the torso. The outlines are faint.",
+      "file": "guardians/achala-active.webp",
+      "mainReference": "achala-active",
+      "sha256": "71171758d899dadd44eb2d546e21ee956dbf8c7014f757e58e09d5e726d327d2"
+    },
+    {
+      "id": "humkara-main",
+      "name": "Yellow Humkara",
+      "group": "guardians",
+      "source": "83938",
+      "block": "5-23",
+      "role": "primary",
+      "xywh": [
+        16,
+        1026,
+        253,
+        331
+      ],
+      "note": "Lower register, outer left as seen by the viewer. Raised jewel beside the head. Lasso in the other hand.",
+      "file": "guardians/humkara-main.webp",
+      "mainReference": "humkara-main",
+      "sha256": "5ab10f513dd34933a739e91c9ee40f4af90d2022f0d894333a3b1e18a31bd312"
+    },
+    {
+      "id": "humkara-raised",
+      "name": "Yellow Humkara · raised hand",
+      "group": "guardians",
+      "source": "83938",
+      "block": "5-23",
+      "role": "primary",
+      "xywh": [
+        35,
+        1060,
+        90,
+        140
+      ],
+      "note": "Textual cue · Raised jewel beside the head. Trace the gesture here. Treat fine details as unresolved.",
+      "file": "guardians/humkara-raised.webp",
+      "mainReference": "humkara-raised",
+      "sha256": "4cc7be8d1f7fb795730f53d54d7ac37e0a071a324dea9a9154e79392f244e2cf"
+    },
+    {
+      "id": "humkara-active",
+      "name": "Yellow Humkara · second implement area",
+      "group": "guardians",
+      "source": "83938",
+      "block": "5-23",
+      "role": "primary",
+      "xywh": [
+        50,
+        1138,
+        175,
+        121
+      ],
+      "note": "Textual cue · Lasso in the other hand. Check the arm against the torso. The outlines are faint.",
+      "file": "guardians/humkara-active.webp",
+      "mainReference": "humkara-active",
+      "sha256": "54d0b70ccd0a7c3a60edbf3aa596d231064503264b3e25a3ce46bc187fc6a3d4"
+    },
+    {
+      "id": "niladandin-main",
+      "name": "Red Niladandin",
+      "group": "guardians",
+      "source": "83938",
+      "block": "5-23",
+      "role": "primary",
+      "xywh": [
+        920,
+        1031,
+        246,
+        325
+      ],
+      "note": "Lower register, outer right as seen by the viewer. Raised skull-adorned mace. Binding chain in the other hand.",
+      "file": "guardians/niladandin-main.webp",
+      "mainReference": "niladandin-main",
+      "sha256": "56815f469079724273da63bf2152007e7e3340de4a38d74af354c5562b333ea0"
+    },
+    {
+      "id": "niladandin-raised",
+      "name": "Red Niladandin · raised hand",
+      "group": "guardians",
+      "source": "83938",
+      "block": "5-23",
+      "role": "primary",
+      "xywh": [
+        936,
+        1051,
+        85,
+        139
+      ],
+      "note": "Textual cue · Raised skull-adorned mace. Trace the gesture here. Treat fine details as unresolved.",
+      "file": "guardians/niladandin-raised.webp",
+      "mainReference": "niladandin-raised",
+      "sha256": "3fa6a4448514cc5cb8b43a363eb16b978eb9b0d23c39eb22a1c5e3f518456cf1"
+    },
+    {
+      "id": "niladandin-active",
+      "name": "Red Niladandin · second implement area",
+      "group": "guardians",
+      "source": "83938",
+      "block": "5-23",
+      "role": "primary",
+      "xywh": [
+        933,
+        1155,
+        205,
+        86
+      ],
+      "note": "Textual cue · Binding chain in the other hand. Check the arm against the torso. The outlines are faint.",
+      "file": "guardians/niladandin-active.webp",
+      "mainReference": "niladandin-active",
+      "sha256": "8cf2c2b655ef5e77f3209902490a45129b3b52c0fd48eb90f009fb088d6cdaed"
+    },
+    {
+      "id": "mahabala-main",
+      "name": "Smoke-gray Mahabala",
+      "group": "guardians",
+      "source": "83938",
+      "block": "5-23",
+      "role": "primary",
+      "xywh": [
+        695,
+        1124,
+        249,
+        316
+      ],
+      "note": "Lower register, inner right as seen by the viewer. Raised trident. Bell in the other hand.",
+      "file": "guardians/mahabala-main.webp",
+      "mainReference": "mahabala-main",
+      "sha256": "a17691e536fd1578e5d1d972c67521e0ea0e61d2d3ac19f3dedff40c5b83f469"
+    },
+    {
+      "id": "mahabala-raised",
+      "name": "Smoke-gray Mahabala · raised hand",
+      "group": "guardians",
+      "source": "83938",
+      "block": "5-23",
+      "role": "primary",
+      "xywh": [
+        705,
+        1134,
+        116,
+        130
+      ],
+      "note": "Textual cue · Raised trident. Trace the gesture here. Treat fine details as unresolved.",
+      "file": "guardians/mahabala-raised.webp",
+      "mainReference": "mahabala-raised",
+      "sha256": "04f059cb4b35efd9b6dbe529cca6fe009a633a181051d71982f124a3af344500"
+    },
+    {
+      "id": "mahabala-active",
+      "name": "Smoke-gray Mahabala · second implement area",
+      "group": "guardians",
+      "source": "83938",
+      "block": "5-23",
+      "role": "primary",
+      "xywh": [
+        845,
+        1212,
+        93,
+        112
+      ],
+      "note": "Textual cue · Bell in the other hand. Check the arm against the torso. The outlines are faint.",
+      "file": "guardians/mahabala-active.webp",
+      "mainReference": "mahabala-active",
+      "sha256": "bd0dd27be0bc95fc4e406368d93791c2873392ea2c25979274987881a6d30d32"
+    },
+    {
+      "id": "main-silks",
+      "name": "Jewelry and silks",
+      "group": "assembly",
+      "source": "83938",
+      "block": "5-21",
+      "role": "primary",
+      "xywh": [
+        446,
+        580,
+        337,
+        308
+      ],
+      "note": "Follow the bead strands, floral garlands, folds and curling scarves in the main painting.",
+      "file": "assembly/main-silks.webp",
+      "mainReference": "main-silks",
+      "sha256": "c939feb55bc0483d6091711e4099b8c5bd3f0c18ccb383d77123700f1dc4065a"
+    },
+    {
+      "id": "main-lap",
+      "name": "Vajra posture and drapery",
+      "group": "assembly",
+      "source": "83938",
+      "block": "5-21",
+      "role": "primary",
+      "xywh": [
+        385,
+        836,
+        419,
+        188
+      ],
+      "note": "Use the folded legs, exposed feet and red folds above the seat.",
+      "file": "assembly/main-lap.webp",
+      "mainReference": "main-lap",
+      "sha256": "fb33e5898a946d8583f2936d30aae0054ae120984efbdff5b9a7813c766796a0"
+    },
+    {
+      "id": "main-halo",
+      "name": "Halo and crown",
+      "group": "assembly",
+      "source": "83938",
+      "block": "5-21",
+      "role": "primary",
+      "xywh": [
+        455,
+        396,
+        294,
+        295
+      ],
+      "note": "Use the warm orange-red halo, high pointed crown and streaming dark hair of 83938.",
+      "file": "assembly/main-halo.webp",
+      "mainReference": "main-halo",
+      "sha256": "a4fc9de57b8d2b03a648da8edd9b75316b5c41e031fcb780baa41c8d241c9916"
+    },
+    {
+      "id": "mother",
+      "name": "Ushnisha Vijaya",
+      "group": "portrait",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        77,
+        95,
+        950,
+        1295
+      ],
+      "note": "Comparison only. Secondary portrait. Compare the hook mount and flower. Use 83938 for the Mother’s form, color, posture and costume.",
+      "file": "portrait/mother.webp",
+      "sha256": "daa1c61d82cbc0e7906453ee57d2a7270e8e74312f93329ec1019089c146873e",
+      "layer": {
+        "file": "layers/mother.png",
+        "sha256": "335527a5dc9148ce3d495be0ec9a610f07176bd112626cdb072937a9d1436194",
+        "paths": [
+          "M459 418 Q460 385 468 343 L465 314 479 309 504 280 518 278 531 275 556 272 569 251 583 253 591 277 613 287 634 290 644 329 665 344 656 366 647 452 657 481 661 509 680 509 687 530 670 533 691 560 Q721 567 705 603 L740 697 Q792 751 699 833 L658 877 610 945 492 943 406 872 L443 819 Q450 800 440 754 L431 686 426 733 413 764 Q366 835 296 907 L281 935 231 918 Q246 866 351 742 L366 698 374 596 Q352 581 399 516 L435 494 406 497 443 460Z",
+          "M285 924 Q310 893 333 900 L414 867 444 816 593 873 695 848 711 889 Q790 907 839 936 L859 960 Q890 989 879 1025 Q899 1036 895 1058 Q894 1080 925 1073 L966 1081 Q929 1093 918 1113 Q893 1136 850 1106 Q843 1060 801 1112 Q773 1133 770 1101 Q731 1119 700 1103 Q714 1061 648 1084 Q632 1107 628 1128 Q625 1153 664 1150 L687 1168 644 1194 Q628 1175 608 1183 L550 1135 501 1162 Q476 1154 487 1120 L467 1097 Q454 1061 424 1072 Q448 1110 382 1084 L362 1086 Q379 1113 332 1105 L282 1071 269 1072 Q273 1110 241 1097 L216 1081 169 1081 Q197 1046 225 1048 L223 1003Z M490 1066 Q481 1042 525 1043Z M611 1048 Q654 1052 644 1075Z",
+          "M234 916 Q248 878 286 881 L299 906 Q297 925 285 929 L291 969 Q310 985 308 998 L306 1020 Q298 1024 298 1005 L292 992 Q291 1022 279 1037 L270 1053 264 1047 273 1029 251 1037 Q244 1031 260 1020 L249 1016 Q245 1004 229 1000 Q199 964 234 916Z",
+          "M183 507 L188 507 270 1062 Q281 1080 267 1087 Q254 1085 260 1062 L263 1061Z",
+          "M98 454 Q107 454 109 439 C114 412 146 411 156 430 C164 445 148 478 157 488 L166 481 Q164 469 179 453 Q195 460 191 481 Q209 476 224 489 Q215 506 191 504 L185 509 193 552 187 552 185 547 C135 558 100 515 122 470 C149 429 119 424 114 450 Q109 458 98 454Z M159 492 Q157 500 165 509 Q161 519 182 544 L177 508 165 508Z",
+          "M647 875 Q730 826 753 758 Q771 751 780 728 Q794 692 832 717 Q877 751 875 704 Q877 677 893 660 Q915 639 875 629 Q866 663 820 665 Q794 664 792 609 Q817 557 842 570 L861 558 Q849 528 870 512 Q870 481 894 481 Q925 463 949 489 Q961 534 902 519 Q876 512 901 570 Q929 598 937 609 Q935 631 948 625 Q981 631 953 666 L938 669 Q943 695 910 702 Q887 724 926 731 Q948 766 888 785 Q823 781 849 828 Q811 877 774 838 Q756 798 726 859 L700 885Z M824 637 Q815 609 857 603 Q876 600 873 625 Q839 650 824 637Z"
+        ],
+        "coordinateSpace": "original",
+        "fillRule": "evenodd per path, union across paths",
+        "use": "Secondary silhouette. Use the primary figure for hair and scarves."
+      },
+      "mainReference": "assembly-center"
+    },
+    {
+      "id": "face",
+      "name": "Face, crown and earrings",
+      "group": "portrait",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        393,
+        226,
+        298,
+        328
+      ],
+      "note": "Comparison only. Compare the expression only. Follow the pointed crown in 83938.",
+      "file": "portrait/face.webp",
+      "sha256": "7c30c86ec3df9f0120f0c04fd5062614a3783f6ddfefb344e6744a7d284cc993",
+      "layer": {
+        "file": "layers/face.png",
+        "sha256": "01b37d3d38f8602fb0c22b039ba6da98a602b1389126eb7aeef6de496f443e8a",
+        "paths": [
+          "M466 343 L462 320 478 305 495 305 507 274 525 277 557 271 566 252 583 251 592 275 611 285 630 288 638 314 647 335 665 348 653 383 650 441 661 486 683 526 661 526 634 502 606 494 595 483 Q551 488 516 472 L499 490 466 490 410 501 450 460 441 428 456 419Z"
+        ],
+        "coordinateSpace": "original",
+        "fillRule": "evenodd per path, union across paths",
+        "use": "Placement study only. Check the main thangka first. Placement study. Check contour against the full source."
+      },
+      "mainReference": "assembly-face"
+    },
+    {
+      "id": "crown",
+      "name": "Jeweled hair ornaments",
+      "group": "portrait",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        446,
+        240,
+        235,
+        168
+      ],
+      "note": "Comparison only. Pearl headdress in the secondary portrait. Use 83938 for the crown outline.",
+      "file": "portrait/crown.webp",
+      "sha256": "e9653219e8754577a0074a01c8b93bc11e0a4beee26a1f7090be5d5f3c7611d2",
+      "mainReference": "main-halo"
+    },
+    {
+      "id": "silks",
+      "name": "Silks and necklace",
+      "group": "portrait",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        344,
+        482,
+        400,
+        279
+      ],
+      "note": "Comparison only. Turquoise fabric crosses the shoulder. A red patterned drape crosses the torso diagonally.",
+      "file": "portrait/silks.webp",
+      "sha256": "148361b053353036b340b1f09d4993e263f190745c5658eff7f8ce92e12bf069",
+      "mainReference": "main-silks"
+    },
+    {
+      "id": "scarf",
+      "name": "Floating red scarf",
+      "group": "portrait",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        693,
+        415,
+        314,
+        485
+      ],
+      "note": "Comparison only. Follow the turning red scarf, pale blue lining and floral pattern.",
+      "file": "portrait/scarf.webp",
+      "sha256": "ac54fff868edaad038425e9298391e71a30c69130a89e0ec4f3b558f2fc7498e",
+      "layer": {
+        "file": "layers/scarf.png",
+        "sha256": "a2b397a0702f3e7c8a67c24ae282d20ccb9c97dccfdf59aefc5c15c3f80cc3f5",
+        "paths": [
+          "M647 875 Q730 826 753 758 Q771 751 780 728 Q794 692 832 717 Q877 751 875 704 Q877 677 893 660 Q915 639 875 629 Q866 663 820 665 Q794 664 792 609 Q817 557 842 570 L861 558 Q849 528 870 512 Q870 481 894 481 Q925 463 949 489 Q961 534 902 519 Q876 512 901 570 Q929 598 937 609 Q935 631 948 625 Q981 631 953 666 L938 669 Q943 695 910 702 Q887 724 926 731 Q948 766 888 785 Q823 781 849 828 Q811 877 774 838 Q756 798 726 859 L700 885Z M824 637 Q815 609 857 603 Q876 600 873 625 Q839 650 824 637Z"
+        ],
+        "coordinateSpace": "original",
+        "fillRule": "evenodd per path, union across paths",
+        "use": "Placement study only. Check the main thangka first. Placement study. Check contour against the full source."
+      },
+      "mainReference": "main-silks"
+    },
+    {
+      "id": "lap",
+      "name": "Folded legs and hem",
+      "group": "portrait",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        145,
+        845,
+        829,
+        350
+      ],
+      "note": "Comparison only. Both upturned soles, the blue sash and the gold-edged red cloth remain visible.",
+      "file": "portrait/lap.webp",
+      "sha256": "553f8dc688c8143ca03cf7bd4b8e6b7eefe4e9a397ef0e64e607e4d50a7a87ba",
+      "mainReference": "main-lap"
+    },
+    {
+      "id": "bracelet",
+      "name": "Wrist and pearl bands",
+      "group": "portrait",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        220,
+        851,
+        103,
+        100
+      ],
+      "note": "Comparison only. Scale of the bracelets against the right wrist.",
+      "file": "portrait/bracelet.webp",
+      "sha256": "f8cf09f39c530e08ba200b5684d8bb1dbb0f371e1319691b3ed33545b8147fc7",
+      "mainReference": "assembly-hands"
+    },
+    {
+      "id": "crimson",
+      "name": "Red cloth motif",
+      "group": "portrait",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        757,
+        931,
+        89,
+        90
+      ],
+      "note": "Comparison only. Sample the small gold floral repeat against the deep red.",
+      "file": "portrait/crimson.webp",
+      "sha256": "87dac3355420d0bf881a0617a0caa116f83f4c68513e993f142d66fec67c2e78",
+      "mainReference": "main-lap"
+    },
+    {
+      "id": "sash",
+      "name": "Blue sash motif",
+      "group": "portrait",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        410,
+        823,
+        126,
+        119
+      ],
+      "note": "Comparison only. Pearl strands and multicolored rosettes at the waist.",
+      "file": "portrait/sash.webp",
+      "sha256": "296785554bf0d6405d23e3b59dc3db201e5fb5d4bbbd524131b7223a8ac02157",
+      "mainReference": "main-lap"
+    },
+    {
+      "id": "vase-palm",
+      "name": "Flower, vase and supporting palm",
+      "group": "vase",
+      "source": "83628",
+      "block": "5-21",
+      "role": "vase reference",
+      "xywh": [
+        472,
+        708,
+        219,
+        231
+      ],
+      "note": "Vase reference · Keep the whole relationship. A red flower rises above the gold collar. The rounded vessel rests on the upturned left palm.",
+      "file": "vase/vase-palm.webp",
+      "sha256": "ce7758bb10d8c1176d9c7846fcdd774f0c4d122e13338dbcaef999741bf7f6c1",
+      "layer": {
+        "file": "layers/vase-palm.png",
+        "sha256": "d0b517446b6d13a07b537531e13feaa877d9525c2ef94f8d42b48232c7706448",
+        "paths": [
+          "M531 767 Q523 762 523 747 L536 751 531 740 545 745 544 735 553 741 561 729 571 740 579 735 578 748 590 743 587 753 597 750 Q592 766 584 771 L595 762  Q596 775 577 783 L582 791 Q621 802 613 864 Q592 863 567 881 L530 880 514 871 Q499 822 527 801 Q537 792 545 790 L543 781 Q526 777 524 762Z",
+          "M513 871 Q503 864 500 862 Q501 871 512 881 Q511 895 533 911 Q555 936 624 906 L663 869 Q661 840 629 835 L611 860 581 867 557 879 533 878 521 870Z"
+        ],
+        "coordinateSpace": "original",
+        "fillRule": "evenodd per path, union across paths",
+        "use": "Placement study only. Check the main thangka first. Placement study. Check contour against the full source."
+      },
+      "mainReference": "assembly-vase",
+      "sharedArtwork": "vase/shared-vase.png"
+    },
+    {
+      "id": "red-flower",
+      "name": "Red flower at the mouth",
+      "group": "vase",
+      "source": "83628",
+      "block": "5-21",
+      "role": "vase reference",
+      "xywh": [
+        507,
+        713,
+        105,
+        84
+      ],
+      "note": "Vase reference · Keep the red petals, warm orange center and small gold setting beneath them. Follow the portrait for the flower.",
+      "file": "vase/red-flower.webp",
+      "sha256": "fc6d7b88c9d2e997d55a3509ab99f520d27c2e6fb8207725261e66a62fbb49d8",
+      "layer": {
+        "file": "layers/red-flower.png",
+        "sha256": "fd15973c658747fea381af317544c623de6684ca2d73e4b4bc971e82b965ea62",
+        "paths": [
+          "M531 767 Q523 762 523 747 L536 751 531 740 545 745 544 735 553 741 561 729 571 740 579 735 578 748 590 743 587 753 597 750 Q592 766 584 771 Q556 785 531 767Z"
+        ],
+        "coordinateSpace": "original",
+        "fillRule": "evenodd per path, union across paths",
+        "use": "Placement study only. Check the main thangka first. Placement study. Check contour against the full source."
+      },
+      "mainReference": "assembly-vase",
+      "sharedArtwork": "vase/shared-vase.png"
+    },
+    {
+      "id": "vase",
+      "name": "Flower-topped longevity vase",
+      "group": "vase",
+      "source": "83628",
+      "block": "5-21",
+      "role": "vase reference",
+      "xywh": [
+        492,
+        714,
+        139,
+        184
+      ],
+      "note": "Vase reference · Preserve the short neck, round gold body and row of petals at the base. The hand covers part of the lower edge.",
+      "file": "vase/vase.webp",
+      "sha256": "3ea9c68ee2d9201f4cd3a5a835d3f0f99924bffa373bf3b6c48ffe105afe6cef",
+      "layer": {
+        "file": "layers/vase.png",
+        "sha256": "813a87fb663993484885911e081c15b0fc1507ae1a4b8453f9c2986afec54dea",
+        "paths": [
+          "M531 767 Q523 762 523 747 L536 751 531 740 545 745 544 735 553 741 561 729 571 740 579 735 578 748 590 743 587 753 597 750 Q592 766 584 771 L595 762  Q596 775 577 783 L582 791 Q621 802 613 864 Q592 863 567 881 L530 880 514 871 Q499 822 527 801 Q537 792 545 790 L543 781 Q526 777 524 762Z"
+        ],
+        "coordinateSpace": "original",
+        "fillRule": "evenodd per path, union across paths",
+        "use": "Placement study only. Check the main thangka first. Placement study. Check contour against the full source."
+      },
+      "mainReference": "assembly-vase",
+      "sharedArtwork": "vase/shared-vase.png"
+    },
+    {
+      "id": "support",
+      "name": "Left palm and wrist",
+      "group": "vase",
+      "source": "83628",
+      "block": "5-21",
+      "role": "vase reference",
+      "xywh": [
+        482,
+        826,
+        201,
+        104
+      ],
+      "note": "Vase reference · The wrist bends inward at the lap. The hand supports the vessel from below.",
+      "file": "vase/support.webp",
+      "sha256": "fd19bbd46314856f922213adc23b9b7b3c4f484a26d250f026296e0966788381",
+      "mainReference": "assembly-vase",
+      "sharedArtwork": "vase/shared-vase.png"
+    },
+    {
+      "id": "vase-neck",
+      "name": "Flower and gold collar",
+      "group": "vase",
+      "source": "83628",
+      "block": "5-21",
+      "role": "vase reference",
+      "xywh": [
+        500,
+        720,
+        162,
+        113
+      ],
+      "note": "Vase reference · Check the interval between the bloom and the vessel. The gold curves trail toward the figure’s left.",
+      "file": "vase/vase-neck.webp",
+      "sha256": "b936fd4df18610da3fb8b66f16a8bfa4953909a0a452b35326734bd6e5b3f7f9",
+      "mainReference": "assembly-vase",
+      "sharedArtwork": "vase/shared-vase.png"
+    },
+    {
+      "id": "left-arm",
+      "name": "Left arm in context",
+      "group": "vase",
+      "source": "83628",
+      "block": "5-21",
+      "role": "vase reference",
+      "xywh": [
+        476,
+        571,
+        298,
+        368
+      ],
+      "note": "Vase reference · Follow the arm from the sleeve to the palm before placing the vase.",
+      "file": "vase/left-arm.webp",
+      "sha256": "4fb1b8d429c77cc0e08bb934886be38c9b3891f2d771ab1e632701643b4c5c11",
+      "mainReference": "assembly-vase",
+      "sharedArtwork": "vase/shared-vase.png"
+    },
+    {
+      "id": "hook-full",
+      "name": "Jeweled hook and grip",
+      "group": "hook",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        84,
+        323,
+        255,
+        766
+      ],
+      "note": "Comparison only. Compare the continuous gold mount, upper setting and lower finial. Follow 83938 for scale and orientation.",
+      "file": "hook/hook-full.webp",
+      "sha256": "e0ff51d44507b7539f826ee0213a99d7451a90c379a616dae4d916de6b26f50e",
+      "layer": {
+        "file": "layers/hook-full.png",
+        "sha256": "014e69fa6c6e15ee6a54e7087e0904b90f619febe19c9e06374ccb54c7217eeb",
+        "paths": [
+          "M98 454 Q107 454 109 439 C114 412 146 411 156 430 C164 445 148 478 157 488 L166 481 Q164 469 179 453 Q195 460 191 481 Q209 476 224 489 Q215 506 191 504 L185 509 193 552 187 552 185 547 C135 558 100 515 122 470 C149 429 119 424 114 450 Q109 458 98 454Z M159 492 Q157 500 165 509 Q161 519 182 544 L177 508 165 508Z",
+          "M183 507 L188 507 270 1062 Q281 1080 267 1087 Q254 1085 260 1062 L263 1061Z",
+          "M234 916 Q248 878 286 881 L299 906 Q297 925 285 929 L291 969 Q310 985 308 998 L306 1020 Q298 1024 298 1005 L292 992 Q291 1022 279 1037 L270 1053 264 1047 273 1029 251 1037 Q244 1031 260 1020 L249 1016 Q245 1004 229 1000 Q199 964 234 916Z"
+        ],
+        "coordinateSpace": "original",
+        "fillRule": "evenodd per path, union across paths",
+        "use": "Placement study only. Check the main thangka first. The fine streamers are available in the unmasked crop. A few painted crossings remain on the shaft."
+      },
+      "mainReference": "assembly-hook"
+    },
+    {
+      "id": "hook-head",
+      "name": "Curved head and jewel cluster",
+      "group": "hook",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        86,
+        404,
+        157,
+        167
+      ],
+      "note": "Comparison only. The gold mount connects the blade to the staff and runs over the blade. Compare the jeweled fitting with 83938.",
+      "file": "hook/hook-head.webp",
+      "sha256": "2bd9a5959133eb3d579e5e4d88304b527c880a4328084e56e04a1f3ee3670a88",
+      "layer": {
+        "file": "layers/hook-head.png",
+        "sha256": "e274f017a498118d9f6c07269414efd2770b2d849880e192b7dc87d450fa7670",
+        "paths": [
+          "M98 454 Q107 454 109 439 C114 412 146 411 156 430 C164 445 148 478 157 488 L166 481 Q164 469 179 453 Q195 460 191 481 Q209 476 224 489 Q215 506 191 504 L185 509 193 552 187 552 185 547 C135 558 100 515 122 470 C149 429 119 424 114 450 Q109 458 98 454Z M159 492 Q157 500 165 509 Q161 519 182 544 L177 508 165 508Z"
+        ],
+        "coordinateSpace": "original",
+        "fillRule": "evenodd per path, union across paths",
+        "use": "Placement study only. Check the main thangka first. Placement study. Check contour against the full source."
+      },
+      "hook": {
+        "direction": "center",
+        "family": "Ratna",
+        "emblem": "Jewels"
+      },
+      "mainReference": "assembly-hook"
+    },
+    {
+      "id": "hook-jewels",
+      "name": "Red jewels and gold mounts",
+      "group": "hook",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        148,
+        441,
+        87,
+        91
+      ],
+      "note": "Comparison only. One red jewel points up and the other points outward. This is where each directional family places its own emblem.",
+      "file": "hook/hook-jewels.webp",
+      "sha256": "f1ad944d82f87e7b44f5a549b35be7ea8d38b02463e6aafb20f868ac470e8872",
+      "mainReference": "assembly-hook"
+    },
+    {
+      "id": "hook-streamers",
+      "name": "Lavender streamers",
+      "group": "hook",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        87,
+        321,
+        267,
+        354
+      ],
+      "note": "Comparison only. Ribbon construction study. Use the compact ribbon arrangement and colors of 83938.",
+      "file": "hook/hook-streamers.webp",
+      "sha256": "c517aa1cf58c87c3bc069dbd3a69cffed0d897ab33cbaf1bf8f8bfbef371e5e8",
+      "mainReference": "assembly-hook"
+    },
+    {
+      "id": "hook-grip",
+      "name": "Right hand and shaft",
+      "group": "hook",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        194,
+        856,
+        134,
+        232
+      ],
+      "note": "Comparison only. See the ornament below the fingers. Each shaft ends with its own family emblem.",
+      "file": "hook/hook-grip.webp",
+      "sha256": "0b929cb1d73c6b85837aac50a1b452d22646f664a3e8099e42409d19c9c976b4",
+      "layer": {
+        "file": "layers/hook-grip.png",
+        "sha256": "77337be6e650ac9bbb69c814e808395aeae4aae1250dcae6c22585d25eabb1a4",
+        "paths": [
+          "M234 916 Q248 878 286 881 L299 906 Q297 925 285 929 L291 969 Q310 985 308 998 L306 1020 Q298 1024 298 1005 L292 992 Q291 1022 279 1037 L270 1053 264 1047 273 1029 251 1037 Q244 1031 260 1020 L249 1016 Q245 1004 229 1000 Q199 964 234 916Z",
+          "M183 507 L188 507 270 1062 Q281 1080 267 1087 Q254 1085 260 1062 L263 1061Z"
+        ],
+        "coordinateSpace": "original",
+        "fillRule": "evenodd per path, union across paths",
+        "use": "Placement study only. Check the main thangka first. Placement study. Check contour against the full source."
+      },
+      "mainReference": "assembly-hook"
+    },
+    {
+      "id": "right-arm",
+      "name": "Lowered right arm",
+      "group": "hook",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        186,
+        544,
+        284,
+        534
+      ],
+      "note": "Comparison only. The elbow is slightly bent and the wrist falls toward the knee.",
+      "file": "hook/right-arm.webp",
+      "sha256": "e568629e446f11ade82105d0e4c5fe2c74d95c3e36150b57bf370435ae5ac65f",
+      "mainReference": "assembly-hook"
+    },
+    {
+      "id": "halo",
+      "name": "Blue head halo",
+      "group": "setting",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        317,
+        100,
+        495,
+        475
+      ],
+      "note": "Comparison only. Blue portrait halo for comparison. The main thangka shows a warm orange-red halo.",
+      "file": "setting/halo.webp",
+      "sha256": "db55581b73cdce002c8edee086d95530da703c783206bf4c9b0d4aee0aae7f22",
+      "mainReference": "main-halo"
+    },
+    {
+      "id": "aureole",
+      "name": "Circular surround",
+      "group": "setting",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        41,
+        63,
+        1046,
+        1030
+      ],
+      "note": "Comparison only. Compare the large pale arc with the smaller blue head halo.",
+      "file": "setting/aureole.webp",
+      "sha256": "cb97e3256c952130224bb3890e2da13b3301777f17961f991643fb6c4f310dd2",
+      "mainReference": "assembly-center"
+    },
+    {
+      "id": "white-lotus",
+      "name": "Lotus and cloud base",
+      "group": "setting",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        45,
+        980,
+        1015,
+        485
+      ],
+      "note": "Comparison only. Petal construction only. Use the multicolored lotus in 83938.",
+      "file": "setting/white-lotus.webp",
+      "sha256": "cfc11982b9c0aba50fc9321723dce6d922648242fc2345ebd40818d7c18fc8cc",
+      "mainReference": "assembly-seat"
+    },
+    {
+      "id": "petals",
+      "name": "Petals and red hem",
+      "group": "setting",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        397,
+        1035,
+        420,
+        296
+      ],
+      "note": "Comparison only. The hem falls between several layers of petals.",
+      "file": "setting/petals.webp",
+      "sha256": "594756091553160ba3cdb42e4d26db7a109829c89aa456971f51c51867c86360",
+      "mainReference": "assembly-seat"
+    },
+    {
+      "id": "cloud-top",
+      "name": "Upper clouds and discs",
+      "group": "setting",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        108,
+        12,
+        842,
+        196
+      ],
+      "note": "Comparison only. Cloud and sky ornament above the blue halo.",
+      "file": "setting/cloud-top.webp",
+      "sha256": "488e72735c351442cdef8a56fe82c2a4e0142168963bd3d38f49a7e2d82d5f1c",
+      "mainReference": "upper-row"
+    },
+    {
+      "id": "cloud-base",
+      "name": "Lower cloud scroll",
+      "group": "setting",
+      "source": "83628",
+      "block": "5-21",
+      "role": "comparison",
+      "xywh": [
+        0,
+        1251,
+        395,
+        249
+      ],
+      "note": "Comparison only. A cooling blue scroll along the foot of the lotus.",
+      "file": "setting/cloud-base.webp",
+      "sha256": "72801a215adeedd7da0b2d17e9ec916e267254f274d2ee376b384307e22aed97",
+      "mainReference": "assembly-seat"
+    },
+    {
+      "id": "achala",
+      "name": "East · Achala",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 88596",
+      "block": "5-23",
+      "xywh": [
+        32,
+        1968,
+        784,
+        736
+      ],
+      "note": "Comparison only. Use the raised sword arm. The other hand is drawn inward and supplies no striking hook.",
+      "file": "protectors/achala-88596.jpg",
+      "credit": "Photograph © 2003 Anna Maria Rossi & Fabio Rossi. Via Himalayan Art Resources, item 88596.",
+      "url": "https://www.himalayanart.org/items/88596/images/primary#32,-2704,816,-1968",
+      "repositorySource": "har-88596/details/lower-left.jpg",
+      "sha256": "76aa6428ac2656f9092bf79676cdb0baa6d6b0132d76d1d6e0c15a1609541082",
+      "layer": {
+        "file": "layers/achala.png",
+        "sha256": "fed0bd36bbec5938f1a62a79ec7caa4aa3ca6c262338e2314da90d3818d9c9de",
+        "paths": [
+          "M18 148 122 199 178 138 142 73 219 112 304 35 281 7 430 52 468 89 510 186 471 160 534 243 576 158 585 273 642 320 594 370 645 441 592 435 631 523 779 408 722 532 646 592 644 651 572 651 602 724 208 723 37 622 95 614 24 487 147 527 27 385 172 427 71 266 173 310 71 235Z"
+        ],
+        "coordinateSpace": "crop",
+        "fillRule": "evenodd per path, union across paths",
+        "use": "Placement study only. Check the main thangka first. Pose silhouette with flame field. Check implements against 5-23."
+      },
+      "guide": "East · Blue Achala raises a sword and strikes with a hook.",
+      "mainReference": "achala-main"
+    },
+    {
+      "id": "achala-sword",
+      "name": "Sword hand and point",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 88596",
+      "block": "5-23",
+      "xywh": [
+        64,
+        2000,
+        320,
+        272
+      ],
+      "note": "Comparison only. The sword angles over the head.",
+      "file": "protectors/achala-sword-88596.jpg",
+      "credit": "Photograph © 2003 Anna Maria Rossi & Fabio Rossi. Via Himalayan Art Resources, item 88596.",
+      "url": "https://www.himalayanart.org/items/88596/images/primary#64,-2272,384,-2000",
+      "repositorySource": "har-88596/details/dark-blade.jpg",
+      "sha256": "e31fa202c10f8e21aabf1fbfb500d7c99850c66770230170e1069ae49ac612de",
+      "guide": "East · Blue Achala raises a sword and strikes with a hook.",
+      "mainReference": "achala-main"
+    },
+    {
+      "id": "achala-hook",
+      "name": "Hook profile on a different figure",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 88596",
+      "block": "5-23",
+      "xywh": [
+        48,
+        1216,
+        224,
+        320
+      ],
+      "note": "Comparison only. Borrow the returning curve only. This is a different protector holding the hook high.",
+      "file": "protectors/achala-hook-88596.jpg",
+      "credit": "Photograph © 2003 Anna Maria Rossi & Fabio Rossi. Via Himalayan Art Resources, item 88596.",
+      "url": "https://www.himalayanart.org/items/88596/images/primary#48,-1536,272,-1216",
+      "repositorySource": "har-88596/details/hook.jpg",
+      "sha256": "bf48b2fca4d38990c273a54b8901d2345af0e9839a39a52350090dd06cc1d358",
+      "guide": "East · Blue Achala raises a sword and strikes with a hook.",
+      "mainReference": "achala-main"
+    },
+    {
+      "id": "achala-extension",
+      "name": "Extended arm",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 24692",
+      "block": "5-23",
+      "xywh": [
+        48,
+        1904,
+        352,
+        432
+      ],
+      "note": "Comparison only. Use the outward reach of the lower arm. Its loop does not establish a hook.",
+      "file": "protectors/achala-extension-24692.jpg",
+      "credit": "Image courtesy of Private Collections. Via Himalayan Art Resources, item 24692.",
+      "url": "https://www.himalayanart.org/items/24692/images/primary#48,-2336,400,-1904",
+      "repositorySource": "har-24692/details/blue-protector.jpg",
+      "sha256": "56a8770818f3eb9ca218b396bf5ea5394e12182079439ac80648edccea449214",
+      "guide": "East · Blue Achala raises a sword and strikes with a hook.",
+      "mainReference": "achala-main"
+    },
+    {
+      "id": "humkara",
+      "name": "South · Humkara",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 89008",
+      "block": "5-23",
+      "xywh": [
+        218,
+        1475,
+        433,
+        625
+      ],
+      "note": "Comparison only. Best two-hand pose. One fist is raised and the low hand carries a lasso. The jewel shape is uncertain.",
+      "file": "protectors/humkara-89008.png",
+      "credit": "Image courtesy of Private Collections via Himalayan Art Resources, item 89008.",
+      "url": "https://www.himalayanart.org/items/89008/images/primary#218,-2100,651,-1475",
+      "repositorySource": "har-89008/details/yellow-protector.png",
+      "sha256": "d04b5a8f9057eeebe46f55b74b7e7d1ef11204ffde8d6b003ffcb114aad65564",
+      "layer": {
+        "file": "layers/humkara.png",
+        "sha256": "8fcd5829bdca3657902f440cfa6c6a64d0adab56bd992554183cd46767ce6256",
+        "paths": [
+          "M72 180 113 156 130 111 161 134 212 60 232 81 295 25 300 58 324 48 352 102 345 133 399 176 424 259 402 319 387 357 424 404 380 422 Q422 458 374 479 Q241 512 124 471 Q87 456 113 422 L75 369 61 305Z"
+        ],
+        "coordinateSpace": "crop",
+        "fillRule": "evenodd per path, union across paths",
+        "use": "Placement study only. Check the main thangka first. Pose silhouette with flame field. Check implements against 5-23."
+      },
+      "guide": "South · Yellow Humkara raises a jewel and binds with a lasso.",
+      "mainReference": "humkara-main"
+    },
+    {
+      "id": "humkara-grip",
+      "name": "Raised fist",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 23947",
+      "block": "5-23",
+      "xywh": [
+        448,
+        1536,
+        224,
+        240
+      ],
+      "note": "Comparison only. Use the grip. The small gold form is hard to identify.",
+      "file": "protectors/humkara-grip-23947.jpg",
+      "credit": "Image courtesy of Private Collections. Via Himalayan Art Resources, item 23947.",
+      "url": "https://www.himalayanart.org/items/23947/images/primary#448,-1776,672,-1536",
+      "repositorySource": "har-23947/details/raised-object.jpg",
+      "sha256": "3e6b969c5efd8574872952718271b5324eabafec6c583f1d0ea019a02fd80943",
+      "guide": "South · Yellow Humkara raises a jewel and binds with a lasso.",
+      "mainReference": "humkara-main"
+    },
+    {
+      "id": "humkara-lasso",
+      "name": "Doubled lasso",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 100024",
+      "block": "5-23",
+      "xywh": [
+        2032,
+        3504,
+        448,
+        592
+      ],
+      "note": "Comparison only. White loop above the hand and two strands below.",
+      "file": "protectors/humkara-lasso-100024.jpg",
+      "credit": "Photograph © 2004 Rubin Museum of Art. Via Himalayan Art Resources, item 100024.",
+      "url": "https://www.himalayanart.org/items/100024/images/primary#2032,-4096,2480,-3504",
+      "repositorySource": "har-100024/details/yellow-hand.jpg",
+      "sha256": "9bce11416ea240060885a91806d460224c76141f1e10f653bcc9206272f22dd5",
+      "guide": "South · Yellow Humkara raises a jewel and binds with a lasso.",
+      "mainReference": "humkara-main"
+    },
+    {
+      "id": "humkara-ends",
+      "name": "Lasso and trailing ends",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 89008",
+      "block": "5-23",
+      "xywh": [
+        486,
+        1733,
+        148,
+        167
+      ],
+      "note": "Comparison only. Compare with the full yellow figure.",
+      "file": "protectors/humkara-ends-89008.webp",
+      "credit": "Image courtesy of Private Collections via Himalayan Art Resources, item 89008.",
+      "url": "https://www.himalayanart.org/items/89008/images/primary#486,-1900,634,-1733",
+      "repositorySource": "har-89008/details/lasso.webp",
+      "sha256": "d4d0d8247f572f5486aa16ffc10953effeff324181f854826fe713d3cfa6c6cd",
+      "guide": "South · Yellow Humkara raises a jewel and binds with a lasso.",
+      "mainReference": "humkara-main"
+    },
+    {
+      "id": "niladandin",
+      "name": "West · Niladandin",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 89008",
+      "block": "5-23",
+      "xywh": [
+        1935,
+        1525,
+        406,
+        487
+      ],
+      "note": "Comparison only. Use the diagonal raised arm and the lower hand beside the hip. Follow the verse for the skull mace and chain.",
+      "file": "protectors/niladandin-89008.webp",
+      "credit": "Image courtesy of Private Collections via Himalayan Art Resources, item 89008.",
+      "url": "https://www.himalayanart.org/items/89008/images/primary#1935,-2012,2341,-1525",
+      "repositorySource": "har-89008/details/red-protector.webp",
+      "sha256": "dd042a7dd9cf7a15d1260e483c4ec7814dfbe2edac69ae4cf009cc96cdef73ff",
+      "layer": {
+        "file": "layers/niladandin.png",
+        "sha256": "9a38f4f375dcc1b092cae8e34a3fb762bd7a39a8536ecf682cffe51c9a7fdb78",
+        "paths": [
+          "M16 291 30 178 74 132 102 67 149 84 167 24 203 75 237 53 261 86 296 101 313 148 352 159 388 226 364 238 394 280 364 348 369 369 335 425 309 426 Q337 452 284 472 L84 480 Q27 475 55 431 L77 422 38 365Z"
+        ],
+        "coordinateSpace": "crop",
+        "fillRule": "evenodd per path, union across paths",
+        "use": "Placement study only. Check the main thangka first. Pose silhouette with flame field. Check implements against 5-23."
+      },
+      "guide": "West · Red Niladandin raises a skull-adorned mace and binds with a chain.",
+      "mainReference": "niladandin-main"
+    },
+    {
+      "id": "niladandin-tip",
+      "name": "Upper shaft and tip",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 23947",
+      "block": "5-23",
+      "xywh": [
+        1744,
+        1504,
+        192,
+        272
+      ],
+      "note": "Comparison only. The tip is unclear. No skull shape can be reliably traced.",
+      "file": "protectors/niladandin-tip-23947.jpg",
+      "credit": "Image courtesy of Private Collections. Via Himalayan Art Resources, item 23947.",
+      "url": "https://www.himalayanart.org/items/23947/images/primary#1744,-1776,1936,-1504",
+      "repositorySource": "har-23947/details/staff-tip.jpg",
+      "sha256": "d816f61ec3df37358f9105d78f11ec1a4559f4d29dcddb1a8d0c09c9d7d29922",
+      "guide": "West · Red Niladandin raises a skull-adorned mace and binds with a chain.",
+      "mainReference": "niladandin-main"
+    },
+    {
+      "id": "niladandin-grip",
+      "name": "Lower binding hand",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 89008",
+      "block": "5-23",
+      "xywh": [
+        2165,
+        1763,
+        166,
+        156
+      ],
+      "note": "Comparison only. The pale strands show a grip. Individual chain links remain unconfirmed.",
+      "file": "protectors/niladandin-grip-89008.webp",
+      "credit": "Image courtesy of Private Collections via Himalayan Art Resources, item 89008.",
+      "url": "https://www.himalayanart.org/items/89008/images/primary#2165,-1919,2331,-1763",
+      "repositorySource": "har-89008/details/red-cords.webp",
+      "sha256": "1888872144b1ae997e52c2ba30212bb0912ddd26affa7d852371c49e6748d98a",
+      "guide": "West · Red Niladandin raises a skull-adorned mace and binds with a chain.",
+      "mainReference": "niladandin-main"
+    },
+    {
+      "id": "niladandin-rod",
+      "name": "Club silhouette on another figure",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 88596",
+      "block": "5-23",
+      "xywh": [
+        2144,
+        1120,
+        272,
+        304
+      ],
+      "note": "Comparison only. A different figure holds this solid red rod. Use it for the mass of a club only.",
+      "file": "protectors/niladandin-rod-88596.jpg",
+      "credit": "Photograph © 2003 Anna Maria Rossi & Fabio Rossi. Via Himalayan Art Resources, item 88596.",
+      "url": "https://www.himalayanart.org/items/88596/images/primary#2144,-1424,2416,-1120",
+      "repositorySource": "har-88596/details/red-rod.jpg",
+      "sha256": "5fda6eb5db9b8ed8a293ae8354aabeb65958c7701e236dabe3caa26e62c0e9f2",
+      "guide": "West · Red Niladandin raises a skull-adorned mace and binds with a chain.",
+      "mainReference": "niladandin-main"
+    },
+    {
+      "id": "mahabala",
+      "name": "North · Mahabala",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 23947",
+      "block": "5-23",
+      "xywh": [
+        1787,
+        2047,
+        426,
+        609
+      ],
+      "note": "Comparison only. Use the raised shaft pose. Keep the body smoke-gray in the final drawing. The painted figure is green.",
+      "file": "protectors/mahabala-23947.png",
+      "credit": "Image courtesy of Private Collections. Via Himalayan Art Resources, item 23947.",
+      "url": "https://www.himalayanart.org/items/23947/images/primary#1787,-2656,2213,-2047",
+      "repositorySource": "har-23947/details/green-protector.png",
+      "sha256": "b51372ee0487a954e463e1c241825d8f61c73bbff3dfdcaae51bd6f26a7b115a",
+      "layer": {
+        "file": "layers/mahabala.png",
+        "sha256": "b40b4faca2addceb9db44535755a7ff437bfa75f08b9ae13f1ae861536be7747",
+        "paths": [
+          "M27 22 120 43 161 30 179 59 220 27 251 69 267 52 300 96 319 64 364 144 381 187 397 170 384 249 403 290 392 340 405 391 371 451 Q420 518 339 526 L129 530 Q77 519 96 471 L41 428 21 338 57 345 11 242 68 257 53 173 34 150 77 123Z"
+        ],
+        "coordinateSpace": "crop",
+        "fillRule": "evenodd per path, union across paths",
+        "use": "Placement study only. Check the main thangka first. Pose silhouette with flame field. Check implements against 5-23."
+      },
+      "guide": "North · Smoke-gray Mahabala raises a trident and rings a bell.",
+      "mainReference": "mahabala-main"
+    },
+    {
+      "id": "mahabala-staff",
+      "name": "Staff angle",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 89008",
+      "block": "5-23",
+      "xywh": [
+        1976,
+        2110,
+        175,
+        180
+      ],
+      "note": "Comparison only. Use the fingers around the shaft. Three distinct prongs remain unclear.",
+      "file": "protectors/mahabala-staff-89008.webp",
+      "credit": "Image courtesy of Private Collections via Himalayan Art Resources, item 89008.",
+      "url": "https://www.himalayanart.org/items/89008/images/primary#1976,-2290,2151,-2110",
+      "repositorySource": "har-89008/details/green-staff.webp",
+      "sha256": "890c8dbc3fd08b88b2866051275b8e0b1e0bd008f57c61b3a04951ff2263d012",
+      "guide": "North · Smoke-gray Mahabala raises a trident and rings a bell.",
+      "mainReference": "mahabala-main"
+    },
+    {
+      "id": "mahabala-lower",
+      "name": "Lower hand position",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 89008",
+      "block": "5-23",
+      "xywh": [
+        2215,
+        2290,
+        117,
+        189
+      ],
+      "note": "Comparison only. The strands do not show a clear bell. Use only the separation of hand and torso.",
+      "file": "protectors/mahabala-lower-89008.webp",
+      "credit": "Image courtesy of Private Collections via Himalayan Art Resources, item 89008.",
+      "url": "https://www.himalayanart.org/items/89008/images/primary#2215,-2479,2332,-2290",
+      "repositorySource": "har-89008/details/green-cords.webp",
+      "sha256": "8e9a7906e3dc0281c11d2ea364203d7e5e77f6561abb5f079ad3347c666aa7c9",
+      "guide": "North · Smoke-gray Mahabala raises a trident and rings a bell.",
+      "mainReference": "mahabala-main"
+    },
+    {
+      "id": "mahabala-color",
+      "name": "Cool gray-blue comparison",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 85708",
+      "block": "5-23",
+      "xywh": [
+        864,
+        944,
+        176,
+        208
+      ],
+      "note": "Comparison only. A color comparison only. The verse calls for a smoky gray.",
+      "file": "protectors/mahabala-color-85708.jpg",
+      "credit": "Photograph © 2004 Museum Associates/LACMA. Via Himalayan Art Resources, item 85708.",
+      "url": "https://www.himalayanart.org/items/85708/images/primary#864,-1152,1040,-944",
+      "repositorySource": "har-85708/details/slate-protector.jpg",
+      "sha256": "d71896161cdc4eba40db6ba8da720cb674a294495fc42854883850e1e3755b64",
+      "guide": "North · Smoke-gray Mahabala raises a trident and rings a bell.",
+      "mainReference": "mahabala-main"
+    },
+    {
+      "id": "tiger",
+      "name": "Tiger skin at the waist",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 100024",
+      "block": "5-23",
+      "xywh": [
+        1456,
+        3680,
+        944,
+        464
+      ],
+      "note": "Comparison only. Compare the stripes and folded skin.",
+      "file": "protectors/tiger-100024.jpg",
+      "credit": "Photograph © 2004 Rubin Museum of Art. Via Himalayan Art Resources, item 100024.",
+      "url": "https://www.himalayanart.org/items/100024/images/primary#1456,-4144,2400,-3680",
+      "repositorySource": "har-100024/details/tiger-skin.jpg",
+      "sha256": "64289547f9529cf7b3440a888589a850a83619b3a10ccc70c604b3a315ac18db",
+      "mainReference": "achala-main"
+    },
+    {
+      "id": "fire",
+      "name": "Wisdom fire",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 89008",
+      "block": "5-23",
+      "xywh": [
+        274,
+        1500,
+        369,
+        340
+      ],
+      "note": "Comparison only. Shape of the flames surrounding a protector.",
+      "file": "protectors/fire-89008.webp",
+      "credit": "Image courtesy of Private Collections via Himalayan Art Resources, item 89008.",
+      "url": "https://www.himalayanart.org/items/89008/images/primary#274,-1840,643,-1500",
+      "repositorySource": "har-89008/details/flame-aureole.webp",
+      "sha256": "7ce0e69a077923fafe6617670e026e0b3eeb18ff49d9963c5a4afab479d0d112",
+      "mainReference": "humkara-main"
+    },
+    {
+      "id": "sun-seat",
+      "name": "Disc and base",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 89008",
+      "block": "5-23",
+      "xywh": [
+        294,
+        1861,
+        323,
+        116
+      ],
+      "note": "Comparison only. Observe the relation of feet, flat disc and lotus.",
+      "file": "protectors/sun-seat-89008.webp",
+      "credit": "Image courtesy of Private Collections via Himalayan Art Resources, item 89008.",
+      "url": "https://www.himalayanart.org/items/89008/images/primary#294,-1977,617,-1861",
+      "repositorySource": "har-89008/details/disc-and-lotus.webp",
+      "sha256": "42ff8183c6d8c764feaa02dc7bdbe569a53808251a891b7f9fc14620ccff7c5e",
+      "mainReference": "niladandin-main"
+    },
+    {
+      "id": "row",
+      "name": "Four-figure comparison",
+      "group": "protectors",
+      "role": "comparison",
+      "source": "HAR 65825",
+      "block": "5-23",
+      "xywh": [
+        64,
+        1184,
+        2064,
+        512
+      ],
+      "note": "Comparison only. Read the spacing and proportions of the four figures together. The implements vary.",
+      "file": "protectors/row-65825.jpg",
+      "credit": "Photograph © 2004 Rubin Museum of Art. Via Himalayan Art Resources, item 65825.",
+      "url": "https://www.himalayanart.org/items/65825/images/primary#64,-1696,2128,-1184",
+      "repositorySource": "har-65825/details/guardian-row.jpg",
+      "sha256": "1ee1551efdcb2999accb5bbcc785ace24f1ae46eac7885cc52709c59c4089cf1",
+      "mainReference": "spacing"
+    }
+  ],
+  "text": "https://github.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/blob/main/1-SOURCES/Translations/bo-immaculate-jewel.md#L531-L579",
+  "flower": "Use one vase for the Mother and all four surrounding Ushnishas. Follow 83628 for the rounded gold body, curled gold lip, red flower and lotus-petal base. Keep the vase free of family emblems. Use 83938 for placement on each left palm. The great ritual vase is a separate object.",
+  "layersNote": "The 17 transparent cutouts are placement studies. Four come from 83938. The portrait and HAR cutouts are secondary. Check every contour, color and implement against the main thangka before drawing.",
+  "peaceful": "Right and left belong to the figure. The right hand holds the family hook and the left a vase of amrita. Follow the curved hook and compact fittings in 83938. A gold mount joins the shaft to the blade and follows its crest. Repeat the family emblem at the lower tip of the staff. Keep the flowers on Padma’s hook small and close to the mount. One bloom projects sideways. Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. The practitioner specified six petals for each open Padma flower and asked for the double vajra to share the axis of its staff.",
+  "protectors": "Follow the four figures in the lower register of 83938. From the viewer’s left they are yellow, blue, smoke-gray and red. Use §5-23 for their implements. Refer to the HAR studies only for a matching grip or contour. The names on those studies describe their intended use.",
+  "coordinates": "xywh gives left, top, width and height in pixels of the source, measured from its upper-left corner. Layer canvases match their crops. Paths in original coordinates need translation by minus left and minus top. Each path is independently clipped before compositing.",
+  "hooks": {
+    "placement": "Follow the curved hook and compact fittings in 83938. A gold mount joins the shaft to the blade and follows its crest. Repeat the family emblem at the lower tip of the staff. Keep the flowers on Padma’s hook small and close to the mount. One bloom projects sideways.",
+    "evidence": "Verse 5-22 gives each figure’s own sign (རང་རྟགས་). The practitioner confirmed the family symbols, the gold mount and the lower ornaments. The practitioner specified six petals for each open Padma flower and asked for the double vajra to share the axis of its staff.",
+    "center": {
+      "id": "assembly-hook",
+      "family": "Ratna",
+      "emblem": "Jewels",
+      "detail": "central-fitting",
+      "artwork": {
+        "svg": {
+          "file": "final-hooks/ratna.svg",
+          "sha256": "02e68ce55e5978972337d142c90ce4d4f24596f76d3a2f6ace69db8319244a51"
+        },
+        "png": {
+          "file": "final-hooks/ratna.png",
+          "sha256": "b92185500bbd1c6bfbe7a9eba520769f7fe8c097177a5650fa90a0d25f2a5fdb"
+        }
+      }
+    },
+    "east": {
+      "id": "vajra-hook",
+      "family": "Vajra",
+      "emblem": "Vajra points",
+      "detail": "vajra-fitting",
+      "artwork": {
+        "svg": {
+          "file": "final-hooks/vajra.svg",
+          "sha256": "a18f530365bb658e4ef7940781dd62d8b4ea8d077f6b752b5a341b7ad8fd6dcb"
+        },
+        "png": {
+          "file": "final-hooks/vajra.png",
+          "sha256": "adccc1964aca038ad95ac311b5013294fd5c8f64c640a86dd1f91f21b4cdf35d"
+        }
+      }
+    },
+    "south": {
+      "id": "sugata-hook",
+      "family": "Buddha (Sugata)",
+      "emblem": "Dharma wheels",
+      "detail": "sugata-fitting",
+      "artwork": {
+        "svg": {
+          "file": "final-hooks/buddha.svg",
+          "sha256": "fce3357d734b59136256b60875b025a5894cfe66b3c74b435ab54c6ad4ec2d8b"
+        },
+        "png": {
+          "file": "final-hooks/buddha.png",
+          "sha256": "84016801a5cb1998b5b2a5ccde255cd5cab16bc3ad84308ff8e9637faeddc9c9"
+        }
+      }
+    },
+    "west": {
+      "id": "padma-hook",
+      "family": "Lotus (Padma)",
+      "emblem": "Lotus flowers",
+      "detail": "padma-fitting",
+      "artwork": {
+        "svg": {
+          "file": "final-hooks/padma.svg",
+          "sha256": "8cff49d1aa5430dbf7fe3240ada1227440cddeb7d31d8add8103a12278dc8087"
+        },
+        "png": {
+          "file": "final-hooks/padma.png",
+          "sha256": "f9bc381f290c0ccb01d0102a7150a960e2e4ac52c0d92beb10040bd9c72c13c0"
+        }
+      }
+    },
+    "north": {
+      "id": "karma-hook",
+      "family": "Karma",
+      "emblem": "A double vajra (crossed vajra)",
+      "detail": "karma-fitting",
+      "artwork": {
+        "svg": {
+          "file": "final-hooks/karma.svg",
+          "sha256": "af6fcfe0a4e8c0f07ddbab8bf42b1c4a2fb5c198b1d62163e85a25ca0fa52696"
+        },
+        "png": {
+          "file": "final-hooks/karma.png",
+          "sha256": "a51ea0046c1edb97c478fdaadb5733cf1edaeeaadfff8feae2e43f08aa13af6c"
+        }
+      }
+    },
+    "artwork": {
+      "master": {
+        "file": "final-hooks/five-hooks.svg",
+        "sha256": "5a0b95c19fa1f5ee923477c721f1f9fa202fe68beeb16383504a0ca6297ef261"
+      },
+      "transparent": {
+        "file": "final-hooks/five-hooks.png",
+        "sha256": "441755116459de792d7c0271b4bb19a80746d67e1a2698b7ecce74382e9f1054"
+      },
+      "painted": {
+        "file": "final-hooks/five-hooks-painted.png",
+        "sha256": "cc1228522adbd6639fb3e0d0a3ea820fd6651ca3e30c81d6115795359501418b"
+      },
+      "archive": {
+        "file": "final-hooks/five-hooks-individual.zip",
+        "sha256": "d76aa2dfd22ad18446997c42b26c47625bb1292fb9b662712a1fb74a86f2fd98"
+      }
+    }
+  },
+  "primarySource": "83938",
+  "direction": "Use 83938 for the full assembly, colors, postures, hand positions and relative scale. Use the single-deity portrait 83628 for the shared hand-held vase. For the remaining details consult other paintings only where they agree with 83938.",
+  "sharedVase": {
+    "file": "vase/shared-vase.png",
+    "sha256": "422415fccd27de0ba6250351b2b7892e3f921b1cb7f3c648dcb34d721d4b6131",
+    "source": "83628",
+    "detail": "vase-palm",
+    "type": "illustration",
+    "families": [
+      "Ratna",
+      "Vajra",
+      "Buddha",
+      "Padma",
+      "Karma"
+    ],
+    "usage": "Use one vase for the Mother and all four surrounding Ushnishas. Follow 83628 for the rounded gold body, curled gold lip, red flower and lotus-petal base. Keep the vase free of family emblems. Use 83938 for placement on each left palm. The great ritual vase is a separate object."
+  },
+  "directionalArtwork": {
+    "scene": "F06",
+    "block": "5-22",
+    "status": "draft",
+    "type": "illustration",
+    "mainReference": "83938",
+    "sharedVase": "vase/shared-vase.png",
+    "orientationNote": "Inward means toward the face. Blade positions are interpreted from the painting.",
+    "figures": [
+      {
+        "file": "directional/east-vajra.png",
+        "sha256": "bd94cc187dc64d433150ac255d3cce60b1df09f9060983c670b177413e4da944",
+        "direction": "east",
+        "referenceId": "vajra",
+        "hookId": "vajra-hook",
+        "blade": "inward",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "file": "directional/south-sugata.png",
+        "sha256": "793dbde59cef803305288f4a22de5313b17a27226587d38383ba82d41b58e792",
+        "direction": "south",
+        "referenceId": "sugata",
+        "hookId": "sugata-hook",
+        "blade": "inward",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "file": "directional/west-padma.png",
+        "sha256": "387cd1c29d4b78a87eddced6e17742d5f7b0233f87fe1a863b341efe83802ee9",
+        "direction": "west",
+        "referenceId": "padma",
+        "hookId": "padma-hook",
+        "blade": "outward",
+        "width": 1122,
+        "height": 1402
+      },
+      {
+        "file": "directional/north-karma.png",
+        "sha256": "6a0d6b31382f58bf68abaaaffd96a738ed26ec0ab0e5df47f318291d7875da4c",
+        "direction": "north",
+        "referenceId": "karma",
+        "hookId": "karma-hook",
+        "blade": "outward",
+        "width": 1122,
+        "height": 1402
+      }
+    ],
+    "archive": {
+      "file": "directional/four-directional-ushnishas.zip",
+      "sha256": "af194e67280eacfb43c68ededafd170952c3cf1e15a02e0553b84a6f178e64f8"
+    }
+  },
+  "protectorStudy": {
+    "scene": "F07",
+    "block": "5-23",
+    "sheet": {
+      "file": "protectors/four-protectors-en.jpg",
+      "sha256": "6192e43843db1cbae680a9ae64df81ffce482c73a14e19968a8782516828df98"
+    },
+    "offline": {
+      "file": "protectors/protector-references-en.zip",
+      "sha256": "080b7a62ec5329469000fba740dba98d44cf5b61ccb03ce5e1691714b4fdf9e7"
+    }
+  },
+  "handoff": "handoff-en.md",
+  "story": "visualization-story-en.md"
+}
