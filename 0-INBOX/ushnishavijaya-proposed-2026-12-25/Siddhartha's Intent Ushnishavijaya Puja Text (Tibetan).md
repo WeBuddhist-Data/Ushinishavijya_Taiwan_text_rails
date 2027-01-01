@@ -195,7 +195,7 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 
 ![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^1-5-1]]
 
-ཁྲིམས་ཀྱི་ཚུལ་ཁྲིམས་སྐྱོན་མེད་ཅིང༌།
+ཁྲིམས་ཀྱི་ཚུལ་ཁྲིམས་སྐྱོན་མེད་ཅིང༌། །
 ཁྲིམས་རྣམ་པར་དག་དང་ལྡན། །
 རློམ་སེམས་མེད་པའི་ཚུལ་ཁྲིམས་ཀྱིས། །
 ཚུལ་ཁྲིམས་ཕ་རོལ་ཕྱིན་རྫོགས་ཤོག ། ^1-5-1
@@ -232,7 +232,7 @@ aligned_to_edition_id: cwCmIbS4nMQVmxIP9LjgL
 ![[0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md#^2-1-5]]
 
 སེམས་ཅན་ཐམས་ཅད་ཀྱི་སྟོན་པ།
-བྱང་ཆུབ་སེམས་དཔའ་རྣམས་ཀྱི་ཡབ། ། འཕགས་པའི་
+བྱང་ཆུབ་སེམས་དཔའ་རྣམས་ཀྱི་ཡབ། འཕགས་པའི་
 གང་ཟག་རྣམས་ཀྱི་རྒྱལ་པོ། མྱ་ངན་ལས་འདས་པའི་
 གྲོང་ཁྱེར་དུ་འགྲོ་བ་རྣམས་ཀྱི་དེད་དཔོན། ^2-1-5
 
