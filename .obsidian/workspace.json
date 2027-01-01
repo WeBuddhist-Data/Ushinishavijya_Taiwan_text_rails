@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).md",
+                "file": "0-INBOX/ushnishavijaya-proposed-2027-01-02/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -75,7 +75,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Great Compassion ",
+                "query": "ཐུགས་རྗེ་ཆེན་པོའི་གཟུངས",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -96,11 +96,12 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 450.8333435058594
+    "width": 512.1666870117188
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -220,6 +221,7 @@
   },
   "active": "a99fc0a341b15e43",
   "lastOpenFiles": [
+    "0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).md",
     "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).md",
     "4-SYSTEM/Skills/translation-pipeline/scripts/verify_transclusions.py",
     "4-SYSTEM/Skills/translation-pipeline/scripts/termbase_assemble.py",
@@ -259,7 +261,6 @@
     "0-INBOX/ushnishavijaya-proposed-2027-01-02/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md",
     "0-INBOX/ushnishavijaya-proposed-2027-01-02/block-id-map.md",
     "0-INBOX/ushnishavijaya-proposed-2026-12-25/block-id-map.md",
-    "0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Tibetan).md",
     "0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (English).md",
     "0-INBOX/ushnishavijaya-proposed-2026-12-25/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md",
     "4-SYSTEM/Skills/keyword-extractor/SKILL.md",
