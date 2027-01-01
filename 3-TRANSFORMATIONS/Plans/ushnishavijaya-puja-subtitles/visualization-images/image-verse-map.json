@@ -2,8 +2,8 @@
  "about": "Which picture to show at which verse of the Ushnishavijaya puja text. Show a row from start_verse to end_verse (inclusive). Rows are in display order; when several rows have the same verses, show them one after another in that order. Verse ids are the block ids of the puja text without the leading ^. Full address of a picture = base_url + image. seconds = about how long to show the row at the usual chanting pace (measured on the 25 and 26 December 2026 pujas; the time of each verse is shared equally between the rows that cover it); use it to step through rows that share a verse, and move on when the verse changes, except that no picture is shown for less than min_seconds: if a verse ends sooner, finish its pictures at min_seconds each and catch up during the next verse. Pictures are gray sketches for now; final pictures will replace them later (kind changes to final and image gets a new path).",
  "base_url": "https://raw.githubusercontent.com/WeBuddhist-Data/Ushinishavijya_Taiwan_text_rails/main/3-TRANSFORMATIONS/Plans/ushnishavijaya-puja-subtitles/visualization-images/",
  "min_seconds": 3,
- "version": "ea873565b9c1",
- "generated": "2027-01-01T17:59:47Z",
+ "version": "f5ba696d26a6",
+ "generated": "2027-01-01T18:29:38Z",
  "rows": [
   {
    "image_id": "01",
@@ -372,18 +372,8 @@
    "start_verse": "6-2-10",
    "end_verse": "6-2-10",
    "title": "East: blue Vajra Uṣṇīṣa, full screen",
-   "seconds": 4.0,
+   "seconds": 6.0,
    "order": 37
-  },
-  {
-   "image_id": "13-2",
-   "image": "sketches/13-2.webp",
-   "kind": "sketch",
-   "start_verse": "6-2-10",
-   "end_verse": "6-2-10",
-   "title": "East: now in her place in the mandala",
-   "seconds": 4.0,
-   "order": 38
   },
   {
    "image_id": "13-3",
@@ -392,18 +382,8 @@
    "start_verse": "6-2-10",
    "end_verse": "6-2-10",
    "title": "South: white Sugata Uṣṇīṣa, full screen",
-   "seconds": 4.0,
-   "order": 39
-  },
-  {
-   "image_id": "13-4",
-   "image": "sketches/13-4.webp",
-   "kind": "sketch",
-   "start_verse": "6-2-10",
-   "end_verse": "6-2-10",
-   "title": "South: now in her place in the mandala",
-   "seconds": 4.0,
-   "order": 40
+   "seconds": 6.0,
+   "order": 38
   },
   {
    "image_id": "13-5",
@@ -412,8 +392,8 @@
    "start_verse": "6-2-10",
    "end_verse": "6-2-10",
    "title": "West: red Padma Uṣṇīṣa, full screen",
-   "seconds": 4.0,
-   "order": 41
+   "seconds": 6.0,
+   "order": 39
   },
   {
    "image_id": "13-6",
@@ -422,8 +402,8 @@
    "start_verse": "6-2-10",
    "end_verse": "6-2-10",
    "title": "West: now in her place in the mandala",
-   "seconds": 4.0,
-   "order": 42
+   "seconds": 6.0,
+   "order": 40
   },
   {
    "image_id": "13-7",
@@ -433,7 +413,7 @@
    "end_verse": "6-2-12",
    "title": "North: green Karma Uṣṇīṣa, full screen",
    "seconds": 18.2,
-   "order": 43
+   "order": 41
   },
   {
    "image_id": "13-8",
@@ -443,7 +423,7 @@
    "end_verse": "6-2-12",
    "title": "North: now in her place in the mandala",
    "seconds": 18.2,
-   "order": 44
+   "order": 42
   },
   {
    "image_id": "14-1",
@@ -452,8 +432,8 @@
    "start_verse": "6-2-13",
    "end_verse": "6-2-13",
    "title": "East: blue Acala, sword and hook, full screen",
-   "seconds": 6.1,
-   "order": 45
+   "seconds": 8.1,
+   "order": 43
   },
   {
    "image_id": "14-2",
@@ -462,28 +442,28 @@
    "start_verse": "6-2-13",
    "end_verse": "6-2-13",
    "title": "East: now in his place in the mandala",
-   "seconds": 6.1,
-   "order": 46
+   "seconds": 8.1,
+   "order": 44
   },
   {
    "image_id": "14-3",
    "image": "sketches/14-3.webp",
    "kind": "sketch",
    "start_verse": "6-2-13",
-   "end_verse": "6-2-14",
+   "end_verse": "6-2-13",
    "title": "South: yellow Ṭakkirāja, jewel and lasso, full screen",
-   "seconds": 10.0,
-   "order": 47
+   "seconds": 8.1,
+   "order": 45
   },
   {
    "image_id": "14-4",
    "image": "sketches/14-4.webp",
    "kind": "sketch",
-   "start_verse": "6-2-13",
+   "start_verse": "6-2-14",
    "end_verse": "6-2-14",
    "title": "South: now in his place in the mandala",
-   "seconds": 10.0,
-   "order": 48
+   "seconds": 7.9,
+   "order": 46
   },
   {
    "image_id": "14-5",
@@ -492,8 +472,8 @@
    "start_verse": "6-2-14",
    "end_verse": "6-2-14",
    "title": "West: red Nīladaṇḍa, skull club and chain, full screen",
-   "seconds": 3.9,
-   "order": 49
+   "seconds": 7.9,
+   "order": 47
   },
   {
    "image_id": "14-6",
@@ -502,28 +482,28 @@
    "start_verse": "6-2-14",
    "end_verse": "6-2-14",
    "title": "West: now in his place in the mandala",
-   "seconds": 3.9,
-   "order": 50
+   "seconds": 7.9,
+   "order": 48
   },
   {
    "image_id": "14-7",
    "image": "sketches/14-7.webp",
    "kind": "sketch",
-   "start_verse": "6-2-14",
+   "start_verse": "6-2-15",
    "end_verse": "6-2-15",
    "title": "North: smoke-coloured Mahābala, trident and bell, full screen",
-   "seconds": 15.9,
-   "order": 51
+   "seconds": 12.0,
+   "order": 49
   },
   {
    "image_id": "14-8",
    "image": "sketches/14-8.webp",
    "kind": "sketch",
-   "start_verse": "6-2-14",
+   "start_verse": "6-2-15",
    "end_verse": "6-2-15",
    "title": "North: now in his place in the mandala",
-   "seconds": 15.9,
-   "order": 52
+   "seconds": 12.0,
+   "order": 50
   },
   {
    "image_id": "15",
@@ -533,7 +513,7 @@
    "end_verse": "6-2-17",
    "title": "The complete mandala",
    "seconds": 51.0,
-   "order": 53
+   "order": 51
   },
   {
    "image_id": "20-1",
@@ -543,7 +523,7 @@
    "end_verse": "6-5-6",
    "title": "Drinking water: a great rain of nectar pouring down",
    "seconds": 26.0,
-   "order": 54
+   "order": 52
   },
   {
    "image_id": "20-2",
@@ -553,7 +533,7 @@
    "end_verse": "6-5-8",
    "title": "Drinking water: in its place before the mandala",
    "seconds": 22.6,
-   "order": 55
+   "order": 53
   },
   {
    "image_id": "20-3",
@@ -563,7 +543,7 @@
    "end_verse": "6-5-10",
    "title": "Washing water: pooled like a purifying ocean",
    "seconds": 27.6,
-   "order": 56
+   "order": 54
   },
   {
    "image_id": "20-4",
@@ -573,7 +553,7 @@
    "end_verse": "6-5-12",
    "title": "Washing water: in its place before the mandala",
    "seconds": 26.4,
-   "order": 57
+   "order": 55
   },
   {
    "image_id": "20-5",
@@ -583,7 +563,7 @@
    "end_verse": "6-5-14",
    "title": "Flowers: beautiful gardens of exquisite flowers",
    "seconds": 23.8,
-   "order": 58
+   "order": 56
   },
   {
    "image_id": "20-6",
@@ -593,7 +573,7 @@
    "end_verse": "6-5-16",
    "title": "Flowers: in its place before the mandala",
    "seconds": 22.5,
-   "order": 59
+   "order": 57
   },
   {
    "image_id": "20-7",
@@ -603,7 +583,7 @@
    "end_verse": "6-5-18",
    "title": "Incense: sweet fragrance filling all ten directions",
    "seconds": 27.7,
-   "order": 60
+   "order": 58
   },
   {
    "image_id": "20-8",
@@ -613,7 +593,7 @@
    "end_verse": "6-5-20",
    "title": "Incense: in its place before the mandala",
    "seconds": 21.1,
-   "order": 61
+   "order": 59
   },
   {
    "image_id": "20-9",
@@ -623,7 +603,7 @@
    "end_verse": "6-5-22",
    "title": "Lamps: light shining and blazing",
    "seconds": 27.3,
-   "order": 62
+   "order": 60
   },
   {
    "image_id": "20-10",
@@ -633,7 +613,7 @@
    "end_verse": "6-5-24",
    "title": "Lamps: in its place before the mandala",
    "seconds": 21.6,
-   "order": 63
+   "order": 61
   },
   {
    "image_id": "20-11",
@@ -643,7 +623,7 @@
    "end_verse": "6-5-26",
    "title": "Scent: cool, fragrant nectar sprinkling down",
    "seconds": 28.9,
-   "order": 64
+   "order": 62
   },
   {
    "image_id": "20-12",
@@ -653,7 +633,7 @@
    "end_verse": "6-5-28",
    "title": "Scent: in its place before the mandala",
    "seconds": 23.7,
-   "order": 65
+   "order": 63
   },
   {
    "image_id": "20-13",
@@ -663,7 +643,7 @@
    "end_verse": "6-5-30",
    "title": "Food: delicious nourishment in great abundance",
    "seconds": 26.5,
-   "order": 66
+   "order": 64
   },
   {
    "image_id": "20-14",
@@ -673,7 +653,7 @@
    "end_verse": "6-5-32",
    "title": "Food: in its place before the mandala",
    "seconds": 21.3,
-   "order": 67
+   "order": 65
   },
   {
    "image_id": "20-15",
@@ -683,7 +663,7 @@
    "end_verse": "6-5-34",
    "title": "Music: flutes, drums and stringed instruments sounding",
    "seconds": 28.9,
-   "order": 68
+   "order": 66
   },
   {
    "image_id": "20-16",
@@ -693,7 +673,7 @@
    "end_verse": "6-5-36",
    "title": "Music: in its place before the mandala",
    "seconds": 21.6,
-   "order": 69
+   "order": 67
   },
   {
    "image_id": "20-17",
@@ -703,7 +683,7 @@
    "end_verse": "6-5-38",
    "title": "Parasols: fine jewel parasols and canopies spread above",
    "seconds": 29.9,
-   "order": 70
+   "order": 68
   },
   {
    "image_id": "20-18",
@@ -713,7 +693,7 @@
    "end_verse": "6-5-40",
    "title": "Parasols: in its place before the mandala",
    "seconds": 19.5,
-   "order": 71
+   "order": 69
   },
   {
    "image_id": "20-19",
@@ -723,7 +703,7 @@
    "end_verse": "6-5-42",
    "title": "Banner: the banner of goodness and auspiciousness raised",
    "seconds": 26.8,
-   "order": 72
+   "order": 70
   },
   {
    "image_id": "20-20",
@@ -733,7 +713,7 @@
    "end_verse": "6-5-44",
    "title": "Banner: in its place before the mandala",
    "seconds": 24.8,
-   "order": 73
+   "order": 71
   },
   {
    "image_id": "16",
@@ -743,7 +723,7 @@
    "end_verse": "7-1-2",
    "title": "Light from my heart to the nine hearts",
    "seconds": 40.2,
-   "order": 74
+   "order": 72
   },
   {
    "image_id": "17",
@@ -753,7 +733,7 @@
    "end_verse": "7-1-3",
    "title": "Light to the ten directions",
    "seconds": 16.7,
-   "order": 75
+   "order": 73
   },
   {
    "image_id": "18",
@@ -763,7 +743,7 @@
    "end_verse": "7-1-4",
    "title": "Light returns into me",
    "seconds": 16.3,
-   "order": 76
+   "order": 74
   },
   {
    "image_id": "19",
@@ -773,7 +753,7 @@
    "end_verse": "7-1-5",
    "title": "Nectar fills the great vase",
    "seconds": 31.3,
-   "order": 77
+   "order": 75
   },
   {
    "image_id": "16",
@@ -783,7 +763,7 @@
    "end_verse": "8-1-27",
    "title": "Light from my heart to the nine hearts",
    "seconds": 42.7,
-   "order": 78
+   "order": 76
   },
   {
    "image_id": "17",
@@ -793,7 +773,7 @@
    "end_verse": "8-1-27",
    "title": "Light to the ten directions",
    "seconds": 42.7,
-   "order": 79
+   "order": 77
   },
   {
    "image_id": "18",
@@ -803,7 +783,7 @@
    "end_verse": "8-1-27",
    "title": "Light returns into me",
    "seconds": 42.7,
-   "order": 80
+   "order": 78
   },
   {
    "image_id": "19",
@@ -813,7 +793,7 @@
    "end_verse": "8-1-27",
    "title": "Nectar fills the great vase",
    "seconds": 42.7,
-   "order": 81
+   "order": 79
   },
   {
    "image_id": "20-20",
@@ -823,7 +803,7 @@
    "end_verse": "8-2-7",
    "title": "Banner: in its place before the mandala",
    "seconds": 187.4,
-   "order": 82
+   "order": 80
   }
  ]
 }
