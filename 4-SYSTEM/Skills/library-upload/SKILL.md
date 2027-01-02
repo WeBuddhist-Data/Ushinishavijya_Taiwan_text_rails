@@ -100,9 +100,9 @@ cannot go in one run: name the notes of one.
 
 | | Format A: `file_type: edition` (phonetics) | Format B: `file_type: transliteration` |
 |---|---|---|
-| Commands | `status`, `push`, `replace`, `delete --only edition`, `verify` | `status`, `push`, `update`, `delete --only edition`, `verify` |
+| Commands | `status`, `push`, `replace`, `delete --only edition`, `verify` | `status`, `push`, `update`, `replace`, `delete --only edition`, `verify` |
 | `push --only` | `edition,yigchungs` | `edition,yigchungs,durchens,footnotes`; also `--no-segmentation` |
-| Changed content | `replace` | `update --only content` when every boundary is kept |
+| Changed content | `replace` | `update --only content` when every boundary is kept, else `replace --dev` (new segment ids, same edition id) |
 | Root changed (`stale`) | `replace` | `update --only confirm` |
 | Script and reader | from `lang_tag` | `script:` and `phonetics_for:` |
 | Segment with only an `[Ed: …]` note | left out | sent, as the `reader_text` `ed_note` text, if set |
@@ -181,7 +181,8 @@ and 5 that file is the **only** record of the old segment ids: never delete it.
 
 `transliteration` (format B; format A is described above) takes `status`, `push` (`--only edition,yigchungs,durchens,footnotes`),
 `update` (`--only content,yigchungs,durchens,footnotes,confirm`), `delete --only edition` (only to re-segment the
-root, see Transliterations) and `verify`; `replace` is refused (no re-segmentation in place yet).
+root, see Transliterations), `replace` (developer only: blocks were added, removed or cut differently; the edition
+keeps its id, every segment gets a new one, and the id map is written) and `verify`.
 
 **Text and edition without segments (`--no-segmentation`).**
 `push --only text,edition --no-segmentation` (transliteration: `--only edition`) creates the text
@@ -289,7 +290,7 @@ Transliteration, format A: `new`, `ok`, `yigchungs-missing`, `root-not-on-env`, 
 `waiting-for-root` (its edition was deleted and the root is not re-segmented yet: do that, then `push`),
 `maps-missing` (created again, but its id maps are not written yet → `push`), `unfinished`, `twin-unclear`, `gone`, `blocked`; `status` prints what to do for each.
 
-Transliteration, format B: `new`, `ok`, `content-patchable`, `resegment-needed` (ask a developer),
+Transliteration, format B: `new`, `ok`, `content-patchable`, `resegment-needed` (`replace`, developer only),
 `<annotation>-missing` / `-differs` / `-extra`, `root-not-on-env` (push the root first),
 `refs-not-in-root` (a block id names no segment of the root edition: fix the note),
 `duplicate` (the root already has a transliteration with this script and exactly this content,
