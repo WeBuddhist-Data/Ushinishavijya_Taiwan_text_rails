@@ -1,7 +1,7 @@
 {
   "status": "ok",
   "source": "1-SOURCES/Translations/Siddhartha's Intent Ushnishavijaya Puja Text (Japanese).md",
-  "validated_at": "2027-01-01T17:34:57.366523+00:00",
+  "validated_at": "2027-01-02T02:56:21.310630+00:00",
   "notes": [
     "bdrc_work_id: not set (optional)",
     "wiki: not set (optional)",
@@ -9,7 +9,7 @@
     "root_text: \"1-SOURCES/Text/Siddhartha's Intent Ushnishavijaya Puja Text (Chinese).md\"",
     "tag_ids: not set (optional)",
     "source: source = 'https://webuddhist.com'",
-    "toc: 49 headers found"
+    "toc: 50 headers found"
   ],
   "warnings": [
     "contributions: author/translator missing — ignored for now",
